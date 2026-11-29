@@ -1,0 +1,93 @@
+RASCUNHO -- RADAR DE REPERCUSSAO -- 2026-11-29 (domingo)
+Etapa 1 (pesquisa e pontuacao)
+
+Contexto do dia: domingo, sem pregao nem divulgacao oficial nova. O noticiario de negocios de sabado/domingo foi dominado pelo balanco da Black Friday (sexta, 27/11) e pela continuacao do "efeito Trabuco" no cambio.
+
+Limitacao tecnica desta rodada: a leitura direta das paginas (G1, InfoMoney, Agencia Brasil, CNN Brasil, Times Brasil) foi bloqueada pela rede da sandbox. Os fatos abaixo foram conferidos por busca, cruzando pelo menos 2 veiculos por numero. A Etapa 2 deve abrir as URLs e confirmar os numeros na fonte original antes do roteiro.
+
+Checagem de repeticao (ultimos 10 dias, so este pipeline):
+- 22/11 ja tratou a Black Friday, mas pela PROJECAO da CNC ("travada pelo juro"). O candidato 1 de hoje e o RESULTADO, um fato novo. Mesmo assim ha sobreposicao de tema: a Etapa 2 deve usar outro angulo (pedido sobe, ticket cai: volume x margem) e nao repetir a explicacao do juro.
+- 27/11 tratou o "efeito Trabuco" (Ibovespa +6%, dolar a R$ 5,74). A queda de 4% do dolar na sexta (R$ 5,51) e continuacao direta do mesmo assunto. Ficou FORA da disputa por repeticao.
+- 28/11 tratou o desemprego de 5,1%, que tambem ficou fora.
+
+======================================================================
+
+CANDIDATO 1 -- Black Friday 2026: mais pedidos, ticket menor, crescimento bem abaixo do previsto
+Fato: na sexta da Black Friday (27/11/2026), o e-commerce brasileiro faturou R$ 5,45 bilhoes, alta de cerca de 3% sobre 2025 (Neotrust/Confi). Os pedidos somaram 10,49 milhoes (+10,5%), mas o ticket medio caiu 5,5%. Quinta e sexta juntas somaram R$ 8,39 bi (+7,2%) e 19 milhoes de pedidos. Eletrodomesticos liderou, com R$ 794,1 mi (+6,1%). As parciais desaceleraram ao longo do dia (+5,6% ate as 15h), longe da alta de 20,7% que a Neotrust projetava para os 4 dias. No varejo fisico, a Cielo registrou 13,2 milhoes de transacoes nas primeiras 12 horas (+6,4%, numero de operacoes, nao valor), com o Pix crescendo 45% na rede dela.
+Fonte: CNN Brasil -- https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/
+Apoio: Times Brasil -- https://timesbrasil.com.br/empresas-e-negocios/black-friday-neotrust-aponta-r-545-bilhoes-em-vendas-no-e-commerce/
+Apoio: Tribuna do Sertao -- https://www.tribunadosertao.com.br/financas/2026/11/28/1032415-black-friday-2026-comercio-eletronico-movimenta-r-545-bilhoes-na-sexta-feira
+Apoio (Cielo): Central do Varejo -- https://centraldovarejo.com.br/black-friday-2026-abre-com-132-milhoes-de-transacoes-na-cielo-e-pix-cresce-45/
+Fonte primaria a confirmar na Etapa 2: https://blackfriday.neotrust.com.br/
+Score de Repercussao:
+- Frescor: 5/5 (evento em 27/11, balancos divulgados em 28/11)
+- Relevancia do protagonista: 4/5 (data que todo consumidor conhece. Nao ha uma marca unica no centro)
+- Gravidade: 3/5 (resultado bem abaixo do projetado, mas sem ruptura)
+- Polemica adjacente: 4/5 (consumidor endividado e juro alto no meio do debate economico pos-eleicao)
+- Volume de cobertura: 4/5 (CNN Brasil, Times Brasil, Tribuna do Sertao, Central do Varejo, Brasil em Folhas e outros)
+- Clareza do angulo: 4/5 (pedido sobe e ticket cai, entao se vende mais caixa para faturar quase o mesmo: licao de margem, frete e custo por pedido)
+- Identificacao com audiencia: 5/5 (todo dono de PME do varejo/e-commerce viveu essa sexta)
+TOTAL: 29/35
+Status: VENCEDOR DO DIA
+GUARDRAIL POLITICO: o fator "Polemica adjacente" (4/5) pesa no score. O roteiro NAO comenta governo, eleicao, ministro da Fazenda nem politica de juros. O angulo e so gestao: volume x margem, custo por pedido, desconto que corroi o lucro.
+Aviso de sobreposicao: Black Friday ja foi pauta em 22/11 (projecao). Usar o angulo do ticket medio e da margem, e nao repetir o "juro trava o consumo".
+Atencao de dado: o "+5,6% ate as 15h contra 20,7% previsto" mistura recortes (dia x 4 dias). Usar com cuidado ou omitir.
+
+----------------------------------------------------------------------
+
+CANDIDATO 2 -- IGP-M de novembro sobe 1,24%, e o reajuste do aluguel comercial de dezembro fica em 6,26%
+Fato: a FGV divulgou em 27/11/2026 que o IGP-M subiu 1,24% em novembro, puxado por alimentos in natura (tomate, cebola). No acumulado de 12 meses o indice chega a 6,26%, que corrige os contratos de aluguel com aniversario em dezembro (fator 1,0626). Um aluguel de R$ 10 mil passa a R$ 10.626. Esse acumulado fica bem acima do IPCA de 12 meses (4,63% ate outubro).
+Fonte: TV Sim Brasil -- https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/28/igp-m-sobe-novembro-tomate-cebola
+Apoio: QuintoAndar -- https://www.quintoandar.com.br/guias/reajuste-de-aluguel-calculadora-igpm-2026/
+Fonte primaria a confirmar na Etapa 2: portal FGV IBRE (https://portalibre.fgv.br/)
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5
+- Polemica adjacente: 2/5
+- Volume de cobertura: 3/5
+- Clareza do angulo: 5/5 (indice -> contrato -> custo fixo da loja. Licao: negociar o indice, IGP-M x IPCA)
+- Identificacao com audiencia: 5/5
+TOTAL: 25/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+CANDIDATO 3 -- Prazo da 1a parcela do 13o acaba amanha (segunda, 30/11)
+Fato: empregadores tem ate 30/11/2026 para pagar a 1a parcela do 13o (metade do valor, sem descontos), ou a parcela unica. A 2a parcela vence em 20/12, um domingo, e por isso deve ser paga ate sexta, 18/12. Atrasar gera multa administrativa por empregado.
+Fonte: DCI -- https://www.dci.com.br/economia/13o-salario-2026-empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela/
+Apoio: Gazeta SP -- https://www.gazetasp.com.br/economia/13o-salario-de-2026-tem-primeira-parcela-ate-30-de-novembro-e-segunda-deve-ser-antecipada-para-18-de-dezembro/
+Score de Repercussao:
+- Frescor: 3/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 2/5
+- Polemica adjacente: 1/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 5/5
+- Identificacao com audiencia: 5/5
+TOTAL: 23/35
+Status: runner-up (pauta util de servico, mais adequada ao Curador/Stories do que a video longo)
+
+----------------------------------------------------------------------
+
+CANDIDATO 4 -- Pais chega ao recorde de 8.478 empresas em recuperacao judicial
+Fato: segundo levantamento citado pela Folha de Londrina (atualizado em 21/11/2026), o Brasil tem 8.478 empresas em recuperacao judicial, o maior numero da serie. O Parana e o 2o estado com mais casos. No RS sao 791 empresas, alta de 19,7% em um ano (Jornal do Comercio, 27/11). Caso recente: a incorporadora Ekko Group pediu RJ em 24/11, com divida de R$ 799,4 mi.
+Fonte: Jornal do Comercio -- https://www.jornaldocomercio.com/economia/2026/11/1271903-recuperacoes-judiciais-desaceleram-no-rs-mas-numero-de-empresas-em-crise-bate-recorde.html
+Apoio: Folha de Londrina -- https://www.folhadelondrina.com.br/cv-folha/recuperacao-judicial-a-empresa-pode-demitir-e-quem-tem-a-receber-parana-e-o-2-do-pais-em-casos-3329612e.html
+Score de Repercussao:
+- Frescor: 3/5
+- Relevancia do protagonista: 2/5
+- Gravidade: 4/5
+- Polemica adjacente: 3/5
+- Volume de cobertura: 2/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 4/5
+TOTAL: 22/35
+Status: runner-up (a fonte original do recorde nacional, provavelmente Serasa Experian ou RGF, precisa ser confirmada antes de qualquer uso)
+
+----------------------------------------------------------------------
+
+Avaliados e descartados:
+- Dolar cai 4% a R$ 5,51 na sexta e tem a 5a queda seguida (Suno: https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/). E continuacao direta da pauta de 27/11 ("efeito Trabuco"), por isso ficou fora por repeticao.
+- Trump ameaca taxar big techs que construirem data centers fora dos EUA, o que mira o Brasil e o Redata (DCD: https://www.datacenterdynamics.com/br/not%C3%ADcias/trump-amea%C3%A7a-taxar-big-techs-que-constru%C3%ADrem-data-centers-fora-dos-eua/). A fala e de 20/11 e nao traz aliquota nem prazo. Licao distante da PME. Score estimado: 20/35.
+- Inadimplencia do agro (R$ 27,9 bi): os numeros divergem muito entre as fontes (de R$ 27,9 bi a R$ 48 bi) e nao ha fato novo do dia.
