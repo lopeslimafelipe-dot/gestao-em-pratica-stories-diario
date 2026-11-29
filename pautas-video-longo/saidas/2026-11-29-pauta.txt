@@ -1,0 +1,73 @@
+PAUTA DO DIA -- 2026-11-29
+Assunto: Black Friday 2026: mais pedidos, ticket menor, crescimento bem abaixo do previsto
+Score final: 29/35 (Frescor 5/5 | Relevancia do protagonista 4/5 | Gravidade 3/5 | Polemica adjacente 4/5 | Volume de cobertura 4/5 | Clareza do angulo 4/5 | Identificacao com audiencia 5/5)
+
+Fato central verificado:
+Na sexta-feira da Black Friday (27/11/2026), o e-commerce brasileiro faturou R$ 5,45 bilhoes, alta de cerca de 3% sobre a mesma data de 2025 (dados Confi/Neotrust). Foram 10,49 milhoes de pedidos nas 24 horas, alta de 10,5%, mas o tiquete medio caiu 5,5%, de R$ 549,83 para R$ 519,79. Na vespera, quinta (26/11), o faturamento foi de R$ 2,94 bilhoes (+16,1%). Somados, quinta e sexta dao R$ 8,39 bi, o que bate com o rascunho. Eletrodomesticos liderou o faturamento da sexta, com R$ 794,1 milhoes. O periodo noturno concentrou 35,6% do faturamento do dia. Para comparar: a projecao da Confi/Neotrust era de R$ 13,3 bi nos 4 dias (26 a 29/11), alta de 20,7%.
+Conferido por busca (WebSearch): os trechos de Times Brasil, CNN Brasil, Tribuna do Sertao e Sergipe News batem com o rascunho em faturamento, %, pedidos, tiquete e categoria lider. O WebFetch direto da CNN Brasil foi bloqueado pela rede da sandbox.
+NAO confirmado e por isso fora do briefing: os dados da Cielo (13,2 mi de transacoes, Pix +45%) e o "+6,1%" de eletrodomesticos. Nenhuma busca retornou esses numeros. Nao usar sem confirmar.
+
+Cadeia causal (o que levou a isso):
+1. O ano inteiro ja vinha com o mesmo desenho: mais pedidos e compra media menor. Dados Neotrust de 2026 mostram pedidos subindo forte (+34,8% no 1o semestre) e tiquete medio caindo cerca de 13% (R$ 275,50 no semestre). O consumidor compra mais vezes e gasta menos em cada compra.
+->
+2. O setor atribui o gasto medio menor ao orcamento apertado e ao endividamento das familias. Foi a leitura do CEO do E-Commerce Brasil no Forum E-Commerce Brasil, citado pela CNN Brasil.
+->
+3. A Black Friday deixou de ser "um dia". As ofertas foram antecipadas e espalhadas pela semana: a quinta cresceu 16,1% e a sexta so 3%. Parte da venda da sexta foi "puxada" para antes.
+->
+4. Resultado: o lojista mais que dobrou o esforco operacional relativo. O volume de pedidos cresceu 10,5%, mais de tres vezes o faturamento (+3%). Cada pedido gera custo de separacao, embalagem, frete, taxa de pagamento, atendimento e possivel devolucao, mas cada um traz menos receita.
+->
+5. A conta que chega depois: cresce o faturamento e encolhe a margem. A distancia entre os +20,7% projetados (4 dias) e os +3% reais da sexta expoe quem planejou estoque, equipe e verba de midia contando com a projecao.
+
+Por que esta repercutindo agora:
+- Frescor (5/5): o balanco saiu entre 28 e 29/11 e e o assunto de negocio do fim de semana.
+- Identificacao (5/5): todo dono de varejo ou e-commerce viveu essa sexta e esta fechando a propria conta agora.
+- Volume de cobertura (4/5): varios veiculos replicaram o numero da Confi/Neotrust no mesmo dia.
+- Clareza do angulo (4/5): o contraste "pedido +10,5% x faturamento +3%" se explica em uma frase e vira licao de gestao imediata.
+
+Angulo de gestao sugerido:
+"Vender mais nao e ganhar mais." Quando o numero de pedidos cresce mais rapido que a receita, o custo por pedido come a margem. A licao pratica pro dono de PME:
+(a) Medir margem de contribuicao POR PEDIDO, nao so faturamento total. Isso inclui frete, taxa do meio de pagamento, comissao de marketplace, embalagem e devolucao.
+(b) Definir um piso de desconto e um valor minimo para frete gratis antes da campanha, nao durante.
+(c) Usar kit, combo e "compre junto" para segurar o tiquete medio em vez de so cortar preco.
+(d) Planejar estoque e equipe com cenario conservador, nao com a projecao otimista do mercado.
+(e) Depois da data, fazer o "pos-mortem": quanto sobrou de lucro, e nao so quanto entrou de caixa.
+
+Dados de apoio:
+- Sexta 27/11/2026: R$ 5,45 bi (+3%), 10,49 mi de pedidos (+10,5%), tiquete de R$ 549,83 para R$ 519,79 (-5,5%). Fonte: Times Brasil / CNN Brasil (dados Confi/Neotrust).
+- Quinta 26/11/2026: R$ 2,94 bi (+16,1%). Fonte: Times Brasil / Tribuna do Sertao (Confi/Neotrust).
+- Eletrodomesticos liderou com R$ 794,1 mi, e a noite concentrou 35,6% do faturamento da sexta. Fonte: Times Brasil / Sergipe News (Confi/Neotrust).
+- O faturamento da sexta equivale a 4,5 vezes a media diaria do setor no ano. Fonte: Tribuna do Sertao (Confi/Neotrust).
+- Projecao pre-evento: R$ 13,3 bi nos 4 dias (26 a 29/11), alta de 20,7%. Fonte: Meio & Mensagem / Gironews (Confi/Neotrust).
+- 1o semestre de 2026 no e-commerce: 756,7 mi de pedidos (+34,8%), tiquete medio de R$ 275,50 (-13,3%), faturamento de R$ 208,4 bi. Fonte: UpSeller (estudo "Da Compra a Confianca", Neotrust) / Meio & Mensagem.
+- O setor liga o gasto medio menor ao endividamento: CEO do E-Commerce Brasil, segundo a CNN Brasil.
+
+Ressalva/limite:
+- GUARDRAIL POLITICO: o fator "Polemica adjacente" (4/5) pesou no score. O video NAO comenta governo, eleicao, ministro, Banco Central ou politica de juros. Nao tomar posicao sobre o debate economico. "Endividamento/orcamento apertado do consumidor" entra so como dado de contexto de demanda, sem atribuir culpa a ninguem. O foco e 100% margem, custo por pedido e planejamento.
+- Base de comparacao: a Confi/Neotrust compara com uma base de 2025 revisada. O balanco divulgado em 2025 falava em R$ 4,76 bi e tiquete de R$ 553,60, enquanto a base implicita agora e de cerca de R$ 5,29 bi e tiquete de R$ 549,83. Use SEMPRE os percentuais divulgados (+3%, +10,5%, -5,5%) e nao recalcule contra o numero antigo de 2025.
+- Recortes diferentes: os +20,7% sao a projecao para os 4 dias, e os +3% sao so a sexta. No video, dizer "a projecao para o periodo era de +20,7%; so a sexta cresceu 3%", sem tratar como comparacao direta. O balanco dos 4 dias ainda nao estava fechado na checagem.
+- Dados da Cielo (13,2 mi de transacoes, Pix +45%): NAO verificados, nao usar.
+- Sobreposicao: a Black Friday ja foi pauta em 22/11 (projecao e juro). Nao repetir o "juro trava o consumo". O angulo novo e volume x margem.
+- Nenhuma recomendacao de investimento.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico. "Na Black Friday os pedidos subiram 10,5%. O faturamento subiu 3%. Tem lojista que trabalhou o dobro pra ganhar menos."
+- Contexto/causa raiz: R$ 5,45 bi na sexta, tiquete de R$ 549 para R$ 519. O ano todo ja era assim: mais pedidos, compra menor, consumidor com orcamento apertado.
+- Desenvolvimento da cadeia causal (o espaco extra do formato longo): a Black Friday virou semana (quinta +16%, sexta +3%) -> mais pedidos pequenos -> cada pedido carrega frete, taxa, embalagem e devolucao -> a margem por pedido encolhe -> e a projecao de +20,7% deixou estoque e verba superdimensionados pra quem confiou nela.
+- Licao de gestao (a virada): faturamento e vaidade, margem por pedido e sanidade. Piso de desconto, frete gratis com valor minimo, kit/combo pra segurar tiquete, planejamento com cenario conservador.
+- Fechamento + CTA: "Antes de comemorar o faturamento da sua Black Friday, calcula quanto sobrou por pedido. Comenta aqui: seu tiquete subiu ou caiu?"
+
+Fonte(s):
+- Times Brasil -- https://timesbrasil.com.br/empresas-e-negocios/black-friday-neotrust-aponta-r-545-bilhoes-em-vendas-no-e-commerce/
+- CNN Brasil -- https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/
+- Tribuna do Sertao -- https://www.tribunadosertao.com.br/financas/2026/11/28/1032415-black-friday-2026-comercio-eletronico-movimenta-r-545-bilhoes-na-sexta-feira
+- Sergipe News -- https://www.sergipenewsoficial.com/noticia/black-friday-de-2026-registra-alta-e-fatura-r-5-45-bilhoes-no-comercio-eletronico
+- Meio & Mensagem (projecao) -- https://www.meioemensagem.com.br/marketing/black-friday-deve-movimentar-r-133-bi-no-e-commerce
+- Meio & Mensagem (1o semestre) -- https://www.meioemensagem.com.br/marketing/e-commerce-brasileiro-fatura-r-2084-bilhoes-no-1o-semestre
+- UpSeller (pedidos e tiquete no 1o semestre) -- https://www.upseller.com/pt/blog-article-992
+- CNN Brasil (endividamento e gasto medio) -- https://www.cnnbrasil.com.br/economia/macroeconomia/forum-e-commerce-brasil-menor-gasto-medio-reflete-endividamento-diz-ceo/
+- Fonte primaria -- https://blackfriday.neotrust.com.br/
+
+Runners-up do dia (registro/transparencia):
+- IGP-M de novembro sobe 1,24%, e o reajuste do aluguel comercial de dezembro fica em 6,26% -- 25/35
+- Prazo da 1a parcela do 13o acaba segunda (30/11) -- 23/35
+- Pais chega ao recorde de 8.478 empresas em recuperacao judicial -- 22/35
