@@ -1,0 +1,33 @@
+ROTEIRO 1 -- A IA que executa
+"A inteligência artificial entrou no sistema de gestão da pequena empresa. A Omie, ERP voltado pra PME, lançou agentes de IA que executam tarefas sozinhos: atualizam cadastro, conciliam faturas, dão baixa em pagamentos e consultam notas fiscais. Você descreve a tarefa em português e o agente faz. A informação vem da própria Omie, que vende o sistema. Segundo dado do Sebrae citado pela empresa, 🟡`52% das micro e pequenas empresas já usam ferramentas de IA`🟡. 🟡`IA que fica fora do sistema só responde; IA que mora onde estão as notas e os boletos executa.`🟡 Na sua empresa, a IA responde ou executa?"
+Fonte: Inforchannel -- https://inforchannel.com.br/2026/11/23/omie-lanca-agentes-de-ia-nativos-no-erp-para-automatizar-rotinas-operacionais-das-pmes/
+
+ROTEIRO 2 -- O benefício ficou maior que a academia
+"Na Smart Fit, o benefício ficou maior que a academia. Segundo a Bloomberg Línea, 🟡`em setembro a base de assinantes da TotalPass passou a base de alunos diretos da Smart Fit no Brasil`🟡. E agora a TotalPass vai dobrar o investimento em 2027, valor não divulgado, pra passar de 50% do mercado e tirar a liderança da Wellhub. Ou seja: vender acesso pelo RH de outras empresas cresceu mais rápido que vender matrícula na porta. 🟡`Um canal B2B pode ficar maior que o produto que o criou.`🟡 Que parte do que você vende poderia ser vendida de uma vez pro RH de outra empresa?"
+Fonte: Bloomberg Línea -- https://www.bloomberglinea.com.br/negocios/totalpass-da-smartfit-dobra-investimentos-em-2027-para-buscar-lideranca-no-brasil/
+
+ROTEIRO 3 -- O banco cobra mais e empresta menos
+"Semana passada falei dos 9,4 milhões de CNPJs negativados, segundo a Serasa. Agora veio o Banco Central, que mede só o crédito bancário, e o recado é outro: 🟡`o juro médio pras empresas subiu de 24,4% pra 25,1% ao ano em um único mês`🟡, e as concessões no crédito livre caíram 5,1% em outubro. A inadimplência total bateu recorde, 5,1%. 🟡`O banco está cobrando mais e emprestando menos, e a porta estreita justo quando chega o 13º.`🟡 Se você vai precisar de capital de giro em janeiro, por que não negociar o limite agora, antes de precisar?"
+Fonte: CNN Brasil -- https://www.cnnbrasil.com.br/noticias/inadimplencia-bate-novo-recorde-em-outubro-segundo-banco-central/
+
+ROTEIRO 4 -- A conta da IA chegou
+"A conta da inteligência artificial chegou até pras gigantes. A McKinsey analisou quatro empresas grandes, e 🟡`uma empresa de energia dos Estados Unidos viu o custo de uso de IA dobrar todo mês`🟡, até colocar teto de consumo e limite de uso. Onde otimizaram o uso, o custo caiu de 50% a 60%. A McKinsey vende consultoria de IA, e são estudos de caso, não pesquisa. 🟡`A pergunta deixou de ser se você usa IA e virou quanto custa cada resultado que ela entrega.`🟡 Você sabe quanto paga por mês de IA na sua empresa?"
+Fonte: McKinsey -- https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned
+
+ROTEIRO 5 -- O MEI ficou 36% maior
+"Em janeiro o teto do MEI sobe de 81 mil pra 110 mil reais por ano, 36% a mais, pela Lei Complementar 238. E 🟡`a partir de 2027 o MEI pode ter até dois empregados, cada um com salário mínimo ou piso da categoria`🟡. Tem um detalhe que pouca gente sabe: segundo a Receita, a opção pelo Simei é em janeiro, até dia 29. 🟡`Quem foi desenquadrado em 2026 mas faturou até 110 mil pode ter uma janela pra voltar, mas não é automático: tem que pedir.`🟡 Confirme com seu contador. Você conhece algum MEI que saiu e não sabe disso?"
+Fonte: Contábeis -- https://www.contabeis.com.br/noticias/81223/mei-cgsn-oficializa-teto-de-r-110-mil-e-novas-regras-para-janeiro-de-2027/
+
+ROTEIRO 6 -- Comprou o time, não a vitrine
+"A Amazon pagou bilhões e deixou o produto na prateleira. Segundo a própria Amazon, ela fechou acordo pela tecnologia que faz a IA render mais nos chips e pelo time da startup Decart, mas não pelos modelos de IA dela. A imprensa americana fala em 🟡`cerca de 7 bilhões de dólares, quase o dobro dos 4 bilhões em que a Decart era avaliada em maio`🟡. Ainda depende de aprovação regulatória. O objetivo é deixar o chip da Amazon mais forte contra a Nvidia. 🟡`Pra depender menos de um fornecedor dominante, a Amazon comprou competência, não trocou de fornecedor.`🟡 Qual competência te deixaria menos refém do seu maior fornecedor?"
+Fonte: TechCrunch -- https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/
+
+ROTEIRO 7 -- Mais pedidos, menos venda
+"Na sexta eu mostrei que, na semana antes da Black Friday, os pedidos subiam muito mais que o faturamento. Saiu o resultado do dia, por outra medição, e o padrão se repetiu. Segundo a Neotrust, 🟡`na sexta o e-commerce faturou 5,45 bilhões de reais, só 3% a mais que em 2025, com pedidos subindo 10,5% e ticket médio caindo 5,5%`🟡. Com 3%, abaixo da inflação, a venda encolheu em termos reais. 🟡`Vendeu-se mais vezes, por menos, e cada pedido carrega frete, embalagem e atendimento.`🟡 Na sua Black Friday, sobrou mais dinheiro ou só deu mais trabalho?"
+Fonte: Times Brasil -- https://timesbrasil.com.br/empresas-e-negocios/black-friday-neotrust-aponta-r-545-bilhoes-em-vendas-no-e-commerce/
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 3] "Você vai precisar de crédito pra capital de giro até março?" Sim / Não
+2. [Pergunta/Participacao, Roteiro 1] Caixinha: "Que tarefa da sua rotina você entregaria hoje pra um agente de IA fazer sozinho? Me conta aqui."
+3. [Virar Historia, Roteiro 7 -> Estilo Quadro Branco] Escrever no quadro pedidos +10,5%, ticket -5,5% e faturamento +3%, e somar frete e embalagem por pedido, mostra na mão por que vender mais vezes por menos pode deixar menos dinheiro no caixa.
