@@ -1,0 +1,55 @@
+PAUTA DO DIA -- 2026-11-30
+Assunto: CMN e Banco Central vao cortar o limite do cartao de quem vive no rotativo -- e isso mexe na venda parcelada da sua empresa
+Score final: 27/35 (Frescor 2/5 | Relevancia do protagonista 4/5 | Gravidade 4/5 | Polemica adjacente 4/5 | Volume de cobertura 4/5 | Clareza do angulo 4/5 | Identificacao com audiencia 5/5)
+
+Fato central verificado:
+Em 25/11/2026 o Conselho Monetario Nacional (CMN) e o Banco Central aprovaram regras contra o endividamento excessivo das familias. Pontos confirmados no fact-check (varios veiculos batem entre si):
+- O banco emissor do cartao NAO pode aumentar e DEVE reduzir aos poucos o limite do cliente que financiou no rotativo o saldo de 3 ou mais faturas, em meses diferentes, dentro de 6 meses. Pela imprensa, a norma e a Resolucao BCB 610 (numero citado pela BPMoney; nao localizado no site do BC nesta checagem).
+- Os criterios tem de estar no contrato e o cliente precisa ser avisado antes da reducao.
+- A restricao acaba quando o cliente quita toda a divida do rotativo ou paga a fatura inteira por 6 meses seguidos.
+- O mesmo pacote limita novo emprestimo sem garantia para quem tem divida em atraso ha 90 dias ou mais (renegociacao com consignado/garantia segue permitida).
+- A maior parte das regras vale a partir de 01/07/2027; a contagem para reduzir o limite usa dados a partir de jan/2027 (BPMoney); as regras de venda de dividas, a partir de 01/11/2027 (rascunho, via Mix Vale -- nao reconfirmado nesta checagem).
+Fontes confirmadas: BPMoney -- https://bpmoney.com.br/economia/cmn-reduz-limite-cartao-uso-frequente-credito-rotativo/ e https://bpmoney.com.br/politica/banco-central/mudancas-rotativo-cartao-credito-2027-cmn-banco-central/ ; O Tempo (editorial, 27/11/2026) -- https://www.otempo.com.br/opiniao/editorial/2026/11/27/cmn-restringe-uso-do-rotativo-do-cartao-para-conter-endividamento ; Safra O Especialista -- https://oespecialista.safra.com.br/cmn-bc-rotativo-cartao-limite-endividamento/ ; Hora MS -- https://horams.com.br/cartao-credito-limite-reduzido-rotativo-regras-cmn-banco-central-endividamento/
+
+Cadeia causal (o que levou a isso):
+1) Credito caro e muito usado: o rotativo virou "emprestimo do mes que vem" para milhoes de pessoas; o juro do rotativo chegou a 451,71% a.a. em set/2026 (Rankia).
+2) A divida acumulou: o endividamento de risco chegou a 20,3 milhoes de brasileiros em jun/2026, alta de 75% em 5 anos -- 17% de todos os devedores, contra 9,7% em 2021 (Relatorio de Estabilidade Financeira do BC, 27/10/2026).
+3) As regras anteriores nao bastaram: o teto de juros do rotativo (100% do valor original, desde jan/2024) limitou o custo, mas nao o uso repetido.
+4) Em out/2026 o BC ja tinha apertado a OFERTA de credito (Resolucoes BCB 601, 602 e 603: oferta ativa e credito via Pix).
+5) Agora o CMN/BC atacam o LIMITE: quem rola fatura com frequencia perde limite gradualmente, a partir de 2027.
+6) Efeito na ponta: cliente endividado terá menos limite -> menos espaco para compra parcelada -> ticket menor ou venda perdida para quem depende do cartao do cliente.
+
+Por que esta repercutindo agora:
+Pesaram Identificacao com audiencia (5/5 -- quase todo varejo e servico de PME vende parcelado no cartao), Relevancia do protagonista e Gravidade (4/5 cada -- BC mexendo numa regra que atinge o cartao de todo mundo) e Volume de cobertura (4/5 -- muitos portais de economia e financas pessoais ainda explicando a mudanca no fim de semana). Frescor e baixo (2/5): o anuncio e de 25/11, mas a repercussao continua.
+
+Angulo de gestao sugerido:
+O limite do cartao do seu cliente funciona como capital de giro da sua venda parcelada. A partir de jul/2027 uma parte da sua base (justamente quem compra no limite) vai ter menos limite. Licao para o dono de PME: (1) medir hoje quanto do faturamento depende de parcelado no cartao; (2) nao contar com o limite do cliente como garantia de venda; (3) revisar a propria politica de credito/crediario e de cobranca antes de "oferecer prazo" para compensar -- vender a prazo sem analise e transferir o risco do banco para o seu caixa; (4) testar alternativas com antecedencia (desconto a vista no Pix, pacotes menores, recorrencia). Ha 7 meses para se preparar.
+
+Dados de apoio:
+- 20,3 milhoes de brasileiros em endividamento de risco (jun/2026), +75% em 5 anos; 17% dos devedores -- REF do Banco Central, via Rankia: https://rankia.com.br/superendividados-20-3-milhoes-alta-75-bc-medidas-cartao/ e SBT News: https://sbtnews.sbt.com.br/noticia/economia/bc-endividamento-de-risco-avanca-75-em-cinco-anos
+- Juro do rotativo em 451,71% a.a. (set/2026) e saldo do rotativo de R$ 97,8 bi -- Rankia: https://rankia.com.br/rotativo-cartao-451-ao-ano-divida-recorde-97-bilhoes-novas-regras-bc/
+- Rotativo somou R$ 311 bi nos 8 primeiros meses de 2026, recorde -- BPMoney (link do fato central acima)
+- Compras parceladas sem juros no cartao: R$ 138,3 bi no 1o tri/2026, +16,4% em 12 meses -- Economic News Brasil: https://economicnewsbrasil.com.br/2026/05/11/parcelamento-cartao-credito-cresce-orcamento-familias/
+- 89,6% das empresas do varejo dependiam do parcelado sem juros para vender (pesquisa CNC, 2023 -- dado antigo, usar como referencia) -- Mercado & Consumo: https://mercadoeconsumo.com.br/02/10/2023/noticias-varejo/cnc-9-em-10-varejistas-adotam-vendas-parceladas-sem-juros-no-cartao-de-credito/
+- Teto de juros do rotativo em 100% do valor original desde jan/2024 (Lei 14.690/2023; Res. CMN 5.112) -- Finsiders: https://finsidersbrasil.com.br/regulamentacao/juro-do-rotativo-do-cartao-de-credito-sera-limitado-a-100/
+
+Ressalva/limite:
+- GUARDRAIL POLITICO: o fator "Polemica adjacente" pesou (4/5 -- endividamento das familias, juro alto, debate sobre governo e credito). O video NAO comenta governo, partido, ministros, programas de renegociacao do governo nem se a medida e "boa ou ruim". Fica so no efeito pratico no caixa e nas vendas da PME.
+- Leitura direta das paginas (fetch) bloqueada pela rede da sessao; checagem feita cruzando resultados de busca de varios veiculos. O numero da norma (Resolucao BCB 610) e a data de 01/11/2027 (venda de dividas) vem da imprensa -- conferir no site do BC (https://www.bcb.gov.br / normativos.bcb.gov.br) antes de gravar.
+- A regra atinge so quem usa o rotativo repetidamente, nao todo portador de cartao -- nao exagerar ("vao cortar o limite de todo mundo" e FALSO).
+- O dado de 89,6% da CNC e de 2023; dizer o ano se usar.
+- Nao fazer recomendacao de financas pessoais/investimento ao espectador; o foco e a empresa.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "A partir de julho de 2027, parte dos seus clientes vai chegar no caixa com menos limite no cartao. E nao e o banco sendo chato: e regra nova do Banco Central."
+- Contexto/causa raiz: juro do rotativo acima de 450% a.a., 20,3 milhoes em endividamento de risco (+75% em 5 anos); o teto de juros de 2024 nao segurou o uso repetido.
+- Desenvolvimento da cadeia causal: o que a regra diz (3 faturas no rotativo em 6 meses -> limite cai aos poucos; sai da restricao pagando 6 faturas inteiras) -> quem e esse cliente -> por que ele e justamente quem compra parcelado no limite -> o que acontece com seu ticket medio.
+- Licao de gestao (a virada): "o limite do cliente nao e seu capital de giro" -- medir dependencia do parcelado, nao sair dando prazo sem analise de credito, preparar alternativas ate jul/2027.
+- Fechamento + CTA: "Quanto do seu faturamento depende do cartao parcelado? Comenta o percentual" / seguir o canal para mais leituras de noticia com olho de gestor.
+
+Fonte(s): BPMoney -- https://bpmoney.com.br/economia/cmn-reduz-limite-cartao-uso-frequente-credito-rotativo/ ; BPMoney -- https://bpmoney.com.br/politica/banco-central/mudancas-rotativo-cartao-credito-2027-cmn-banco-central/ ; O Tempo -- https://www.otempo.com.br/opiniao/editorial/2026/11/27/cmn-restringe-uso-do-rotativo-do-cartao-para-conter-endividamento ; Safra O Especialista -- https://oespecialista.safra.com.br/cmn-bc-rotativo-cartao-limite-endividamento/ ; Mix Vale (rascunho, nao acessado nesta checagem) -- https://www.mixvale.com.br/2026/11/26/cmn-e-banco-central-aprovam-medidas-contra-o-endividamento-das-familias/
+
+Runners-up do dia (registro/transparencia):
+- Pluxee cancela cartoes virtuais de VR/VA apos invasao de sistema -- 26/35
+- Raizen, Braskem e Casas Bahia concentram quase 90% da divida das empresas em recuperacao em 2026 -- 25/35 (repeticao parcial)
+- Semana do PIB: Caged de outubro hoje e PIB do 3o tri na quarta (02/12) -- 23/35 (guardar para 02/12)
