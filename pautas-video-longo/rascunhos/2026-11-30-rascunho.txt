@@ -1,0 +1,70 @@
+RADAR DE REPERCUSSAO -- RASCUNHO -- 2026-11-30 (segunda-feira)
+Observacao do dia: segunda de manha (06h de Brasilia), noticiario ainda fraco. Caged de outubro (hoje) e PIB do 3o tri (quarta, 02/12) ainda nao sairam. A checagem de repeticao foi feita contra pautas-video-longo/saidas e rascunhos de 20/11 a 29/11; nenhum dos candidatos abaixo foi pauta nessa janela, exceto o que esta marcado no Candidato 4.
+Limitacao tecnica: nesta execucao a leitura direta das paginas (fetch) estava bloqueada pela rede da sessao. Os fatos foram checados cruzando resultados de busca de varios veiculos. Antes de gravar, confirmar os numeros na fonte oficial (BC/CMN, comunicado da Pluxee).
+
+CANDIDATO 1 -- CMN e Banco Central vao cortar o limite do cartao de quem vive no rotativo
+Fato: Em 25/11/2026 o CMN e o Banco Central aprovaram regras contra o superendividamento das familias. (1) Quem usar o rotativo em 3 ou mais faturas dentro de 6 meses (sem pagar a fatura inteira) tera o limite do cartao reduzido aos poucos pelo banco. O cliente precisa ser avisado antes e os criterios tem de estar no contrato. A restricao acaba quando o cliente paga 6 faturas inteiras seguidas ou quita a divida do rotativo. (2) Os bancos ficam proibidos de dar novo emprestimo sem garantia a quem tem divida dessa modalidade em atraso ha 90 dias ou mais, ou mostra sinais claros de que nao consegue pagar. Consignado e credito com garantia real continuam liberados para renegociar. (3) A maior parte das regras vale a partir de 01/07/2027, e as regras sobre venda de dividas a partir de 01/11/2027. O BC diz que quer "preservar o uso do cartao como meio de pagamento". Contexto: desde jan/2024 os juros e encargos do rotativo nao podem passar de 100% do valor original. Juro do credito livre para pessoa fisica em 61,7% a.a. e 29,6% das familias com contas atrasadas (CNC, citado no rascunho de 22/11).
+Angulo de gestao: o limite do cartao do cliente e o "capital de giro" de quem vende parcelado. Menos limite para o cliente endividado significa ticket menor e mais pedido de crediario/boleto. Licao para o dono de PME: nao depender do limite do cliente, rever a politica de credito e cobranca propria e preparar alternativas (Pix parcelado, desconto a vista) ate julho/2027.
+Fonte: Mix Vale -- https://www.mixvale.com.br/2026/11/26/cmn-e-banco-central-aprovam-medidas-contra-o-endividamento-das-familias/
+Fonte complementar: BP Money -- https://bpmoney.com.br/politica/banco-central/mudancas-rotativo-cartao-credito-2027-cmn-banco-central/
+Fonte complementar: Space Money -- https://www.spacemoney.com.br/credito/bc-regras-credito-endividamento-familias
+(Confirmar o texto da resolucao em https://www.bcb.gov.br antes de gravar; os detalhes acima vem da imprensa.)
+Score de Repercussao:
+- Frescor: 2/5 (anuncio de 25/11, 5 dias atras, ainda repercutindo no fim de semana)
+- Relevancia do protagonista: 4/5 (Banco Central e cartao de credito, que todo mundo usa)
+- Gravidade: 4/5 (mudanca estrutural na regra de credito ao consumidor)
+- Polemica adjacente: 4/5 (endividamento recorde das familias, juro alto, debate sobre o governo e o credito)
+- Volume de cobertura: 4/5 (muitos portais de economia e financas pessoais)
+- Clareza do angulo: 4/5 (regra -> cliente com menos limite -> menos venda parcelada -> o que fazer na sua empresa)
+- Identificacao com audiencia: 5/5 (todo varejo e servico de PME vende no cartao parcelado)
+TOTAL: 27/35
+Status: VENCEDOR DO DIA
+GUARDRAIL POLITICO: o fator "Polemica adjacente" pesou (endividamento das familias e politica de credito do governo). Na Etapa 2 o roteiro NAO comenta governo, partido, ministros nem se a medida e "boa ou ruim" politicamente. O angulo e so o efeito pratico no caixa e nas vendas da PME.
+
+CANDIDATO 2 -- Pluxee (ex-Sodexo Beneficios) cancela cartoes virtuais de VR/VA depois de invasao de sistema
+Fato: Em 29/11/2026 a Pluxee informou que detectou, em 25/11, acesso nao autorizado a sua plataforma. Podem ter sido expostos CPF, nome do titular e numero do cartao. Senhas e biometria nao teriam sido acessadas. Por precaucao, a empresa cancelou parte dos cartoes virtuais (os fisicos e os saldos seguem funcionando) e suspendeu por um tempo algumas operacoes com plataformas parceiras. Ha relatos de falha de pagamento no iFood. A empresa comunicou a ANPD e diz que nao achou transacoes fraudulentas ate agora. O usuario precisa gerar um novo cartao virtual pelo app. A Pluxee nao divulgou quantos clientes foram atingidos (a empresa diz atender cerca de 500 mil empresas clientes no Brasil).
+Angulo de gestao: o dado do seu funcionario esta no fornecedor de beneficios. Licao: risco de terceiros, LGPD (a empresa contratante tambem responde) e plano de comunicacao interna quando o fornecedor falha.
+Fonte: Imirante -- https://imirante.com/noticias/brasil/2026/11/29/pluxee-cancela-cartoes-virtuais-apos-identificar-falha
+Fonte complementar: BM&C News -- https://bmcnews.com.br/economia/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca/
+(Agencia Brasil listou a materia na home no domingo, 17h24; URL exata nao localizada.)
+Score de Repercussao:
+- Frescor: 5/5 (comunicado de domingo, 29/11)
+- Relevancia do protagonista: 4/5 (marca de VR/VA conhecida por milhoes de trabalhadores)
+- Gravidade: 3/5 (vazamento de dados, mas sem fraude confirmada e sem numero de afetados)
+- Polemica adjacente: 2/5 (seguranca de dados; setor de VR ja sob pressao regulatoria)
+- Volume de cobertura: 3/5 (varios portais, mas sem confirmacao em G1/Estadao/Valor nesta checagem)
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5 (quase toda PME paga VR/VA por um fornecedor desses)
+TOTAL: 26/35
+Status: runner-up (1o). Forte candidato se surgir numero de afetados ou fraude confirmada nas proximas horas.
+
+CANDIDATO 3 -- Semana do PIB: Caged de outubro hoje e PIB do 3o tri na quarta (02/12), com risco de numero negativo
+Fato: O Ministerio do Trabalho divulga hoje (30/11) o Caged de outubro e o IBGE divulga na quarta (02/12) o PIB do 3o tri de 2026. A "previa do PIB" do BC (IBC-Br) caiu 0,9% no 3o tri, e economistas ja falam em retracao. O Caged de setembro teve saldo de 121.305 vagas, abaixo do esperado. Bancos cortaram a projecao do PIB 2027 (Itau 0,5%). AINDA NAO HA FATO: e uma agenda.
+Fonte: InfoMoney (agenda da semana, 29/11) -- https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/
+Score de Repercussao:
+- Frescor: 3/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5 (pode virar 5/5 se o PIB vier negativo)
+- Polemica adjacente: 4/5
+- Volume de cobertura: 3/5
+- Clareza do angulo: 3/5
+- Identificacao com audiencia: 4/5
+TOTAL: 23/35
+Status: runner-up (2o). Recomendacao: guardar para 02/12, quando o numero oficial sair (como ja sugerido no rascunho de 22/11).
+
+CANDIDATO 4 -- Raizen, Braskem e Casas Bahia concentram quase 90% da divida das empresas em recuperacao em 2026
+Fato: Levantamento citado pela imprensa: dos 17 grupos em recuperacao mapeados no Brasil em 2026, Raizen, Braskem e Casas Bahia somam R$ 134,7 bi em dividas, 87,5% do total (o Money Times cita R$ 153,9 bi, por outra metodologia -- numeros divergem). Raizen: recuperacao extrajudicial com R$ 61,4 bi a R$ 65 bi em dividas financeiras. Braskem: recuperacao extrajudicial de ~US$ 10,9 bi (agosto). Casas Bahia: recuperacao judicial em agosto/2026, passivo de ~R$ 17,3 bi. Data exata da publicacao NAO confirmada.
+Fonte: Money Times -- https://www.moneytimes.com.br/raizen-braskem-e-casas-bahia-concentram-quase-90-das-dividas-em-recuperacoes-de-2026-mlim/
+Fonte complementar: Click Petroleo e Gas -- https://clickpetroleoegas.com.br/raizen-braskem-e-casas-bahia-afundam-juntas-em-r-134-7-bilhoes-de-dividas-e-concentram-quase-90-de-tudo-o-que-devem-os-17-grupos-em-recuperacao-mapeados-no-brasil-em-2026-btl96-mhbb01/
+Score de Repercussao:
+- Frescor: 2/5
+- Relevancia do protagonista: 5/5
+- Gravidade: 4/5
+- Polemica adjacente: 4/5
+- Volume de cobertura: 2/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 4/5
+TOTAL: 25/35
+Status: runner-up (3o). ATENCAO -- repeticao parcial: a Braskem foi a pauta de 25/11 e o recorde de recuperacoes judiciais apareceu em 15/11 e 26/11. Data do levantamento e numeros divergentes nao confirmados.
+
+DESCARTADOS (registro): PMI da China em contracao, 49,4 (pouca identificacao com a audiencia); Grupo Mateus, 28 lojas e -6,6 mil vagas (fato antigo requentado, ja descartado em 25/11); Cacau Show, parque de R$ 2 bi (anuncio de 2024, sem fato novo); Trabuco na Fazenda (repeticao da pauta de 27/11 e muito politico).
