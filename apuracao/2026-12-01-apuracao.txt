@@ -1,13 +1,18 @@
-APURACAO -- ETAPA 2 -- 2026-12-01 (terca-feira) -- versao v2 (reexecucao sob o manual v3)
-Rascunho usado: rascunhos/2026-12-01-rascunho.txt, commit 60844f5b54451de0024c13dab1e91270e66ece6c
-Versao anterior: saidas/versoes/2026-12-01-stories-v1.txt (commit a90e695). Nao havia arquivo de apuracao anterior (apuracao/ nao existia).
-Acesso a fontes nesta versao: `curl -sL` via Bash (hipotese nova; as execucoes anteriores so tentaram WebFetch). Texto extraido localmente do HTML/PDF baixado.
+APURACAO -- ETAPA 2 -- 2026-12-01 (terca-feira) -- versao v3 (reexecucao sob o manual v3.2)
+Rascunho usado: rascunhos/2026-12-01-rascunho.txt, commit 60844f5b54451de0024c13dab1e91270e66ece6c (o mesmo da v2).
+Versoes anteriores: saidas/versoes/2026-12-01-stories-v1.txt, saidas/versoes/2026-12-01-stories-v2.txt, apuracao/versoes/2026-12-01-apuracao-v2.txt.
 
-O QUE MUDOU DESDE A v1
-- Rascunho: o mesmo (60844f5). Nenhuma mudanca de insumo.
-- Nova hipotese de acesso: curl abriu gov.br/receitafederal, cgibs.gov.br, agenciagov.ebc.com.br, portalibre.fgv.br (pagina e PDF do release), sejarelevante.fdc.org.br, fenacon.org.br (PDF da Resolucao CGSN 194 no DOU), fromtheroad.ford.com (release 2026 e release de 2023).
-- Divergencia resolvida: ICE de outubro (ver Pauta 2).
-- Correcoes exigidas pelo manual v3 que a v1 nao cumpria: (a) Roteiro do Simples apoiado so em trechos de busca para prazo tributario; (b) aplicacao da vaga baseada so no uso de IA (caso permanente "repor uma vaga"); (c) aplicacao da Ford baseada na cobertura do custo direto (caso permanente "encerrar uma operacao") e tratamento do investimento como perda; (d) uso de "hoje" e de "isso sugere"; (e) ausencia de apuracao por afirmacao, de contagem de palavras e de historico/pautas.tsv.
+O QUE MUDOU DESDE A v2 (so regra; nenhuma busca nova)
+- Rascunho: o mesmo. Nenhuma candidata nova.
+- Regras do manual v3.2 que a v2 nao cumpria:
+  (a) conferencia pessoal, em texto integral, de CADA afirmacao essencial das pautas vindas do subagente (a v2 conferiu por amostragem) -> feita nesta versao por curl nas URLs ja registradas (Pautas 8, 9, 10, 11-A1);
+  (b) repeticao por conteudo em 30 dias (a v2 comparou so a semana) -> Pauta 4 cai;
+  (c) titulo fiel a mecanismo condicional e proibicao de consequencia comercial presumida -> Pauta 10 corrigida;
+  (d) datas regulatorias com funcoes distintas -> Pauta 9 corrigida; tentativa de ler a EC 141/2026;
+  (e) velocidade fixa de 2,3 palavras/s e faixa de 104-138 palavras -> durações recalculadas; pendente (98) ajustado;
+  (f) historico/pautas.tsv com estado_editorial, gravacao e publicacao separados, cobrindo 30 dias; LEIAME.md e confirmacoes.txt;
+  (g) MAPA DO ROTEIRO, CONFERENCIA DE TOTAIS e descartes um por linha.
+- O registro de evidencias abaixo e o da v2; as secoes "ATUALIZACAO v3" e os blocos finais registram o que mudou.
 
 ======================================================================
 PAUTA 1 -- IA reduz a reposicao de vagas, nao o quadro atual (Anthropic)
@@ -29,7 +34,7 @@ Bloqueios de acesso: nenhum nesta versao.
 4.2 EVIDENCIA: passa. A1-A5 em texto integral da fonte original. O roteiro atribui os numeros a Anthropic e declara amostra, interesse e pais.
 4.3 APLICACAO: a v1 dizia "antes de repor uma vaga, vale medir quanto do trabalho a equipe ja faz com IA" -- e o erro do caso permanente (decidir so pelo uso de IA). Corrigida para diagnostico com as variaveis do caso permanente: demanda, capacidade da equipe sem sobrecarga, qualidade e formacao do proximo profissional, com a IA como um fator entre outros. A recomendacao responde ao fato (a IA aparece na reposicao); nao e regra universal; proporcional a evidencia qualitativa; seguida literalmente, nao leva a cortar vaga.
 4.4 REPETICAO: tese "a IA aparece na reposicao, nao na demissao" e aplicacao "diagnostico de reposicao" diferem de Oracle (26/11, cortar sem mostrar a conta), SAP (27/11, corte sanfona), McKinsey (30/11, custo da IA) e Caged (versao da manha de 01/12, freio por juros). E a unica pauta de IA do dia. Passa, com o registro de que a semana teve varias pautas de IA.
-DESTINO: PRONTO. Contagem: 109 palavras (~40 s).
+DESTINO: PRONTO. Contagem v2: 109 palavras (a 2,3 palavras/s: ~47 s).
 
 ======================================================================
 PAUTA 2 -- Confianca empresarial: expectativas no menor nivel desde junho de 2020 (FGV Ibre)
@@ -88,7 +93,7 @@ Bloqueios: nenhum nesta versao (na v1, gov.br e cgibs.gov.br falharam via WebFet
 4.2 EVIDENCIA: passa. Prazo tributario com texto integral do ato e da pagina oficial da Receita. Na v1 nao passaria (so trechos de busca).
 4.3 APLICACAO: v1 propunha olhar "quanto do faturamento vem de clientes que tomam credito" -- variavel unica (erro do caso permanente). Corrigida para: simular com o contador os dois cenarios para o 1o semestre de 2027, reconhecendo que a conta depende de varios numeros do negocio. Nao induz cancelar nem manter; proporcional.
 4.4 REPETICAO: 27/11 tratou da CBS no Lucro Presumido; 30/11 do MEI/Simei. Esta e outra decisao (cancelar ou nao a opcao do Simples), com prazo proprio. Passa.
-DESTINO: PRONTO. Contagem: 107 palavras (~40 s).
+DESTINO: PRONTO. Contagem v2: 107 palavras (~47 s).
 
 ======================================================================
 PAUTA 5 -- Louis Vuitton troca de CEO (LVMH)
@@ -117,7 +122,7 @@ Bloqueios: nenhum nesta versao.
 4.2 EVIDENCIA: passa (A1-A4 em texto integral de releases oficiais).
 4.3 APLICACAO: a v1 dizia "o que ja foi investido nao deveria segurar uma operacao que da prejuizo. Vale checar se cada unidade cobre o proprio custo direto" -- dois erros de caso permanente: decidir pela cobertura do custo direto e tratar o investimento passado de forma simplificada. Corrigida para: o investimento passado nao decide sozinho (nem para manter nem para fechar), e a comparacao deve considerar caixa futuro, custos evitaveis, investimentos necessarios e custo de saida (o proprio caso tem custo de saida -- indenizacao -- e ativo que continua -- pecas). Diagnostico, nao regra. O roteiro nao diz que os US$ 2 bi foram perdidos.
 4.4 REPETICAO: diferente de SAP "corte sanfona" (27/11), Oracle (26/11) e "Vender menos, lucrar mais" (26/11). Primeira pauta de encerramento de unidade na semana.
-DESTINO: PRONTO. Contagem: 109 palavras (~40 s).
+DESTINO: PRONTO. Contagem v2: 109 palavras (a 2,3 palavras/s: ~47 s).
 
 ======================================================================
 PAUTA 7 -- "The Risks of Scaling Too Fast" (HBR)
@@ -200,8 +205,9 @@ DESCARTES DA BUSCA COMPLEMENTAR
 - Pluxee (cartoes virtuais cancelados apos invasao, 26-29/11): repete a tese de fornecedor digital critico (iFood, 25/11; Microsoft 365, 16/11).
 - Reajuste Sabesp 6,2% em 2027: aplicacao generica, so SP, tema de subsidio pos-privatizacao com risco politico.
 - IGP-M novembro (27/11): macro e fora da janela factual.
-- BTG aluguel de shopping (18/11) e inadimplencia PJ Serasa (13/11): fora da janela.
-- Triadas sem registro: PLs de prazo de pagamento a fornecedor (2025), CEO do Fleury (sem fato), pesquisa Comcast (fornecedor, EUA), precos de PCs (sem fato novo), duplicata escritural (sem prazo confirmado).
+- BTG aluguel de shopping (18/11): fora da janela.
+- Inadimplencia PJ Serasa (13/11): fora da janela.
+- RESULTADOS ENCONTRADOS (triagem; nao avaliados; fora dos totais): PLs de prazo de pagamento a fornecedor (2025), CEO do Fleury (sem fato), pesquisa Comcast (fornecedor, EUA), precos de PCs (sem fato novo), duplicata escritural (sem prazo confirmado).
 
 ======================================================================
 BUSCA COMPLEMENTAR
@@ -212,15 +218,137 @@ Resultado: 3 prontos (Mirage, eSocial/6x1, Hinode), 1 pendente (delivery), 5 des
 Etapa 2 (sessao principal) usou 2 WebSearch proprias: Res. CGSN 194 e release da Ford de 2023.
 
 ======================================================================
-HISTORICO DE STATUS
-- Pauta 1 Anthropic: aprovada (v1) -> aprovada (v2); aplicacao corrigida (caso permanente "repor vaga"); fonte agora em texto integral via curl.
-- Pauta 2 Confianca FGV: pendente (v1) -> descartada (v2); evidencia completou e divergencia resolvida, mas repete tese/aplicacao de 24, 25 e 26/11.
-- Pauta 3 FDC: pendente (v1) -> descartada (v2) e enviada ao banco; sem gancho atual (84 dias) e aplicacao generica.
-- Pauta 4 Simples hibrido: aprovada (v1) -> aprovada (v2); na v1 a aprovacao se apoiava em trechos de busca (nao cumpria o manual v3); agora sustentada por texto integral da Res. CGSN 194 e da Receita; leitura B2B x B2C retirada; aplicacao corrigida.
-- Pauta 5 LVMH: descartada (v1) -> descartada (v2), sem mudanca.
-- Pauta 6 Ford: aprovada (v1) -> aprovada (v2); aplicacao corrigida (casos permanentes "encerrar operacao" e "investimento passado"); "hoje" substituido por data.
-- Pauta 7 HBR: descartada (v1) -> descartada (v2), sem mudanca.
-- Pautas 8, 9, 10: novas (v2) -> aprovadas.
-- Pauta 11: nova (v2) -> pendente.
+======================================================================
+ATUALIZACAO v3 POR PAUTA (manual v3.2)
 
-CONTAGEM DE PALAVRAS (sem marcadores): R1 109 | R2 107 | R3 109 | R4 107 | R5 110 | R6 109 | Pendente 1: 98.
+PAUTA 1 -- Anthropic: sem mudanca de evidencia nem de texto.
+4.4 (30 dias): o historico tem muitas pautas de IA (02/11 a 30/11). Diferenca relevante em relacao a 26/11 -- Cortar sem mostrar a conta e 27/11 -- O corte sanfona: la a decisao era cortar quadro e a justificativa do corte; aqui a decisao e repor ou nao uma vaga que abriu, com diagnostico de demanda, capacidade sem sobrecarga, qualidade e formacao. Diferenca em relacao a 12/11 -- IA comprada, plano de gente nao: la o tema era implantacao da ferramenta; aqui e reposicao. Unica pauta de IA do dia. Passa.
+4.3 revisada: nao ha consequencia comercial presumida; o roteiro diz que a amostra e de clientes, pequena, nao representativa e dos EUA. Passa.
+Duracao: 109 palavras, ~47 s. DESTINO: PRONTO.
+
+PAUTA 4 -- Simples hibrido: 4.4 REPROVA na revisao de 30 dias.
+O mesmo fato (cancelamento da opcao ate 20/12, irretratavel, Res. CGSN 194) saiu como roteiro aprovado em 10/11 ("Ate 20 de dezembro") e em 18/11 ("A escolha que nao volta"), segundo saidas/ no git. Nao ha informacao nova desde entao (a Res. 194 e de 25/09; o prazo e o mesmo). A aplicacao de hoje (simulacao com o contador) difere do criterio B2B/credito usado naquelas versoes, mas a decisao do empresario e a mesma (cancelar ou manter a opcao) e o roteiro nao pode se referir a stories anteriores. Proximidade do prazo nao e informacao nova.
+Nota editorial: os roteiros de 10/11 e 18/11 usaram o criterio que o caso permanente "escolher regime tributario" classifica como erro (perfil B2B). Se foram publicados (nao confirmado), uma eventual correcao e decisao editorial do Felipe, fora desta rotina.
+DESTINO: PRONTO (v2) -> DESCARTADA (v3). Evidencia completa fica registrada acima.
+
+PAUTA 6 -- Ford
+4.2: trecho de 2023 reconferido no registro: 'officially opens following a $2 billion investment to transform the historic plant'. A v2 dizia "parte de um investimento de 2 bilhoes"; o trecho nao diz que o centro e "parte" do investimento, e sim que abriu depois de um investimento de US$ 2 bi para transformar a fabrica. Texto corrigido: "depois de investir 2 bilhoes de dolares pra transformar a fabrica".
+4.3: sem consequencia presumida; o roteiro nao diz que o investimento foi perdido e cita os ativos que continuam (pecas) e o custo de saida (indenizacao).
+4.4 (30 dias): Diferenca relevante em relacao a 11/11 -- Fechar doi, manter custa mais (Dexco): la a moral era nao manter operacao deficitaria por apego, o que empurra para fechar; aqui o criterio e a comparacao de caixa futuro, custos evitaveis, investimento necessario e custo de saida, que pode levar a manter ou a fechar, e o fato traz o investimento passado (caso permanente "investimento passado"). Em relacao a 23/11 -- Fechar uma fabrica para crescer (Toyota): la a decisao era concentrar producao para ganhar escala. 09/11 (Schaeffler) tratava de reestruturar antes da crise. Passa.
+Duracao: 111 palavras, ~48 s. DESTINO: PRONTO.
+
+PAUTA 8 -- Operacao Mirage -- CONFERENCIA PESSOAL (sessao principal, curl em 01/12/2026, texto integral)
+ A1 conferido: 'O grupo chegou a ter 664 clientes distribuidos por 184 cidades, em 22 estados e no Distrito Federal' (pagina da Receita, 'Publicado em 01/12/2026 07h46').
+ A2 conferido: 'As empresas contratantes pagavam uma comissao a consultoria, acreditando que haviam solucionado suas pendencias tributarias. No entanto, os debitos voltavam a cobranca assim que as compensacoes [...]'.
+ A3 conferido: 'A organizacao apresentava aos contribuintes creditos adquiridos de terceiros, supostamente validos e aptos a compensacao'.
+ A4 conferido: 'um credito cedido por um contribuinte a outro, de forma gratuita ou mediante remuneracao, nao pode ser restituido ou utilizado em compensacao por aquele que recebeu o credito de outrem' (PDF oficial 'Creditos e debitos que nao podem ser informados em declaracao de compensacao', v21/07/2025, 13 p.).
+ Frase retirada: "credito proprio e legitimo pode" -- nenhum trecho literal no documento (o mais proximo, item 1.12, e condicao, nao autorizacao). Substituida por "A proibicao e pra esse tipo de credito, nao pra toda compensacao", que e o alcance do proprio trecho A4 (vedacao especifica ao credito recebido de outrem).
+4.3 revisada: diagnostico de tres perguntas com o contador; nao presume sancao ao contribuinte; diz que e investigacao. Passa.
+4.4 (30 dias): nenhuma pauta sobre compensacao ou venda de creditos. Passa.
+Duracao: 115 palavras, ~50 s. DESTINO: PRONTO.
+
+PAUTA 9 -- eSocial / fim da 6x1 -- CONFERENCIA PESSOAL (curl, texto integral; pagina 'Publicado em 27/11/2026 14h48 Atualizado em 30/11/2026 09h15')
+ A1 conferido: 'Novos codigos de jornada estarao disponiveis no leiaute a partir de 1o de dezembro. A atualizacao vale para todos os vinculos ativos.'
+ A2 conferido: 'a atualizacao e necessaria mesmo para contratos que se encontravam nos novos limites de jornada estabelecidos.'
+ A3 conferido: 'Em 16 de dezembro de 2026 entra em vigor a Emenda Constitucional no 141/2026, que acabou com a escala 6x1'; 'O prazo de 15 de janeiro e so para o envio das informacoes ao eSocial. As novas regras de jornada valem desde 16 de dezembro e precisam ser cumpridas a partir dessa data.'
+ A4 conferido: 'A maioria dos codigos de jornada antigos deixarao de ser aceitos para alteracoes ou admissoes ocorridas a partir de 16/12/2026'.
+DATAS REGULATORIAS: publicacao do ato -- EC 141/2026, data nao conferida (ato nao aberto) | entrada em vigor -- 16/12/2026 (nota do eSocial) | prazo de adequacao (cumprir a nova jornada) -- 16/12/2026 ('precisam ser cumpridas a partir dessa data') | prazo de declaracao (informar ao eSocial) -- 15/01/2027 | ato normativo lido: nao. Tentativa: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm -- curl sem resposta (codigo 000). A nota oficial do orgao que recebe a informacao esclarece a diferenca entre vigencia e prazo de envio, que e o que o roteiro usa; o roteiro nao afirma limites de jornada, transicoes ou multas, que dependeriam da EC. Duvida residual nao essencial.
+Texto corrigido: a v2 dizia "tarefa ate 15 de janeiro" e "fim da 6x1, que vale a partir de 16 de dezembro" sem dizer que 15/01 nao estende o prazo de cumprimento. Agora: "as novas regras de jornada valem desde 16 de dezembro; o dia 15 de janeiro e so o prazo pra informar o sistema".
+4.4 (30 dias): Diferenca relevante em relacao a 17/11 -- Faltam 29 dias: la o fato era a mudanca de jornada e a decisao era montar a escala; aqui o fato e a obrigacao cadastral publicada em 27/11 e a decisao e checar o sistema de folha.
+Duracao: 128 palavras, ~56 s. DESTINO: PRONTO.
+
+PAUTA 10 -- Hinode -- CONFERENCIA PESSOAL (curl, texto integral)
+ A1 conferido: 'quando um consumidor realiza uma compra na loja fisica e possui um consultor da Hinode vinculado, esse profissional pode receber comissao pela venda', afirma Rodrigues (presidente do Salc Group e cofundador da Hinode).
+ A2 conferido: 'A estrategia busca ampliar o contato com consumidores sem criar concorrencia com a rede de consultores da marca.'
+ A3 conferido: 'A empresa ainda nao detalhou quantas unidades pretende abrir nem os valores previstos para os investimentos.'
+ A4 (nova, mesma pagina): 'A proposta procura reduzir um problema comum na integracao entre canais: a disputa pela atribuicao das vendas.' | texto integral | reportagem | sustentada.
+ A5 (nova, mesma pagina): '[...] por meio da venda direta, prepara a expansao de lojas fisicas com um modelo compacto' | sustentada.
+4.3 revisada: (i) titulo "A loja que paga o revendedor" apresentava como certo um pagamento condicionado ('pode receber', so quando ha consultor vinculado) -> trocado por "De quem e a venda da loja". (ii) A v2 fechava com "comparar esse custo com o de perder a rede": consequencia comercial presumida usada como premissa -> retirada. (iii) "O risco e a loja tirar venda da propria rede" (afirmacao sem atribuicao) -> substituida pelo problema descrito pela reportagem (A4). Aplicacao mantida como decisoes a definir antes de abrir canal novo; nao e regra de sempre comissionar.
+4.4 (30 dias): 16/11 -- O cliente do vizinho (Magalu) tratava de captar cliente de concorrente que fechou; decisao diferente. Passa.
+Duracao: 117 palavras, ~51 s. DESTINO: PRONTO.
+
+PAUTA 11 -- Delivery
+ A1 conferido pessoalmente (PDF Prosus): 'aEBITDA fell to US$28m, from US$184m, reflecting incremental investment of US$278m'; 'iFood defended its leadership as competition intensified, investing in customer acquisition, marketing and new products'; periodo: 'the six months ended 30 September 2026'.
+ A2 segue BLOQUEADA (pesquisa so em reproducao). A3 segue bloqueada (divergencia sobre comissao).
+Texto: 98 palavras estava abaixo da faixa; acrescentados os numeros e o periodo de A1 (sustentados), sem enchimento: 107 palavras, ~47 s. DESTINO: PENDENTE (sem mudanca).
+
+PAUTAS 2, 3, 5, 7 e descartes da busca complementar: sem mudanca de status; regras v3.2 nao alteram o destino.
+
+======================================================================
+MAPA DO ROTEIRO (frase factual -> afirmacao -> trecho)
+
+ROTEIRO 1 -- A vaga que nao volta (Pauta 1)
+- "Num relatorio de 23 de novembro, a Anthropic [...] 58 empresas americanas, todas clientes dela." -> A1 ('Published Nov 23, 2026'), A2 ('58 companies in the US'; 'They're all Anthropic customers').
+- "que vende inteligencia artificial" -> fato publico sobre a autora, declarado como limitacao (interesse comercial) na Pauta 1.
+- "Demissao por causa da IA apareceu pouco: so duas empresas." -> A5 ('only two had seen AI automation fully eliminate a position and lead to someone losing their job').
+- "cerca de dois tercos disseram que passaram a contratar menos por causa da IA" -> A3.
+- "sem repor quem saiu ou sem abrir vagas pra crescer" -> A4.
+- "A amostra e pequena, nao representa o mercado e nao e do Brasil." -> A2 ('not a random or systematically representative sample'; 'in the US').
+- Frases de aplicacao ("a IA e um fator, nao o unico"; "Vale olhar...") -> aplicacao proposta, sem atribuicao a fonte.
+
+ROTEIRO 2 -- O investimento passado nao decide sozinho (Pauta 6)
+- "Na terca, 1o de dezembro, a Ford anunciou o fim da montagem de carros na fabrica de Colonia [...] em junho de 2028." -> A1.
+- "Em 2023, ela tinha inaugurado ali um centro de eletricos, depois de investir 2 bilhoes de dolares pra transformar a fabrica." -> A3.
+- "apos um estudo extenso, concluiu que nao consegue produzir carros ali com lucro" -> A2.
+- "A fabricacao de pecas continua no local, e havera indenizacao aos afetados." -> A4.
+- "Uma leitura possivel: o que ja foi investido nao decide sozinho." -> interpretacao, marcada como tal.
+- "Antes de fechar uma unidade, vale comparar..." -> aplicacao proposta.
+
+ROTEIRO 3 -- O credito que nao existia (Pauta 8)
+- "Na terca, 1o de dezembro, Receita, Policia Federal e Ministerio Publico fizeram uma operacao contra um grupo que vendia a empresas creditos pra quitar impostos federais." -> pagina da Receita ('Nesta terca-feira, a Receita Federal, a Policia Federal (PF) e o Ministerio Publico Federal (MPF) cumprem [...]', publicada 01/12/2026) + A3.
+- "o grupo chegou a ter 664 clientes, que pagavam comissao e depois viam a divida voltar a cobranca" -> A1 + A2.
+- "Os creditos eram apresentados como comprados de terceiros." -> A3.
+- "E investigacao, ainda sem condenacao." -> limitacao registrada (operacao com mandados; nenhuma sentenca informada).
+- "credito cedido por outra empresa nao pode ser usado pra compensar imposto federal. A proibicao e pra esse tipo de credito, nao pra toda compensacao." -> A4 (e seu alcance).
+- "Antes de contratar uma solucao assim, vale conferir..." -> aplicacao proposta.
+
+ROTEIRO 4 -- Ate quem ja da duas folgas tem tarefa (Pauta 9)
+- "Quem tem funcionario com carteira tem uma tarefa no eSocial ate 15 de janeiro, mesmo quem ja da duas folgas." -> A1 ('vale para todos os vinculos ativos') + A2 ('mesmo para contratos que se encontravam nos novos limites'; 'Empregados que ja tinham duas folgas semanais [...] tambem precisam') + A3 (15/01).
+- "Com o fim da escala 6x1, o eSocial criou novos codigos de jornada, disponiveis desde 1o de dezembro." -> A1 + A3.
+- "a jornada de todos os vinculos ativos precisa ser informada com os novos codigos ate 15 de janeiro, inclusive de quem ja estava nos novos limites." -> A1 + A2 + A3.
+- "as novas regras de jornada valem desde 16 de dezembro; o dia 15 de janeiro e so o prazo pra informar o sistema." -> A3.
+- "a maioria dos codigos antigos deixa de ser aceita pra admissoes e mudancas a partir de 16 de dezembro." -> A4.
+- "Vale confirmar com quem faz a folha..." -> aplicacao proposta.
+
+ROTEIRO 5 -- De quem e a venda da loja (Pauta 10)
+- "A Hinode, de cosmeticos, que cresceu pela venda direta com consultores, prepara a expansao de lojas fisicas, segundo o Mercado&Consumo, em 1o de dezembro." -> A5 + data da publicacao.
+- "A reportagem aponta um problema comum quando se junta canal novo e antigo: a disputa sobre de quem e a venda." -> A4.
+- "quando o cliente da loja tem um consultor vinculado, esse consultor pode receber comissao pela venda" -> A1.
+- "E a estrategia declarada pela empresa, ainda sem dado de resultado e sem numero de lojas." -> A1 (declaracao de Rodrigues) + A3; ausencia de dado de resultado registrada em Limitacoes.
+- "vale definir antes de quem e o cliente, quanto o canal antigo recebe e se o preco sera o mesmo nos dois" -> aplicacao proposta.
+
+======================================================================
+HISTORICO DE STATUS
+v2 (registro anterior):
+- Pauta 1 Anthropic: aprovada (v1) -> aprovada (v2); aplicacao corrigida (caso permanente "repor vaga"); fonte agora em texto integral via curl.
+- Pauta 2 Confianca FGV: pendente (v1) -> descartada (v2); repete tese/aplicacao de 24, 25 e 26/11.
+- Pauta 3 FDC: pendente (v1) -> descartada (v2) e enviada ao banco.
+- Pauta 4 Simples hibrido: aprovada (v1) -> aprovada (v2); texto integral da Res. CGSN 194 e da Receita; leitura B2B x B2C retirada.
+- Pauta 5 LVMH: descartada (v1) -> descartada (v2).
+- Pauta 6 Ford: aprovada (v1) -> aprovada (v2); aplicacao corrigida.
+- Pauta 7 HBR: descartada (v1) -> descartada (v2).
+- Pautas 8, 9, 10: novas (v2) -> aprovadas. Pauta 11: nova (v2) -> pendente. Descartes 12-16: novos (v2) -> descartados.
+v3 (esta versao, manual v3.2):
+- Pauta 4 Simples hibrido: aprovada (v2) -> DESCARTADA (v3). Motivo: repeticao do mesmo fato sem informacao nova (10/11 e 18/11), detectada na revisao de 30 dias.
+- Pauta 6 Ford: aprovada -> aprovada. Texto: "parte de um investimento de 2 bilhoes" -> "depois de investir 2 bilhoes de dolares pra transformar a fabrica" (fidelidade ao trecho). Numeracao no arquivo: Roteiro 3 -> Roteiro 2.
+- Pauta 8 Mirage: aprovada -> aprovada. Texto: retirado "credito proprio e legitimo pode" (sem trecho); incluido o alcance da vedacao. Roteiro 4 -> Roteiro 3.
+- Pauta 9 eSocial: aprovada -> aprovada. Texto: separacao entre vigencia (16/12) e prazo de envio (15/01); "precisa ser atualizada" -> "precisa ser informada com os novos codigos". Roteiro 5 -> Roteiro 4.
+- Pauta 10 Hinode: aprovada -> aprovada. Titulo: "A loja que paga o revendedor" -> "De quem e a venda da loja" (mecanismo condicional). Texto: retirada a consequencia presumida "perder a rede"; risco de canal atribuido a reportagem. Roteiro 6 -> Roteiro 5.
+- Pauta 11 delivery: pendente -> pendente. Texto ajustado a faixa (98 -> 107 palavras) com A1; destaque passou do dado bloqueado para o dado sustentado.
+- Pauta 1 Anthropic: aprovada -> aprovada, sem mudanca de texto.
+- Todas: linhas de duracao incluidas (2,3 palavras/s).
+
+======================================================================
+BUSCA COMPLEMENTAR
+- v2: registrada acima (1 subagente, 20 WebSearch; 3 prontos, 1 pendente, 5 descartes).
+- v3: nenhuma busca nova. Com 5 prontos (minimo 4), o passo 5 nao se aplica. Houve apenas reconferencia, por curl, de URLs ja registradas (Receita x2, eSocial, Mercado&Consumo, Prosus) e uma tentativa nova de acesso ao ato normativo (planalto.gov.br, EC 141/2026 -- sem resposta).
+
+======================================================================
+CONFERENCIA DE TOTAIS
+- Resultados encontrados (triagem, fora dos totais): 5 (PLs de prazo a fornecedor, CEO do Fleury, pesquisa Comcast, precos de PCs, duplicata escritural).
+- Candidatas avaliadas: 16 = Pautas 1-11 + descartes 12-16 (Pluxee, Sabesp, IGP-M, BTG, Serasa).
+- Prontos 5 (Pautas 1, 6, 8, 9, 10) + pendentes 1 (Pauta 11) + descartadas 10 (Pautas 2, 3, 4, 5, 7, 12, 13, 14, 15, 16) = 16. Confere.
+- historico/pautas.tsv, linhas de 2026-12-01: 16 (5 aprovada, 1 pendente, 10 descartada). Confere.
+- Resumo das observacoes em saidas/2026-12-01-stories.txt: 5 roteiros, 1 pendente, 10 descartadas listadas uma por linha. Confere.
+
+CONTAGEM DE PALAVRAS (sem marcadores; 2,3 palavras/s): R1 109 (~47 s) | R2 111 (~48 s) | R3 115 (~50 s) | R4 128 (~56 s) | R5 117 (~51 s) | Pendente 1: 107 (~47 s).
