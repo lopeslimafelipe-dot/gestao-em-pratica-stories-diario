@@ -1,0 +1,76 @@
+RADAR DE REPERCUSSAO -- RASCUNHO -- 2026-12-01 (terca-feira)
+Observacao do dia: execucao as 06h de Brasilia; pregao de hoje ainda nao abriu. O fato de negocios mais repercutido das ultimas 24h e o Caged de outubro (divulgado na tarde de 30/11). PIB do 3o tri sai amanha (02/12) -- forte candidato para a pauta de amanha.
+Checagem de repeticao: feita contra pautas-video-longo/saidas e rascunhos de 21/11 a 30/11. Pontos de atencao marcados nos Candidatos 1 e 2.
+Limitacao tecnica: leitura direta das paginas (fetch) bloqueada pela rede da sessao (infomoney.com.br nao resolve). Fatos checados cruzando trechos de resultados de busca de varios veiculos. Etapa 2: re-conferir numeros na fonte oficial (MTE/Novo Caged) antes de gravar.
+
+CANDIDATO 1 -- Caged de outubro: o Brasil quase parou de contratar com carteira (3.271 vagas, pior outubro da serie)
+Fato: O Novo Caged divulgado em 30/11/2026 mostrou saldo de apenas +3.271 empregos formais em outubro (2.107.702 admissoes x 2.104.431 desligamentos). A mediana das projecoes do mercado era de cerca de 66 mil (intervalo de ~17 mil a 108,9 mil) -- o numero veio ABAIXO ATE DA PIOR projecao. Queda de cerca de 96% contra outubro de 2025 (92.054 na serie ajustada). E o pior outubro da serie do Novo Caged (desde 2020). Acumulado jan-out: ~1,26 milhao, o menor desde 2020. Servicos +28.289; comercio +12.595; so 15 das 27 UFs no positivo. O estoque de empregos formais segue recorde (48,37 milhoes). O ministro do Trabalho atribuiu o resultado aos juros altos (Selic travando investimento e consumo) e disse que o fim da escala 6x1 nao afetou o dado. A Genial chamou o numero de "frustracao" que amplia o risco de PIB fraco no 4o tri.
+Fonte: InfoMoney -- https://www.infomoney.com.br/economia/caged-brasil-abre-o-menor-numero-de-vagas-formais-de-trabalho-em-outubro-desde-2020/
+Fonte complementar: Monitor do Mercado -- https://monitordomercado.com.br/noticias/439042-caged-registra-menor-criacao-de-empregos-para-outubro-desde-2020
+Fonte complementar: Diario de Pernambuco (Estadao Conteudo) -- https://www.diariodepernambuco.com.br/brasil/2026/11/11730324-juros-altos-impactam-volume-da-economia-e-explicam-saldo-fraco-do-caged-em-outubro-diz-marinho.html
+Fonte complementar: Genial Investimentos (analise) -- https://analisa.genialinvestimentos.com.br/macroeconomia-brasil/Economia-Emprego/
+Fonte complementar: DCI -- https://www.dci.com.br/economia/caged-brasil-tem-menor-criacao-de-empregos-para-outubro-ministro-fala-da-escala-6x1/
+Angulo de gestao: juro alto -> empresa adia investimento e segura contratacao antes do fim de ano -> menos renda nova circulando -> o consumidor de 2027 sera mais fraco que o de 2026. Licao para o dono de PME: o desemprego baixo e a foto do passado, o Caged e a direcao. Planejar o 1o trimestre de 2027 (estoque, quadro, metas de venda) com cenario conservador; e, do lado da equipe, mercado ainda apertado para mao de obra qualificada -- reter quem ja esta dentro custa menos que repor.
+Score de Repercussao:
+- Frescor: 5/5 (divulgado ontem a tarde, repercutindo hoje)
+- Relevancia do protagonista: 3/5 (indicador oficial, nao uma marca; mas "emprego" e tema de massa)
+- Gravidade: 5/5 (pior outubro da serie, abaixo ate da pior projecao, queda de 96% no ano)
+- Polemica adjacente: 5/5 (juros/Banco Central x governo, transicao na Fazenda, escala 6x1)
+- Volume de cobertura: 5/5 (InfoMoney, Estadao Conteudo replicado em dezenas de portais, DCI, Monitor do Mercado, bancos/corretoras)
+- Clareza do angulo: 4/5 (juro -> investimento -> contratacao -> consumo; cuidado para nao confundir com a PNAD)
+- Identificacao com audiencia: 5/5 (todo dono de PME decide contratar ou nao e sente o juro no caixa)
+TOTAL: 32/35
+Status: VENCEDOR DO DIA
+GUARDRAIL POLITICO: o fator "Polemica adjacente" pesou (debate juros/BC x governo, troca no comando da Fazenda, escala 6x1). Na Etapa 2 o roteiro NAO comenta governo, ministro, partido nem o embate sobre a Selic; NAO reproduz a fala do ministro como argumento. O angulo e so o mecanismo economico (juro -> contratacao -> consumo) e o que o dono de PME faz com isso.
+ATENCAO REPETICAO/COERENCIA: em 28/11 a pauta foi "Desemprego cai a 5,1% e iguala o menor nivel da historia". Nao e repeticao: e o contraponto. PNAD = estoque de ocupados (inclui informais, media de 3 meses); Caged = fluxo do emprego com carteira no mes. O Caged costuma mostrar a virada antes. A Etapa 2 pode usar isso como gancho ("semana passada eu disse que falta gente; agora o dado mostra que as empresas pararam de contratar -- as duas coisas sao verdade"). NAO confundir com os 85.147 de outubro de 2025 (serie sem ajuste), que aparecem muito nas buscas.
+
+CANDIDATO 2 -- Magalu sobe ~130% em novembro depois de cair 58% num unico pregao em outubro
+Fato: Em 30/11/2026 a acao MGLU3 subiu cerca de 11% a 15% no dia e fechou novembro com alta perto de 130% (numero de fechamento a confirmar). A disparada veio depois de a acao cair 58,23% em 26/10, primeiro pregao apos o 2o turno. Motivos citados: queda dos juros futuros e expectativa com o novo comando da Fazenda, balanco do 3o tri (09/11) com sinais de "ponto de virada" nas vendas de outubro, vendas ~16% maiores ate 26/11 e ganho de participacao sobre a Casas Bahia (em recuperacao judicial). JPMorgan mantem venda; BofA elevou para compra.
+Fonte: InfoMoney -- https://www.infomoney.com.br/mercados/magalu-mglu3-acao-sobe-mais-de-10-no-dia-e-caminha-para-alta-de-130-em-novembro/
+Fonte complementar: Mix Vale -- https://www.mixvale.com.br/2026/11/30/magazine-luiza-sobe-11-com-queda-dos-juros-e-alta-de-130-no-mes/
+Fonte complementar: SpaceMoney -- https://www.spacemoney.com.br/investimentos/acoes/magalu-mglu3-alta-130-por-cento-novembro/
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 5/5
+- Gravidade: 4/5
+- Polemica adjacente: 5/5 (eleicao, troca na Fazenda)
+- Volume de cobertura: 4/5
+- Clareza do angulo: 3/5 (muitas causas concorrentes; risco de virar video de bolsa/investimento)
+- Identificacao com audiencia: 3/5 (licao "varejo alavancado e refem do juro" e boa, mas distante)
+TOTAL: 28/35
+Status: runner-up (1o)
+ATENCAO: angulo encosta na pauta de 27/11 ("Efeito Trabuco": Ibovespa +6% com expectativa sobre a Fazenda). Polemica adjacente e alta E diretamente eleitoral -- guardrail exigiria cuidado extra.
+
+CANDIDATO 3 -- Pluxee (ex-Sodexo Beneficios) cancela cartoes virtuais de VR/VA apos invasao de sistema
+Fato: A Pluxee confirmou acesso nao autorizado a sistemas no Brasil (identificado em 25/11): CPF, nome e numero de cartao podem ter sido expostos; senhas, biometria, cartoes fisicos e saldos nao afetados. Cancelou preventivamente cartoes virtuais e suspendeu por dias o uso em apps de entrega (iFood, 99Food, Keeta); novos cartoes virtuais liberados em 29/11. Sem fraude identificada. Numero de afetados NAO divulgado (base total ~7,7 milhoes de usuarios e ~156 mil empresas clientes, segundo a Folha citada por terceiros). Comunicacao a ANPD.
+Fonte: Times Brasil -- https://timesbrasil.com.br/empresas-e-negocios/pluxee-incidente-seguranca-cpfs-cartoes-clientes/
+Fonte complementar: Paraiba Business -- https://paraibabusiness.com.br/pluxee-cancela-cartoes-virtuais-apos-invasao-saldos-nao-foram-afetados/
+Fonte complementar: Sindpd -- https://sindpd.org.br/2026/11/30/incidente-pluxee-cartoes-virtuais/
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 3/5
+- Polemica adjacente: 2/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 4/5 (risco de fornecedor + LGPD: a empresa contratante tambem responde)
+- Identificacao com audiencia: 5/5
+TOTAL: 26/35
+Status: runner-up (2o). Ja foi runner-up em 30/11 (nao virou pauta, entao nao conta como repeticao).
+
+CANDIDATO 4 -- Mosaic para fabricas de fosfato em GO/MG por falta de enxofre; sindicato fala em 500 demissoes em Catalao
+Fato: A Mosaic Fertilizantes estendeu por tempo indeterminado (24/11) a paralisacao da producao de fosfato em Catalao (GO), Tapira (MG) e parte de Uberaba (MG), por escassez e preco alto do enxofre (rotas maritimas afetadas pela guerra no Oriente Medio). Segundo o sindicato Metabase (30/11), a empresa deve desligar cerca de 500 trabalhadores em Catalao em janeiro de 2027; a Mosaic NAO confirmou numero e diz buscar alternativas para preservar empregos. Numeros conflitantes entre fontes (500, 650, 770 funcionarios).
+Fonte: Badiinho -- https://www.badiinho.com.br/mosaic-500-demissoes-catalao-2027
+Fonte complementar: Mercado Hoje (Estado de Minas) -- https://mercadohoje.uai.com.br/2026/11/28/fabrica-de-fertilizante-em-mg
+Fonte complementar: Diario de Goias -- https://diariodegoias.com.br/mosaic-paralisa-producao-em-catalao-por-falta-de-enxofre-e-sindicato-teme-impacto-em-650-empregos/541399/
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 4/5
+- Polemica adjacente: 3/5
+- Volume de cobertura: 3/5
+- Clareza do angulo: 4/5 (dependencia de um unico insumo importado)
+- Identificacao com audiencia: 4/5
+TOTAL: 25/35
+Status: runner-up (3o)
+
+Descartado da lista final: Tesla/SpaceX perto de fusao (~US$ 3 tri, WSJ 29/11) -- nao foi possivel confirmar a reportagem de novembro nesta checagem (busca so retornou os comites de 20/10); score estimado 25/35, protagonista distante do publico.
