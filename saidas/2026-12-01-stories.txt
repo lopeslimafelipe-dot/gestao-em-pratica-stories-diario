@@ -1,37 +1,48 @@
-ROTEIRO 1 -- A planilha que se preenche sozinha
-"A Amazon entrou na briga do Word e do Excel. A AWS anunciou o Quick Docs, o Quick Sheets e o Quick Slides, e 🟡`os agentes de IA atualizam a planilha com dado novo, propõem edição no texto pra você aprovar e reorganizam a apresentação`🟡. O Docs entra em prévia em dezembro; Sheets e Slides, em janeiro. Mas o Gartner avisa que empresa dificilmente troca de Microsoft ou Google tão cedo. 🟡`A disputa não é mais quem edita o arquivo, é qual agente faz o arquivo, e alguém da equipe vai ter que conferir antes de virar número oficial.`🟡 Quem confere o que a IA faz na sua empresa?"
-Fonte: ITPro -- https://www.itpro.com/enterprise-applications/collaboration-platforms/aws-quick-amazon-targets-productivity-software-battle-with-microsoft-and-google
+PRONTOS PARA GRAVAR
 
-ROTEIRO 2 -- Primeira do mundo, dois anos depois
-"Um jato brasileiro é o primeiro avião comercial do mundo certificado pra decolar no automático. Segundo a imprensa especializada, 🟡`a ANAC certificou o sistema de decolagem automática da Embraer no E195-E2`🟡: o software controla a subida do avião no início do voo, e os pilotos seguem responsáveis pela direção na pista. A Embraer mostrou o sistema em 2024; a FAA e a Europa ainda vão analisar. 🟡`Mais de dois anos entre mostrar e poder vender, e é essa travessia que o concorrente não copia em um trimestre.`🟡 Na sua empresa, a licença é burocracia ou barreira de entrada a seu favor?"
-Fonte: Aéreo (Cultura Aeronáutica) -- https://www.aereo.jor.br/2026/11/30/sistema-de-decolagem-automatica-da-embraer-recebe-certificacao-da-anac/
+ROTEIRO 1 -- A vaga que não volta
+"A Anthropic, empresa que vende inteligência artificial, entrevistou 58 empresas americanas, todas clientes dela. Segundo o relatório, 🟡`cerca de dois terços das empresas disseram contratar menos por causa da IA`🟡, mas só duas eliminaram cargos com demissão. O efeito apareceu em vaga que não foi reposta, em contratação de crescimento que não aconteceu e em terceirizado cortado. A amostra é pequena, não é representativa e é dos Estados Unidos. Ainda assim, isso sugere onde olhar: 🟡`antes de repor uma vaga, vale medir quanto do trabalho a equipe já faz com IA`🟡, e planejar como o júnior vai aprender se a vaga não voltar."
+Fonte: Anthropic (relatório "Working with AI") -- https://www.anthropic.com/research/working-with-ai
+Data: 23/11/2026
 
-ROTEIRO 3 -- O freio da carteira assinada
-"Semana passada eu mostrei o desemprego em queda, pela PNAD, que conta também o informal. O Caged mede só a carteira assinada, mês a mês, e aponta outra direção: 🟡`em outubro o Brasil abriu só 3.271 vagas com carteira, quando o mercado esperava cerca de 66 mil`🟡. Um ano antes tinham sido 92 mil. O ministro do Trabalho culpou os juros altos. 🟡`O desemprego baixo é a foto do passado; o Caged mostra que o empresário já pisou no freio da contratação.`🟡 O seu plano de 2027 ainda conta com o consumidor de 2026?"
-Fonte: DGABC (Estadão Conteúdo) -- https://www.dgabc.com.br/Noticia/4371579/saldo-liquido-de-emprego-formal-e-positivo-em-3-271-vagas-em-outubro-diz-caged
+ROTEIRO 2 -- O Simples híbrido ainda tem volta
+"Se a sua empresa é do Simples e escolheu pagar IBS e CBS por fora em 2027, o chamado Simples híbrido, ainda dá pra voltar. Segundo a Receita e o Comitê Gestor do IBS, 🟡`o cancelamento dessa opção vai até 20 de dezembro`🟡 e não pode ser desfeito depois. Quem cancela continua no Simples, com os dois tributos no DAS. Na leitura de especialistas, o híbrido tende a compensar pra quem vende a empresas que aproveitam o crédito, e a pesar pra quem vende ao consumidor final. 🟡`Vale olhar com o contador quanto do faturamento vem de clientes que tomam crédito`🟡 e decidir antes do dia 20, que cai num domingo."
+Fonte: Receita Federal / Agência Gov; CGIBS; Serpro -- https://agenciagov.ebc.com.br/noticias/202609/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade
+Data: 29/09/2026 (calendário oficial); janela de cancelamento aberta desde 03/11/2026
 
-ROTEIRO 4 -- Pedido sobrando, custo subindo
-"Semana passada falei da indústria europeia em dificuldade, pela McKinsey. Nos Estados Unidos o cenário é outro, mas a pressão de custo é a mesma. No panorama 2027 da Deloitte, 🟡`há mais de 200 bilhões de dólares em pedidos na fila, tanto em infraestrutura de IA quanto em defesa`🟡. E, segundo pesquisa da associação da indústria americana citada no relatório, 🟡`a indústria espera insumo cerca de 5% mais caro em 12 meses`🟡. A Deloitte vende consultoria pro setor. 🟡`Se até quem tem pedido sobrando planeja custo maior, entrar em 2027 sem revisar a tabela de preço é pagar a conta na margem.`🟡 Quando você revisou a sua?"
-Fonte: Deloitte Insights -- https://www.deloitte.com/us/en/insights/industry/manufacturing/manufacturing-industry-outlook.html
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
 
-ROTEIRO 5 -- O 13º não vence dia 20
-"Se você anotou o 13º pro dia 20, vai pagar atrasado. Esse ano o dia 20 cai num domingo, então 🟡`a segunda parcela do 13º tem que ser paga até sexta, 18 de dezembro`🟡. A primeira venceu ontem, 30 de novembro, e quem escolheu parcela única também já devia ter pago. Na segunda parcela entram os descontos de INSS e Imposto de Renda. 🟡`Com o crédito mais caro, quem não separou esse dinheiro até agora vai pedir capital de giro justo no mês em que o banco cobra mais.`🟡 O seu 13º já está separado no caixa?"
-Fonte: Folha de Pernambuco -- https://www.folhape.com.br/economia/13o-salario-tera-pagamento-antecipado-em-dezembro-de-2026-veja-as/512493/
+PENDENTE 1 -- O empresário espera piora, mas ainda não vê
+"A confiança dos empresários caiu pelo quinto mês seguido, segundo a FGV. Em novembro, o índice de expectativas chegou ao menor nível desde junho de 2020, enquanto a avaliação da situação atual ficou praticamente estável. Ou seja, o empresário ainda não sente piora no dia a dia, mas espera piora à frente. Isso é humor, não venda. Pra quem está fechando o orçamento de 2027, uma saída é montar pelo menos dois cenários de demanda e amarrar contratação e investimento a metas de venda do primeiro trimestre, em vez de decidir tudo agora."
+Fonte: FGV Ibre, via CNN Brasil e Jornal do Comércio (Estadão Conteúdo) -- https://www.cnnbrasil.com.br/economia/money/macroeconomia/fgv-confianca-empresarial-cai-para-867-pontos-em-novembro/
+Data: 30/11/2026
+Falta conferir: no release original do FGV Ibre (portalibre.fgv.br, Sondagens/ICE novembro 2026) o ICE de 86,7 pontos (-1,9), o Índice de Expectativas de 84,0 (-3,6, menor desde junho de 2020) e o ISA-E de 89,5 (-0,1). Antes de gravar, checar também se a tese não repete o Roteiro 3 de 01/12 (Caged e plano de 2027) e o Roteiro 4 de 24/11 (humor x dado real).
 
-ROTEIRO 6 -- Nem o Musk negocia com ele mesmo
-"Nem o Elon Musk pode negociar com ele mesmo. Segundo o Wall Street Journal, Tesla e SpaceX podem fechar uma fusão em ações até o fim do ano ou logo depois, valendo juntas mais de 3 trilhões de dólares. Ainda não há acordo anunciado. Mas 🟡`quem negocia são comitês de conselheiros independentes, e o Musk ficou de fora porque está dos dois lados da mesa`🟡. 🟡`Quem tem duas ou três empresas que alugam, emprestam e prestam serviço entre si faz isso todo mês sem regra nem preço de mercado, e é isso que o sócio, o banco ou o comprador vai questionar.`🟡 Suas empresas se cobram preço de mercado?"
-Fonte: CNBC -- https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html
+PENDENTE 2 -- O chefe que aceita ser contrariado
+"Um estudo da Fundação Dom Cabral com mais de 500 médias empresas brasileiras comparou as de alta performance com as demais. Segundo a FDC, entre os traços de cultura testados, o que apareceu ligado à alta performance foi a segurança psicológica: a equipe poder questionar, discordar e admitir erro. Isso é associação, não prova de causa. Entre os líderes das empresas de melhor desempenho, 77% dizem mudar de opinião quando os dados apontam outro caminho, contra 63% nas demais. Uma aplicação simples: antes de uma decisão grande, abrir uma rodada de 'o que pode dar errado' e ouvir quem discorda."
+Fonte: FDC / Seja Relevante -- https://sejarelevante.fdc.org.br/empresas-de-alta-performance-lucram-mais-com-gestao-equilibrada-2/
+Data: setembro de 2026 (apresentado no Fórum de Médias Empresas da FDC, 01 e 02/09/2026)
+Falta conferir: no e-book "Arquitetura da Decisão" (CIME/FDC, fdc.org.br/medias-empresas) o tamanho da amostra (522 ou 549 empresas), o critério de alta performance, se a segurança psicológica foi a única dimensão com diferença significativa e os percentuais de 77% e 63%. A pesquisa tem cerca de 90 dias: confirmar se ainda vale como pauta.
 
-ROTEIRO 7 -- Faltou um insumo, a fábrica parou
-"Não faltou cliente nem dinheiro: faltou enxofre. A Mosaic Fertilizantes 🟡`estendeu por tempo indeterminado a parada da produção de fosfato em Catalão, em Goiás, e em Tapira e parte de Uberaba, em Minas`🟡, porque o enxofre, que vem de fora, ficou escasso e caro demais. Segundo o sindicato, cerca de 500 trabalhadores de Catalão devem ser demitidos em janeiro; a empresa não confirma o número. 🟡`Dependência de um único insumo não é assunto do setor de compras, é risco de sobrevivência.`🟡 Se o seu insumo principal sumir por 90 dias, sua empresa continua de pé?"
-Fonte: Brasil Mineral -- https://brasilmineral.com.br/noticias/mosaic-estende-paralisacao-da-producao-de-fosfato-em-tapira-catalao-e-uberaba
-
-ROTEIRO 8 -- Sócio que não quer mandar
-"Quase metade da empresa, e nenhuma vontade de mandar. Um fundo ligado ao Mubadala, fundo soberano de Abu Dhabi, já tem 9,32% da Kepler Weber, fabricante gaúcha de silos. Agora lançou uma oferta pra 🟡`chegar a até 45% da empresa, pagando até 459,6 milhões de reais, e pede só dois ou três assentos no conselho, não o controle`🟡. O leilão é dia 17 de dezembro. 🟡`O sócio que você vai querer em 2027 talvez não compre a sua empresa: ele senta no conselho e cobra resultado.`🟡 Você aceitaria um sócio assim?"
-Fonte: Money Times -- https://www.moneytimes.com.br/mubadala-propoe-opa-para-ampliar-participacao-na-kepler-weber-kepl3-a-ate-45/
+PENDENTE 3 -- O que já foi gasto não decide
+"A Ford anunciou que vai encerrar a montagem de carros em Colônia, na Alemanha, em junho de 2028, com cerca de 2.300 vagas afetadas. A fábrica tinha sido convertida para elétricos, num investimento estimado pela Bloomberg em cerca de 2 bilhões de dólares. Segundo o chefe da Ford na Europa, citado pela imprensa alemã, os carros feitos lá não cobrem nem o custo da mão de obra. É um caso isolado e europeu, mas a lição de gestão vale: o que já foi investido não deveria pesar na decisão. Vale checar se cada unidade ou linha cobre o próprio custo direto."
+Fonte: Tagesspiegel; CNBC; Bloomberg -- https://www.tagesspiegel.de/wirtschaft/europa-chef-nennt-drei-grunde-ford-beendet-kolner-autoproduktion--2300-stellen-fallen-weg-16352222.html
+Data: 01/12/2026
+Falta conferir: no comunicado oficial da Ford (media.ford.com ou ford.de) a data de junho de 2028, as 2.300 vagas e a frase do chefe europeu sobre o custo da mão de obra; o valor de cerca de 2 bilhões de dólares da conversão é estimativa da Bloomberg e precisa de fonte própria ou deve sair do texto.
 
 ============================================================
 SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
-1. [Enquete, Roteiro 5] "O 13º da sua equipe já está separado no caixa?" Sim, tudo certo / Ainda não
-2. [Pergunta/Participacao, Roteiro 7] Caixinha: "Qual insumo ou fornecedor, se sumisse por 90 dias, pararia a sua empresa? Me conta aqui."
-3. [Virar Historia, Roteiro 3 -> Estilo Quadro Branco] Escrever lado a lado 66 mil esperadas, 92 mil de um ano antes e as 3.271 que vieram mostra o tamanho do freio num desenho só, e cabe explicar na mão a diferença entre Caged e PNAD.
+1. [Enquete, Roteiro 2] "Sua empresa do Simples optou por pagar IBS e CBS por fora em 2027?" Opções: Sim / Não / Não sei.
+2. [Pergunta/Participacao, Roteiro 1] "Na última vaga que abriu na sua empresa, você repôs igual, mudou o cargo ou não repôs? Me conta."
+3. [Virar Historia, Roteiro 2 -> Comparativo] Lado a lado, uma empresa que vende para outras empresas e uma que vende ao consumidor final, mostrando por que o híbrido pode servir a uma e pesar na outra. A decisão depende do perfil do cliente, e o comparativo deixa isso visível em segundos.
+
+============================================================
+OBSERVACOES DE APURACAO
+- Roteiro 1: CONFIRMADO. Página original da Anthropic lida via WebFetch: data (23/11/2026), amostra (66 entrevistas, 58 empresas dos EUA, clientes da Anthropic, não representativa), cerca de 2/3 contratando menos e 2 empresas com eliminação de cargo e perda de emprego. Ressalvas no texto: interesse comercial da fonte, amostra pequena e estrangeira. Tese distinta de 26/11 (Oracle), 30/11 (custo da IA) e 01/12 (Caged).
+- Roteiro 2: CONFIRMADO. Janela de cancelamento de 03/11 a 20/12/2026 conferida em trechos de fontes oficiais devolvidos pela busca: calendário da Receita na Agência Gov, Serpro (gov.br) e CGIBS; irretratabilidade e permanência no Simples confirmadas em fontes convergentes. Os sites oficiais não abriram via WebFetch. A leitura sobre B2B x B2C está marcada como interpretação de especialistas. O número de 1,09 milhão de adesões ficou fora por não ter sido conferido na Receita. A divergência citada na Etapa 1 (prazo até 30/11 para opções de setembro, Aciara) não aparece em nenhuma fonte oficial encontrada. Não conflita com o Roteiro 5 de 30/11 (Simei).
+- Pendente 1: números idênticos em CNN Brasil, Jornal do Comércio e Consumidor Moderno, que repetem o mesmo release; o original da FGV não foi lido. Ângulos pós-eleitoral e ministro da Fazenda deixados fora.
+- Pendente 2: dados só de trechos de busca (FDC Seja Relevante, InfoMoney); e-book não lido; amostra diverge; linguagem causal da FDC trocada por associação.
+- Pendente 3: fato central em veículos independentes (Tagesspiegel, produktion.de, Auto Bild, CNBC, Bloomberg), mas o comunicado da Ford não foi lido.
+- Descartados: LVMH/Louis Vuitton (Damien Bertrand CEO) -- fato coerente em BoF, WWD e FashionNetwork, mas o comunicado não foi lido e a lição (preparar sucessão para não depender de uma pessoa) repete o Roteiro 6 de 26/11 (Nvidia), com conexão fraca com PME; HBR "The Risks of Scaling Too Fast" -- texto não lido, se sobrepõe ao Pendente 3 (margem por unidade) e às teses recentes de volume x margem (26/11, 27/11, 30/11).
+- Limitações do dia: WebFetch bloqueado (ENOTFOUND) em portalibre.fgv.br, cgibs.gov.br, receita.fazenda.gov.br, lvmh.com, cnbc.com, hbr.org, opovo.com.br e oliberal.com; só anthropic.com abriu. Esta é uma reexecução sob o objetivo editorial revisado em 01/12/2026: este arquivo substitui a versão anterior de hoje, que tinha 8 roteiros (commit 9de02eb).
