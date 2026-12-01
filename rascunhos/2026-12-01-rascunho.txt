@@ -1,115 +1,242 @@
-RASCUNHO -- ETAPA 1 (PESQUISA) -- 2026-12-01 (terca-feira)
+RASCUNHO -- ETAPA 1 (CURADORIA E PESQUISA) -- 2026-12-01 (terca-feira)
 Canal: Entre Gestores
-Itens selecionados: 8 (todas as linhas preenchidas)
-Execucao: 3 subagentes em paralelo (A: linhas 1/2/8; B: linhas 3/4/5; C: linhas 6/7), ~160 buscas no total, mais uma rodada extra da orquestradora na linha 5 (6 buscas) porque os dois candidatos dela ja tinham saido no canal.
-Verificacao: TODA por trechos de resultados de busca (WebFetch bloqueado nos portais). A Etapa 2 deve re-conferir numeros e URLs.
-Cota internacional: 3 itens internacionais -- Item 4 Deloitte (grande consultoria, fonte 1.2), Item 6 Tesla/SpaceX (empresa e fontes estrangeiras), Item 1 AWS (empresa e fontes estrangeiras). Cumpre o minimo de 2 com 1 de grande consultoria.
-Diversificacao de fonte: nenhum item usa InfoMoney nem Agencia Sebrae. G1/Estadao/Valor nao apareceram nos resultados de 2026 para os temas do dia (indice de busca atrasado); o Caged vem de texto do Estadao Conteudo republicado.
-Teto de indice: 1 item de macro (Caged).
+Execucao: re-execucao sob o OBJETIVO EDITORIAL revisado em 01/12/2026. Sobrescreve o rascunho das 07h17. Os 8 roteiros ja publicados hoje em saidas/2026-12-01-stories.txt foram tratados como "ja publicados" na lista de repeticao.
+Subagentes: A (linhas 1/2/8, ~47 buscas), B (linhas 3/4/5, ~44 buscas), C (linhas 6/7, ~51 buscas). Total aproximado: 142 buscas.
+Rede: o WebFetch foi bloqueado (ENOTFOUND) em quase todos os dominios, inclusive gov.br, IBGE, FGV Ibre, hbr.org e Bloomberg. Abriu so anthropic.com. Por isso, quase todos os itens estao como PARCIAL. A Etapa 2 deve reconferir os numeros e as URLs.
+Itens selecionados: 7, sendo 3 noticias empresariais/indices, 2 pesquisas, 1 aplicacao e 1 prazo.
 
 ======================================================================
 
-ITEM 1 -- Amazon lanca Docs, Sheets e Slides com agentes de IA para brigar com o Office e o Google Workspace
-Categoria: Tecnologia
-Fato: Na vespera do re:Invent 2026 (evento de 30/11 a 04/12), a AWS anunciou Quick Docs, Quick Sheets e Quick Slides, aplicativos de escritorio construidos em torno de agentes de IA: os agentes atualizam planilhas com dados novos, propoem edicoes no texto para o usuario aprovar e reorganizam apresentacoes. Importam e exportam arquivos Word, Excel e PowerPoint. O Docs entra em previa em dezembro de 2026; Sheets e Slides em janeiro de 2027. Os apps entram nos planos Quick ja existentes, de US$ 20 (Professional) e US$ 40 (Enterprise) por usuario por mes. Jason Wong, analista do Gartner, disse que as empresas dificilmente vao trocar Microsoft 365 ou Workspace no curto prazo.
-Fonte: ITPro -- https://www.itpro.com/enterprise-applications/collaboration-platforms/aws-quick-amazon-targets-productivity-software-battle-with-microsoft-and-google ; Neowin -- https://www.neowin.net/news/amazon-introduces-quick-docs-sheets-and-slides-to-rival-microsoft-and-google/ ; Digital Trends -- https://www.digitaltrends.com/computing/amazon-is-the-latest-to-build-its-own-docs-sheets-and-slides-to-take-on-microsoft-and-google/ ; Seeking Alpha -- https://seekingalpha.com/news/4677201-amazon-takes-aim-at-microsoft-office-google-workspace-with-aws-quick-expansion
-Relevancia: A terceira gigante entra na disputa pela ferramenta de trabalho mais basica de qualquer escritorio, e o argumento de venda deixa de ser "editar arquivo" e passa a ser "o agente faz o arquivo".
-Ressalva tecnica: Verificacao por trechos de busca. Release oficial da AWS nao apareceu nos resultados. Uma fonte diz que nao houve preco separado para depois da previa -- o preco final pode mudar. Um valor de US$ 3/usuario/mes aparece em fonte unica: NAO usar. Sem data para o Brasil. Data exata do anuncio (29 ou 30/11) nao fechada. Amazon apareceu em 30/11 (Decart, chips) -- assunto diferente.
-Possivel contradicao com roteiro anterior: nenhuma.
-Tese de gancho sugerida: "A planilha vai comecar a se preencher sozinha." Amazon, Microsoft e Google agora brigam para ver qual agente trabalha dentro do seu arquivo -- mas o proprio Gartner diz que ninguem troca de suite tao cedo. A pergunta que importa para o dono de empresa nao e qual ferramenta, e quem na equipe vai conferir o que o agente fez antes de virar numero oficial.
+ITEM 1 -- IA reduz a reposicao de vagas, nao o quadro atual
+Linha / tipo: 1 / pesquisa
+Data de publicacao: 23/11/2026
+Fonte principal: Anthropic, relatorio "Working with AI" (The Anthropic Institute; autores Nathan Wilmers, Maxim Massenkoff e Peter McCrory) -- https://www.anthropic.com/research/working-with-ai
+Fonte original/oficial: a mesma
+Leitura da fonte: lida via WebFetch
+Fato:
+- Pesquisa qualitativa com 66 entrevistas presenciais em 58 empresas dos EUA, todas clientes corporativos da Anthropic. Amostra escolhida para variar setor, porte e grau de uso; nao e aleatoria nem representativa.
+- Cerca de 2/3 das empresas disseram contratar menos por causa da IA:
+  - cerca de 1/3 dessa reducao veio de saidas naturais que nao foram repostas;
+  - a maior parte do restante veio de contratacoes de crescimento que deixaram de ser feitas.
+- Outros efeitos no quadro:
+  - so 2 empresas eliminaram um cargo com perda de emprego;
+  - 5 afastaram funcionarios que se recusaram a usar IA;
+  - 10 contrataram mais, sobretudo para implantar IA e para suporte de TI;
+  - 9 cortaram terceirizados (desenvolvimento, atendimento, juridico, back-office).
+- Segundo o relatorio, "a maioria dos usos de IA agrega valor aumentando a producao, e nao cortando custos". Cerca de metade dos ganhos veio de acelerar o trabalho existente e a outra metade de mais qualidade ou de produtos novos.
+- Sobre vagas juniores, a evidencia e so anedotica. Exemplo: uma empresa dispensou analistas juniores porque os executivos passaram a rodar as proprias consultas.
+- Frase de um entrevistado: "Podemos nao estar demitindo, mas nao estamos contratando."
+Por que importa e para quem: em PMEs de servicos e de back-office (RH, financeiro, diretoria), o efeito da IA aparece primeiro na decisao de repor uma vaga e nos contratos de terceiros, nao em demissao.
+Relacao com a gestao: decidir se a vaga aberta por uma saida deve ser reposta e como comparar o custo da vaga com o ganho de producao da equipe. Tambem ajuda a rever contratos terceirizados.
+Interpretacao: quem procura a IA so para cortar custo tende a medir errado, porque as empresas relatam ganho de producao. E nao repor o junior pode esvaziar a formacao dos futuros plenos.
+Recomendacao possivel: antes de repor uma vaga, levantar que parte do trabalho ja e feita com IA e quanto a equipe atual consegue absorver. Se a decisao for nao repor, registrar o motivo, acompanhar a carga de trabalho e planejar como os juniores vao aprender.
+Limites:
+- Interesse comercial forte: a Anthropic vende IA e a amostra e feita so de clientes dela.
+- Pesquisa qualitativa e nao representativa, contexto apenas dos EUA. Nao e tendencia medida no Brasil.
+- Os ganhos foram declarados pelas proprias empresas.
+Contradicao com roteiro anterior: nenhuma. O Caged de outubro (saidas 01/12) mostrou freio na contratacao por causa dos juros. Aqui o motivo e outro (IA), e nao ha choque entre os dois.
+Repeticao:
+- Assunto novo.
+- A tese "a IA aparece na reposicao, e o ganho e de producao" e diferente de "cortar por IA sem mostrar a conta" (26/11) e de "empresario freou contratacao" (01/12).
+- Evitar o angulo "quem confere a IA", que ja foi usado em 01/12.
+Status preliminar: confirmado -- pagina original lida (data, amostra e numeros).
 
 ----------------------------------------------------------------------
 
-ITEM 2 -- Embraer recebe a primeira certificacao do mundo para decolagem automatica em jato comercial
-Categoria: Noticia de empresa
-Fato: Em 30/11/2026 a ANAC certificou o sistema de decolagem automatica da Embraer (EATS) para o E195-E2, que se torna o primeiro aviao comercial do mundo certificado com essa tecnologia. O sistema e baseado em software: controla a arfagem e a inclinacao no inicio do voo, enquanto os pilotos seguem responsaveis pela direcao na pista. O ganho e desempenho e seguranca em aeroportos com pista limitada. Vale so para o E195-E2 (nao para o E190-E2). A FAA (EUA) e a autoridade europeia ainda vao analisar. O sistema tinha sido apresentado em Farnborough, em 2024 -- mais de 2 anos ate a licenca.
-Fonte: Aereo (Cultura Aeronautica) -- https://www.aereo.jor.br/2026/11/30/sistema-de-decolagem-automatica-da-embraer-recebe-certificacao-da-anac/ ; Cavok -- https://www.cavok.com.br/embraer-recebe-certificacao-da-anac-para-sistema-de-decolagem-automatica ; Airway -- https://www.airway.com.br/embraer-e195-e2-e-o-primeiro-aviao-comercial-certificado-para-decolagem-automatica/ ; DefesaNet -- https://www.defesanet.com.br/e_embraer/sistema-de-decolagem-automatica-da-embraer-recebe-certificacao-da-anac/
-Relevancia: Case de empresa brasileira saindo na frente do mundo numa inovacao regulada -- e mostra que, em setor regulado, a licenca e parte do produto e o tempo de certificacao e parte da estrategia.
-Ressalva tecnica: Verificacao por trechos de busca. So veiculos especializados em aviacao/defesa (G1, Valor, Estadao nao apareceram). Um trecho chama o sistema de "E2TS", os demais de "EATS" -- padronizar como "sistema de decolagem automatica". Uma fonte diz que a certificacao saiu no dia da estreia do E195-E2 na LATAM Brasil -- NAO confirmado, nao usar.
-Possivel contradicao com roteiro anterior: nenhuma.
-Tese de gancho sugerida: "Mais de dois anos entre mostrar e poder vender." A Embraer exibiu o sistema em 2024 e so agora tem a licenca -- e, por isso mesmo, e a primeira do mundo. Quem atravessa a regulacao primeiro ganha uma vantagem que o concorrente nao copia em um trimestre. Na sua empresa, a licenca, o selo ou a certificacao e tratada como burocracia ou como barreira de entrada a seu favor?
+ITEM 2 -- Empresarios no pior nivel de expectativa desde 2020
+Linha / tipo: 3 / noticia empresarial (indice)
+Data de publicacao: 30/11/2026
+Fonte principal: O Povo / Estadao Conteudo -- https://www.opovo.com.br/noticias/economia/2026/11/30/fgv-confianca-empresarial-cai-19-ponto-em-novembro-ante-outubro-para-867-pontos.html (mesma nota no Jornal do Comercio: https://www.jornaldocomercio.com/economia/2026/11/1272180-fgv-confianca-empresarial-cai-19-ponto-em-novembro-ante-outubro-para-867-pontos.html)
+Fonte original/oficial: release do FGV Ibre (portalibre.fgv.br), URL exata nao localizada
+Leitura da fonte: bloqueada
+Fato:
+- O Indice de Confianca Empresarial (ICE) do FGV Ibre caiu 1,9 ponto de outubro para novembro de 2026 e chegou a 86,7 pontos, a 5a queda seguida.
+- O componente de Situacao Atual recuou so 0,1 ponto, para 89,5.
+- O componente de Expectativas caiu 3,6 pontos, para 84,0, o menor nivel desde junho de 2020.
+- A demanda prevista para os proximos 3 meses caiu 2,4 pontos, para 83,9.
+- Por setor:
+  - Servicos (27/11): -3,9 pontos, para 84,3, o menor nivel desde abril de 2021;
+  - Industria (26/11): +0,4 ponto, para 91,4.
+- Aloisio Campelo Jr. (FGV) cita como causas a demanda mais fraca, o credito mais restrito e o orcamento apertado das familias.
+Por que importa e para quem: a piora vem quase toda das expectativas, e nao da situacao atual. Interessa a donos de PMEs, sobretudo de servicos, que fecham o orcamento de 2027 em dezembro.
+Relacao com a gestao: dimensionar o orcamento de 2027 (receita, estoque, contratacao, investimento) diante de uma demanda incerta no 1o trimestre.
+Interpretacao: e humor, nao venda. Mostra a direcao da cautela, nao a intensidade de uma queda.
+Recomendacao possivel: montar o orcamento de 2027 com pelo menos dois cenarios de demanda e amarrar investimento e contratacao a gatilhos de venda do 1o trimestre, em vez de decidir tudo agora.
+Limites:
+- E pesquisa de sentimento, nao dado de atividade.
+- A FGV liga parte da piora ao periodo pos-eleitoral e as materias citam a escolha do ministro da Fazenda: manter esses dois angulos FORA, por risco politico.
+- As materias repetem o mesmo release; o original nao foi lido.
+- O PIB do 3o trimestre sai amanha (02/12) e pode superar este item como macro do dia seguinte.
+Contradicao com roteiro anterior: nenhuma. E coerente com a "confianca da industria menor desde 2020" ja publicada e com o Caged de 01/12. A industria subiu 0,4 ponto agora: se o roteiro falar de setores, mencionar isso.
+Repeticao:
+- Assunto: o ICE de novembro e novo (a confianca do consumidor foi tratada em 25/11).
+- Tese: o enfoque deve ser "orcamento por cenarios com gatilhos". NAO repetir "freio na contratacao" nem "indicador passado x antecipado".
+Status preliminar: parcial -- numeros identicos em O Povo, Jornal do Comercio, Jornal de Brasilia e Consumidor Moderno (que contam como uma fonte so, o release da FGV); o original nao foi lido.
 
 ----------------------------------------------------------------------
 
-ITEM 3 -- Caged de outubro: so 3.271 vagas com carteira, o pior outubro desde 2020
-Categoria: Macroeconomia-indice
-Fato: Divulgado em 30/11/2026: saldo de +3.271 empregos formais em outubro (2.107.702 admissoes contra 2.104.431 desligamentos). A mediana das projecoes do mercado era de cerca de 66 mil (teto de 108,9 mil). Em outubro de 2025 o saldo foi de 92.054; em setembro de 2026, de 123.802 (serie ajustada). Acumulado de janeiro a outubro: 1.263.935, o menor desde 2020. Servicos abriram 28.289 vagas e comercio 12.595. So 15 das 27 UFs ficaram positivas. O estoque de empregos formais e recorde: 48,37 milhoes. O ministro do Trabalho atribuiu o resultado aos juros altos e a possivel antecipacao de demissoes de fim de ano.
-Fonte: DGABC (Estadao Conteudo) -- https://www.dgabc.com.br/Noticia/4371579/saldo-liquido-de-emprego-formal-e-positivo-em-3-271-vagas-em-outubro-diz-caged ; Space Money -- https://www.spacemoney.com.br/economia/indicadores-economicos/caged-emprego-formal-outubro ; Tribuna do Sertao -- https://www.tribunadosertao.com.br/geral/2026/11/30/1033526-saldo-liquido-de-emprego-formal-e-positivo-em-3271-vagas-em-outubro-diz-caged ; Hoje Diario -- https://hojediario.com/2026/12/01/caged-registra-abertura-de-3-271-empregos-formais-no-brasil-em-outubro/
-Relevancia: E o sinal mais direto de que as empresas pisaram no freio da contratacao no fim do ano -- dado pratico para planejar quadro, reajuste e vendas do 1o trimestre.
-Ressalva tecnica: Verificacao por trechos de busca. Boa parte dos veiculos reproduz o mesmo texto do Estadao Conteudo; a pagina do MTE nao apareceu nos resultados. CUIDADO: nao confundir com os 85.147 de outubro de 2025 (serie sem ajuste), que aparecem muito nas buscas. Fonte institucional sem interesse comercial.
-Possivel contradicao com roteiro anterior: Em 24/11 saiu o desemprego por estado (PNAD, 3o tri) em queda, e a PNAD do trimestre ate outubro marca minima historica (5,1%). Nao ha contradicao: o Caged mede o FLUXO do emprego com carteira no mes (contratacoes menos demissoes, registro administrativo das empresas); a PNAD e pesquisa domiciliar do ESTOQUE de ocupados, incluindo informais, em media movel de 3 meses. O Caged tende a mostrar a virada antes. Coerente com o item de 30/11 (credito mais caro, inadimplencia recorde).
-Tese de gancho sugerida: "O Brasil quase parou de contratar com carteira." Esperavam-se 66 mil vagas em outubro; vieram 3 mil. O desemprego baixo e a foto do passado; o Caged e a direcao. Com juro alto, o empresario ja segurou a contratacao antes do Natal -- e quem planejar 2027 contando com o consumidor de 2026 pode errar a mao.
+ITEM 3 -- Seguranca psicologica e o que separa as medias empresas de alta performance (FDC)
+Linha / tipo: 4 / pesquisa
+Data de publicacao: apresentada no 11o Forum Anual de Medias Empresas da FDC (01 e 02/09/2026) e divulgada por volta de 08/09/2026. TEM MAIS DE 30 DIAS (cerca de 84), mas ainda esta dentro da janela de 90 dias. A tese nao foi usada.
+Fonte principal: FDC / Seja Relevante -- https://sejarelevante.fdc.org.br/empresas-de-alta-performance-lucram-mais-com-gestao-equilibrada-2/ ; InfoMoney -- https://www.infomoney.com.br/carreira/seguranca-psicologica-triplica-chance-de-alta-performance-e-pode-aparecer-no-lucro/
+Fonte original/oficial: e-book "Arquitetura da Decisao" (CIME/FDC), citado em fdc.org.br/medias-empresas/conteudos/ebookarquiteturadecisao; nao lido
+Leitura da fonte: nao lida (bloqueio geral de rede); dados vindos dos trechos de busca
+Fato:
+- Estudo do CIME/FDC com 522 medias empresas brasileiras (algumas fontes dizem 549), com dados de 2023 a 2025, comparando as de alta performance com as demais.
+- Entre as dimensoes de cultura testadas, so a seguranca psicologica (poder questionar, discordar e admitir erro) teve diferenca estatisticamente significativa. Empresas com essa caracteristica tem cerca de 3 vezes mais chance de estar no grupo de alta performance.
+- 77% dos lideres das empresas de alta performance dizem mudar de opiniao quando os dados apontam outro caminho, contra 63% nas demais.
+- Modelo de "dupla ignicao": cerca de 2/3 das decisoes apoiadas em dados e 1/3 na intuicao.
+Por que importa e para quem: e uma pesquisa brasileira sobre medias empresas, porte proximo do publico. O diferencial apontado e como o lider reage quando e contrariado, nao a quantidade de dados que a empresa tem.
+Relacao com a gestao: como o dono conduz as reunioes de decisao, se a equipe pode discordar dele e quando ele revisa uma decisao ja tomada.
+Interpretacao: ter dado nao adianta se ninguem pode contrariar o chefe com ele.
+Recomendacao possivel: criar um ritual simples antes de decisoes grandes, como uma rodada de "o que pode dar errado", e registrar as vezes em que uma decisao foi revista por causa de dados. Nao prometer efeito no lucro.
+Limites:
+- E ASSOCIACAO, nao causalidade. O texto da FDC usa linguagem causal ("eleva em tres vezes"); a Etapa 2 deve evitar esse verbo.
+- Os numeros de lucro que circulam (13,97% contra 11,61% e 10,12%) vem de fonte secundaria: NAO usar sem conferir.
+- A amostra diverge (522 ou 549) e a metodologia de "alta performance" nao foi conferida.
+- Numeros como "12% mais produtividade" ou "32% menos turnover" que aparecem em agregadores NAO sao deste estudo.
+Contradicao com roteiro anterior: nenhuma.
+Repeticao:
+- Assunto novo.
+- Ha risco de proximidade com "decidir por dado real" (24/11). A tese aqui e outra: o lider que aceita ser contrariado.
+Status preliminar: parcial -- pagina da propria FDC (Seja Relevante) e InfoMoney conferidas so por busca; o e-book nao foi lido.
 
 ----------------------------------------------------------------------
 
-ITEM 4 -- Deloitte: 9 em cada 10 industrias americanas esperam insumo mais caro em 2027, com US$ 200 bi em pedidos parados
-Categoria: Tendencia internacional
-Fato: No "2027 Manufacturing Industry Outlook", a Deloitte avalia que a industria dos EUA ganhou folego em 2026 (producao em alta, emprego estavel) apesar de tarifas e custos, e que ha mais de US$ 200 bilhoes em pedidos nao atendidos tanto em infraestrutura de IA quanto em defesa. O relatorio cita a pesquisa da NAM (Associacao Nacional da Industria dos EUA) do 3o tri de 2026: 89,6% dos industriais esperam alta no custo dos insumos em 12 meses, em media de 5%. Aponta cinco vetores para 2027: mercados em crescimento, operacoes inteligentes (IA generativa, agentica e fisica saindo do piloto), cadeia de suprimentos, ciberseguranca e talentos.
-Fonte: Deloitte Insights (oficial) -- https://www.deloitte.com/us/en/insights/industry/manufacturing/manufacturing-industry-outlook.html ; Design News (18/11/2026) -- https://www.designnews.com/industry/five-trends-shape-us-manufacturing-s-2027-outlook
-Relevancia: Panorama de quem planeja 2027: custo de insumo subindo e demanda concentrada em IA e defesa -- quem fornece para cadeias globais ou importa insumos sente isso no preco.
-Ressalva tecnica: Verificacao por trechos de busca. Data exata da publicacao da Deloitte nao apareceu (Design News e de 18/11 -- 13 dias, dentro da janela de 2 semanas para relatorio inedito). Os 89,6%/5% sao da NAM, citados pela Deloitte -- atribuir corretamente. A Deloitte vende consultoria industrial e de IA (interesse comercial). Recorte e EUA.
-Possivel contradicao com roteiro anterior: Em 25/11 saiu "McKinsey: metade da industria europeia em dificuldade financeira". Nao contradiz: regioes diferentes (Europa x EUA), e a demanda americana esta sendo puxada por IA e defesa; o ponto comum entre os dois e a pressao de custo.
-Tese de gancho sugerida: "Nove em cada dez ja contam com insumo mais caro." Nem a industria americana, com US$ 200 bi em pedido na fila, espera custo estavel em 2027. Se quem tem demanda sobrando ja planeja repassar 5%, quem vai entrar 2027 sem revisar tabela de preco esta escolhendo pagar a conta na margem.
+ITEM 4 -- Simples Nacional: ate 20/12 para desfazer a opcao de pagar IBS/CBS "por fora" em 2027
+Linha / tipo: 5 / prazo de acao (decisao com norma em vigor)
+Data de publicacao: a janela de cancelamento abriu em 03/11/2026. Materias de novembro de 2026 (Contabeis; Contabilnews, 07/11). A norma e a Resolucao CGSN 194/2026 (DOU de 28/09/2026).
+Fonte principal: Contabeis -- https://www.contabeis.com.br/noticias/81104/empresas-do-simples-podem-cancelar-regime-hibrido-ate-dezembro/ ; CGIBS (orgao oficial) -- https://www.cgibs.gov.br/embora-os-periodos-sejam-parecidos-tratam-de-escolhas-diferentes-por-isso-e-importante-entender-cada-situacao
+Fonte original/oficial: Receita Federal -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade
+Leitura da fonte: bloqueada (gov.br); CGIBS conferido so por trecho de busca
+Fato:
+- A opcao pelo regime regular de IBS/CBS (o chamado "Simples hibrido") no 1o semestre de 2027 ficou aberta de 01/09 a 30/10/2026 e ja esta encerrada.
+- O CANCELAMENTO dessa opcao vai de 03/11 a 20/12/2026. Ele e irretratavel e e feito no Portal do Simples Nacional ou no Portal da Tributacao sobre o Consumo.
+- Quem cancela continua no Simples, com IBS e CBS dentro do DAS.
+- A proxima janela para o regime regular (2o semestre de 2027) abre em 01/03/2027.
+- A opcao pelo Simples em 2027 foi antecipada e terminou em 15/10/2026, entao NAO havera a opcao tradicional de janeiro, exceto para empresas em inicio de atividade.
+- Segundo materias que citam a Receita, ate 18/11/2026 havia 1.090.080 opcoes pelo regime regular e 30.370 cancelamentos.
+- Logica economica:
+  - no regime regular, o cliente PJ aproveita o credito integral, mas a empresa do Simples paga IBS/CBS pela aliquota cheia;
+  - quem vende sobretudo para consumidor final, ou para quem nao toma credito, tende a perder com o hibrido (artigo da Conjur, 07/11).
+Por que importa e para quem: mais de 1 milhao de empresas do Simples escolheram pagar IBS/CBS por fora. Para quem vende a consumidor final, isso pode encarecer o imposto sem ganho nenhum, e 20/12 e a ultima chance de desfazer para jan-jun/2027.
+Relacao com a gestao: decidir com o contador, a partir do perfil dos clientes (B2B que toma credito ou B2C), se mantem ou cancela a opcao.
+Interpretacao: parte das adesoes pode ter sido feita por precaucao ou por orientacao generica, entao vale revisar caso a caso.
+Recomendacao possivel: levantar quanto do faturamento vem de clientes PJ do regime normal, simular os dois cenarios com o contador e decidir antes de 20/12, sem deixar para os ultimos dias.
+Limites:
+- DIVERGENCIA de prazo: um site (Aciara) diz que, para opcoes feitas em setembro, o cancelamento ia ate 30/11. CGIBS, Receita (citada pela Fradema) e a maioria das fontes dizem 20/12 para todas. A Etapa 2 DEVE CONFIRMAR no Portal do Simples.
+- Os numeros de adesao divergem: 1,09 milhao ate 18/11, contra 817 mil num balanco anterior citado pela Omie (as datas de corte sao diferentes).
+- Escritorios e software houses tem interesse comercial nas analises.
+Contradicao com roteiro anterior: nenhuma. O roteiro de 27/11 (CBS em 01/01/2027) tratou do Lucro Presumido; o de 30/11 tratou do MEI e do Simei em janeiro. Atencao: o roteiro de 30/11 diz "a opcao pelo Simei e em janeiro, ate dia 29". Isso e do MEI e nao conflita com o fim da opcao de janeiro pelo Simples para ME/EPP, mas a Etapa 2 deve conferir para nao confundir o publico.
+Repeticao:
+- E um assunto diferente dos ja publicados.
+- Fica perto da tese "preparacao para a CBS" (27/11). O angulo novo e a decisao de regime do Simples a partir do credito do cliente, com prazo proprio.
+Status preliminar: parcial -- a data de 20/12 converge em CGIBS, Contabeis, Jornal Contabil, Fradema, Contabilnews, Barbieri e Mazutti; a pagina da Receita nao foi lida.
 
 ----------------------------------------------------------------------
 
-ITEM 5 -- 13o salario: 1a parcela venceu ontem (30/11); a 2a vence ate sexta, 18/12 -- e nao no dia 20
-Categoria: Prazo de Acao (Obrigacao)
-Fato: A 2a parcela do 13o salario tem prazo legal em 20/12, mas em 2026 essa data cai num domingo, entao o pagamento deve ser feito ate o dia util anterior: SEXTA-FEIRA, 18/12/2026 (DATA-LIMITE). A 1a parcela venceu em 30/11/2026; quem optou por pagar o 13o em parcela unica tambem ja deveria ter pago nessa data. Na 2a parcela incidem INSS e IR (a 1a e paga sem descontos).
-Fonte: Diario do Comercio -- https://diariodocomercio.com.br/economia/segunda-parcela-13-salario-antecipada ; Folha de Pernambuco -- https://www.folhape.com.br/economia/13o-salario-tera-pagamento-antecipado-em-dezembro-de-2026-veja-as/512493/ ; IstoE -- https://istoe.com.br/13-salario-2026-2-parcela-antecipada-calendario-pagamento
-Relevancia: Obrigacao de todo empregador, com efeito direto no caixa de dezembro -- e o dia 20 caindo no domingo encurta o prazo em dois dias.
-Ressalva tecnica: Verificacao por trechos de busca; varios veiculos concordam, mas nao apareceu pagina do MTE/eSocial confirmando. ATENCAO: o MESMO prazo ja foi publicado em 19/11 (item "13o salario: 1a parcela ate 30/11 e 2a ate 18/12"). Entra aqui como LEMBRETE FINAL, permitido pela regra da linha 5 (data-limite chegando e a 1a parcela acabou de vencer) -- a Etapa 2 decide se o intervalo de 8 dias uteis basta; se nao, usar a RESERVA L5 abaixo (que tambem ja saiu, em 20/11). Rodada extra da orquestradora nao achou programa/prazo NOVO (consultas no fim).
-Possivel contradicao com roteiro anterior: nenhuma (mesma data do roteiro de 19/11).
-Tese de gancho sugerida: "Seu caixa de dezembro perdeu dois dias." Quem anotou "13o no dia 20" vai pagar atrasado: o prazo real e a sexta, 18. Somado ao Caged fraco e ao credito mais caro, quem nao separou o dinheiro ate agora vai pedir capital de giro justamente no mes em que o banco esta mais caro.
+ITEM 5 -- Louis Vuitton troca de CEO com sucessor testado como vice
+Linha / tipo: 6 / noticia empresarial
+Data de publicacao: 30/11/2026 (anuncio da LVMH), com repercussao em 01/12/2026
+Fonte principal: Bloomberg -- https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo ; FashionUnited -- https://fashionunited.uk/news/people/damien-bertrand-is-new-ceo-of-louis-vuitton/2026120191642 ; FashionNetwork -- https://us.fashionnetwork.com/news/Louis-vuitton-appoints-damien-bertrand-as-new-ceo,1889425.html
+Fonte original/oficial: comunicado da LVMH, nao localizado (os veiculos citam "LVMH said in a statement")
+Leitura da fonte: bloqueada
+Fato:
+- A LVMH nomeou Damien Bertrand CEO da Louis Vuitton a partir de 01/01/2027.
+- Bertrand e vice-CEO da marca desde junho de 2025, com responsabilidade sobre produto, imagem/comunicacao e operacoes industriais. Antes, foi CEO da Loro Piana.
+- Pietro Beccari, que acumulava o comando da Louis Vuitton e do LVMH Fashion Group desde 01/01/2026, deixa o cargo de CEO, segue como presidente (chairman) da marca e passa a se concentrar no Fashion Group.
+- A Bloomberg liga a troca a fase fraca na China. Nao houve numeros nem metas divulgados.
+Por que importa e para quem: e um caso de sucessao sem ruptura na maior marca de luxo do mundo. Interessa a empresas medias em que um mesmo lider ou socio comanda duas frentes.
+Relacao com a gestao: decidir quando um lider que acumula dois cargos deve largar um e como testar o sucessor antes de passar o cargo.
+Interpretacao: a troca foi preparada com cerca de 18 meses de antecedencia. O sucessor foi testado como vice com areas operacionais de verdade, e o antecessor continua por perto como presidente.
+Recomendacao possivel: se um diretor ou socio acumula duas frentes, nomear um numero dois com responsabilidade real sobre areas definidas e uma data de transicao. Nao ha garantia de resultado.
+Limites:
+- Caso isolado, de luxo europeu, numa estrutura de grupo que a PME nao tem.
+- A ligacao com a China e leitura da Bloomberg, nao da LVMH.
+- Sem numeros da marca.
+Contradicao com roteiro anterior: nenhuma.
+Repeticao:
+- A LVMH e assunto novo.
+- Evitar a tese "dependencia de pessoa-chave" (Nvidia, 26/11). A tese aqui e sucessao testada antes e o fim do acumulo de cargos.
+Status preliminar: parcial -- o fato central coincide em Bloomberg, FashionUnited, FashionNetwork e Retail Insight Network; o comunicado original nao foi lido.
 
 ----------------------------------------------------------------------
 
-ITEM 6 -- Tesla e SpaceX perto de uma fusao de cerca de US$ 3,2 trilhoes, negociada sem Musk na mesa
-Categoria: Empresa global reconhecida
-Fato: Segundo o Wall Street Journal (domingo, 29/11/2026), SpaceX e Tesla podem fechar uma fusao 100% em acoes ate o fim do ano ou logo depois. A negociacao e conduzida por comites de conselheiros independentes das duas empresas, com Elon Musk excluido porque comanda ambas. A relacao de troca ainda nao foi definida. A fusao precisa de aprovacao de mais de 50% das acoes da Tesla e de reguladores da UE e da China. Valor combinado de cerca de US$ 3,2 trilhoes segundo a CNBC (outros veiculos falam em US$ 3,4 a 3,5 tri). Na segunda (30/11), a Tesla subiu cerca de 3%.
-Fonte: CNBC -- https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html ; Dawn (citando WSJ) -- https://www.dawn.com/news/2048236/spacex-tesla-near-merger-deal-wall-street-journal ; Decrypt -- https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile ; InvestorsHub/ADVFN -- https://investorshub.advfn.com/market-news/article/40846/spacex-and-tesla-could-reach-all-stock-merger-agreement-by-year-end-wsj-reports
-Relevancia: Assunto que vai estar em toda conversa de negocios na semana -- e traz uma licao pratica de governanca: quando o mesmo dono controla as duas pontas, quem decide nao pode ser ele.
-Ressalva tecnica: Verificacao por trechos de busca. E "segundo fontes" (WSJ): NAO ha acordo anunciado. Em outubro, Musk confirmou os comites, mas disse que tratar a fusao como certa seria "exagero". Valor combinado varia entre veiculos -- usar "mais de US$ 3 trilhoes". Evitar angulo de cotacao/investidor. Empresa e fontes estrangeiras.
-Possivel contradicao com roteiro anterior: nenhuma.
-Tese de gancho sugerida: "Nem o Musk pode negociar com ele mesmo." Numa fusao de mais de US$ 3 trilhoes, quem senta a mesa sao conselheiros independentes, porque o dono esta dos dois lados. O empresario com dois ou tres CNPJs que alugam, emprestam e prestam servico entre si faz isso todo mes sem regra nem preco de mercado -- e e exatamente isso que o socio, o banco ou o futuro comprador vai questionar.
+ITEM 6 -- Ford encerra a montagem de carros em Colonia depois de US$ 2 bi investidos em eletricos
+Linha / tipo: 7 / noticia empresarial
+Data de publicacao: 01/12/2026
+Fonte principal: CNBC -- https://cnbc.com/2026/12/01/ford-stops-car-production-in-germany-after-nearly-a-century-.html ; Bloomberg -- https://www.bloomberg.com/news/articles/2026-12-01/ford-to-end-carmaking-in-cologne-after-nearly-a-century ; WirtschaftsWoche -- https://www.wiwo.de/unternehmen/auto/ford-beendet-autoproduktion-in-koeln-2300-jobs-fallen-weg/100274050.html
+Fonte original/oficial: release da Ford (media.ford.com), nao localizado
+Leitura da fonte: bloqueada
+Fato:
+- A montagem de veiculos em Koln-Niehl, na Alemanha, termina em junho de 2028. Cerca de 2.300 vagas sao afetadas.
+- Os modelos produzidos la sao Explorer e Capri, eletricos sobre a plataforma MEB da Volkswagen. Nao havia modelo novo previsto para a fabrica.
+- A conversao da fabrica para eletricos custou cerca de US$ 2 bi (dado da Bloomberg).
+- A Ford preve encargos especiais de ate US$ 2,2 bi antes de impostos.
+- Motivos dados pela empresa:
+  - demanda volatil por eletricos, custo alto e concorrencia chinesa;
+  - segundo Jim Baumbick (Ford Europa), os produtos feitos la nao cobrem nem o custo da mao de obra;
+  - a Ford diz que o negocio de carros na Europa perde dinheiro ha mais de uma decada.
+- Ja houve cortes antes na mesma fabrica: cerca de 2.900 vagas em 2024 e ate 1.000 em setembro de 2025.
+- Pecas, administracao e desenvolvimento continuam em Colonia: a Ford nao sai da Alemanha.
+Por que importa e para quem: a marca e conhecida no Brasil, onde fechou as fabricas em 2021. O caso interessa a quem tem unidade, loja ou linha que da prejuizo e na qual ja investiu muito.
+Relacao com a gestao: a decisao de encerrar uma unidade que nao cobre o proprio custo direto, mesmo depois de um investimento grande (custo afundado).
+Interpretacao: o valor ja investido nao salvou a operacao; o que decidiu foi a conta de cada unidade vendida. Foram tres rodadas de corte parcial em tres anos antes do fechamento.
+Recomendacao possivel: checar com regularidade se cada unidade ou linha cobre o custo direto (margem de contribuicao). Quando nao cobre, discutir encerrar ou redesenhar, deixando fora da conta o que ja foi gasto. Nao ha garantia de resultado.
+Limites:
+- Caso isolado, em contexto europeu (custo trabalhista e concorrencia chinesa). Nao e tendencia brasileira.
+- O numero de quem fica em Colonia nao foi confirmado pela Ford.
+- Os veiculos enquadram a noticia de formas diferentes ("conversao fracassada" x "fim da montagem, nao saida do pais").
+Contradicao com roteiro anterior: nenhuma.
+Repeticao:
+- A Ford e assunto novo.
+- A tese e "custo afundado / unidade com margem de contribuicao negativa". NAO usar o angulo "corte sanfona" (27/11) nem "eficiencia, nao crise" (24/11).
+- Diferenciar do Item 7: aqui e a decisao de encerrar o que nao se paga; o Item 7 trata do momento de escalar.
+Status preliminar: parcial, proximo de confirmado -- o fato central coincide em CNBC, Bloomberg, WirtschaftsWoche, electrive e Tagesspiegel (veiculos independentes de 3 paises); o release da Ford nao foi lido.
 
 ----------------------------------------------------------------------
 
-ITEM 7 -- Mosaic paralisa sem prazo as fabricas de fosfato em GO e MG por falta de um unico insumo: o enxofre
-Categoria: Reestruturacao-corte-fechamento
-Fato: Em 24/11/2026 a Mosaic Fertilizantes (multinacional americana) estendeu por tempo indeterminado a paralisacao da producao de fosfato em Catalao (GO), Tapira (MG) e parte do Complexo de Uberaba (MG). Motivo: escassez e preco alto do enxofre -- a empresa diz que os precos melhoraram, mas nao o bastante, e a operacao segue inviavel. Em Uberaba ficam mantidas a linha de especialidades e a Mosaic Biosciences. A empresa vai abrir conversas com os sindicatos para "preservar o maior numero possivel de empregos", sem informar numeros. Em 30/11, o sindicato Metabase informou que a Mosaic deve demitir 500 trabalhadores em Catalao em janeiro de 2027 (de cerca de 700, ficariam cerca de 200 na manutencao).
-Fonte: Brasil Mineral -- https://brasilmineral.com.br/noticias/mosaic-estende-paralisacao-da-producao-de-fosfato-em-tapira-catalao-e-uberaba ; Minera Brasil -- https://minerabrasil.com.br/mosaic-estende-por-tempo-indeterminado-paralisacao-de-unidades-em-goias-e-minas-gerais/2026/11/26/ ; The AgriBiz -- https://www.theagribiz.com/agribuzz/sem-alivio-mosaic-estende-paralisacao-de-plantas-por-tempo-indeterminado/ ; Stiquifar (sindicato) -- https://stiquifar.com.br/2026/11/24/mosaic-estende-paralisacao-e-stiquifar-vai-a-mesa-para-defender-os-empregos/ ; numero de 500 demissoes (fonte unica) -- https://www.badiinho.com.br/mosaic-500-demissoes-catalao-2027
-Relevancia: Uma gigante parou fabricas inteiras por depender de um unico insumo importado -- licao direta de risco de fornecedor/insumo para empresa de qualquer porte, e impacto local relevante no agro de GO e MG.
-Ressalva tecnica: Verificacao por trechos de busca. A paralisacao por tempo indeterminado esta confirmada por varias fontes (24/11, dentro dos 5 dias uteis). O numero de 500 demissoes e de FONTE UNICA (sindicato via portal local) e nao foi confirmado pela empresa -- se usar, atribuir ao sindicato e dizer "deve". Em julho a Mosaic chegou a garantir os empregos de Catalao. Empresa estrangeira, fontes brasileiras -- nao conta na cota internacional.
-Possivel contradicao com roteiro anterior: nenhuma.
-Tese de gancho sugerida: "Faltou um insumo e a fabrica parou." Nao foi falta de cliente nem de dinheiro: foi o enxofre, comprado de fora, que ficou caro demais. Dependencia de um fornecedor ou de uma materia-prima nao e assunto do setor de compras, e risco de sobrevivencia. Se o seu insumo principal sumir por 90 dias, sua empresa continua funcionando?
-
-----------------------------------------------------------------------
-
-ITEM 8 -- Mubadala quer subir de 9% para ate 45% da Kepler Weber -- sem pedir o controle
-Categoria: Livre (noticia de empresa / estrutura societaria)
-Fato: Em 29-30/11/2026, o fundo Brazil Galaxia, ligado ao Mubadala (fundo soberano de Abu Dhabi), que tem 9,32% da Kepler Weber (fabricante gaucha de silos e armazenagem de graos), lancou oferta publica (OPA) parcial voluntaria por ate 61.276.658 acoes a R$ 7,50 cada, em dinheiro -- cerca de R$ 459,6 milhoes no total. A oferta precisa atingir no minimo 20% da empresa; pode levar o fundo a ate 45%. Leilao em 17/12/2026, liquidacao em 06/01/2027. O fundo diz que nao busca o controle, e sim 2 a 3 assentos no conselho.
-Fonte: O Povo -- https://www.opovo.com.br/noticias/economia/2026/11/30/mubadala-propoe-opa-para-aquisicao-na-kepler-weber-e-busca-alcancar-entre-20-e-45-da-empresa.html ; Money Times -- https://www.moneytimes.com.br/mubadala-propoe-opa-para-ampliar-participacao-na-kepler-weber-kepl3-a-ate-45/ ; Times Brasil (CNBC) -- https://timesbrasil.com.br/empresas-e-negocios/mubadala-pode-investir-r-4596-milhoes-para-aumentar-participacao-acionaria-na-kepler-weber/ ; Canal Rural -- https://www.canalrural.com.br/economia/mubadala-propoe-opa-para-elevar-fatia-na-kepler-weber-a-ate-45/
-Relevancia: Mostra um formato de entrada de capital que empresas medias, principalmente do agro, vao ver cada vez mais: o socio que compra fatia grande e quer influencia (conselho), mas nao a gestao.
-Ressalva tecnica: Verificacao por trechos de busca. Esbarra em "noticia de bolsa": enquadrar como estrategia de socio/estrutura societaria, NUNCA como dica de acao (nao citar ticker nem sugerir venda/compra). Nome do fundo varia (Brazil Galaxia / FIP Galaxia). Resultados antigos citam ofertas anteriores de outros interessados (R$ 11 e R$ 12) com data incerta -- NAO usar.
-Possivel contradicao com roteiro anterior: nenhuma.
-Tese de gancho sugerida: "Quase metade da empresa, nenhuma vontade de mandar." Um fundo soberano topa colocar quase meio bilhao de reais para ficar com ate 45% de uma fabrica de silos -- e pede so cadeiras no conselho. O socio que voce vai querer em 2027 talvez nao seja o que compra sua empresa, e sim o que senta no conselho e cobra resultado.
+ITEM 7 -- Crescer antes de ter lucro por unidade trava um modelo ruim ("foundation first")
+Linha / tipo: 8 / aplicacao de gestao
+Data de publicacao: HBR, edicao nov./dez. 2026, publicada por volta de 01/11/2026 (cerca de 30 dias). O estudo-base (Organization Science, v. 36, n. 1, 2025) tem mais de 90 dias e entra so pela versao aplicada da HBR.
+Fonte principal: Harvard Business Review, "The Risks of Scaling Too Fast" -- https://hbr.org/2026/11/the-risks-of-scaling-too-fast
+Fonte original/oficial: https://pubsonline.informs.org/doi/fpi/10.1287/orsc.2021.15970 ; resumo da Foster School (Universidade de Washington): https://foster.uw.edu/news/startup_growth/
+Leitura da fonte: bloqueada (hbr.org); conferido por resumo e buscas
+Fato:
+- Autores: Benjamin Hallen, Ron Tidhar e Kathleen Eisenhardt (Stanford e Universidade de Washington).
+- O artigo contesta o "crescer primeiro": na pressa de ganhar escala, as empresas travam modelos com economia unitaria fraca, e isso fica mais dificil de corrigir quanto mais elas crescem.
+- A alternativa proposta, "foundation first", tem tres passos: testar os vetores de receita e de custo, simplificar o modelo e adiar o crescimento ate ter "product-market-profit fit" (encaixe produto-mercado com lucro por unidade). A partir dai, crescer e replicar o que ja funciona.
+- O estudo-base e qualitativo: 3 pares de startups de moda online (6 empresas). As que buscaram crescimento desde o inicio acabaram nao crescendo.
+Por que importa e para quem: interessa ao dono de PME que planeja abrir filial ou loja, entrar num canal novo ou aumentar o gasto com aquisicao de clientes. Crescer com margem unitaria fraca multiplica o problema.
+Relacao com a gestao: decidir quando expandir usando como criterio o lucro por unidade (cliente, pedido, loja), e nao o volume ou o sinal de demanda.
+Interpretacao: crescer deveria ser replicar uma conta que ja fecha, e nao uma forma de descobrir se ela fecha.
+Recomendacao possivel: antes de expandir, calcular a margem de contribuicao por unidade com o custo real, incluindo o custo de aquisicao. Testar versoes mais simples do modelo e so replicar o que ja da lucro por unidade.
+Limites:
+- A amostra do estudo-base e pequena e qualitativa (6 empresas de um so setor), com startups dos EUA e da Europa financiadas por capital de risco.
+- O texto da HBR nao foi lido na integra.
+Contradicao com roteiro anterior: nenhuma.
+Repeticao:
+- Assunto novo.
+- Fica perto das teses "volume x margem" (Black Friday, 26 a 30/11) e "vender menos, lucrar mais" (26/11). A tese aqui e outra, o MOMENTO de escalar um modelo de negocio, e a diferenca deve ficar explicita.
+- Ha proximidade com o Item 6 (os dois falam de margem por unidade). Se a Etapa 2 achar que se sobrepoem, cortar um dos dois.
+Status preliminar: parcial -- autoria, edicao e tese conferidas em HBR, HBSP, Foster e INFORMS por busca; o texto completo nao foi lido.
 
 ======================================================================
-RESERVAS (para a Etapa 2, caso algum item caia na verificacao)
-- L1: Shopify liga por padrao o "checkout agentico" no ChatGPT (23/11, compradores nos EUA; desligavel em Sales channels > Agentic). Fontes fracas (sites de agencia citando o changelog): https://www.techcon-solution.com/news/2026-11-24-shopify-chatgpt-agentic-checkout/ ; https://ecommerceparadise.com/shopify-chatgpt-agentic-checkout-default/ . 1 dia fora da janela; subtema agente de compras ja publicado (Walmart/Muse).
-- L2: Administradora judicial pede a falencia do Grupo Fictor (30/11; RJ desde fev/2026, ~R$ 4,3 bi em dividas; pedido de suspensao da assembleia de 04/12). Times Brasil -- https://timesbrasil.com.br/empresas-e-negocios/administradora-judicial-pede-falencia-da-fictor-e-quer-suspensao-de-assembleia-de-credores/ ; Sem Pauta -- https://sempauta.com.br/noticia/53978/administradora-judicial-pede-falencia-da-fictor-4-dias-apos-grupo-ser-alvo-de-operacao-do-mp-de-sp.html . Ressalva: ligado a crise do Banco Master -- risco de conotacao politica.
-- L3: Confianca de servicos (FGV) cai 3,9 pontos em novembro, para 84,3, menor desde abril de 2021; expectativas no menor nivel desde junho de 2020. O Povo -- https://www.opovo.com.br/noticias/economia/2026/11/27/confianca-de-servicos-cai-39-pontos-em-novembro-ante-outubro-para-843-pontos-afirma-fgv.html ; CNN Brasil -- https://www.cnnbrasil.com.br/economia/money/macroeconomia/fgv-confianca-de-servicos-no-brasil-atinge-nivel-mais-baixo-em-5-anos/ . (Agenda: PIB do 3o tri sai amanha, 02/12; Copom decide em 09/12.)
-- L4: Gartner -- prioridades dos CFOs para o 1o semestre de 2027: eficiencia de processos financeiros (52%) e otimizacao de custos (50%); so 43% esperam crescimento organico acima de 5% (eram 67%). IT-Online -- https://it-online.co.za/2026/11/27/top-priorities-for-cfos-in-2027/ ; CFOtech -- https://cfotech.news/story/cfos-prioritise-efficiency-cost-as-ai-reshapes-finance ; Gartner (complemento, 11/11) -- https://www.gartner.com/en/newsroom/press-releases/2026-11-11-gartner-says-cfos-plan-bigger-investments-in-m-and-a-and-capital-projects-to-drive-growth-in-2027 . Ressalva: amostra de 100; CFOtech e ITBrief sao do mesmo grupo.
-- L5: Receita Federal -- adesao aos Editais de Transacao RFB 9 e 10/2026 (debitos em contencioso administrativo) prorrogada ate 30/12/2026; descontos de ate 100% de juros/multas, limitados a 65% do credito. Receita (gov.br) -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro ; Fazenda -- https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prorroga-ate-30-de-dezembro-o-prazo-para-adesao-a-editais-de-transacao-tributaria . ATENCAO: ja publicado em 20/11.
-- L6: Uber chega a ~87% da Delivery Hero (comunicado de 27/11; oferta de EUR 41,50/acao; fechamento previsto para o 2o sem. de 2027; ponte de ~EUR 14 bi). Stockhouse (release) -- https://stockhouse.com/news/press-releases/2026/11/27/uber-secures-approximately-87-of-delivery-hero-shares-following-end-of ; Benzinga -- https://www.benzinga.com/m-a/26/11/63679895/uber-moves-closer-to-delivery-hero-acquisition-with-87-stake
-- L7: Automattic (WordPress.com) demite mais de 30 em novembro, via e-mails automatizados, segundo fontes. TechCrunch -- https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/ . Numero pequeno, "segundo fontes".
-- L8: Cacau Show prepara Natal com 38 milhoes de unidades, 55 produtos (21 lancamentos), oferta 17% maior. Propmark -- https://propmark.com.br/anunciantes/cacau-show-aposta-no-cacau-park-para-apresentar-natal-2026/ . Data exata incerta; conteudo da propria empresa.
-
-======================================================================
-NOTA DA LINHA 5 -- RODADA EXTRA (orquestradora)
-Os dois candidatos do subagente (13o ate 18/12 e Receita ate 30/12) ja tinham sido publicados (19/11 e 20/11). Consultas extras feitas antes de aceitar o lembrete:
-"prazo adesao empresas dezembro 2026 programa renegociacao credito MEI pequenas empresas"; "empresas tem ate 31 de dezembro de 2026 prazo obrigacao Receita Federal"; "Desenrola Pequenos Negocios Acredita prazo dezembro 2026"; "'prorroga prazo' empresas novembro 2026 portaria"; "BNDES Pronampe nova linha credito pequenas empresas lancada 2026 novembro prazo"; "eSocial nova obrigacao empregadores a partir de janeiro 2027".
-Resultado: Desenrola MEI (ate 29/01/2027) ja publicado em 21/10 e 03/11; DeRE (1a entrega ate 15/12, Ato Conjunto RFB/CGIBS 7/2026) e o mesmo ato do item de 23/11 e atinge so setores especificos; Desenrola Pequenos Negocios "ate 31/12" e de 2024; Pronampe sem prazo novo em fonte oficial; eSocial sem obrigacao nova confirmada. Subagente tambem descartou: Pronampe ate 20/12 (so blog), NR-1 (sem data nova), Desenrola Rural (publico rural), Refis MT (ja coberto), Edital PGFN/RFB 4/2026 (so investidor nao residente).
-
-ARMADILHAS DE DATA registradas pelos subagentes (nao usar como 2026): Telefonica 5.040 vagas, ABN AMRO 5.200, Wacker 1.500, Remy Cointreau 270 -- sao de novembro de 2025; Caged de outubro/2025 (85.147) aparece misturado com o de 2026.
+LINHAS VAZIAS E DESCARTES
+- Linha 2 sem item no rascunho. O principal, 3tentos (fim do ciclo de expansao e consolidacao em 2027, fato relevante de 01/12, parcial), foi descartado porque repete a tese "crescer so com lucro por unidade/consolidar" dos Itens 6 e 7, que ficariam 3 itens no mesmo subtema. Fica como substituto se a Etapa 2 cortar o Item 7. Exame: https://exame.com/agro/3tentos-preve-investir-ate-r-280-milhoes-em-2027-e-amplia-aposta-em-milho-e-canola/
+- Linha 2, reserva: Dexco vende 50,7% (acoes preferenciais) da Aroeira Florestal por R$ 150 mi e mantem o controle (30/11). Descartada por conexao fraca com PME e porque o comprador nao foi identificado.
+- Linha 1, reserva: experimento do INSEAD/HBS com 515 startups sobre mapear o fluxo de trabalho antes de usar IA (HBR nov./dez.). Fica fora pelo maximo de 1 item por subtema (IA ja ocupa o Item 1).
+- Linha 3, reserva: Focus de 30/11 (IPCA 2027 em 5,19%, Selic de 13,75% no fim de 2026). Fica fora pelo maximo de 1 macro. Nota: o PIB do 3o trimestre sai em 02/12; as previas indicam retracao.
+- Linha 4, reserva: Board Trends Brazil 2027 (Evermonte/FDC, 400 conselheiros). Descartada por interesse comercial, data de lancamento nao confirmada e conexao fraca com PME.
+- Linha 4, outros descartes: KPMG Family Business (fora da janela) e EY Latam (repete a tese "enxugar como eficiencia").
+- Linha 5, reserva: obrigacao de preencher IBS/CBS na NF-e para o Simples a partir de 01/01/2027. Descartada por forte repeticao com a CBS (27/11).
+- Linha 5, outros descartes: Pronampe (prazo nao confirmado), NR-1 (sem data futura) e editais Finep (so para ICTs).
+- Linha 6, reserva: Rheinmetall reduz a projecao de vendas de medio prazo por atraso nos contratos (27/11). Descartada porque a marca e pouco conhecida do brasileiro e porque a nova meta nao foi confirmada.
+- Linha 7, sem reserva:
+  - Grupo Mateus e Siemens: anuncios antigos reciclados;
+  - Gerdau e Karsten: anunciados fora da janela;
+  - Sabesp PDV: materia de 17/11, fora da janela;
+  - BV/Itau/Inter: repete o caso Inter, ja publicado;
+  - supermercados de BH: fonte unica e risco de debate politico (escala 6x1).
+- Linha 8, reserva: "referral penalty", sobre contratados por indicacao (Journal of Applied Psychology). Descartada porque o estudo original e de marco de 2026, fora da janela de 90 dias.
+- Limitacao geral: o WebFetch foi bloqueado por ENOTFOUND em gov.br, IBGE, FGV Ibre, hbr.org e Bloomberg. Seis dos sete itens estao como parciais.
