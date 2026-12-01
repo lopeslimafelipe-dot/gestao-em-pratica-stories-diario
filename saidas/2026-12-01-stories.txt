@@ -1,0 +1,37 @@
+ROTEIRO 1 -- A planilha que se preenche sozinha
+"A Amazon entrou na briga do Word e do Excel. A AWS anunciou o Quick Docs, o Quick Sheets e o Quick Slides, e 🟡`os agentes de IA atualizam a planilha com dado novo, propõem edição no texto pra você aprovar e reorganizam a apresentação`🟡. O Docs entra em prévia em dezembro; Sheets e Slides, em janeiro. Mas o Gartner avisa que empresa dificilmente troca de Microsoft ou Google tão cedo. 🟡`A disputa não é mais quem edita o arquivo, é qual agente faz o arquivo, e alguém da equipe vai ter que conferir antes de virar número oficial.`🟡 Quem confere o que a IA faz na sua empresa?"
+Fonte: ITPro -- https://www.itpro.com/enterprise-applications/collaboration-platforms/aws-quick-amazon-targets-productivity-software-battle-with-microsoft-and-google
+
+ROTEIRO 2 -- Primeira do mundo, dois anos depois
+"Um jato brasileiro é o primeiro avião comercial do mundo certificado pra decolar no automático. Segundo a imprensa especializada, 🟡`a ANAC certificou o sistema de decolagem automática da Embraer no E195-E2`🟡: o software controla a subida do avião no início do voo, e os pilotos seguem responsáveis pela direção na pista. A Embraer mostrou o sistema em 2024; a FAA e a Europa ainda vão analisar. 🟡`Mais de dois anos entre mostrar e poder vender, e é essa travessia que o concorrente não copia em um trimestre.`🟡 Na sua empresa, a licença é burocracia ou barreira de entrada a seu favor?"
+Fonte: Aéreo (Cultura Aeronáutica) -- https://www.aereo.jor.br/2026/11/30/sistema-de-decolagem-automatica-da-embraer-recebe-certificacao-da-anac/
+
+ROTEIRO 3 -- O freio da carteira assinada
+"Semana passada eu mostrei o desemprego em queda, pela PNAD, que conta também o informal. O Caged mede só a carteira assinada, mês a mês, e aponta outra direção: 🟡`em outubro o Brasil abriu só 3.271 vagas com carteira, quando o mercado esperava cerca de 66 mil`🟡. Um ano antes tinham sido 92 mil. O ministro do Trabalho culpou os juros altos. 🟡`O desemprego baixo é a foto do passado; o Caged mostra que o empresário já pisou no freio da contratação.`🟡 O seu plano de 2027 ainda conta com o consumidor de 2026?"
+Fonte: DGABC (Estadão Conteúdo) -- https://www.dgabc.com.br/Noticia/4371579/saldo-liquido-de-emprego-formal-e-positivo-em-3-271-vagas-em-outubro-diz-caged
+
+ROTEIRO 4 -- Pedido sobrando, custo subindo
+"Semana passada falei da indústria europeia em dificuldade, pela McKinsey. Nos Estados Unidos o cenário é outro, mas a pressão de custo é a mesma. No panorama 2027 da Deloitte, 🟡`há mais de 200 bilhões de dólares em pedidos na fila, tanto em infraestrutura de IA quanto em defesa`🟡. E, segundo pesquisa da associação da indústria americana citada no relatório, 🟡`a indústria espera insumo cerca de 5% mais caro em 12 meses`🟡. A Deloitte vende consultoria pro setor. 🟡`Se até quem tem pedido sobrando planeja custo maior, entrar em 2027 sem revisar a tabela de preço é pagar a conta na margem.`🟡 Quando você revisou a sua?"
+Fonte: Deloitte Insights -- https://www.deloitte.com/us/en/insights/industry/manufacturing/manufacturing-industry-outlook.html
+
+ROTEIRO 5 -- O 13º não vence dia 20
+"Se você anotou o 13º pro dia 20, vai pagar atrasado. Esse ano o dia 20 cai num domingo, então 🟡`a segunda parcela do 13º tem que ser paga até sexta, 18 de dezembro`🟡. A primeira venceu ontem, 30 de novembro, e quem escolheu parcela única também já devia ter pago. Na segunda parcela entram os descontos de INSS e Imposto de Renda. 🟡`Com o crédito mais caro, quem não separou esse dinheiro até agora vai pedir capital de giro justo no mês em que o banco cobra mais.`🟡 O seu 13º já está separado no caixa?"
+Fonte: Folha de Pernambuco -- https://www.folhape.com.br/economia/13o-salario-tera-pagamento-antecipado-em-dezembro-de-2026-veja-as/512493/
+
+ROTEIRO 6 -- Nem o Musk negocia com ele mesmo
+"Nem o Elon Musk pode negociar com ele mesmo. Segundo o Wall Street Journal, Tesla e SpaceX podem fechar uma fusão em ações até o fim do ano ou logo depois, valendo juntas mais de 3 trilhões de dólares. Ainda não há acordo anunciado. Mas 🟡`quem negocia são comitês de conselheiros independentes, e o Musk ficou de fora porque está dos dois lados da mesa`🟡. 🟡`Quem tem duas ou três empresas que alugam, emprestam e prestam serviço entre si faz isso todo mês sem regra nem preço de mercado, e é isso que o sócio, o banco ou o comprador vai questionar.`🟡 Suas empresas se cobram preço de mercado?"
+Fonte: CNBC -- https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html
+
+ROTEIRO 7 -- Faltou um insumo, a fábrica parou
+"Não faltou cliente nem dinheiro: faltou enxofre. A Mosaic Fertilizantes 🟡`estendeu por tempo indeterminado a parada da produção de fosfato em Catalão, em Goiás, e em Tapira e parte de Uberaba, em Minas`🟡, porque o enxofre, que vem de fora, ficou escasso e caro demais. Segundo o sindicato, cerca de 500 trabalhadores de Catalão devem ser demitidos em janeiro; a empresa não confirma o número. 🟡`Dependência de um único insumo não é assunto do setor de compras, é risco de sobrevivência.`🟡 Se o seu insumo principal sumir por 90 dias, sua empresa continua de pé?"
+Fonte: Brasil Mineral -- https://brasilmineral.com.br/noticias/mosaic-estende-paralisacao-da-producao-de-fosfato-em-tapira-catalao-e-uberaba
+
+ROTEIRO 8 -- Sócio que não quer mandar
+"Quase metade da empresa, e nenhuma vontade de mandar. Um fundo ligado ao Mubadala, fundo soberano de Abu Dhabi, já tem 9,32% da Kepler Weber, fabricante gaúcha de silos. Agora lançou uma oferta pra 🟡`chegar a até 45% da empresa, pagando até 459,6 milhões de reais, e pede só dois ou três assentos no conselho, não o controle`🟡. O leilão é dia 17 de dezembro. 🟡`O sócio que você vai querer em 2027 talvez não compre a sua empresa: ele senta no conselho e cobra resultado.`🟡 Você aceitaria um sócio assim?"
+Fonte: Money Times -- https://www.moneytimes.com.br/mubadala-propoe-opa-para-ampliar-participacao-na-kepler-weber-kepl3-a-ate-45/
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 5] "O 13º da sua equipe já está separado no caixa?" Sim, tudo certo / Ainda não
+2. [Pergunta/Participacao, Roteiro 7] Caixinha: "Qual insumo ou fornecedor, se sumisse por 90 dias, pararia a sua empresa? Me conta aqui."
+3. [Virar Historia, Roteiro 3 -> Estilo Quadro Branco] Escrever lado a lado 66 mil esperadas, 92 mil de um ano antes e as 3.271 que vieram mostra o tamanho do freio num desenho só, e cabe explicar na mão a diferença entre Caged e PNAD.
