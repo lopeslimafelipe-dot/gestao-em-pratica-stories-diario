@@ -1,6 +1,12 @@
-APURACAO -- ETAPA 2 -- 2026-12-01 (terca-feira) -- versao v3 (reexecucao sob o manual v3.2)
-Rascunho usado: rascunhos/2026-12-01-rascunho.txt, commit 60844f5b54451de0024c13dab1e91270e66ece6c (o mesmo da v2).
-Versoes anteriores: saidas/versoes/2026-12-01-stories-v1.txt, saidas/versoes/2026-12-01-stories-v2.txt, apuracao/versoes/2026-12-01-apuracao-v2.txt.
+APURACAO -- ETAPA 2 -- 2026-12-01 (terca-feira) -- versao v4 (reexecucao sob o manual v3.3)
+Rascunho usado: rascunhos/2026-12-01-rascunho.txt, commit 60844f5b54451de0024c13dab1e91270e66ece6c (o mesmo da v2 e da v3).
+Versoes anteriores: saidas/versoes/2026-12-01-stories-v1.txt, -v2.txt, -v3.txt; apuracao/versoes/2026-12-01-apuracao-v2.txt, -v3.txt.
+
+O QUE MUDOU DESDE A v3 (so regra; nenhuma busca nem nova apuracao de fatos)
+- Rascunho: o mesmo (60844f5). Nenhuma candidata nova, nenhuma fonte nova, nenhuma divergencia resolvida.
+- Regra do manual v3.3 que a v3 nao cumpria: FECHAMENTO em uma unica frase de comparacao entre dois blocos, cada bloco com no maximo duas variaveis; proibida lista de tres ou mais itens. Na v3: R1 (4 itens), R2 (4), R3 (3), R5 (3) e o pendente (2 recomendacoes) violavam; R4 nao era comparacao. Todos reescritos (ver ATUALIZACAO v4 e CONTAGEM DO FECHAMENTO).
+- 8.2 passa a exigir a contagem de itens do fechamento por roteiro: incluida.
+- As evidencias, avaliacoes 4.1-4.4 e destinos da v3 seguem validos; nenhuma frase factual nova entrou, exceto no pendente (trecho ja conferido da Prosus).
 
 O QUE MUDOU DESDE A v2 (so regra; nenhuma busca nova)
 - Rascunho: o mesmo. Nenhuma candidata nova.
@@ -275,6 +281,24 @@ Texto: 98 palavras estava abaixo da faixa; acrescentados os numeros e o periodo 
 PAUTAS 2, 3, 5, 7 e descartes da busca complementar: sem mudanca de status; regras v3.2 nao alteram o destino.
 
 ======================================================================
+ATUALIZACAO v4 POR PAUTA (manual v3.3 -- fechamento em dois blocos)
+
+PAUTA 1 -- Anthropic. Fechamento v3: "Vale olhar a demanda, quanto a equipe absorve sem sobrecarga, se a qualidade se mantem e quem vai formar o proximo profissional" (4 itens). v4: "Vale comparar o que a vaga entrega, em demanda e qualidade, com o que a equipe aguenta sem ela, em carga de trabalho e formacao de novos profissionais." As quatro variaveis do caso permanente "repor vaga" seguem no texto, agrupadas. 4.3: continua sem decidir so pela IA ("a IA e um fator, nao o unico"). 115 palavras, ~50 s. PRONTO.
+PAUTA 6 -- Ford. Fechamento v3: lista de 4 (caixa, custos que somem, investimento, custo de sair). v4: "vale pesar o que o fechamento poupa, em custos que somem e investimentos evitados, contra o que ele custa, em caixa que a unidade ainda geraria e gastos de saida." Revisao 4.3: as quatro variaveis do caso permanente "encerrar operacao" seguem, agora dispostas na comparacao correta (custos evitaveis e investimento evitado do lado da economia; caixa futuro perdido e custo de saida do lado do custo). Nao trata o investimento de 2023 como perda. 119 palavras, ~52 s. PRONTO.
+PAUTA 8 -- Mirage. Fechamento v3: 3 itens (de quem e o credito, de onde vem, quando a comissao e cobrada). v4: "vale comparar com o contador a origem do credito, de quem e e de onde vem, com a lista da Receita do que nao pode ser compensado." O segundo bloco remete ao documento oficial ja lido (A4: PDF 'Creditos e debitos que nao podem ser informados em declaracao de compensacao'). Saiu do video, fica aqui: conferir quando a comissao e cobrada (no esquema, a comissao era paga antes de o debito voltar a cobranca -- A2); nao muda a decisao central (a vedacao depende da origem do credito). 122 palavras, ~53 s. PRONTO.
+PAUTA 9 -- eSocial. Fechamento v3: "Vale confirmar com quem faz a folha se o sistema ja aceita os novos codigos" (nao era comparacao). v4: "Com quem faz a folha, vale comparar quando o sistema passa a aceitar os novos codigos com essas duas datas" (bloco 1: prontidao do sistema; bloco 2: 16/12 para admissoes e mudancas, 15/01 para o envio -- duas variaveis). Preserva a distincao entre vigencia e prazo de envio. 133 palavras, ~58 s (dentro da faixa de 104-138). PRONTO.
+PAUTA 10 -- Hinode. Fechamento v3: 3 itens (de quem e o cliente, quanto o canal antigo recebe, preco igual). v4: "vale decidir antes, pesando a regra de quem e o cliente contra quanto o revendedor recebe quando a venda sai pelo canal novo." Saiu do video, fica aqui: definir se o preco sera o mesmo nos canais (variavel acessoria; a reportagem nao trata de preco). Sem consequencia comercial presumida; nao vira regra de sempre comissionar. 118 palavras, ~51 s. PRONTO.
+PAUTA 11 -- Delivery (pendente). Fechamento v3: comparacao + "e revisar no contrato a adesao automatica a promocoes" (duas recomendacoes). v4: "vale comparar, app por app, o valor de cada pedido com o que sai do seu bolso nele, em comissao e parte do cupom." Saiu do video, fica aqui: revisar a adesao automatica a promocoes no contrato. Para manter a faixa, entrou "em aquisicao de clientes, marketing e novos produtos" -- trecho ja conferido de A1 ('investing in customer acquisition, marketing and new products'). 107 palavras, ~47 s. PENDENTE (A2 bloqueada, sem mudanca).
+
+CONTAGEM DO FECHAMENTO (blocos / variaveis por bloco), conferida apos a redacao:
+- R1: 2 blocos | "o que a vaga entrega" = demanda, qualidade (2) | "o que a equipe aguenta sem ela" = carga de trabalho, formacao (2). OK.
+- R2: 2 blocos | "o que o fechamento poupa" = custos que somem, investimentos evitados (2) | "o que ele custa" = caixa que ainda geraria, gastos de saida (2). OK.
+- R3: 2 blocos | "origem do credito" = de quem e, de onde vem (2) | "lista da Receita do que nao pode ser compensado" (1). OK.
+- R4: 2 blocos | "quando o sistema aceita os novos codigos" (1) | "essas duas datas" = 16/12, 15/01 (2). OK.
+- R5: 2 blocos | "regra de quem e o cliente" (1) | "quanto o revendedor recebe" (1). OK.
+- P1: 2 blocos | "valor de cada pedido" (1) | "o que sai do seu bolso" = comissao, parte do cupom (2). OK.
+
+======================================================================
 MAPA DO ROTEIRO (frase factual -> afirmacao -> trecho)
 
 ROTEIRO 1 -- A vaga que nao volta (Pauta 1)
@@ -284,7 +308,7 @@ ROTEIRO 1 -- A vaga que nao volta (Pauta 1)
 - "cerca de dois tercos disseram que passaram a contratar menos por causa da IA" -> A3.
 - "sem repor quem saiu ou sem abrir vagas pra crescer" -> A4.
 - "A amostra e pequena, nao representa o mercado e nao e do Brasil." -> A2 ('not a random or systematically representative sample'; 'in the US').
-- Frases de aplicacao ("a IA e um fator, nao o unico"; "Vale olhar...") -> aplicacao proposta, sem atribuicao a fonte.
+- Frases de aplicacao ("a IA e um fator, nao o unico"; v4: "Vale comparar o que a vaga entrega...") -> aplicacao proposta, sem atribuicao a fonte.
 
 ROTEIRO 2 -- O investimento passado nao decide sozinho (Pauta 6)
 - "Na terca, 1o de dezembro, a Ford anunciou o fim da montagem de carros na fabrica de Colonia [...] em junho de 2028." -> A1.
@@ -292,7 +316,7 @@ ROTEIRO 2 -- O investimento passado nao decide sozinho (Pauta 6)
 - "apos um estudo extenso, concluiu que nao consegue produzir carros ali com lucro" -> A2.
 - "A fabricacao de pecas continua no local, e havera indenizacao aos afetados." -> A4.
 - "Uma leitura possivel: o que ja foi investido nao decide sozinho." -> interpretacao, marcada como tal.
-- "Antes de fechar uma unidade, vale comparar..." -> aplicacao proposta.
+- "Antes de fechar uma unidade, vale pesar o que o fechamento poupa [...] contra o que ele custa [...]" (v4) -> aplicacao proposta.
 
 ROTEIRO 3 -- O credito que nao existia (Pauta 8)
 - "Na terca, 1o de dezembro, Receita, Policia Federal e Ministerio Publico fizeram uma operacao contra um grupo que vendia a empresas creditos pra quitar impostos federais." -> pagina da Receita ('Nesta terca-feira, a Receita Federal, a Policia Federal (PF) e o Ministerio Publico Federal (MPF) cumprem [...]', publicada 01/12/2026) + A3.
@@ -300,7 +324,7 @@ ROTEIRO 3 -- O credito que nao existia (Pauta 8)
 - "Os creditos eram apresentados como comprados de terceiros." -> A3.
 - "E investigacao, ainda sem condenacao." -> limitacao registrada (operacao com mandados; nenhuma sentenca informada).
 - "credito cedido por outra empresa nao pode ser usado pra compensar imposto federal. A proibicao e pra esse tipo de credito, nao pra toda compensacao." -> A4 (e seu alcance).
-- "Antes de contratar uma solucao assim, vale conferir..." -> aplicacao proposta.
+- "Antes de contratar uma solucao assim, vale comparar com o contador a origem do credito [...] com a lista da Receita do que nao pode ser compensado" (v4) -> aplicacao proposta; a "lista" e o documento oficial de A4.
 
 ROTEIRO 4 -- Ate quem ja da duas folgas tem tarefa (Pauta 9)
 - "Quem tem funcionario com carteira tem uma tarefa no eSocial ate 15 de janeiro, mesmo quem ja da duas folgas." -> A1 ('vale para todos os vinculos ativos') + A2 ('mesmo para contratos que se encontravam nos novos limites'; 'Empregados que ja tinham duas folgas semanais [...] tambem precisam') + A3 (15/01).
@@ -308,14 +332,14 @@ ROTEIRO 4 -- Ate quem ja da duas folgas tem tarefa (Pauta 9)
 - "a jornada de todos os vinculos ativos precisa ser informada com os novos codigos ate 15 de janeiro, inclusive de quem ja estava nos novos limites." -> A1 + A2 + A3.
 - "as novas regras de jornada valem desde 16 de dezembro; o dia 15 de janeiro e so o prazo pra informar o sistema." -> A3.
 - "a maioria dos codigos antigos deixa de ser aceita pra admissoes e mudancas a partir de 16 de dezembro." -> A4.
-- "Vale confirmar com quem faz a folha..." -> aplicacao proposta.
+- "Com quem faz a folha, vale comparar quando o sistema passa a aceitar os novos codigos com essas duas datas" (v4) -> aplicacao proposta; as duas datas sao A3 e A4.
 
 ROTEIRO 5 -- De quem e a venda da loja (Pauta 10)
 - "A Hinode, de cosmeticos, que cresceu pela venda direta com consultores, prepara a expansao de lojas fisicas, segundo o Mercado&Consumo, em 1o de dezembro." -> A5 + data da publicacao.
 - "A reportagem aponta um problema comum quando se junta canal novo e antigo: a disputa sobre de quem e a venda." -> A4.
 - "quando o cliente da loja tem um consultor vinculado, esse consultor pode receber comissao pela venda" -> A1.
 - "E a estrategia declarada pela empresa, ainda sem dado de resultado e sem numero de lojas." -> A1 (declaracao de Rodrigues) + A3; ausencia de dado de resultado registrada em Limitacoes.
-- "vale definir antes de quem e o cliente, quanto o canal antigo recebe e se o preco sera o mesmo nos dois" -> aplicacao proposta.
+- "vale decidir antes, pesando a regra de quem e o cliente contra quanto o revendedor recebe quando a venda sai pelo canal novo" (v4) -> aplicacao proposta.
 
 ======================================================================
 HISTORICO DE STATUS
@@ -337,10 +361,19 @@ v3 (esta versao, manual v3.2):
 - Pauta 11 delivery: pendente -> pendente. Texto ajustado a faixa (98 -> 107 palavras) com A1; destaque passou do dado bloqueado para o dado sustentado.
 - Pauta 1 Anthropic: aprovada -> aprovada, sem mudanca de texto.
 - Todas: linhas de duracao incluidas (2,3 palavras/s).
+v4 (esta versao, manual v3.3): nenhuma mudanca de status.
+- Pauta 1 Anthropic: aprovada -> aprovada. Texto: fechamento de 4 itens -> comparacao em dois blocos (regra do fechamento). 109 -> 115 palavras.
+- Pauta 6 Ford: aprovada -> aprovada. Texto: fechamento de 4 itens -> "o que o fechamento poupa" x "o que ele custa". 111 -> 119 palavras.
+- Pauta 8 Mirage: aprovada -> aprovada. Texto: fechamento de 3 itens -> "origem do credito" x "lista da Receita"; momento da comissao foi para a apuracao. 115 -> 122 palavras.
+- Pauta 9 eSocial: aprovada -> aprovada. Texto: fechamento sem comparacao -> prontidao do sistema x as duas datas. 128 -> 133 palavras.
+- Pauta 10 Hinode: aprovada -> aprovada. Texto: fechamento de 3 itens -> "regra de quem e o cliente" x "quanto o revendedor recebe"; preco igual foi para a apuracao. 117 -> 118 palavras.
+- Pauta 11 delivery: pendente -> pendente. Texto: fechamento com duas recomendacoes -> uma comparacao; adesao automatica foi para a apuracao; acrescentado trecho de A1. 107 -> 107 palavras.
+- Engajamento 3 (Quadro Branco, Ford): quatro perguntas -> duas colunas, alinhado ao novo fechamento.
 
 ======================================================================
 BUSCA COMPLEMENTAR
 - v2: registrada acima (1 subagente, 20 WebSearch; 3 prontos, 1 pendente, 5 descartes).
+- v4: nenhuma busca, nenhum acesso novo. Mudanca so de regra de redacao; o registro de evidencias da v3 foi reaplicado sem refazer buscas.
 - v3: nenhuma busca nova. Com 5 prontos (minimo 4), o passo 5 nao se aplica. Houve apenas reconferencia, por curl, de URLs ja registradas (Receita x2, eSocial, Mercado&Consumo, Prosus) e uma tentativa nova de acesso ao ato normativo (planalto.gov.br, EC 141/2026 -- sem resposta).
 
 ======================================================================
@@ -349,6 +382,7 @@ CONFERENCIA DE TOTAIS
 - Candidatas avaliadas: 16 = Pautas 1-11 + descartes 12-16 (Pluxee, Sabesp, IGP-M, BTG, Serasa).
 - Prontos 5 (Pautas 1, 6, 8, 9, 10) + pendentes 1 (Pauta 11) + descartadas 10 (Pautas 2, 3, 4, 5, 7, 12, 13, 14, 15, 16) = 16. Confere.
 - historico/pautas.tsv, linhas de 2026-12-01: 16 (5 aprovada, 1 pendente, 10 descartada). Confere.
-- Resumo das observacoes em saidas/2026-12-01-stories.txt: 5 roteiros, 1 pendente, 10 descartadas listadas uma por linha. Confere.
+- Resumo das observacoes em saidas/2026-12-01-stories.txt: 5 roteiros, 1 pendente, 10 descartadas listadas uma por linha. Confere (reconferido na v4; totais inalterados).
 
-CONTAGEM DE PALAVRAS (sem marcadores; 2,3 palavras/s): R1 109 (~47 s) | R2 111 (~48 s) | R3 115 (~50 s) | R4 128 (~56 s) | R5 117 (~51 s) | Pendente 1: 107 (~47 s).
+CONTAGEM DE PALAVRAS v4 (sem marcadores; 2,3 palavras/s): R1 115 (~50 s) | R2 119 (~52 s) | R3 122 (~53 s) | R4 133 (~58 s) | R5 118 (~51 s) | Pendente 1: 107 (~47 s). Todos na faixa de 104-138.
+(v3: R1 109 | R2 111 | R3 115 | R4 128 | R5 117 | P1 107.)
