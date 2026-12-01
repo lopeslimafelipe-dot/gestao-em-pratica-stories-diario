@@ -1,0 +1,67 @@
+PAUTA DO DIA -- 2026-12-01
+Assunto: Caged de outubro: o Brasil quase parou de contratar com carteira -- so 3.271 vagas, pior outubro desde 2020
+Score final: 32/35 (Frescor 5/5 | Relevancia do protagonista 3/5 | Gravidade 5/5 | Polemica adjacente 5/5 | Volume de cobertura 5/5 | Clareza do angulo 4/5 | Identificacao com audiencia 5/5)
+
+Fato central verificado: O Novo Caged, divulgado pelo Ministerio do Trabalho e Emprego na segunda-feira, 30/11/2026, registrou saldo de apenas +3.271 empregos formais em outubro de 2026 (2.107.702 admissoes x 2.104.431 desligamentos). E o pior outubro da serie do Novo Caged (iniciada em 2020) e o pior saldo mensal de 2026. Em outubro de 2025 o saldo havia sido de cerca de 92 mil (serie ajustada) -- queda de ~96%. O numero ficou abaixo ate do piso das projecoes do mercado (pesquisa Projecoes Broadcast: piso de 17 mil, mediana de 66 mil, teto de 108,9 mil). Acumulado jan-out: 1.263.935 vagas, o menor para o periodo desde 2020. O estoque de empregos formais segue recorde, ~48,37 milhoes de vinculos.
+Confirmado em: CNN Brasil, InfoMoney, DCI, Plox, 98 FM Natal, O Povo (Estadao Conteudo) -- URLs na secao Fonte(s).
+Obs. de checagem: as medianas de mercado variam por pesquisa (Broadcast 66 mil; Valor Data 70 mil; pesquisa citada pela Reuters/InfoMoney 77,5 mil). Em qualquer uma delas o resultado ficou muito abaixo. No video, usar "o mercado esperava algo entre 66 mil e 77 mil" ou "veio abaixo ate da previsao mais pessimista (17 mil)". NAO usar 85.147 (outubro de 2025 na serie sem ajuste, que aparece muito nas buscas).
+
+Cadeia causal (o que levou a isso):
+1. Juro alto por muito tempo: a Selic ficou em 15% de jun/2025 a jan/2026; os cortes somaram so 1,25 p.p. e, em 04/11/2026, o Copom interrompeu a sequencia e manteve a taxa em 13,75% ao ano (inflacao acima do teto da meta).
+-> 2. Credito caro: financiar maquina, obra, estoque ou expansao fica caro; empresas adiam investimento. Os setores mais dependentes de credito e investimento sao os que fecharam vagas em outubro: construcao (-15.486), industria (-11.764) e agropecuaria (-10.359).
+-> 3. Empresa segura contratacao: as admissoes continuam altas (2,1 milhoes), mas praticamente empatam com os desligamentos -- ou seja, a empresa repoe quem sai, mas nao abre posicao nova. So servicos (+28.289) e comercio (+12.595) ficaram no positivo, e so 15 das 27 UFs.
+-> 4. Menos renda nova circulando: menos vaga nova = menos gente entrando no consumo com salario novo. O ritmo do ano ja vinha caindo (acumulado jan-out ~30,7% menor que no mesmo periodo de 2025).
+-> 5. Efeito na ponta: o consumidor de 2027 tende a ser mais cauteloso que o de 2026 -- e analistas ja falam em risco de PIB mais fraco no 4o trimestre.
+Ponto-chave pra desenvolver no formato longo: "desemprego baixo" e "empresas pararam de contratar" sao verdade ao mesmo tempo. O estoque (quem ja esta empregado) e recorde; o fluxo (vaga nova) travou. O Caged costuma mostrar a virada antes da PNAD.
+
+Por que esta repercutindo agora: Frescor maximo (dado saiu ontem a tarde), gravidade alta (pior outubro da serie, abaixo ate da pior projecao, queda de ~96% no ano) e cobertura massiva (InfoMoney, CNN, Estadao Conteudo replicado em dezenas de portais, corretoras e bancos). Toca um tema de massa (emprego) e conversa direto com quem decide contratar. Tambem pesou no score a polemica adjacente (debate sobre juros) -- ver Ressalva.
+
+Angulo de gestao sugerido: "O desemprego baixo e a foto do passado; o Caged e a direcao." Licao pro dono de PME:
+(a) Planejar o 1o trimestre de 2027 (estoque, quadro, metas de vendas, compras) com cenario conservador de demanda -- o cliente final vai ter menos renda nova entrando.
+(b) Contratar com criterio: repor e diferente de expandir; abrir vaga nova so com demanda contratada ou indicador claro.
+(c) Reter quem ja esta dentro: o estoque de empregados esta em recorde e o mercado de mao de obra qualificada segue apertado -- perder um bom funcionario agora custa mais do que mante-lo.
+(d) Olhar o custo do dinheiro: com juro nesse nivel, cada expansao financiada precisa se pagar mais rapido; priorizar caixa e capital de giro.
+(Gancho de coerencia com a pauta de 28/11 -- desemprego em 5,1%: "semana passada eu disse que falta gente; agora o dado mostra que as empresas pararam de abrir vaga -- e as duas coisas sao verdade.")
+
+Dados de apoio:
+- Saldo out/2026: +3.271 (2.107.702 admissoes x 2.104.431 desligamentos) -- DCI / CNN Brasil
+- Projecoes: Broadcast piso 17 mil / mediana 66 mil / teto 108,9 mil; Valor Data mediana 70 mil; Reuters 77,5 mil -- O Povo (Estadao Conteudo), InfoMoney
+- Setores out/2026: servicos +28.289; comercio +12.595; construcao -15.486; industria -11.764; agropecuaria -10.359 -- CNN Brasil / O Povo
+- Out/2025: ~92 mil (serie ajustada); queda de ~96% (96,4% segundo Plox) -- Plox
+- Acumulado jan-out/2026: 1.263.935, menor desde 2020; ~30,7% abaixo de jan-out/2025 -- Plox / O Povo
+- Estoque de empregos formais: ~48,37 milhoes, recorde -- 98 FM Natal
+- Selic: 13,75% a.a., mantida por unanimidade em 04/11/2026, interrompendo os cortes; estava em 15% de jun/2025 a jan/2026 -- Suno / IstoE
+- Economista do Banco Daycoval (Antonio Ricciardi): ve desaceleracao do ritmo de contratacoes, mas lembra que e um unico dado -- InfoMoney
+
+Ressalva/limite:
+- GUARDRAIL POLITICO (REGRA DURA): o fator "Polemica adjacente" pesou 5/5 (debate juros/Banco Central x governo, troca no comando da Fazenda, fim da escala 6x1). O video NAO comenta governo, ministro, partido, Banco Central como "culpado" nem o embate sobre a Selic; NAO reproduz falas de autoridades como argumento; NAO opina sobre escala 6x1. Juro entra apenas como MECANISMO economico (custo do dinheiro -> investimento -> contratacao -> consumo).
+- E um unico mes: tratar como sinal de desaceleracao, nao como "crise" ou "recessao". Nao prever o futuro do emprego com certeza.
+- Nao confundir Caged (fluxo de vagas com carteira no mes) com PNAD (taxa de desemprego, inclui informais, media movel de 3 meses).
+- Medianas de projecao variam por pesquisa (66 mil a 77,5 mil): citar a fonte junto ou usar a formulacao "abaixo ate da previsao mais pessimista".
+- Nenhuma recomendacao de investimento pessoal.
+- WebFetch direto nas URLs esta bloqueado nesta sandbox (infomoney.com.br nao resolve); fact-check feito por cruzamento de trechos de busca de varios veiculos. Antes de gravar, vale abrir o sumario executivo oficial do Novo Caged de outubro/2026 no gov.br (MTE) para conferir os numeros finais.
+- PIB do 3o tri sai amanha (02/12): se vier fraco, reforca a narrativa; se vier forte, lembrar que o PIB e retrato do trimestre passado e o Caged e o sinal de agora.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "O Brasil tem desemprego no menor nivel da historia... e em outubro as empresas abriram so 3 mil vagas com carteira. No pais inteiro."
+- Contexto/causa raiz: o que e o Caged (vaga nova) x a taxa de desemprego (quem ja esta empregado); o numero veio abaixo ate da previsao mais pessimista; pior outubro desde 2020.
+- Desenvolvimento da cadeia causal (o espaco extra do formato longo): juro alto por muito tempo -> credito caro -> investimento adiado -> construcao e industria demitem, servicos e comercio mal seguram -> empresa so repoe, nao expande -> menos renda nova -> consumidor mais cauteloso em 2027.
+- Licao de gestao (a virada): "Desemprego baixo e retrovisor; Caged e para-brisa." Planejar o 1o tri de 2027 com cenario conservador, contratar com criterio, reter quem e bom, cada expansao financiada tem que se pagar mais rapido.
+- Fechamento + CTA: "Qual indicador voce olha antes de abrir uma vaga na sua empresa? Comenta aqui." / seguir o canal pra acompanhar o PIB que sai amanha.
+
+Fonte(s):
+- CNN Brasil -- https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-cria-32-mil-vagas-formais-em-outubro-pior-mes-da-serie-historica/
+- InfoMoney -- https://www.infomoney.com.br/economia/caged-outubro-cria-3271-vagas-pior-resultado-desde-2020/
+- InfoMoney -- https://www.infomoney.com.br/economia/caged-brasil-abre-o-menor-numero-de-vagas-formais-de-trabalho-em-outubro-desde-2020/
+- DCI -- https://www.dci.com.br/economia/caged-brasil-tem-menor-criacao-de-empregos-para-outubro-ministro-fala-da-escala-6x1/
+- Plox -- https://plox.com.br/noticia/30/11/2026/brasil-pior-outubro-empregos-formais-queda-964-novo-caged
+- 98 FM Natal -- https://98fmnatal.com.br/destaque_mais/caged-outubro-2026-brasil-cria-empregos-carteira-assinada/420923/
+- O Povo (Estadao Conteudo) -- https://www.opovo.com.br/noticias/economia/2026/11/30/caged-3-dos-5-grandes-grupamentos-de-atividade-economicas-tiveram-saldo-negativo-em-outubro.html
+- Monitor do Mercado -- https://monitordomercado.com.br/noticias/439042-caged-registra-menor-criacao-de-empregos-para-outubro-desde-2020
+- Suno (Selic) -- https://www.suno.com.br/noticias/copom-mantem-selic-1375-novembro-2026-go/
+- IstoE (Selic) -- https://istoe.com.br/copom-mantem-selic-1375-novembro-2026
+
+Runners-up do dia (registro/transparencia):
+- Magalu sobe ~130% em novembro depois de cair 58% num unico pregao em outubro -- 28/35
+- Pluxee (ex-Sodexo Beneficios) cancela cartoes virtuais de VR/VA apos invasao de sistema -- 26/35
+- Mosaic para fabricas de fosfato em GO/MG por falta de enxofre; sindicato fala em 500 demissoes em Catalao -- 25/35
