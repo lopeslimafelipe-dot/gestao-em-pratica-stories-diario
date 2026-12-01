@@ -1,0 +1,14 @@
+PEDIDO DE BUSCA COMPLEMENTAR -- ETAPA 2 -- 2026-12-01 (reexecucao v2, manual v3)
+
+Lacuna: 3 prontos apos o passo 4 (meta 6; minimo 4). Faltam 1 a 3 pautas.
+
+Causa predominante: TESES REPETIDAS. Das 7 candidatas do rascunho (commit 60844f5), a Confianca Empresarial FGV (evidencia agora completa) caiu por repetir a moral "humor x dado / planejar 2027" de 24/11, 25/11 e 26/11; HBR "scaling too fast" e LVMH caem por repetir teses recentes (volume x margem; sucessao/pessoa-chave); FDC caiu por falta de gancho atual (pesquisa de 08/09). Causa secundaria: varias candidatas eram so de trecho de busca.
+
+Areas de decisao desejadas (pouco usadas no historico recente): precificacao e contratos com clientes; recebiveis e inadimplencia de clientes PJ; fornecedores e compras (exceto dependencia de insumo unico, usada em 01/12); operacoes e logistica; governanca/conselho (exceto partes relacionadas e socio minoritario, usados em 01/12); varejo e servicos (comercio teve a maior queda de confianca em novembro, -8,2 pts, FGV Ibre).
+Evitar: IA (ja ha 1 pronto de IA), confianca/macro, CBS/IBS/Simples/MEI, 13o salario, corte de pessoal, sucessao de CEO/fundador, Black Friday/volume x margem, credito bancario caro, custo afundado/fechar fabrica.
+
+Fontes a tentar: Valor, Estadao, Folha, InfoMoney, Exame, Brazil Journal, NeoFeed, Agencia Brasil; salas de imprensa e RI; IBGE, BC, Serasa/Boa Vista (indicadores com release proprio), CNI, Sebrae, CNC; Reuters/AP/CNBC para casos internacionais.
+Observacao tecnica: WebFetch costuma falhar, mas `curl -sL` via Bash funcionou nesta execucao (gov.br, portalibre.fgv.br, fdc.org.br, ford.com, anthropic.com, fenacon.org.br). Usar curl para obter texto integral.
+
+Janela: noticia de ate 7 dias (factual 24-48h, ou seja, de 29/11 a 01/12/2026); pesquisa ate 90 dias e so com gancho atual.
+Limite: ~35 WebSearch (1 subagente).

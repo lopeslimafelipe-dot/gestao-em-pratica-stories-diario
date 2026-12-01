@@ -1,0 +1,226 @@
+APURACAO -- ETAPA 2 -- 2026-12-01 (terca-feira) -- versao v2 (reexecucao sob o manual v3)
+Rascunho usado: rascunhos/2026-12-01-rascunho.txt, commit 60844f5b54451de0024c13dab1e91270e66ece6c
+Versao anterior: saidas/versoes/2026-12-01-stories-v1.txt (commit a90e695). Nao havia arquivo de apuracao anterior (apuracao/ nao existia).
+Acesso a fontes nesta versao: `curl -sL` via Bash (hipotese nova; as execucoes anteriores so tentaram WebFetch). Texto extraido localmente do HTML/PDF baixado.
+
+O QUE MUDOU DESDE A v1
+- Rascunho: o mesmo (60844f5). Nenhuma mudanca de insumo.
+- Nova hipotese de acesso: curl abriu gov.br/receitafederal, cgibs.gov.br, agenciagov.ebc.com.br, portalibre.fgv.br (pagina e PDF do release), sejarelevante.fdc.org.br, fenacon.org.br (PDF da Resolucao CGSN 194 no DOU), fromtheroad.ford.com (release 2026 e release de 2023).
+- Divergencia resolvida: ICE de outubro (ver Pauta 2).
+- Correcoes exigidas pelo manual v3 que a v1 nao cumpria: (a) Roteiro do Simples apoiado so em trechos de busca para prazo tributario; (b) aplicacao da vaga baseada so no uso de IA (caso permanente "repor uma vaga"); (c) aplicacao da Ford baseada na cobertura do custo direto (caso permanente "encerrar uma operacao") e tratamento do investimento como perda; (d) uso de "hoje" e de "isso sugere"; (e) ausencia de apuracao por afirmacao, de contagem de palavras e de historico/pautas.tsv.
+
+======================================================================
+PAUTA 1 -- IA reduz a reposicao de vagas, nao o quadro atual (Anthropic)
+Linha / tipo / area de decisao: 1 / pesquisa / pessoas -- decisao de repor vaga
+Fato central: relatorio qualitativo da Anthropic com 58 empresas clientes nos EUA: poucas demissoes por IA, mas dois tercos relatam contratar menos.
+Datas: publicacao 23/11/2026 | fato: entrevistas (periodo nao informado na pagina) | por que agora: publicado ha 8 dias; decisoes de quadro para 2027 em dezembro.
+Afirmacoes essenciais:
+ A1. Publicado em 23/11/2026 | Fonte: Anthropic -- https://www.anthropic.com/research/working-with-ai | Trecho: 'Published Nov 23, 2026' e '"datePublished":"2026-11-23' | Acesso: texto integral (curl) | Origem: original | Situacao: sustentada
+ A2. 66 entrevistas em 58 empresas dos EUA, todas clientes da Anthropic, amostra nao aleatoria nem representativa | Trecho: '66 face-to-face interviews conducted across 58 companies in the US' ; 'They're all Anthropic customers' ; 'they are not a random or systematically representative sample' | Acesso: texto integral | Origem: original | Situacao: sustentada
+ A3. Cerca de dois tercos relataram contratar menos por causa da IA | Trecho: 'People at two-thirds of the companies we spoke to reported reduced hiring due to AI' | texto integral | original | sustentada
+ A4. Reducao por nao repor saidas e por contratacoes de crescimento nao feitas | Trecho: 'A third of these hiring declines were due to companies actively shrinking functions through attrition without backfilling the roles. But most were the result of companies forgoing hiring that, in the absence of AI, they would have needed to scale' | texto integral | original | sustentada
+ A5. So duas empresas viram a IA eliminar um cargo com perda de emprego | Trecho: 'only two had seen AI automation fully eliminate a position and lead to someone losing their job' | texto integral | original | sustentada
+Afirmacoes acessorias (fora do roteiro): 10 contrataram mais; 9 cortaram terceirizados; escritorio de advocacia que pareou juniores com seniores para revisar rascunho da IA ('junior lawyers were "required to really take that first [AI-written] draft and work with a senior attorney"') -- usado so como base da variavel "formacao" na aplicacao, nao citado.
+Pesquisa: quem fez: Anthropic (autores do proprio quadro) | quem financiou: Anthropic | quem foi pesquisado: executivos, gestores e funcionarios de 58 empresas clientes, escolhidas por variedade de setor, porte e uso de IA | pais: EUA | periodo: nao informado | tamanho: 66 entrevistas, 58 empresas | o que foi medido: relato declarado em entrevista (comportamento declarado) | desenho: qualitativo, sem inferencia de causalidade nem de frequencia populacional.
+Limitacoes: interesse comercial direto (vende IA; amostra so de clientes); qualitativo; EUA. Nota de transparencia: o modelo que executa esta rotina e produzido pela mesma empresa; a avaliacao foi feita pelos mesmos criterios das demais pautas e a ressalva comercial esta no roteiro.
+Divergencias: nenhuma.
+Bloqueios de acesso: nenhum nesta versao.
+4.1 RELEVANCIA: passa. Publicacao recente (8 dias); decisao de repor vaga e frequente em PME, e dezembro e quando se fecha o quadro de 2027.
+4.2 EVIDENCIA: passa. A1-A5 em texto integral da fonte original. O roteiro atribui os numeros a Anthropic e declara amostra, interesse e pais.
+4.3 APLICACAO: a v1 dizia "antes de repor uma vaga, vale medir quanto do trabalho a equipe ja faz com IA" -- e o erro do caso permanente (decidir so pelo uso de IA). Corrigida para diagnostico com as variaveis do caso permanente: demanda, capacidade da equipe sem sobrecarga, qualidade e formacao do proximo profissional, com a IA como um fator entre outros. A recomendacao responde ao fato (a IA aparece na reposicao); nao e regra universal; proporcional a evidencia qualitativa; seguida literalmente, nao leva a cortar vaga.
+4.4 REPETICAO: tese "a IA aparece na reposicao, nao na demissao" e aplicacao "diagnostico de reposicao" diferem de Oracle (26/11, cortar sem mostrar a conta), SAP (27/11, corte sanfona), McKinsey (30/11, custo da IA) e Caged (versao da manha de 01/12, freio por juros). E a unica pauta de IA do dia. Passa, com o registro de que a semana teve varias pautas de IA.
+DESTINO: PRONTO. Contagem: 109 palavras (~40 s).
+
+======================================================================
+PAUTA 2 -- Confianca empresarial: expectativas no menor nivel desde junho de 2020 (FGV Ibre)
+Linha / tipo / area de decisao: 3 / indice / orcamento e planejamento 2027
+Fato central: ICE de novembro caiu 1,9 ponto, para 86,7; expectativas (IE-E) em 84,0, menor desde jun/2020; situacao atual (ISA-E) -0,1, para 89,5.
+Datas: publicacao 30/11/2026 | fato: coleta de novembro/2026 | por que agora: divulgado ha 1 dia.
+Afirmacoes essenciais:
+ A1. ICE -1,9 ponto, para 86,7 | Fonte: FGV Ibre -- https://portalibre.fgv.br/noticias/confianca-empresarial-recuou-pelo-quinto-mes-seguido | Trecho: 'recuou 1,9 ponto em novembro, para 86,7 pontos' | texto integral (curl) | original | sustentada
+ A2. IE-E -3,6, para 84,0, menor desde junho de 2020 | Trecho: 'recuou 3,6 pontos no mes, alcancando 84,0 pontos, o menor nivel desde junho de 2020 (79,1 pontos na ocasiao)' | texto integral | original | sustentada
+ A3. ISA-E -0,1, para 89,5 | Trecho: 'recuou 0,1 ponto, passando a 89,5 pontos' | texto integral | original | sustentada
+Afirmacoes acessorias: Comercio -8,2 pts, para 74,9, menor desde mar/2021; Servicos -3,9 (84,3); Construcao -4,9 (85,8); Industria +0,4 (91,4) -- PDF do release (portalibre.fgv.br/system/files/divulgacao/noticias/mat-complementar/2026-11/Press%20Release_ICE_Boletim_Empresarial_ICE_vF.pdf), texto integral. Comentario sobre o ministro da Fazenda: deixado fora (risco politico).
+Limitacoes: pesquisa de sentimento, nao dado de atividade; agregado de quatro setores sem ajuste sazonal.
+Divergencias: v1 apontava que materia de 03/11 dava o ICE de outubro em 89,8, e 89,8 - 1,9 nao da 86,7. RESOLVIDA: a tabela do release oficial de novembro traz 'out/26 88,6' para o ICE (88,6 - 1,9 = 86,7, coerente) e set/26 89,1. O numero 89,8 nao esta na serie oficial; nao foi apurado se foi erro de reproducao ou outro indice, e nenhum dos dois e afirmado.
+Bloqueios de acesso: nenhum nesta versao (na v1, portalibre.fgv.br devolveu 503 e ENOTFOUND).
+4.1 RELEVANCIA: passa (dado de 1 dia, interessa a quem fecha orcamento).
+4.2 EVIDENCIA: passa agora (A1-A3 em texto integral do release original; divergencia resolvida).
+4.3 APLICACAO: "orcamento de 2027 com dois cenarios e gatilhos de venda" e defensavel, mas pouco especifica do fato (serviria para qualquer indicador de incerteza).
+4.4 REPETICAO: reprova. A moral "humor nao e venda / qual numero olhar para planejar 2027" ja saiu em 24/11 (PwC, "a recessao que so existe no humor"), 25/11 (confianca do consumidor, atual x expectativas) e 26/11 (arrecadacao x confianca, "pra planejar 2027, qual dos dois numeros"). Fato novo, mas mesma tese e aplicacao equivalente.
+DESTINO: DESCARTADA (repeticao de tese e aplicacao na semana). Evidencia completa fica registrada para uso futuro se houver implicacao diferente (ex.: comercio no menor nivel desde 2021, com outro angulo de decisao).
+
+======================================================================
+PAUTA 3 -- Seguranca psicologica nas medias empresas de alta performance (FDC)
+Linha / tipo / area de decisao: 4 / pesquisa / lideranca e processo decisorio
+Fato central: estudo CIME/FDC com 522 medias empresas: seguranca psicologica e a unica dimensao cultural que diferencia estatisticamente o grupo de alta performance.
+Datas: publicacao 08/09/2026 (Seja Relevante) | fato: apresentado no 11o Forum Anual de Medias Empresas (01-02/09/2026) | por que agora: nenhum gancho novo encontrado.
+Afirmacoes essenciais:
+ A1. 522 empresas, 2023-2025 | Fonte: FDC/Seja Relevante -- https://sejarelevante.fdc.org.br/empresas-de-alta-performance-lucram-mais-com-gestao-equilibrada-2/ | Trecho: 'O levantamento analisou o desempenho de 522 empresas entre 2023 e 2025' | texto integral (curl) | original (pagina da instituicao autora; o e-book nao foi aberto) | sustentada
+ A2. Seguranca psicologica unica dimensao com diferenca estatistica; ~3 vezes mais chance | Trecho: 'a seguranca psicologica e a unica dimensao que estatisticamente diferencia o grupo de elite das outras empresas. Ambientes psicologicamente seguros dao a empresa cerca de 3 vezes mais chances' | texto integral | original | sustentada
+ A3. 77% x 63% mudam de opiniao diante de dados | Trecho: '77% das empresas de alta performance mudam de opiniao quando os dados provam um caminho diferente [...] em comparacao com apenas 63% das outras' | texto integral | original | sustentada
+Pesquisa: quem fez: CIME/FDC (Monteiro, Bardagi, Alledo, Marconatto; coord. Aurea Puga) | financiou: nao informado | pesquisados: executivos de alta lideranca (45% fundadores) de 522 medias empresas; formacao da amostra nao descrita na pagina | pais: Brasil | periodo: 2023-2025 | o que foi medido: percepcao declarada + desempenho (criterio de "alta performance" nao descrito na pagina) | associacao, nao causalidade (a pagina usa "elevam em tres vezes", linguagem causal).
+Limitacoes: criterio de alta performance e metodo de amostragem nao conferidos (e-book nao aberto).
+Divergencias: amostra 522 x 549 -- a pagina da FDC diz 522; o 549 vinha de trechos de busca de terceiros. Resolvida em favor da fonte original.
+Bloqueios: nenhum (e-book nao tentado: pauta cai antes por relevancia).
+4.1 RELEVANCIA: reprova. Pesquisa de 84 dias sem gancho atual (nao ha novo desdobramento, prazo ou fato conectado).
+4.2 EVIDENCIA: afirmacoes centrais sustentadas na pagina da FDC; metodologia incompleta.
+4.3 APLICACAO: a da v1 ("abrir uma rodada de 'o que pode dar errado' e ouvir quem discorda") se aproxima de aplicacao generica ("ouca sua equipe"). Precisaria ser refeita.
+4.4 REPETICAO: tema novo.
+DESTINO: DESCARTADA para hoje (sem gancho atual) -> enviada ao banco/conteudos-gestao.md.
+
+======================================================================
+PAUTA 4 -- Simples Nacional: ate 20/12 para cancelar a opcao pelo regime regular de IBS/CBS em 2027
+Linha / tipo / area de decisao: 5 / prazo regulatorio-tributario / escolha de regime tributario
+Fato central: empresas do Simples que optaram por recolher IBS e CBS pelo regime regular (jan-jun/2027) podem cancelar a opcao de 03/11 a 20/12/2026, em carater irretratavel.
+Datas: publicacao 29/09/2026 (Receita) e 28/09/2026 (DOU, Res. CGSN 194) | fato: prazo final 20/12/2026 (domingo) | por que agora: prazo em 19 dias.
+Afirmacoes essenciais:
+ A1. Cancelamento de 03/11 a 20/12/2026, irretratavel | Fonte: Resolucao CGSN 194/2026 (DOU 28/09/2026), PDF da pagina do DOU reproduzido pela Fenacon -- https://fenacon.org.br/wp-content/uploads/2026/09/Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-DOU-Imprensa-Naciona.pdf | Trecho (art. 2o, paragrafo unico da Res. 186 com redacao da 194): 'A opcao de que trata o caput podera ser cancelada pelo solicitante em carater irretratavel no periodo do dia 03 de novembro de 2026 ao dia 20 de dezembro de 2026.' | Acesso: texto integral do ato (copia da pagina do DOU) | Origem: reproducao do DOU (ato oficial) | Situacao: sustentada
+     Confirmacao independente: Receita Federal -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade | Trecho: 'Posso cancelar essa opcao? Sim. O cancelamento tambem podera ser realizado entre: 3 de novembro e 20 de dezembro de 2026.' | texto integral (curl) | original
+ A2. A opcao vale para jan-jun/2027 e, se mantida, IBS/CBS deixam de ser recolhidos no DAS; logo, quem cancela continua no DAS | Fonte: Res. CGSN 194, art. 2o caput: 'Para o periodo de janeiro a junho de 2027, a opcao por apurar e recolher o IBS e a CBS de acordo com o regime regular [...] produzira efeitos a partir de 1o de janeiro de 2027, hipotese em que as parcelas a eles relativas nao serao devidas pelo regime do Simples Nacional.' ; Receita: 'poderao optar por apurar e recolher o IBS e a CBS pelo regime regular, em vez de recolher esses tributos dentro do [...] (DAS)' | texto integral | original | sustentada (a permanencia no DAS e consequencia direta do texto, nao frase literal)
+ A3. Receita recomenda nao deixar para os ultimos dias | Trecho: 'A recomendacao e nao deixar para os ultimos dias' | texto integral | original | sustentada
+ A4. 20/12/2026 e domingo | calendario (verificado com `date -d 2026-12-20`) | sustentada
+Afirmacoes retiradas: "na leitura de especialistas, o hibrido compensa pra quem vende a empresas e pesa pra quem vende ao consumidor final" (v1) -- sustentada so por trecho de busca (Conjur) e, como aplicacao, e o erro do caso permanente "escolher regime pelo perfil B2B/B2C". Numero de adesoes (1,09 milhao) -- nao conferido em fonte oficial.
+Divergencias: Aciara (prazo ate 30/11 para opcoes de setembro). RESOLVIDA: a redacao vigente da Res. 186 dada pela Res. 194 fixa 03/11 a 20/12 para a opcao do art. 2o sem distincao por data da opcao; o prazo de "ultimo dia de novembro" aparece em resumos como redacao anterior, substituida pela 194.
+Excecao registrada: empresas em inicio de atividade com CNPJ de 31/10 a 31/12/2026 (art. 3o, II) nao seguem esse prazo -- nao cabe no roteiro (publico majoritariamente de empresas ja abertas); fica aqui.
+Bloqueios: nenhum nesta versao (na v1, gov.br e cgibs.gov.br falharam via WebFetch).
+4.1 RELEVANCIA: passa (prazo proximo, decisao irreversivel).
+4.2 EVIDENCIA: passa. Prazo tributario com texto integral do ato e da pagina oficial da Receita. Na v1 nao passaria (so trechos de busca).
+4.3 APLICACAO: v1 propunha olhar "quanto do faturamento vem de clientes que tomam credito" -- variavel unica (erro do caso permanente). Corrigida para: simular com o contador os dois cenarios para o 1o semestre de 2027, reconhecendo que a conta depende de varios numeros do negocio. Nao induz cancelar nem manter; proporcional.
+4.4 REPETICAO: 27/11 tratou da CBS no Lucro Presumido; 30/11 do MEI/Simei. Esta e outra decisao (cancelar ou nao a opcao do Simples), com prazo proprio. Passa.
+DESTINO: PRONTO. Contagem: 107 palavras (~40 s).
+
+======================================================================
+PAUTA 5 -- Louis Vuitton troca de CEO (LVMH)
+Linha / tipo / area de decisao: 6 / noticia empresarial / sucessao
+Fato central: Damien Bertrand, vice-CEO desde 2025, assume a Louis Vuitton em 01/01/2027.
+Datas: publicacao 30/11/2026 | fato 30/11/2026.
+Afirmacoes essenciais: A1. nomeacao e data | Fonte: Bloomberg, FashionUnited, FashionNetwork | Acesso: trecho de busca | Origem: comunicado da LVMH reproduzido | Situacao: bloqueada -- comunicado original nao aberto nesta versao (nao reavaliado: pauta cai por repeticao e aplicacao).
+4.1: relevante de forma moderada. 4.2: nao sustentada (so trechos). 4.3: conexao fraca com PME (estrutura de grupo de luxo). 4.4: proxima da tese de sucessao/pessoa-chave (Nvidia, 26/11; sucessor, 25/11).
+DESTINO: DESCARTADA (repeticao e conexao fraca com PME). Sem mudanca desde a v1.
+
+======================================================================
+PAUTA 6 -- Ford encerra a montagem de carros em Colonia em junho de 2028
+Linha / tipo / area de decisao: 7 / noticia empresarial / encerrar operacao; investimento passado
+Fato central: Ford anuncia fim da producao de veiculos na fabrica de Colonia-Niehl em junho de 2028.
+Datas: publicacao 01/12/2026 | fato 01/12/2026 (anuncio; efeito em jun/2028) | por que agora: anuncio do dia.
+Afirmacoes essenciais:
+ A1. Fim da producao de veiculos em Niehl em junho de 2028 | Fonte: Ford -- https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement | Trecho: 'Ford Motor Company today announced that it will end vehicle production at its Cologne Niehl plant in June 2028' (dateline 'COLOGNE, Germany, Dec. 1, 2026') | texto integral (curl) | original | sustentada
+ A2. Motivo: estudo concluiu que nao ha como produzir ali com lucro | Trecho: 'after extensive study found no viable path to profitable vehicle manufacturing there' ; 'Ford concluded that it could not produce vehicles profitably at Niehl' | texto integral | original | sustentada
+ A3. Investimento de US$ 2 bi em 2023 na transformacao da fabrica para eletricos | Fonte: Ford -- https://www.fromtheroad.ford.com/us/en/articles/2023/ford-opens-cologne-ev-center.html | Trecho: 'The Ford Cologne Electric Vehicle Center officially opens following a $2 billion investment to transform the historic plant' | texto integral (curl) | original | sustentada
+ A4. Fabricacao de pecas continua no local; indenizacao aos afetados | Trecho: 'Component and parts manufacturing will continue at the site' ; 'will also offer severance payments under the existing social plan' | texto integral | original | sustentada
+Afirmacoes acessorias: cerca de 2.300 vagas ('About 2,300 positions will be affected') -- sustentada, retirada do texto por tempo; encargos de ate US$ 2,2 bi e "nao cobre nem o custo da mao de obra" (CNBC/Bloomberg) -- nao estao no comunicado; fora.
+Limitacoes: caso de multinacional na Europa (custos alemaes, concorrencia chinesa). A Ford nao informa quanto do investimento de 2023 foi perdido; a fabricacao de pecas continua (ativos remanescentes).
+Divergencias: nenhuma.
+Bloqueios: nenhum nesta versao.
+4.1 RELEVANCIA: passa (anuncio do dia, marca conhecida no Brasil, decisao classica de encerrar unidade).
+4.2 EVIDENCIA: passa (A1-A4 em texto integral de releases oficiais).
+4.3 APLICACAO: a v1 dizia "o que ja foi investido nao deveria segurar uma operacao que da prejuizo. Vale checar se cada unidade cobre o proprio custo direto" -- dois erros de caso permanente: decidir pela cobertura do custo direto e tratar o investimento passado de forma simplificada. Corrigida para: o investimento passado nao decide sozinho (nem para manter nem para fechar), e a comparacao deve considerar caixa futuro, custos evitaveis, investimentos necessarios e custo de saida (o proprio caso tem custo de saida -- indenizacao -- e ativo que continua -- pecas). Diagnostico, nao regra. O roteiro nao diz que os US$ 2 bi foram perdidos.
+4.4 REPETICAO: diferente de SAP "corte sanfona" (27/11), Oracle (26/11) e "Vender menos, lucrar mais" (26/11). Primeira pauta de encerramento de unidade na semana.
+DESTINO: PRONTO. Contagem: 109 palavras (~40 s).
+
+======================================================================
+PAUTA 7 -- "The Risks of Scaling Too Fast" (HBR)
+Linha / tipo / area de decisao: 8 / aplicacao de gestao / expansao
+Fato central: artigo da HBR (nov./dez. 2026) baseado em estudo qualitativo de 6 startups de moda online.
+Datas: publicacao ~01/11/2026 | estudo-base de 2025.
+Afirmacoes essenciais: tese e autoria | Acesso: trecho de busca (hbr.org nao tentado de novo nesta versao) | Situacao: bloqueada.
+4.1: sem fato novo; artigo de 30 dias. 4.2: nao sustentada. 4.3: aplicacao (margem por unidade antes de crescer) se sobrepoe as teses de volume x margem da semana. 4.4: repete 26/11, 27/11 e 30/11.
+DESTINO: DESCARTADA (repeticao). Sem mudanca desde a v1.
+
+======================================================================
+PAUTAS DA BUSCA COMPLEMENTAR (1 subagente; registro do subagente conferido por amostragem: trechos-chave localizados nos arquivos baixados)
+
+PAUTA 8 -- Operacao Mirage: consultoria vendia creditos tributarios inexistentes
+Linha / tipo / area de decisao: noticia regulatoria / fornecedores e compras (contratar "reducao tributaria"); controle interno
+Fato central: Receita, PF e MPF deflagram operacao contra grupo que vendia a empresas creditos de terceiros para compensar tributos federais.
+Datas: publicacao 01/12/2026 ('Publicado em 01/12/2026 07h46') | fato 01/12/2026 | por que agora: operacao do dia; oferta ativa desse tipo de servico.
+Afirmacoes essenciais:
+ A1. 664 clientes em 184 cidades | Receita -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-de-compensacoes-fraudulentas-que-alcancou-22-estados-e-o-df | Trecho: 'O grupo chegou a ter 664 clientes distribuidos por 184 cidades, em 22 estados e no Distrito Federal' | texto integral (curl) | original | sustentada
+ A2. Comissao paga e debitos de volta a cobranca | mesma fonte | Trecho: 'As empresas contratantes pagavam uma comissao a consultoria [...] os debitos voltavam a cobranca assim que as compensacoes eram analisadas pela Receita Federal.' | texto integral | original | sustentada
+ A3. Creditos apresentados como adquiridos de terceiros | Trecho: 'A organizacao apresentava aos contribuintes creditos adquiridos de terceiros, supostamente validos' | texto integral | original | sustentada
+ A4. Credito cedido por terceiro nao pode ser compensado | Receita, orientacao tributaria -- https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/creditos-e-debitos-que-nao-podem-ser-informados-em-declaracao-de-compensacao.pdf | Trecho: 'um credito cedido por um contribuinte a outro, de forma gratuita ou mediante remuneracao, nao pode ser restituido ou utilizado em compensacao por aquele que recebeu o credito de outrem' (base: Lei 9.430/1996, art. 74, §12, II, a; IN RFB 2.055/2021, art. 75, I) | texto integral (PDF) | original | sustentada
+Acessorias (fora do roteiro): PF -- cinco mandados, bloqueio de ate R$ 210,9 mi; 135 contribuintes obtiveram CND e venderam a orgaos publicos (indicio).
+Limitacoes: investigacao, sem condenacao; sem nomes; sancao ao contribuinte nao afirmada (cartilha so parcial).
+Divergencias: valores de prejuizo R$ 282 mi (Receita), ~R$ 211 mi (PF, nucleo desde 2020), R$ 1,2 bi (PF, esquema amplo desde 2003) -- escopos diferentes; RESOLVIDA ao nao usar valor no roteiro.
+Bloqueios: planalto.gov.br/ccivil_03/leis/l9430.htm -- curl (52) empty reply; camara.leg.br (URL deduzida) -- 404; normas.receita (id deduzido) -- ato errado; cartilha antifraude da Receita -- so 5 paginas.
+4.1: passa (fato do dia; risco de compra para qualquer empresa com debito federal).
+4.2: passa (texto integral de fontes oficiais; orientacao tributaria em documento oficial com base legal citada).
+4.3: diagnostico de tres perguntas (de quem e o credito, de onde vem, quando a comissao e cobrada), feito com o contador; o roteiro diz que credito proprio e legitimo pode ser compensado, para nao induzir recusa a toda compensacao. Proporcional; especifica do fato.
+4.4: tema novo (nenhuma pauta sobre compensacao/fraude de creditos no historico). E tributario, mas a decisao e de contratacao de fornecedor, diferente da Pauta 4.
+DESTINO: PRONTO. Contagem: 107 palavras.
+
+PAUTA 9 -- Fim da 6x1: atualizar no eSocial a jornada de todos os vinculos ate 15/01/2027
+Linha / tipo / area de decisao: prazo trabalhista / pessoas e folha (cadastro de jornada)
+Fato central: eSocial liberou em 01/12 novos codigos de jornada; todos os vinculos ativos devem ser atualizados ate 15/01/2027.
+Datas: publicacao 27/11/2026 (eSocial), 01/12/2026 (Agencia Brasil) | fato: codigos em 01/12; vigencia da EC 141 em 16/12; prazo 15/01/2027.
+Afirmacoes essenciais (Fonte: eSocial -- https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro ; texto integral (curl); original):
+ A1. 'Novos codigos de jornada estarao disponiveis no leiaute a partir de 1o de dezembro. A atualizacao vale para todos os vinculos ativos.' | sustentada
+ A2. 'a atualizacao e necessaria mesmo para contratos que se encontravam nos novos limites de jornada estabelecidos.' | sustentada
+ A3. 'Em 16 de dezembro de 2026 entra em vigor a Emenda Constitucional no 141/2026, que acabou com a escala 6x1' ; 'O prazo de 15 de janeiro e so para o envio das informacoes ao eSocial.' | sustentada
+ A4. 'A maioria dos codigos de jornada antigos deixarao de ser aceitos para alteracoes ou admissoes ocorridas a partir de 16/12/2026' | sustentada
+Acessorias: S-2190 como saida para admissoes se o sistema nao estiver adaptado (fora do roteiro); Agencia Brasil reproduz a nota (mesma origem).
+Limitacoes: EC 141/2026 nao aberta; prazo vem da nota oficial do orgao que recebe a informacao (pagina oficial aplicavel). Multa nao citada.
+Divergencias: nenhuma.  Bloqueios: nenhum.
+4.1: passa (prazo com data; afeta todo empregador, inclusive quem acha que esta em dia).
+4.2: passa (texto integral da pagina oficial do eSocial).
+4.3: confirmar com quem faz a folha se o sistema aceita os novos codigos e como registrar admissoes de dezembro. Especifica; nao generica; sem regra universal.
+4.4: a 6x1 saiu em 17/11 (fora dos ultimos 5 dias uteis) com outra decisao (montar a escala / acordo coletivo). Aqui o fato e a obrigacao cadastral, nova em 01/12. Nao e repeticao. Tema politicamente sensivel: roteiro restrito ao aspecto operacional.
+DESTINO: PRONTO. Contagem: 110 palavras.
+
+PAUTA 10 -- Hinode expande lojas e comissiona o consultor vinculado
+Linha / tipo / area de decisao: noticia empresarial / canais de venda, remuneracao de revendedores
+Fato central: Hinode prepara expansao de lojas compactas; cliente da loja com consultor vinculado gera comissao ao consultor.
+Datas: publicacao 01/12/2026 (Mercado&Consumo) | fato: anuncio da expansao em 01/12/2026; mecanismo existe desde a loja-piloto (abr/2026) | por que agora: decisao de replicar o formato.
+Afirmacoes essenciais:
+ A1. Comissao ao consultor vinculado | Mercado&Consumo -- https://mercadoeconsumo.com.br/01/12/2026/destaque-do-dia/hinode-prepara-expansao-de-lojas-fisicas-e-integra-vendas-a-consultores-apos-projeto-premiado/ | Trecho: 'quando um consumidor realiza uma compra na loja fisica e possui um consultor da Hinode vinculado, esse profissional pode receber comissao pela venda' | texto integral | declaracao da empresa publicada pelo veiculo | sustentada como declaracao atribuida
+ A2. Objetivo: nao concorrer com a rede | Trecho: 'A estrategia busca ampliar o contato com consumidores sem criar concorrencia com a rede de consultores da marca.' | texto integral | sustentada
+ A3. Expansao sem numero de lojas nem valor | Trecho: 'A empresa ainda nao detalhou quantas unidades pretende abrir nem os valores previstos' | texto integral | sustentada
+Acessorias: Meio & Mensagem 29/04/2026 confirma o mecanismo e preco alinhado ao dos consultores (fora do roteiro).
+Limitacoes: dados e estrategia da propria empresa; sem resultado medido; parte da materia promove consultoria/premio (ignorada).
+Divergencias: nenhuma. Bloqueios: nenhum.
+4.1: passa, com ressalva (anuncio do dia; conflito de canais e comum em PME com representantes, revendedores ou e-commerce).
+4.2: passa (declaracoes atribuidas, texto integral, confirmacao de outra reportagem). O roteiro atribui a empresa e diz que nao ha dado de resultado.
+4.3: decisoes a definir antes de abrir canal novo (de quem e o cliente, quanto o canal antigo recebe, preco igual ou nao) e comparar o custo com o de perder a rede. Nao e regra de "sempre comissionar". Proporcional.
+4.4: tema novo; decisao diferente das teses de expansao/margem da semana.
+DESTINO: PRONTO (base mais fraca dos seis). Contagem: 109 palavras.
+
+PAUTA 11 -- Guerra do delivery: quem paga o cupom
+Fato central: iFood investe para defender lideranca (Prosus, 25/11); pesquisa de recibos em SP indica restaurantes bancando a maior parte dos cupons em 99Food e Keeta.
+Afirmacoes essenciais:
+ A1. iFood: 'aEBITDA fell to US$28m, from US$184m, reflecting incremental investment of US$278m' | Prosus, media release H1 FY27 (PDF) | texto integral | original | sustentada
+ A2. Restaurantes bancam 82% (99Food) e 68,7% (Keeta) dos descontos em set/2026 | Congresso em Foco, reproducao de PiniOn/Smart Research | texto integral da reportagem | BLOQUEADA -- original nao localizado; financiador desconhecido
+ A3. Plataformas "cobrando menos dos restaurantes" (Abrasel, NeoFeed) | BLOQUEADA -- conflita com o CEO do iFood na mesma materia ('o de comissao tambem' e o mesmo)
+Pesquisa: PiniOn e Smart Research | financiador nao informado | >2.500 recibos em SP | set/2025-set/2026 | descritiva.
+Divergencias abertas: prejuizo operacional US$ 10 mi (NeoFeed) x aEBITDA US$ 28 mi (Prosus) -- metricas diferentes; comissao (Abrasel x iFood).
+4.1: passa. 4.2: falha em A2 (essencial). 4.3: comparar receita liquida por pedido em cada app e rever adesao automatica a promocoes -- defensavel. 4.4: perto de "volume x margem", mas decisao diferente (contrato com plataforma).
+DESTINO: PENDENTE. Falta: relatorio original da pesquisa e financiador; se nao confirmar, a pauta sai. Contagem do texto pendente: 98 palavras.
+
+DESCARTES DA BUSCA COMPLEMENTAR
+- Pluxee (cartoes virtuais cancelados apos invasao, 26-29/11): repete a tese de fornecedor digital critico (iFood, 25/11; Microsoft 365, 16/11).
+- Reajuste Sabesp 6,2% em 2027: aplicacao generica, so SP, tema de subsidio pos-privatizacao com risco politico.
+- IGP-M novembro (27/11): macro e fora da janela factual.
+- BTG aluguel de shopping (18/11) e inadimplencia PJ Serasa (13/11): fora da janela.
+- Triadas sem registro: PLs de prazo de pagamento a fornecedor (2025), CEO do Fleury (sem fato), pesquisa Comcast (fornecedor, EUA), precos de PCs (sem fato novo), duplicata escritural (sem prazo confirmado).
+
+======================================================================
+BUSCA COMPLEMENTAR
+Pedido: rascunhos/2026-12-01-pedido-complementar.txt (3 prontos apos o passo 4; causa predominante: teses repetidas; areas: precificacao/contratos, recebiveis, fornecedores, operacoes, governanca, varejo/servicos).
+Execucao: 1 subagente; 20 WebSearch (limite ~35) mais curl direto em listagens de Mercado&Consumo, Brazil Journal, NeoFeed, InfoMoney, Agencia Brasil, G1, Exame, Estadao, Valor, Bloomberg Linea, PF, Receita, eSocial e FGV Ibre.
+Consultas: inadimplencia Serasa out/2026; recuperacao judicial nov/2026; Serasa CNPJs set/2026; varejo 30/11; Operacao Mirage; duplicata escritural; repasse de precos 2027; Prosus/iFood; RJ e credores 29/11-01/12; prazo de pagamento a fornecedores; Reuters fornecedores; precos de PCs/memoria; renuncia de conselheiros; Correios frete; atraso de pagamentos B2B; Abrasel delivery; PiniOn recibos; supply chain fim de ano; Lei 9.430 art. 74 §12; Hinode loja.
+Resultado: 3 prontos (Mirage, eSocial/6x1, Hinode), 1 pendente (delivery), 5 descartes registrados.
+Etapa 2 (sessao principal) usou 2 WebSearch proprias: Res. CGSN 194 e release da Ford de 2023.
+
+======================================================================
+HISTORICO DE STATUS
+- Pauta 1 Anthropic: aprovada (v1) -> aprovada (v2); aplicacao corrigida (caso permanente "repor vaga"); fonte agora em texto integral via curl.
+- Pauta 2 Confianca FGV: pendente (v1) -> descartada (v2); evidencia completou e divergencia resolvida, mas repete tese/aplicacao de 24, 25 e 26/11.
+- Pauta 3 FDC: pendente (v1) -> descartada (v2) e enviada ao banco; sem gancho atual (84 dias) e aplicacao generica.
+- Pauta 4 Simples hibrido: aprovada (v1) -> aprovada (v2); na v1 a aprovacao se apoiava em trechos de busca (nao cumpria o manual v3); agora sustentada por texto integral da Res. CGSN 194 e da Receita; leitura B2B x B2C retirada; aplicacao corrigida.
+- Pauta 5 LVMH: descartada (v1) -> descartada (v2), sem mudanca.
+- Pauta 6 Ford: aprovada (v1) -> aprovada (v2); aplicacao corrigida (casos permanentes "encerrar operacao" e "investimento passado"); "hoje" substituido por data.
+- Pauta 7 HBR: descartada (v1) -> descartada (v2), sem mudanca.
+- Pautas 8, 9, 10: novas (v2) -> aprovadas.
+- Pauta 11: nova (v2) -> pendente.
+
+CONTAGEM DE PALAVRAS (sem marcadores): R1 109 | R2 107 | R3 109 | R4 107 | R5 110 | R6 109 | Pendente 1: 98.
