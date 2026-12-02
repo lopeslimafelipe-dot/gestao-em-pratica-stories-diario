@@ -1,0 +1,75 @@
+PAUTA DO DIA -- 2026-12-02
+Assunto: PIB do 3o trimestre cai 0,4% -- a economia brasileira encolhe pela primeira vez desde 2021, e o tombo foi maior que o esperado
+Score final: 33/35 (Frescor 5/5 | Relevancia do protagonista 4/5 | Gravidade 5/5 | Polemica adjacente 5/5 | Volume de cobertura 5/5 | Clareza do angulo 4/5 | Identificacao com audiencia 5/5)
+(Score mantido da Etapa 1: o resultado oficial confirmou o cenario de queda e veio PIOR que a mediana -- o gancho "primeira queda desde 2021" esta valido.)
+
+Fato central verificado: O IBGE divulgou nesta quarta-feira, 02/12/2026, as 9h, que o PIB do Brasil recuou 0,4% no 3o trimestre de 2026 frente ao 2o trimestre (serie com ajuste sazonal). E a primeira queda trimestral desde o 2o trimestre de 2021 (quando caiu 0,7%). O mercado esperava recuo menor: mediana do Broadcast de -0,2% (faixa de -0,2% a -0,3%). Na comparacao com o 3o trimestre de 2025, o PIB ainda cresce 1,1%. O IBGE tambem revisou a serie: o 2o tri/2026 passou de +0,5% para +0,3%, e o crescimento de 2025 subiu de 2,3% para 2,5%.
+Pelo lado da demanda: consumo das familias -0,1%; investimento (formacao bruta de capital fixo) -0,7%; consumo do governo +0,3%. A taxa de investimento ficou em 16,8% do PIB, contra 17,1% no 3o tri/2025.
+Pelo lado da oferta: servicos -0,4% (o setor que mais pesou), com comercio -1,3% e informacao e comunicacao -2,3%; atividades financeiras +0,7%.
+Confirmado em: InfoMoney, Money Times, O Tempo, Exame, ADVFN, Rede 98, Brasil 247 -- URLs na secao Fonte(s).
+Obs. de checagem: a pagina oficial da Agencia IBGE Noticias ainda nao estava indexada na busca no momento do fact-check (~09h20); o numero principal (-0,4%), a comparacao anual (+1,1%), a revisao do 2o tri e os componentes de demanda batem em varios veiculos independentes.
+
+Cadeia causal (o que levou a isso):
+1. Juro alto por muito tempo: a Selic ficou em 15% de jun/2025 a jan/2026, os cortes somaram so 1,25 p.p., e em 04/11/2026 a taxa foi mantida em 13,75% ao ano.
+-> 2. Credito caro para a empresa: financiar maquina, obra ou expansao ficou caro demais -> o investimento (FBCF) caiu 0,7% no trimestre, puxado por maquinas e equipamentos (o Monitor do PIB da FGV ja apontava isso), e a taxa de investimento recuou para 16,8% do PIB.
+-> 3. Credito caro para a familia: as dividas ja consomem um recorde de 28,9% da renda das familias (BC, jun/2026), e a inadimplencia bateu 5,8%. Com parcela alta e juro alto, sobra menos pra consumir -> consumo das familias -0,1% (estagnado).
+-> 4. Quem vive do consumo sente primeiro: comercio -1,3% e servicos -0,4% no trimestre -- o setor de servicos e o maior da economia, entao quando ele cai, o PIB inteiro cai.
+-> 5. O ciclo se alimenta: empresa vende menos -> adia investimento e para de abrir vaga (o Caged de outubro, pauta de 01/12, mostrou so 3.271 vagas formais) -> menos renda nova -> consumo mais fraco no trimestre seguinte.
+Ponto-chave pra desenvolver no formato longo: "a economia ainda cresce 1,1% no ano, mas encolheu no trimestre" -- as duas coisas sao verdade. O numero anual e o retrovisor; o trimestral mostra a curva. E a queda veio acompanhada de revisao pra baixo do trimestre anterior (0,5% -> 0,3%): a perda de folego comecou antes do que parecia.
+
+Por que esta repercutindo agora: Frescor maximo (dado saiu hoje as 9h), gravidade maxima (primeira queda em mais de 5 anos, e pior que o mercado previa), cobertura massiva (todos os grandes portais de economia e agencias). Fecha uma sequencia de sinais fracos que o canal ja vem mostrando (Caged pior outubro da serie, producao industrial em queda, previa do BC -0,9%). Tambem pesou no score a polemica adjacente (juros/Banco Central, debate fiscal, transicao na Fazenda) -- ver Ressalva.
+
+Angulo de gestao sugerido: "Quando o PIB encolhe, quem sente primeiro e o caixa de quem vende pro consumidor." Licao pro dono de PME:
+(a) Caixa antes de crescimento: com juro a 13,75% e demanda caindo, a prioridade e capital de giro e reserva -- expansao financiada so se se pagar rapido e com demanda ja contratada.
+(b) Estoque enxuto: comercio caiu 1,3% no trimestre; comprar pensando no volume de 2025 e travar dinheiro na prateleira.
+(c) Renegociar divida antes de precisar: negociar prazo e taxa enquanto o balanco ainda esta saudavel sai mais barato do que negociar no aperto.
+(d) Olhar o cliente: a familia esta com quase 29% da renda comprometida com dividas -- condicao de pagamento, ticket menor e recorrencia tendem a vender mais do que preco cheio a vista.
+(e) Planejar 2027 com cenario conservador e gatilhos claros: definir de antemao "se as vendas caírem X%, corto Y" em vez de decidir no susto.
+(Gancho de coerencia com as pautas de 28/11 e 01/12: "falei do desemprego baixo, depois mostrei que as empresas pararam de contratar; hoje o PIB confirma: a economia freou.")
+
+Dados de apoio:
+- PIB 3T26: -0,4% t/t (dessaz.), primeira queda desde o 2T21 (-0,7%); +1,1% contra 3T25 -- InfoMoney / ADVFN / Rede 98
+- Expectativa: mediana Broadcast -0,2% (faixa -0,2% a -0,3%) -- Money Times / ADVFN
+- Revisoes: 2T26 de +0,5% para +0,3%; 2025 de 2,3% para 2,5% -- Brasil 247 / Rede 98
+- Demanda: consumo das familias -0,1%; FBCF -0,7%; consumo do governo +0,3% -- Money Times
+- Taxa de investimento: 16,8% do PIB (17,1% no 3T25) -- Rede 98
+- Oferta: servicos -0,4%; comercio -1,3%; informacao e comunicacao -2,3%; atividades financeiras +0,7% -- Money Times / Gazeta Brasil
+- Previa do BC (IBC-Br): -0,9% no 3T26 -- O Povo / IstoE
+- Monitor do PIB FGV: estimava -0,2%, com FBCF -0,2% puxada por maquinas e equipamentos -- Canal Rural / Jornal do Comercio
+- Comprometimento de renda das familias com dividas: 28,9% (jun/2026, recorde da serie iniciada em 2011); inadimplencia 5,8% -- SBT News
+- Selic: 13,75% a.a., mantida em 04/11/2026; 15% de jun/2025 a jan/2026 -- Suno / IstoE (conferido no briefing de 01/12)
+- Caged out/2026: +3.271 vagas, pior outubro da serie -- pauta de 01/12 (CNN Brasil / InfoMoney)
+
+Ressalva/limite:
+- GUARDRAIL POLITICO (REGRA DURA): o fator "Polemica adjacente" pesou 5/5 (embate sobre juros e Banco Central, debate fiscal, transicao na Fazenda). O video NAO comenta governo, ministro, partido nem Banco Central como "culpado"; NAO toma lado no debate sobre a Selic; NAO reproduz falas de autoridades como argumento; NAO fala de eleicao. Juro entra SO como MECANISMO economico (custo do dinheiro -> investimento -> consumo -> vendas).
+- Nao chamar de "recessao": tecnicamente e um trimestre de queda (a definicao usual de recessao tecnica exige dois trimestres seguidos). Na comparacao anual a economia ainda cresce 1,1%. Usar "a economia encolheu" / "freou", nao "crise".
+- DIVERGENCIA A NAO USAR: alguns veiculos (Exame/Money Times) citam industria +1,0% e agropecuaria +0,6% no trimestre, o que contrasta com a producao industrial mensal do IBGE (-2,2% no trimestre) e com a previa do BC (industria em queda). Ate conferir no release oficial do IBGE, NAO citar o resultado da industria nem do agro no video -- usar so servicos/comercio e os componentes de demanda.
+- Valor nominal do PIB no trimestre diverge entre fontes (R$ 3,4 tri x R$ 3,5 tri) -- nao usar.
+- Antes de gravar, abrir o release oficial na Agencia IBGE Noticias (https://agenciadenoticias.ibge.gov.br/) para conferir os numeros finais, ja que a pagina oficial nao estava indexada no momento do fact-check.
+- Nenhuma recomendacao de investimento pessoal.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "A economia brasileira cresceu 1,1% no ano... e mesmo assim encolheu. Pela primeira vez desde 2021. E caiu o dobro do que o mercado esperava."
+- Contexto/causa raiz: o que significa -0,4% no trimestre x +1,1% no ano; a revisao do trimestre anterior (0,5% virou 0,3%) mostra que o folego ja vinha acabando; os sinais anteriores (Caged, previa do BC).
+- Desenvolvimento da cadeia causal (o espaco extra do formato longo): juro alto por muito tempo -> empresa para de investir (investimento -0,7%) -> familia endividada (29% da renda em parcelas) para de consumir (consumo -0,1%) -> comercio e servicos caem -> empresa vende menos, nao contrata -> menos renda nova -> ciclo se repete.
+- Licao de gestao (a virada): "Quando o PIB encolhe, o primeiro lugar onde isso aparece e no seu caixa." Caixa antes de crescimento, estoque enxuto, renegociar divida antes de precisar, adaptar condicao de pagamento ao cliente endividado, plano de 2027 com gatilhos claros.
+- Fechamento + CTA: "Voce ja sentiu essa freada nas suas vendas deste semestre? Conta aqui nos comentarios." / seguir o canal pra entender os numeros antes que eles cheguem no seu caixa.
+
+Fonte(s):
+- InfoMoney -- https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/
+- Money Times -- https://www.moneytimes.com.br/economia-brasileira-contrai-mais-do-que-o-esperado-no-3o-trimestre-de-2026/
+- O Tempo -- https://www.otempo.com.br/economia/2026/12/2/pib-do-brasil-recua-mais-do-que-o-esperado-em-primeira-queda-desde-2021
+- Exame -- https://exame.com/economia/pib-do-brasil-recua-04-no-3o-trimestre-de-2026-puxado-por-retracao-nos-servicos/
+- ADVFN -- https://br.advfn.com/jornal/2026/12/brasil-pib-cai-0-4-no-terceiro-trimestre-de-2026-primeira-queda-trimestral-desde-2021
+- Rede 98 -- https://rede98.com.br/noticias/economia/pib-do-brasil-cai-04-no-terceiro-trimestre-e-registra-primeira-queda-desde-2021/
+- Brasil 247 -- https://www.brasil247.com/economia/pib-do-brasil-recua-04-no-terceiro-trimestre/
+- Gazeta Brasil -- https://gazetabrasil.com.br/economia/2026/12/02/economia-do-brasil-encolhe-pela-primeira-vez-em-cinco-anos/
+- O Povo (IBC-Br) -- https://www.opovo.com.br/noticias/economia/2026/11/16/atividade-economica-tem-queda-de-09-no-terceiro-trimestre.html
+- Canal Rural (Monitor do PIB FGV) -- https://www.canalrural.com.br/economia/monitor-do-pib-da-fgv-mostra-queda-de-02-no-terceiro-trimestre-de-2026/
+- SBT News (endividamento) -- https://sbtnews.sbt.com.br/noticia/economia/comprometimento-renda-familias-dividas-recorde-banco-central
+- Oficial (conferir antes de gravar): Agencia IBGE Noticias -- https://agenciadenoticias.ibge.gov.br/
+
+Runners-up do dia (registro/transparencia):
+- Petroleo sobe quase 5% com petroleiros atingidos por minas em Ormuz -- 28/35
+- Fim da escala 6x1: jornada de 42h e duas folgas comeca em 16/12 -- 27/35 (forte candidato para a semana de 14 a 16/12)
+- Grupo Fictor: administradora judicial e MP-SP pedem a falencia -- 21/35 (descartado)
