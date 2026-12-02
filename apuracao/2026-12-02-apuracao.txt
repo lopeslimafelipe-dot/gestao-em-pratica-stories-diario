@@ -1,0 +1,212 @@
+APURACAO -- ETAPA 2 -- 2026-12-02 (quarta-feira) -- versao v1 (primeira execucao do dia; manual v3.3)
+Rascunho usado: rascunhos/2026-12-02-rascunho.txt, commit cd3c22597101a6b2f8c254ff1a320b843e1dbc0a
+Metodo: cada afirmacao essencial foi reaberta nesta sessao (curl -sL com descompressao, ou WebFetch) e o trecho literal foi conferido no texto baixado. Nenhuma busca complementar (5 prontos, acima do minimo de 4). Consultas WebSearch desta etapa: 3 (DOU/MTE para a Portaria 2.041, duas; relatorio Talk/inovabra, uma).
+
+======================================================================
+PAUTA 1 (C01) -- Super Barao pede a propria falencia: fornecedores cortaram o prazo
+Linha / tipo / area de decisao: 2 / noticia empresarial / caixa -- dependencia do prazo de fornecedor
+Fato central: rede goiana de supermercados, que chegou a 27 lojas, pediu a propria falencia em 17/11/2026 apos ~18 meses de recuperacao judicial; segundo a empresa nos autos, a divida contraida para crescer e o corte do prazo pelos fornecedores esvaziaram as prateleiras.
+Datas: publicacao 30/11/2026 (Exame, 10h02, "datePublished 2026-11-30T10:02") | fato: pedido 17/11/2026; decisao do juiz 18/11/2026 | por que agora: primeira divulgacao nacional, ha 2 dias; o fato (15 dias) e apresentado com a data, nao como novidade do dia.
+Afirmacoes essenciais (Fonte de todas: Exame -- https://exame.com/negocios/rede-de-supermercados-que-ja-teve-27-lojas-pede-falencia-com-dividas-de-r-148-milhoes/ | Acesso: texto integral (curl) | Origem: apuracao propria, com acesso aos autos)
+ A1. Pedido em 17/11 a 25a Vara Civel de Goiania; atividades encerradas | Trecho: 'O pedido foi apresentado em 17 de novembro à 25ª Vara Cível da Comarca de Goiânia. A companhia informou à Justiça ter encerrado suas atividades supermercadistas' | Situacao: sustentada
+ A2. Divida para crescer | Trecho: 'desde 2021 o Super Barão enfrentava sérios problemas de caixa decorrentes do elevado endividamento contraído para financiar o crescimento do negócio' | sustentada
+ A3. Fornecedores cortaram o prazo; alguns nem vendiam a vista | Trechos: '"Na prática, os fornecedores pararam de vender ou diminuíram a exposição ao risco que o comprador representava", diz a defesa da empresa no pedido de recuperação judicial' ; 'alguns fornecedores sequer aceitavam vender mercadorias à vista enquanto não fossem quitadas as dívidas anteriores' | sustentada
+ A4. Menos variedade, menos competitividade | Trecho: 'Com menos variedade de produtos nas prateleiras, a empresa também perdia competitividade perante as redes concorrentes.' | sustentada
+ A5. Falencia nao decretada | Trecho: 'A falência, contudo, ainda não havia sido decretada na decisão de 18 de novembro.' | sustentada
+ A6. Chegou a 27 lojas, em Goias | Trecho: 'A rede de supermercados Super Barão, que chegou a ter 27 lojas em Goiás, entrou com pedido de falência' | sustentada
+ A7. Prazo de fornecedor e capital de giro no varejo alimentar (contexto da leitura) | Trecho: 'Supermercados dependem de prazos de pagamento negociados com a indústria e distribuidores para manter as prateleiras abastecidas sem comprometer todo o dinheiro disponível em caixa.' | sustentada
+Afirmacoes acessorias (fora do roteiro): tiquete medio -18,2% real 2021-2023; 9 lojas fechadas em 10 dias; troca de controle em 2023; dividas tributarias com Goias; valor da causa R$ 147,7 mi.
+Limitacoes: a causa e a versao da propria empresa nos autos (atribuida no roteiro: "Na versão da própria empresa"); a falencia nao foi decretada (dito no roteiro); fonte unica, mas com acesso a documento judicial.
+Divergencias: titulo "dividas de R$ 148 milhoes" x corpo "valor da causa de 147,7 milhoes" -- aberta; numero retirado do roteiro (acessorio).
+Bloqueios de acesso: nenhum.
+4.1 RELEVANCIA: passa. Varejo regional de porte medio, mecanismo tipico de PME (capital de giro financiado por fornecedor); divulgado ha 2 dias.
+4.2 EVIDENCIA: passa. A1-A7 em texto integral de reportagem com apuracao propria sobre os autos (noticia empresarial; original judicial inacessivel). Atribuido a Exame no roteiro.
+4.3 APLICACAO: a recomendacao responde ao mecanismo relatado (o prazo do fornecedor some quando o risco do comprador sobe). Indicador: parcela do estoque financiada pelo fornecedor contra o caixa disponivel sem esse prazo -- e um teste de estresse, nao regra. Variavel omitida que pode mudar a decisao: outras linhas de credito e margem; nao invertem a recomendacao de medir. Nao ha consequencia presumida: o roteiro nao diz que a divida causou a falencia por si, e a causa e atribuida a empresa. Proporcional: "uma leitura possivel". Seguida literalmente, leva a uma conta, nao a uma decisao errada.
+4.4 REPETICAO: comparada com 20/11 (Corinthians), 23/11 (Quem financia o calote), 03/11 (Chilli Beans) e 26/11 (Safira). Diferenca relevante em relacao a 23/11 -- Quem financia o calote: la o ponto de vista era de quem vende a prazo; aqui e de quem compra, e a decisao e medir a dependencia do prazo do fornecedor antes de crescer com divida. Sem repeticao de fato nem de decisao.
+DESTINO: PRONTO. 123 palavras, ~53 s (2,3 palavras/s; estimativa).
+MAPA DO ROTEIRO:
+- "chegou a ter 27 lojas" -> A6
+- "pediu a própria falência em 17 de novembro ... com acesso aos autos" -> A1 (data de publicacao conferida no HTML)
+- "A falência ainda não foi decretada" -> A5
+- "a dívida feita pra crescer apertou o caixa" -> A2
+- "os fornecedores pararam de vender a prazo ou reduziram o risco; alguns nem aceitavam vender à vista antes de receber o atrasado" -> A3
+- "Com menos variedade na prateleira, a rede perdeu competitividade" -> A4
+- "o prazo do fornecedor também é crédito, e pode sumir" -> interpretacao marcada ("Uma leitura possível"), apoiada em A3 e A7
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) quanto do estoque o fornecedor financia [1 variavel] x (2) caixa que sobraria sem o prazo [1 variavel]. OK.
+
+======================================================================
+PAUTA 2 (C03) -- Ferias coletivas de fim de ano: aviso com 15 dias e inicio vedado
+Linha / tipo / area de decisao: 5 / prazo / pessoas -- recesso de fim de ano
+Fato central: regras da CLT para ferias coletivas (comunicacao ao MTE com 15 dias, copia ao sindicato, aviso afixado) e vedacao de inicio nos dois dias antes de feriado ou repouso; ME/EPP dispensadas da comunicacao ao MTE.
+Datas regulatorias: publicacao dos atos: CLT art. 139 (redacao do DL 1.535/1977); art. 134 §3 (Lei 13.467/2017); LC 123/2006 art. 51, V | entrada em vigor: ja em vigor | prazo de adequacao (cumprir): comunicar com antecedencia minima de 15 dias do inicio escolhido; exemplo: inicio 21/12/2026 -> ate 06/12/2026 (domingo; na pratica, sexta 04/12) -- conta nossa | prazo de declaracao: nao ha envio a sistema alem da propria comunicacao | ato normativo: lido (CLT texto integral; LC 123 documento parcial com trecho literal) | por que agora: a janela de aviso para recesso a partir de 21/12 fecha no domingo, 06/12.
+Afirmacoes essenciais:
+ A1. Comunicacao ao MTE com 15 dias, datas de inicio e fim | Fonte: Planalto, CLT -- https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm | Trecho: '§ 2º - Para os fins previstos neste artigo, o empregador comunicará ao órgão local do Ministério do Trabalho, com a antecedência mínima de 15 (quinze) dias, as datas de início e fim das férias' | Acesso: texto integral (curl, 3,5 MB) | Origem: original | sustentada (na Etapa 1 estava sem trecho literal)
+ A2. Copia ao sindicato e aviso afixado | mesma fonte | Trecho: '§ 3º - Em igual prazo, o empregador enviará cópia da aludida comunicação aos sindicatos representativos da respectiva categoria profissional, e providenciará a afixação de aviso nos locais de trabalho.' | texto integral | original | sustentada
+ A3. Vedacao de inicio | mesma fonte | Trecho: '§ 3 o É vedado o início das férias no período de dois dias que antecede feriado ou dia de repouso semanal remunerado. (Incluído pela Lei nº 13.467, de 2017)' | texto integral | original | sustentada
+ A4. Dispensa de ME/EPP | Fonte: Planalto, LC 123 -- https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm | Trecho: 'de comunicar ao Ministério do Trabalho e Emprego a concessão de férias coletivas.' (art. 51, V; caput: dispensa das ME e EPP) | Acesso: documento parcial (WebFetch, offset 200000; curl http 000) | Origem: original | sustentada
+Afirmacoes acessorias: ate dois periodos, nenhum menor que 10 dias (art. 139 §1, texto integral -- fora do roteiro); Portaria MTE 2.041, art. 4 §5, repete a vedacao (reproducao; fora do roteiro); comunicacao pelo servico gov.br (so trecho de busca; fora do roteiro).
+Limitacoes: a vedacao do art. 134 §3 esta na secao de ferias em geral; sua aplicacao as coletivas e a leitura usual, nao texto expresso da secao de coletivas (o roteiro fala em "férias", sem afirmar alcance alem do texto). A dispensa de ME/EPP cobre so a comunicacao ao MTE; o roteiro nao afirma nada sobre sindicato e aviso para ME/EPP. Convencao coletiva pode ter regras proprias (fica na apuracao; o fechamento remete a quem cuida da folha).
+Divergencias: nenhuma.
+Bloqueios de acesso: curl em lcp123.htm -- http 000 (WebFetch abriu em partes).
+4.1 RELEVANCIA: passa. Decisao de recesso com prazo nos proximos dias.
+4.2 EVIDENCIA: passa. Todas as afirmacoes essenciais com trecho literal do ato. A data de 06/12 e conta derivada e esta dita como conta ("Pela conta").
+4.3 APLICACAO: responde ao problema (escolher a data de inicio e cumprir o aviso). Variaveis que mudam a decisao: porte (ME/EPP) e dias vedados -- ditos no roteiro; convencao coletiva -- remetida a quem cuida da folha. Datas: so ha prazo de cumprimento (aviso), sem envio a sistema; sem risco de confusao. Seguida literalmente, nao induz erro.
+4.4 REPETICAO: 30 dias sem pauta de ferias ou recesso (unica mencao a "ferias": 20/11, contador de ferias, outro assunto). Decisao nova.
+DESTINO: PRONTO. 129 palavras, ~56 s.
+MAPA DO ROTEIRO:
+- "o empregador comunica o Ministério do Trabalho com pelo menos 15 dias de antecedência, informando início e fim" -> A1
+- "manda cópia ao sindicato no mesmo prazo e afixa aviso" -> A2
+- "micro e pequenas empresas são dispensadas da comunicação ao Ministério" -> A4
+- "a CLT proíbe que as férias comecem nos dois dias antes de um feriado ou do dia de descanso semanal" -> A3
+- "quem quer parar na segunda, 21 de dezembro, tem até o domingo, dia 6 ... na prática, até a sexta, dia 4" -> conta a partir de A1 (21 - 15 = 6; 06/12/2026 e domingo)
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) data de inicio desejada [1] x (2) prazo de aviso e dias proibidos [2]. OK.
+
+======================================================================
+PAUTA 3 (C04) -- SLC Agricola: diversificar so onde reaproveita o que ja sabe fazer (caso INSEAD/FDC)
+Linha / tipo / area de decisao: 8 / aplicacao / estrategia -- entrar ou nao num negocio novo
+Fato central: o Seja Relevante resume o caso INSEAD/FDC sobre a SLC: sementes para uso proprio desde 2013; desistencia de frutas e de fios de algodao; perguntas de decisao.
+Datas: publicacao 01/12/2026 ('datePublished 2026-12-01T11:00') | por que agora: publicacao de 1 dia, em plena montagem do planejamento de 2027.
+Afirmacoes essenciais (Fonte: Seja Relevante/FDC -- https://sejarelevante.fdc.org.br/ate-onde-uma-empresa-deve-diversificar-seus-negocios/ | Acesso: texto integral (curl) | Origem: original, curadoria da FDC)
+ A1. Caso INSEAD/FDC | Trecho: 'O estudo de caso “SLC Agrícola: A Construção de uma Referência Global em Eficiência na Agricultura”, elaborado pelo INSEAD em parceria com a Fundação Dom Cabral (FDC)' | sustentada
+ A2. Porte | Trecho: 'Com uma das maiores operações agrícolas do país' | sustentada
+ A3. Sementes para uso proprio desde 2013 | Trecho: 'A empresa começou a produzir sementes em 2013 para uso próprio, com o objetivo de reduzir a dependência de fornecedores externos' | sustentada
+ A4. Desistiu de frutas | Trecho: 'A SLC também estudou a entrada no setor de frutas e desistiu: a cadeia de valor, as operações e a intensidade de mão de obra são completamente diferentes, e não teriam sinergia com o negócio atual.' | sustentada
+ A5. Perguntas | Trecho: 'A nova atividade reutiliza ativos, dados e competências que a empresa já domina? ... E é possível testá-la em pequena escala antes de comprometer capital relevante?' | sustentada
+Afirmacoes acessorias (fora): fios de algodao ('concluiu que a Ásia leva vantagens significativas em custo de mão de obra' -- agora com trecho); 55-60% do custo em insumos; SLC Ventures; sucessao.
+Limitacoes: caso unico de grande empresa; case completo nao lido; interesse institucional da FDC. Retirado "grande produtora de graos e algodao" (nao estava em trecho conferido).
+Divergencias: nenhuma. Bloqueios: nenhum.
+4.1 RELEVANCIA: passa. Estrategia de crescimento, area pouco usada no historico; publicacao recente.
+4.2 EVIDENCIA: passa como caso documentado (dito no roteiro: "É um caso, não uma regra").
+4.3 APLICACAO: a comparacao (o que a frente nova aproveita x o que exige de novo em gente e capital) decorre das perguntas da fonte; nao e regra universal; respeita a distancia de escala. Nao induz decisao errada: e um diagnostico previo.
+4.4 REPETICAO: comparada com 25/11 (Voltar como socio, nao como dono; O preco de esperar o sucessor). Diferenca relevante em relacao a 25/11 -- Voltar como socio, nao como dono: la a decisao era como entrar; aqui e se entrar, pelo teste de competencia transferivel.
+DESTINO: PRONTO. 132 palavras, ~57 s.
+MAPA DO ROTEIRO:
+- "artigo da Fundação Dom Cabral, publicado na terça, 1º de dezembro" -> data no HTML; "estudo de caso ... feito com o Insead" -> A1
+- "uma das maiores operações agrícolas do país" -> A2
+- "começou a produzir sementes em 2013 para uso próprio, pra depender menos de fornecedores" -> A3
+- "desistiu de entrar em frutas porque a cadeia, as operações e a necessidade de mão de obra eram completamente diferentes, sem sinergia" -> A4
+- "O texto sugere perguntas ... reaproveita o que a empresa já domina ... testar em pequena escala" -> A5
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) o que aproveita do que ja faz [1] x (2) o que exige de novo, em gente e capital [2]. OK.
+
+======================================================================
+PAUTA 4 (C05) -- ARCOS (FDC): rotinas para a estrategia chegar a execucao comercial da PME
+Linha / tipo / area de decisao: 8 / aplicacao / vendas -- meta comercial
+Fato central: artigo de Juliano Martins (FDC) propoe o modelo ARCOS e rotinas concretas de execucao comercial.
+Datas: publicacao 27/11/2026 ('datePublished 2026-11-27T11:00') | por que agora: fechamento de metas comerciais de 2027 (dezembro).
+Afirmacoes essenciais (Fonte: Seja Relevante/FDC -- https://sejarelevante.fdc.org.br/o-futuro-do-trabalho-das-pmes-pode-estar-no-funil-de-vendas/ | Acesso: texto integral (curl) | Origem: original, artigo do autor)
+ A1. Autor e vinculo | Trecho: 'Juliano Martins é professor Associado e integra o Centro de Inteligência de Médias Empresas da Fundação Dom Cabral (FDC).O Projeto ARCOS, proposto por ele, integra sua tese de mestrado' | sustentada
+ A2. Rotinas | Trecho: 'uma reunião semanal curta de pipeline, uma revisão mensal da carteira, uma regra para abandonar oportunidades ruins e uma meta que combina receita, margem e retenção.' | sustentada
+ A3. Base empirica | Trecho: 'A partir da observação de dezenas de pequenas e médias empresas, fica evidente que muitas dificuldades atribuídas ao mercado eram, na verdade, problemas de execução comercial.' | sustentada
+ A4. Objetivo do modelo | Trecho: 'como fazer a decisão estratégica chegar à mesa do vendedor e voltar em forma de receita?' | sustentada
+Limitacoes: observacao nao sistematizada, sem resultado medido publicado; modelo de tese de mestrado (dito no roteiro: "É um método proposto; o artigo não traz resultado medido").
+Divergencias: nenhuma. Bloqueios: nenhum.
+4.1 RELEVANCIA: passa (vendas, area pouco usada; momento de metas 2027).
+4.2 EVIDENCIA: passa para o que o roteiro afirma (o que o autor propoe e observou), nao como prova de eficacia.
+4.3 APLICACAO: comparar meta so de faturamento com meta que inclua margem e retencao e especifico e decorre da fonte; nao promete resultado. Risco de uso literal: nenhum relevante (e uma comparacao, nao uma ordem).
+4.4 REPETICAO: comparada com Black Friday (27/11 Mais pedidos, mesmo caixa; 30/11 Mais pedidos, menos venda) e 26/11 (Vender menos, lucrar mais). Diferenca relevante em relacao a 26/11 -- Vender menos, lucrar mais: la o fato era a Shein com receita menor e lucro maior apos taxa e corte de marketing; aqui a decisao e o desenho da meta comercial do time (receita, margem e retencao) e a regra de abandono. Moral de margem aparece de novo no mes; registrada, sem outra pauta de margem no dia.
+DESTINO: PRONTO. 111 palavras, ~48 s.
+MAPA DO ROTEIRO:
+- "Juliano Martins, professor da Fundação Dom Cabral que estuda médias empresas, publicou em 27 de novembro" -> A1 e data
+- "um modelo pra estratégia comercial ... chegar ao dia a dia do vendedor" -> A4
+- "observando dezenas de empresas ... problemas de execução comercial" -> A3
+- "uma regra pra abandonar oportunidades ruins e uma meta que combina receita, margem e retenção" -> A2
+- "É um método proposto; o artigo não traz resultado medido" -> limitacao (A1, A3)
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) meta so de faturamento [1] x (2) meta com margem e retencao [2]. OK.
+
+======================================================================
+PAUTA 5 (C07) -- Buffett morre; comando, conselho e patrimonio ja estavam resolvidos
+Linha / tipo / area de decisao: 6 / noticia empresarial / estrategia -- sucessao (gestao, conselho, patrimonio)
+Fato central: Berkshire anunciou em 01/12/2026 a morte de Buffett, presidente emerito; Howard Buffett preside o conselho desde a saida do pai, em setembro de 2026; Greg Abel e o CEO; testamento destina ~99,5% do patrimonio a filantropia.
+Datas: publicacao 01/12/2026 (Berkshire) e 02/12/2026 00h00 (g1) | fato 01/12/2026 | por que agora: fato de ontem.
+Afirmacoes essenciais:
+ A1. Morte aos 96, como presidente emerito | Fonte: Berkshire Hathaway -- https://www.berkshirehathaway.com/dec0126.pdf | Trecho: 'Berkshire Hathaway Inc. announced that Warren E. Buffett, its Chairman Emeritus, passed away peacefully today at the age of 96.' (datado 'December 1, 2026') | Acesso: texto integral (PDF via curl) | Origem: original | sustentada
+ A2. Saida da presidencia do conselho em setembro; Howard preside | mesma fonte | Trecho: 'Howard Buffett, Chairman of Berkshire's Board of Directors, said: ... As my father said in September 2026 at the time he retired as Chairman, the company is in excellent hands.' | texto integral | original | sustentada
+ A3. Greg Abel e o CEO | mesma fonte | Trecho: 'A tribute to Warren from Chief Executive Officer Greg Abel is attached.' | texto integral | original | sustentada
+ A4. Testamento, ~99,5% a filantropia | Fonte: g1 -- https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml | Trecho: 'O testamento do bilionário Warren Buffett , que morreu na terça-feira (1º) aos 96 anos , determina que cerca de 99,5% de seu patrimônio restante seja destinado a instituições filantrópicas.' | Acesso: texto integral (curl) | Origem: apuracao propria do g1 (Redacao g1) | sustentada
+ A5. Compromisso de 2006 | mesma fonte | Trecho: 'O compromisso de Buffett em doar quase todo o seu patrimônio foi feito em 2006.' | sustentada
+Afirmacoes acessorias (retiradas): queda de ~1% no after-hours e -4,9% em 2025 (Yahoo/24-7 Wall St., portal secundario; after-hours de baixo volume); "74 dias"; ano da posse de Abel ("2025" no Yahoo x "since Jan. 1" -- divergencia aberta, retirada: o roteiro diz so que o comando "já estava" com Abel); valores da heranca.
+Limitacoes: a Berkshire e companhia aberta gigante (dito: "A escala é outra"); a leitura "em etapas" e interpretacao marcada.
+Divergencias: posse de Abel -- aberta, fora do roteiro.
+Bloqueios de acesso: cnbc.com -- 403; stocktitan.net -- 403 (Etapa 1).
+4.1 RELEVANCIA: passa. Fato de 1 dia, personagem conhecido do publico.
+4.2 EVIDENCIA: passa. A1-A3 no original; A4-A5 em texto integral de reportagem com apuracao propria, atribuida ao g1.
+4.3 APLICACAO: titulo original ("Berkshire mal se mexe") dependia da reacao de mercado retirada -> trocado. A aplicacao propoe diagnostico (o que ja esta decidido x o que depende so do dono, nas frentes gestao e propriedade), nao regra; nao presume que a empresa do ouvinte tem conselho. Nao promete resultado.
+4.4 REPETICAO: comparada com 03/11 (Apple, troca de CEO no auge), 18/11 (Sucessao virou alvo), 25/11 (O preco de esperar o sucessor -- produto, outro sentido), 26/11 (Onze dias sem o fundador) e 01/12 (Louis Vuitton, descartada). Diferenca relevante em relacao a 26/11 -- Onze dias sem o fundador: la a pergunta era a dependencia da empresa de uma pessoa na operacao; aqui a decisao e separar comando, conselho e patrimonio e resolve-los em etapas. Em relacao a 03/11: la o tema era o momento da troca de CEO. Unica pauta de sucessao do dia (FDC/Evermonte ficou no banco).
+DESTINO: PRONTO. 126 palavras, ~55 s.
+MAPA DO ROTEIRO:
+- "Warren Buffett morreu na terça, 1º de dezembro, aos 96 anos" -> A1
+- "ele já tinha deixado a presidência do conselho em setembro, e hoje o conselho é presidido pelo filho, Howard" -> A2
+- "O comando da empresa já estava com o CEO Greg Abel" -> A3
+- "o testamento destina cerca de 99,5% do patrimônio a instituições filantrópicas" -> A4
+- "um compromisso de doação que ele assumiu em 2006" -> A5
+- "comando, conselho e patrimônio foram resolvidos em etapas, com ele vivo" -> interpretacao marcada ("Uma leitura possível"), apoiada em A2-A5
+- "A escala é outra, mas a lógica ... serve a empresas de dono" -> interpretacao/aplicacao
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) o que ja esta decidido x (2) o que depende so de voce; cada bloco olhado em 2 frentes (quem toca a empresa; quem fica com ela). OK (2 variaveis por bloco).
+
+======================================================================
+PAUTA 6 (C02) -- Portaria MTE 2.041/2026: divisor 210 e unidade de pagamento de horistas e comissionados a partir de 16/12
+Linha / tipo / area de decisao: 5 / prazo / pessoas -- custo da hora e remuneracao variavel
+Datas regulatorias: ato assinado 19/11/2026 | publicacao DOU 23/11/2026 (edicao extra-A) | retificacao DOU 25/11/2026 (nao lida) | vigencia da portaria: na publicacao (LegisWeb: 'entrou em vigor em 23/11/2026, data de sua publicação') | prazo de adequacao: 16/12/2026 (divisor e unidade de remuneracao) | prazo de declaracao: eSocial ate 15/01/2027 (ja tratado em 01/12; fora deste roteiro) | dupla visita: 90 dias contados por obrigacao a partir de 16/12 (art. 17) | ato normativo: lido em reproducao integral de terceiro, nao no DOU.
+Afirmacoes essenciais (Fonte: B&S Gestao Publica, reproducao integral -- https://www.bsgestaopublica.com.br/portaria-mte-no-2-041-de-19-de-novembro-de-2026/ | Acesso: texto integral | Origem: reproducao do DOU)
+ A1. Divisor 210 com jornada de 42h (art. 10 §1) | Trecho: '§ 1º Durante o período em que a duração normal do trabalho for de quarenta e duas horas semanais, aplica-se o divisor 210 (duzentos e dez).' | Situacao: bloqueada -- so em reproducao; DOU nao lido; retificacao de 25/11 nao conferida
+ A2. Base de hora extra e adicional noturno; salario mensal mantido (§2 e §3) | Trecho: 'Esse valor serve de base para horas extraordinárias, adicional noturno e demais parcelas calculadas por hora.' ; 'Ela não configura reajuste, aumento ou revisão do salário mensal contratual, que permanece em seu valor nominal.' | bloqueada (mesmo motivo)
+ A3. Horistas, tarefeiros e comissionados pela media de 12 meses (§4 e §5) | Trecho: 'Para os empregados remunerados por hora, dia, tarefa, peça ou comissão, o valor da unidade de remuneração será ajustado de modo a assegurar a manutenção da remuneração mensal anteriormente percebida' ; 'pela média das remunerações percebidas nos doze meses imediatamente anteriores à 16 de dezembro de 2026' | bloqueada (mesmo motivo)
+ A4. Divisor mais favoravel preservado (§6) | Trecho: '§ 6º Ficam preservados os divisores mais favoráveis previstos em convenção ou acordo coletivo de trabalho, contrato individual ou regulamento de empresa.' | bloqueada (mesmo motivo)
+ A5. Publicacao e vigencia | Fonte: LegisWeb -- https://www.legisweb.com.br/noticia/?id=34928 | Trecho: 'A Portaria MTE Nº 2041 DE 19/11/2026 entrou em vigor em 23/11/2026, data de sua publicação.' | texto integral | apuracao propria (servico de legislacao) | sustentada
+Limitacoes: retificacao de 25/11 pode ter alterado artigos; Decreto 13.173/2026 nao lido; liminar do STF (risco de mudanca, nao fato); portarias complementares de regimes especiais anunciadas.
+Bloqueios: in.gov.br/leiturajornal -- Request Rejected (Etapa 1); WebSearch site in.gov.br e gov.br/trabalho-e-emprego (2 consultas) -- ato nao localizado em fonte oficial.
+4.1 RELEVANCIA: passa (muda em 14 dias o custo da hora extra e o calculo de comissionados).
+4.2 EVIDENCIA: nao passa ainda. Orientacao trabalhista com prazo exige texto integral da fonte oficial ou do ato; o ato so foi lido em reproducao de terceiro e a retificacao nao foi conferida.
+4.3 APLICACAO: defensavel -- comparar o calculo atual da folha (hora extra e comissao) com o exigido a partir de 16/12; a convencao mais favoravel e dita no roteiro. Datas: o roteiro so usa a data de cumprimento (16/12); o prazo de envio ao eSocial nao aparece, sem risco de confusao.
+4.4 REPETICAO: comparada com 17/11 (Faltam 29 dias) e 01/12 (Ate quem ja da duas folgas tem tarefa). Diferenca relevante em relacao a 01/12 -- Ate quem ja da duas folgas tem tarefa: la a decisao era o cadastro no eSocial; aqui e o calculo do salario-hora e da remuneracao variavel (informacao nova da portaria de 23/11).
+DESTINO: PENDENTE. Falta: conferir no DOU o art. 10 (§1 a §6) e a retificacao de 25/11. Se mudar, o roteiro sai ou e reescrito. 125 palavras, ~54 s.
+
+======================================================================
+PAUTA 7 (C06) -- IA "por conta propria": 86% dos que usam IA no trabalho usam ferramenta que a empresa nao forneceu
+Linha / tipo / area de decisao: 1 / pesquisa / tecnologia -- politica de uso de IA e dados
+Datas: publicacao 01/12/2026 ('datePublished 2026-12-01T15:00') | campo ago-out/2026 | por que agora: dado novo.
+Afirmacoes essenciais (Fonte: Exame -- https://exame.com/negocios/funcionarios-adotam-ia-por-conta-propria-e-desafiam-empresas-a-acompanhar-tecnologia/ | Acesso: texto integral (curl) | Origem: reproducao da divulgacao Talk/inovabra)
+ A1. 86% | Trecho: 'Entre os empregados que utilizam inteligência artificial no trabalho, 86% recorrem a ferramentas que não são fornecidas pela empresa, como contas pessoais do ChatGPT ou do Gemini.' | bloqueada -- original nao localizado
+ A2. 47% | Trecho: 'Além disso, 47% afirmam que a chefia não sabe ou conhece parcialmente a dimensão desse uso.' | bloqueada -- original nao localizado; base nao explicitada
+ A3. Motivos | Trecho: 'Entre os funcionários que utilizam ferramentas próprias, 52% afirmam que já estão habituados a elas, enquanto 28% dizem que recorrer a essas soluções é mais rápido do que pedir autorização.' | bloqueada (mesmo motivo)
+ A4. Amostra | Trecho: 'O levantamento quantitativo ouviu 2.400 pessoas, em parceria com a Brazil Panels, e foi complementado por uma etapa qualitativa com 40 participantes ... entre agosto e outubro de 2026.' | bloqueada (mesmo motivo)
+Pesquisa: quem fez: Talk | apoio: inovabra (Bradesco) | amostra: painel online (Brazil Panels), 2.400 pessoas + 40 qualitativas | pais: Brasil | periodo: ago-out/2026 | mede: comportamento declarado | desenho: descritivo.
+Limitacoes: apoiador com interesse comercial; pessoas, nao empresas; nao mede vazamento (dito no roteiro).
+Bloqueios: relatorio original nao localizado (WebSearch, 1 consulta, sem resultado).
+4.1 RELEVANCIA: passa. 4.2 EVIDENCIA: nao passa (pesquisa so em uma reproducao; fonte original inacessivel; nao e noticia empresarial com apuracao propria). 4.3 APLICACAO: defensavel (comparar o que pode estar indo para ferramentas nao autorizadas com a alternativa autorizada; risco tratado como risco). 4.4 REPETICAO: diferenca relevante em relacao a 27/11 -- Todo mundo usa, quase ninguem ganha: la a decisao era medir retorno da IA; aqui e a politica de uso e de dados. Em relacao a 25/11 -- Dado de cliente e reputacao: la era vazamento num fornecedor; aqui e uso interno nao autorizado.
+DESTINO: PENDENTE. Falta: relatorio Talk/inovabra (numeros e base do 47%). Se nao confirmar, sai. 113 palavras, ~49 s.
+
+======================================================================
+PAUTA 8 (C08) -- Prada vira 1913 Group apos comprar a Versace
+Afirmacoes: A1 e A2 (mudanca de nome e sete marcas) sustentadas no comunicado original (https://www.pradagroup.com/en/news-media/news-section/26-12-01-1913-group.html, texto integral, curl). A3 (razao: distinguir o grupo das marcas apos a Versace) so em trecho de busca da CNBC (cnbc.com 403).
+4.1 RELEVANCIA: fraca (movimento corporativo sem efeito para o consumidor). 4.2 EVIDENCIA: a razao, que sustenta a tese, so em trecho de busca. 4.3 APLICACAO: nome da holding e quase invisivel ao cliente da PME; conexao fraca. 4.4 REPETICAO: sem repeticao.
+DESTINO: DESCARTADA -- conexao fraca com a decisao da PME e o porque so em trecho de busca.
+
+======================================================================
+CANDIDATAS DESCARTADAS NA ETAPA 1 (C09 a C30): mantidas como estao no historico, com o motivo registrado pela Etapa 1; nao reavaliadas e fora da conta desta etapa.
+
+======================================================================
+HISTORICO DE STATUS
+- C01 Super Barao: rascunho -> aprovada (v1). Texto: numero de R$ 148 mi retirado (divergencia valor da causa x divida).
+- C02 Portaria 2.041: rascunho -> pendente (v1). Motivo: ato so em reproducao; DOU e retificacao nao conferidos.
+- C03 Ferias coletivas: rascunho -> aprovada (v1). Motivo: prazo de 15 dias agora com trecho literal da CLT.
+- C04 SLC: rascunho -> aprovada (v1). Texto: "graos e algodao" retirado.
+- C05 ARCOS: rascunho -> aprovada (v1).
+- C06 IA por conta propria: rascunho -> pendente (v1). Motivo: original nao localizado.
+- C07 Buffett: rascunho -> aprovada (v1). Titulo trocado ("Berkshire mal se mexe" -> "Tres sucessoes antes da ultima"); reacao de mercado retirada.
+- C08 Prada: rascunho -> descartada (v1).
+
+======================================================================
+BUSCA COMPLEMENTAR
+Nao realizada: 5 prontos (minimo de 4). Pedido complementar nao escrito.
+
+======================================================================
+CONFERENCIA DE TOTAIS
+- Avaliadas nesta etapa: 8 (C01-C08) = prontos 5 (C01, C03, C04, C05, C07) + pendentes 2 (C02, C06) + descartadas 1 (C08).
+- historico/pautas.tsv, data 2026-12-02: 30 linhas = 8 avaliadas nesta etapa (estado atualizado) + 22 descartadas na Etapa 1 (C09-C30, inalteradas).
+- Blocos de pauta nesta apuracao: 8 (Pautas 1 a 8). Resumo das observacoes: 5 roteiros + 2 pendentes + 1 descartada. Correspondem.
