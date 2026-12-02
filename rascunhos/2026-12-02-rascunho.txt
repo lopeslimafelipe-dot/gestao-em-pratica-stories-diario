@@ -1,0 +1,348 @@
+RASCUNHO -- ETAPA 1 (DESCOBERTA E PRE-APURACAO) -- 2026-12-02 (quarta-feira)
+Canal: Entre Gestores | Manual v3.2
+Versao: v1 (primeira execucao do dia; nao e reexecucao)
+Busca: 3 subagentes em paralelo -- A (linhas 1/2/8, 15 WebSearch), B (linhas 3/4/5, 33 WebSearch), C (linhas 6/7, ~46 WebSearch). Total aproximado: 94 WebSearch, alem de curl e WebFetch para abrir as fontes.
+Rede: o WebFetch falhou na maioria dos dominios, e o curl -sL abriu boa parte das paginas. Bloqueios listados em cada candidata e no fim do arquivo.
+TOTAIS: encontrados triados 47 | avaliadas 30 = rascunho 8 + descartadas 22
+Distribuicao do rascunho por area: caixa 1 | pessoas 2 | estrategia 3 | vendas 1 | tecnologia 1
+Observacao para a Etapa 2: o PIB do 3o trimestre (IBGE) sai hoje as 9h de Brasilia, depois desta rodada. Se a Etapa 2 rodar depois disso, ele pode concorrer na linha 3, que ficou sem candidata no rascunho. Base de repeticao: a previa IBC-Br, usada em 17/11.
+
+======================================================================
+
+CANDIDATA 1 -- Super Barao (GO), rede que chegou a 27 lojas, pede a propria falencia: os fornecedores pararam de vender a prazo
+Linha / tipo / area de decisao: 2 / noticia empresarial / caixa
+Fato central: depois de cerca de 18 meses em recuperacao judicial, a rede goiana de supermercados pediu a propria falencia a 25a Vara Civel de Goiania. Nos autos, a empresa diz que a divida contraida para crescer, os juros, a queda do tiquete e a retirada do prazo pelos fornecedores esvaziaram as prateleiras e tiraram a competitividade.
+Datas: publicacao 30/11/2026 | fato: pedido em 17/11/2026 e decisao do juiz em 18/11/2026 | por que agora: a reportagem com acesso aos autos saiu em 30/11 e e a primeira divulgacao nacional encontrada. O fato tem 15 dias e deve ser apresentado como "revelado agora", nao como acontecido ontem. A pauta coincide com o fim de ano de caixa apertado.
+Afirmacoes essenciais (fonte de todas: Exame -- https://exame.com/negocios/rede-de-supermercados-que-ja-teve-27-lojas-pede-falencia-com-dividas-de-r-148-milhoes/ | Acesso: texto integral | Origem: apuracao propria, com acesso aos autos)
+ A1. Pedido e valor | Trecho: 'O pedido foi apresentado em 17 de novembro à 25ª Vara Cível da Comarca de Goiânia. A companhia informou à Justiça ter encerrado suas atividades supermercadistas e não reunir mais condições financeiras para dar continuidade ao processo de recuperação judicial, cujo valor da causa é de 147,7 milhões de reais.'
+ A2. Expansao com divida | Trecho: 'desde 2021 o Super Barão enfrentava sérios problemas de caixa decorrentes do elevado endividamento contraído para financiar o crescimento do negócio.'
+ A3. Fornecedores | Trecho: '"Na prática, os fornecedores pararam de vender ou diminuíram a exposição ao risco que o comprador representava", diz a defesa da empresa no pedido de recuperação judicial.' e 'alguns fornecedores sequer aceitavam vender mercadorias à vista enquanto não fossem quitadas as dívidas anteriores.'
+ A4. Efeito na loja | Trecho: 'Com menos variedade de produtos nas prateleiras, a empresa também perdia competitividade perante as redes concorrentes.'
+ A5. Falencia nao decretada | Trecho: 'A falência, contudo, ainda não havia sido decretada na decisão de 18 de novembro.'
+Afirmacoes acessorias:
+- Tiquete medio caiu 18,2% real entre 2021 e 2023.
+- Fechou 9 lojas em 10 dias, segundo o pedido de RJ de maio/2025.
+- Troca de controle em 2023, seguida de disputa entre socios.
+- Mais de 80% dos clientes eram das classes C, D e E.
+- Dividas tributarias com o estado de Goias.
+Limitacoes:
+- A causa e a versao da propria empresa nos autos.
+- A falencia ainda nao foi decretada.
+- A informacao de que os credores rejeitaram o plano vem da imprensa local, sem confirmacao.
+- A empresa nao respondeu a Exame.
+Divergencias: o titulo da Exame fala em "R$ 148 milhoes em dividas", e o corpo fala em "valor da causa de R$ 147,7 milhoes". Valor da causa nao e necessariamente a divida total. Situacao: aberta. Usar "cerca de R$ 148 milhoes, valor da causa".
+Bloqueios de acesso: nenhum. A imprensa local de 2025 sobre a RJ (Jornal Opcao, Rota Juridica) nao foi aberta.
+Avaliacao 1 RELEVANCIA: passa. E varejo medio e regional, com mecanismo tipico de PME.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente. A1 a A5 tem texto integral e vem de apuracao propria sobre os autos. Fonte unica, mas com acesso a documento judicial.
+Avaliacao 3 APLICACAO (preliminar): antes de expandir com divida, medir quanto da operacao depende do prazo de fornecedor e simular o caixa se os principais fornecedores passarem a exigir pagamento a vista. O prazo do fornecedor e o primeiro credito que some. Vale para varejo e distribuicao. Limite: a versao causal e da propria empresa.
+Repeticao: comparada com Corinthians (20/11, "A parcela que acendeu o alarme"), "Quem financia o calote" (23/11, ponto de vista de quem vende a prazo), Chilli Beans (03/11) e Safira RJ (26/11). Diferenca relevante em relacao a 23/11 -- Quem financia o calote: aqui o ponto de vista e de quem compra. O fornecedor corta o financiamento, a prateleira esvazia e a empresa perde competitividade. A decisao e medir a dependencia do prazo de fornecedor antes de expandir. Sem repeticao de fato.
+
+----------------------------------------------------------------------
+
+CANDIDATA 2 -- Portaria MTE 2.041/2026: a partir de 16/12, divisor 210 no salario-hora e reajuste da unidade de pagamento de horistas e comissionados
+Linha / tipo / area de decisao: 5 / prazo / pessoas
+Fato central: a portaria que regulamenta a EC 141/2026 (fim da 6x1) fixa varias regras. As principais:
+- divisor 210 enquanto a jornada for de 42h; e a base de hora extra, adicional noturno e demais parcelas por hora;
+- reajuste da unidade de remuneracao de quem ganha por hora, dia, tarefa, peca ou comissao, para manter a media mensal dos 12 meses anteriores a 16/12;
+- saldo de banco de horas acumulado ate 15/12 compensado pelas regras antigas;
+- no comercio, repouso coincidindo com o domingo ao menos 1 vez a cada 3 semanas;
+- dupla visita da fiscalizacao por 90 dias a partir de 16/12.
+Datas: ato assinado em 19/11/2026 | publicacao no DOU (edicao extra) em 23/11/2026 | retificacao no DOU de 25/11/2026 | vigencia da portaria: na publicacao | prazo de adequacao: 16/12/2026 (42h, dois repousos e divisor 210) | prazo de declaracao: eSocial ate 15/01/2027 (ja usado em 01/12) | dupla visita ate cerca de 16/03/2027 (conta: 90 dias a partir de 16/12) | por que agora: faltam 14 dias e a folha de dezembro ja e afetada | Ato normativo: lido em reproducao integral de terceiro. O DOU original estava bloqueado, e a reproducao lida pode nao incorporar a retificacao de 25/11. Ato normativo precisa ser lido no DOU.
+Afirmacoes essenciais:
+ A1. Divisor 210 | Fonte: B&S Gestao Publica (reproducao integral da portaria) -- https://www.bsgestaopublica.com.br/portaria-mte-no-2-041-de-19-de-novembro-de-2026/ | Trecho: '§ 1º Durante o período em que a duração normal do trabalho for de quarenta e duas horas semanais, aplica-se o divisor 210 (duzentos e dez).' e '... Esse valor serve de base para horas extraordinárias, adicional noturno e demais parcelas calculadas por hora.' | Acesso: texto integral | Origem: reproducao do DOU
+ A2. Horistas e comissionados | mesma fonte | Trecho: 'Para os empregados remunerados por hora, dia, tarefa, peça ou comissão, o valor da unidade de remuneração será ajustado de modo a assegurar a manutenção da remuneração mensal anteriormente percebida' e '... pela média das remunerações percebidas nos doze meses imediatamente anteriores à 16 de dezembro de 2026' | Acesso: texto integral | Origem: reproducao do DOU
+ A3. Banco de horas | mesma fonte | Trecho: 'O saldo do banco de horas acumulado até 15 de dezembro de 2026 será compensado ou pago conforme as condições previstas no acordo individual ou no instrumento coletivo que o instituiu' | Acesso: texto integral | Origem: reproducao do DOU
+ A4. Domingo no comercio | mesma fonte | Trecho: 'Nas atividades do comércio em geral, o repouso semanal remunerado deverá coincidir, pelo menos uma vez no período máximo de três semanas, com o domingo' | Acesso: texto integral | Origem: reproducao do DOU
+ A5. Vigencia | Fonte: LegisWeb -- https://www.legisweb.com.br/noticia/?id=34928 | Trecho: 'A Portaria MTE Nº 2041 DE 19/11/2026 entrou em vigor em 23/11/2026, data de sua publicação.' | Acesso: texto integral | Origem: apuracao propria (servico de legislacao)
+Afirmacoes acessorias:
+- Salario-hora cerca de 4,8% maior para o mesmo salario mensal (conta do subagente: 220/210 = 1,0476). Nao esta na fonte; tratar como calculo.
+- Possibilidade de embutir o repouso no salario-hora com majoracao de 16,667% (art. 11).
+- Clausulas coletivas incompativeis perdem efeito (art. 13).
+- Retificacao: minimo de 8 ou 9 folgas por mes (Colaboo, empresa de software de ponto: https://www.colaboo.com.br/blog/portaria-mte-regras-complementares-escala-5x2-diario-oficial-2026).
+Limitacoes:
+- Convencao coletiva com divisor mais favoravel prevalece.
+- O Decreto 13.173/2026, citado na portaria, nao foi lido.
+- A liminar do STF (Dino, 12/11) manteve o 16/12, mas o caso pode ir ao plenario (destaque de Fux visto so em trecho de busca). Isso e risco, nao fato.
+- O MTE anunciou portarias complementares para regimes especiais (telemarketing e outros) "ate 02/12", ainda nao publicadas quando a busca foi feita.
+Divergencias: nenhuma numerica.
+Bloqueios de acesso: https://www.in.gov.br/leiturajornal?data=01-12-2026&secao=do1 -- 'Request Rejected'.
+Avaliacao 1 RELEVANCIA: passa. Muda em 14 dias o custo da hora extra, do adicional noturno e o calculo de comissionados.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para A1 a A5, com texto integral em reproducao. A Etapa 2 deve conferir no DOU e checar a retificacao de 25/11.
+Avaliacao 3 APLICACAO (preliminar): antes da folha de dezembro, a empresa deve:
+- recalcular o salario-hora com divisor 210 e o custo de hora extra e adicional noturno a partir de 16/12;
+- recalcular a unidade de pagamento de horistas e comissionados pela media de 12 meses;
+- fechar o saldo do banco de horas ate 15/12;
+- no comercio, montar a escala com domingo a cada 3 semanas.
+Variaveis que limitam: convencao coletiva e decisao do STF.
+Repeticao: comparada com 17/11 ("Faltam 29 dias", 42h e acordo coletivo ate 15/12) e com 01/12 ("Ate quem ja da duas folgas tem tarefa", eSocial ate 15/01). Diferenca relevante em relacao a 01/12 -- Ate quem ja da duas folgas tem tarefa: a portaria e de 23/11 e traz informacao nova (divisor 210, comissionados, banco de horas, domingo no comercio). A decisao e o custo da hora e o calculo da remuneracao variavel, nao o cadastro nem a jornada. Subtema "fim da 6x1": e a unica candidata do subtema no rascunho (Savegnago foi descartada pelo limite).
+
+----------------------------------------------------------------------
+
+CANDIDATA 3 -- Ferias coletivas de fim de ano: aviso com 15 dias de antecedencia, dispensa para ME/EPP e proibicao de inicio nos dois dias antes de feriado ou folga
+Linha / tipo / area de decisao: 5 / prazo / pessoas
+Fato central: pela CLT, quem da ferias coletivas comunica o orgao local do MTE com 15 dias de antecedencia, envia copia ao sindicato no mesmo prazo e afixa aviso. ME e EPP estao dispensadas de comunicar o MTE (LC 123). E vedado iniciar ferias nos dois dias que antecedem feriado ou repouso semanal remunerado, e a Portaria 2.041 repete essa regra.
+Datas: atos: CLT art. 139 e art. 134 §3, LC 123 art. 51, V, todos em vigor | prazo de adequacao (calculo do subagente; data derivada do inicio escolhido, nao fixa): recesso a partir de segunda 21/12 -> comunicar ate 06/12 (domingo; na pratica sexta 04/12); recesso a partir de 28/12 -> ate 13/12 | inicios vedados: 23 e 24/12 (25/12 e sexta) e 30 e 31/12 (01/01 e sexta) | por que agora: a janela de aviso para o recesso de Natal fecha nesta semana.
+Afirmacoes essenciais:
+ A1. Comunicacao ao MTE com 15 dias | Fonte: Planalto, CLT -- https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm | Trecho: 'o empregador comunicar[á] ao [ó]rg[ã]o local do Minist[é]rio do Trabalho' (art. 139 §2; acentos corrompidos na extracao). O prazo de 15 dias veio so na descricao do WebFetch, nao em citacao literal | Acesso: documento parcial | Origem: original
+ A2. Copia ao sindicato | mesma fonte | Trecho: 'Em igual prazo, o empregador enviar[á] c[ó]pia da aludida comunica[çã]o' | Acesso: documento parcial | Origem: original
+ A3. Vedacao de inicio | mesma fonte | Trecho: '[É] vedado o in[í]cio das f[é]rias no per[í]odo de dois dias que antecede feriado ou dia de repouso semanal remunerado.' | Acesso: documento parcial | Origem: original
+ A4. Dispensa ME/EPP | Fonte: Planalto, LC 123 -- https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm | Trecho: 'As microempresas e as empresas de pequeno porte são dispensadas:' / 'de comunicar ao Ministério do Trabalho e Emprego a concessão de férias coletivas.' | Acesso: documento parcial | Origem: original
+Afirmacoes acessorias:
+- Ate dois periodos por ano, nenhum com menos de 10 dias (art. 139 §1, citado parcialmente).
+- Comunicacao pelo servico gov.br "comunicar ferias coletivas" (so trecho de busca).
+Limitacoes:
+- E regra permanente, sem fato novo. O gancho e o calendario e a escala 5x2.
+- A dispensa cobre so a comunicacao ao MTE. Se ME/EPP continuam obrigadas a enviar copia ao sindicato e a afixar aviso e interpretacao: ato normativo e convencao precisam ser lidos.
+- A data-limite depende do inicio escolhido.
+Divergencias: nenhuma.
+Bloqueios de acesso: curl em planalto.gov.br (CLT e LC 123) -- http 000. O WebFetch abriu, mas so parcialmente.
+Avaliacao 1 RELEVANCIA: passa. E a decisao de recesso de fim de ano, com prazo nos proximos dias.
+Avaliacao 2 EVIDENCIA (preliminar): insuficiente para A1. O prazo de 15 dias ainda nao tem trecho literal (conferir art. 139 §2 no texto da CLT). A3 e A4 sao suficientes.
+Avaliacao 3 APLICACAO (preliminar): quem vai parar entre o Natal e o Ano-Novo precisa:
+- escolher o dia de inicio ate esta semana, evitando 23, 24, 30 e 31/12;
+- conferir se e ME/EPP (dispensa do MTE) e o que a convencao coletiva exige.
+Repeticao: comparada com 13o (19/11), 6x1 (17/11 e 01/12) e DCTFWeb do 13o (02/11). Nenhuma pauta de ferias ou recesso nos 30 dias. A decisao (data e aviso do recesso) e diferente.
+
+----------------------------------------------------------------------
+
+CANDIDATA 4 -- SLC Agricola: diversificar so onde reaproveita o que ja sabe fazer (caso INSEAD/FDC)
+Linha / tipo / area de decisao: 8 / aplicacao / estrategia
+Fato central: caso do INSEAD com a FDC, resumido no Seja Relevante. A SLC diversificou para sementes, comecando com producao para uso proprio, e para integracao lavoura-pecuaria, ambas apoiadas em ativos que ja tinha. Desistiu de frutas porque a cadeia era diferente. Usa quatro perguntas antes de entrar em algo novo, entre elas se da para testar em pequena escala.
+Datas: publicacao 01/12/2026 | por que agora: publicacao de 48h, no momento do planejamento de 2027. Diversificacoes recentes no noticiario: Petrobras no etanol (25/11) e JBS (12/11).
+Afirmacoes essenciais (fonte de todas: Seja Relevante/FDC -- https://sejarelevante.fdc.org.br/ate-onde-uma-empresa-deve-diversificar-seus-negocios/ | Acesso: texto integral | Origem: original, curadoria da FDC sobre caso INSEAD/FDC)
+ A1. Sementes primeiro para uso proprio | Trecho: 'A empresa começou a produzir sementes em 2013 para uso próprio, com o objetivo de reduzir a dependência de fornecedores externos, já que sementes, fertilizantes e pesticidas respondiam por 55% a 60% do custo de produção.'
+ A2. Por que desistiu de frutas | Trecho: 'A SLC também estudou a entrada no setor de frutas e desistiu: a cadeia de valor, as operações e a intensidade de mão de obra são completamente diferentes, e não teriam sinergia com o negócio atual.'
+ A3. As perguntas | Trecho: 'A nova atividade reutiliza ativos, dados e competências que a empresa já domina? Reduz riscos existentes ou cria outros? Há uma vantagem competitiva real, ou apenas uma boa oportunidade de mercado? E é possível testá-la em pequena escala antes de comprometer capital relevante?'
+Afirmacoes acessorias:
+- Sementes respondem por cerca de 10% da receita.
+- 65% da area e arrendada ou em joint ventures.
+- SLC Ventures com US$ 10,2 mi.
+- Sucessao na 4a geracao.
+- A desistencia de fios de algodao foi mencionada pelo subagente; o trecho nao foi registrado. Conferir antes de usar.
+Limitacoes:
+- E um caso unico de grande empresa do agro, nao um estudo com amostra.
+- O case INSEAD completo nao foi lido.
+- A FDC tem interesse institucional no material.
+Divergencias: nenhuma.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa. Estrategia de crescimento e area sub-representada no historico.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente como experiencia documentada (caso), nao como evidencia estatistica.
+Avaliacao 3 APLICACAO (preliminar): antes de abrir linha ou negocio novo em 2027, passar pelas quatro perguntas. Uma forma de teste e comecar usando o produto novo dentro de casa, como a SLC fez com as sementes, antes de vende-lo a terceiros. A distancia e de escala e de setor, mas o mecanismo e transferivel.
+Repeticao: comparada com 25/11 ("Voltar como socio, nao como dono", comprar fatia de quem sabe fazer), "O preco de esperar o sucessor" (25/11) e Petrobras/Neomille (25/11). Diferenca relevante em relacao a 25/11 -- Voltar como socio, nao como dono: la a decisao era como entrar; aqui e se entrar, com o teste de competencia transferivel.
+
+----------------------------------------------------------------------
+
+CANDIDATA 5 -- ARCOS (FDC): rotinas para a estrategia chegar a execucao comercial da PME
+Linha / tipo / area de decisao: 8 / aplicacao / vendas
+Fato central: artigo de Juliano Martins, do Centro de Inteligencia de Medias Empresas da FDC. Propoe o modelo ARCOS (Ancoragem, Resistencia, Conexao, Organizacao, Sustentacao) para a execucao comercial da PME. Traz rotinas concretas: reuniao semanal curta de pipeline, revisao mensal da carteira, regra para abandonar oportunidade ruim e meta que combina receita, margem e retencao.
+Datas: publicacao 27/11/2026 | por que agora: fechamento das metas comerciais de 2027 e balanco da Black Friday, que teve mais pedidos e menos venda (historico de 27/11 e 30/11).
+Afirmacoes essenciais (fonte de todas: Seja Relevante/FDC -- https://sejarelevante.fdc.org.br/o-futuro-do-trabalho-das-pmes-pode-estar-no-funil-de-vendas/ | Acesso: texto integral | Origem: original, artigo do autor)
+ A1. Rotinas | Trecho: 'uma reunião semanal curta de pipeline, uma revisão mensal da carteira, uma regra para abandonar oportunidades ruins e uma meta que combina receita, margem e retenção.'
+ A2. Recusar cliente | Trecho: 'a empresa define para quem vende, que problema resolve melhor e que tipo de cliente deve recusar.'
+ A3. Base empirica | Trecho: 'A partir da observação de dezenas de pequenas e médias empresas, fica evidente que muitas dificuldades atribuídas ao mercado eram, na verdade, problemas de execução comercial.'
+Afirmacoes acessorias:
+- "Nas empresas menores, o dono atua como gestor comercial".
+- Plano de 90 dias com 3 indicadores de negocio e 3 de trabalho.
+Limitacoes:
+- A evidencia e observacao nao sistematizada ("dezenas" de PMEs), sem resultado medido publicado. O modelo integra a tese de mestrado do autor.
+- Apresentar como metodo proposto, nao como resultado comprovado.
+Divergencias: nenhuma.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa. Vendas e area sub-representada no historico, e o texto traz o "como".
+Avaliacao 2 EVIDENCIA (preliminar): suficiente como metodo documentado; fraca como prova de eficacia.
+Avaliacao 3 APLICACAO (preliminar): na meta comercial de 2027, juntar receita, margem e retencao e escrever uma regra para abandonar oportunidade ruim (ex.: proposta parada ha X dias, desconto acima de Y). Aplicacao direta a PME.
+Repeticao: comparada com 01/12 ("Riscos de escalar cedo (HBR)", descartada) e com Black Friday (27/11 e 30/11, volume contra receita). Rotina de pipeline e execucao comercial nao aparecem nos 30 dias. Sem repeticao.
+
+----------------------------------------------------------------------
+
+CANDIDATA 6 -- IA "por conta propria": 86% dos que usam IA no trabalho usam ferramenta que a empresa nao forneceu
+Linha / tipo / area de decisao: 1 / pesquisa / tecnologia
+Fato central: segundo pesquisa da Talk com apoio do inovabra (Bradesco), divulgada pela Exame, 86% dos empregados que usam IA no trabalho recorrem a ferramentas nao fornecidas pela empresa. 47% dizem que a chefia nao sabe ou sabe so em parte desse uso.
+Datas: publicacao 01/12/2026 | campo da pesquisa: ago-out/2026 | por que agora: dado novo, da semana. Tira o assunto IA do angulo ja usado (adotar agente, custo) e leva para o uso que ja acontece sem controle.
+Afirmacoes essenciais (fonte de todas: Exame -- https://exame.com/negocios/funcionarios-adotam-ia-por-conta-propria-e-desafiam-empresas-a-acompanhar-tecnologia/ | Acesso: texto integral | Origem: reproducao da divulgacao Talk/inovabra; o original nao foi localizado)
+ A1. Ferramentas proprias | Trecho: 'Entre os empregados que utilizam inteligência artificial no trabalho, 86% recorrem a ferramentas que não são fornecidas pela empresa, como contas pessoais do ChatGPT ou do Gemini.'
+ A2. A chefia nao sabe | Trecho: 'Além disso, 47% afirmam que a chefia não sabe ou conhece parcialmente a dimensão desse uso.'
+ A3. Motivos | Trecho: '52% afirmam que já estão habituados a elas, enquanto 28% dizem que recorrer a essas soluções é mais rápido do que pedir autorização. Outros 25% apontam que a empresa não oferece nenhuma ferramenta.'
+Afirmacoes acessorias:
+- 56% usam IA no trabalho em 2026, contra 43% em 2024.
+- So 2% a 4% deixariam a IA decidir por eles.
+Pesquisa:
+- Quem fez: Talk. Quem financiou ou apoiou: inovabra (Bradesco).
+- Amostra: 'O levantamento quantitativo ouviu 2.400 pessoas, em parceria com a Brazil Panels, e foi complementado por uma etapa qualitativa com 40 participantes'. Painel online de pessoas, nao de empresas.
+- Pais: Brasil. Periodo: ago-out/2026. Tamanho: 2.400 mais 40.
+- O que mede: comportamento declarado. Desenho descritivo; permite so associacao.
+Limitacoes:
+- A base do 86% sao os empregados que usam IA no trabalho. A base do 47% precisa ser conferida.
+- O apoiador vende IA corporativa (interesse comercial).
+- Nao ha dado de vazamento ou de dano. O risco de exposicao de dados e risco, nao fato.
+Divergencias: nenhuma.
+Bloqueios de acesso: relatorio original da Talk/inovabra nao localizado.
+Avaliacao 1 RELEVANCIA: passa. Afeta qualquer empresa com equipe de escritorio, e o dono provavelmente nao sabe.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para a tese, com ressalva. A1 a A3 tem texto integral, mas vem de uma unica reproducao. A Etapa 2 deve tentar o original.
+Avaliacao 3 APLICACAO (preliminar): decidir quais ferramentas de IA a equipe pode usar e o que nunca pode ser colado nelas (dados de cliente, precos, contratos). Como 28% contornam a regra por ser "mais rapido do que pedir autorizacao", oferecer uma ferramenta oficial pode funcionar melhor do que proibir. Limite: os dados sao de pessoas, nao de PMEs.
+Repeticao: comparada com Goldman (02/11, adocao em pequenas empresas), Deloitte (11/11 e 27/11), Omie (30/11), McKinsey custo da IA (30/11) e Anthropic (01/12, reposicao de vaga). Uso nao autorizado e politica de dados nao aparecem nos 30 dias. Diferenca relevante em relacao a 27/11 -- Todo mundo usa, quase ninguem ganha: a decisao e a politica de uso e dados, nao adotar IA nem medir retorno.
+
+----------------------------------------------------------------------
+
+CANDIDATA 7 -- Buffett morre 74 dias depois de deixar a presidencia do conselho, e a Berkshire mal se mexe: a sucessao foi feita em etapas com ele vivo
+Linha / tipo / area de decisao: 6 / noticia empresarial / estrategia
+Fato central: em 01/12/2026, a Berkshire Hathaway anunciou a morte de Warren Buffett, aos 96 anos, como presidente emerito do conselho. Greg Abel ja era CEO, e Howard Buffett presidia o conselho desde setembro de 2026. As acoes classe B cairam cerca de 1% no after-hours. No anuncio da aposentadoria, em maio de 2025, as classe A tinham caido 4,9% num pregao.
+Datas: publicacao 01/12/2026 (comunicado) e 02/12/2026 (g1) | fato 01/12/2026 | por que agora: aconteceu ontem e e o assunto de negocios do dia.
+Afirmacoes essenciais:
+ A1. Morte, aos 96 anos, como presidente emerito | Fonte: Berkshire Hathaway, comunicado -- https://www.berkshirehathaway.com/dec0126.pdf | Trecho: 'Berkshire Hathaway Inc. announced that Warren E. Buffett, its Chairman Emeritus, passed away peacefully today at the age of 96.' | Acesso: texto integral (PDF via curl) | Origem: original
+ A2. Saida da presidencia do conselho em setembro de 2026; Howard Buffett preside o conselho | mesma fonte | Trecho: 'Howard Buffett, Chairman of Berkshire's Board of Directors, said: ... As my father said in September 2026 at the time he retired as Chairman, the company is in excellent hands.' | Acesso: texto integral | Origem: original
+ A3. Abel ja era CEO, e as transicoes estavam concluidas | Fontes: o mesmo PDF ('A tribute to Warren from Chief Executive Officer Greg Abel is attached.') e Yahoo Finance/24/7 Wall St. -- https://finance.yahoo.com/markets/stocks/articles/warren-buffett-passes-just-74-002244443.html | Trecho: 'Buffett handed the CEO job to Greg Abel, his longtime handpicked successor, in 2025. His son Howard Buffett replaced him as chairman in September 2026. Both transitions were finished before his death' | Acesso: texto integral | Origem: original (PDF) e reproducao de Axios/NPR/WSJ (Yahoo)
+ A4. Reacao do mercado | Fonte: Yahoo Finance -- https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html | Trechos: 'Berkshire Hathaway (BRK.B) shares slipped about 1% in after-hours trading Tuesday' e 'Buffett's retirement announcement cut Class A shares, Berkshire's pricier stock class, by 4.9% in one session.' | Acesso: texto integral | Origem: apuracao de portal secundario, que cita Reuters, CNBC e AP
+Afirmacoes acessorias:
+- Testamento destina cerca de 99,5% do patrimonio a filantropia (g1 -- https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml, via RSS).
+- Participacao de 13,7% vai a quatro fundacoes ate 2034 (Yahoo, citando CNBC).
+- Carta de Abel.
+- O "74 dias" do titulo e conta do Yahoo/24-7 Wall St.; conferir a data exata da saida da presidencia do conselho.
+Limitacoes:
+- O after-hours tem volume baixo, e o pregao de 02/12 ainda nao foi medido.
+- A comparacao -4,9% x -1% mistura classes de acao (A x B) e nao isola outros fatores.
+- A Berkshire e companhia aberta com conselho e sucessor preparado por anos; a distancia de escala para PME e enorme.
+Divergencias:
+- Posse de Abel: "2025" (24/7 Wall St.) x "since Jan. 1" (outro artigo). Compativel com anuncio em 2025 e posse em 01/01/2026, mas sem documento oficial lido. Situacao: aberta.
+- After-hours: -0,88% x "about 1%". Resolvida: arredondamento.
+Bloqueios de acesso: https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html -- 403 | https://www.stocktitan.net/news/BRK/berkshire-hathaway-announces-the-passing-of-warren-e-buffett-its-1djkl9xw2plc.html -- 403.
+Avaliacao 1 RELEVANCIA: passa. Personagem conhecido de todo gestor brasileiro, fato de ontem.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para A1 a A3 (original). A4 depende de portal secundario, e o pregao de 02/12 deve ser conferido.
+Avaliacao 3 APLICACAO (preliminar): separar e antecipar tres sucessoes enquanto o fundador esta presente: quem toca a empresa, quem tem o controle ou preside o conselho e para onde vai o patrimonio. O teste e o que acontece quando o fundador sai de vez. Limites: PME raramente tem conselho, e o patrimonio envolve herdeiros. O mecanismo (transicao em etapas, com o fundador vivo) e transferivel. Dado de contexto possivel para a Etapa 2: FDC/Evermonte, Board Trends Brazil 2027 (ver o BANCO), segundo o qual so 13,5% dos conselheiros de empresas fechadas relatam plano de sucessao estruturado.
+Repeticao: comparada com 03/11 (Apple, "sucessao planejada com a empresa no auge..."), 18/11 ("Sucessao virou alvo", fundo para empresas sem sucessor), 26/11 (Nvidia, "Onze dias sem o fundador") e 01/12 (Louis Vuitton, descartada). Diferenca relevante em relacao a 03/11 -- Recorde de receita, margem menor: ali a tese era o momento da troca de CEO. Aqui a decisao e separar sucessao de gestao, de controle e de patrimonio, em etapas e com o fundador vivo. O roteiro deve evitar repetir "planeje a sucessao no auge". Diferenca em relacao a 26/11 -- Onze dias sem o fundador: la a saida do fundador foi abrupta e revertida; aqui e a transicao concluida.
+
+----------------------------------------------------------------------
+
+CANDIDATA 8 -- Prada deixa de dar o proprio nome ao grupo: a holding vira "1913 Group" depois de comprar a Versace
+Linha / tipo / area de decisao: 6 / noticia empresarial / estrategia
+Fato central: o Prada Group passa a se chamar 1913 Group, com efeito imediato. Segundo o comunicado, a mudanca reflete o portfolio ampliado (Prada, Miu Miu, Church's, Car Shoe, Versace, Marchesi 1824 e Luna Rossa) e preserva a identidade de cada marca.
+Datas: publicacao 01/12/2026 | fato 01/12/2026 | por que agora: anuncio de ontem.
+Afirmacoes essenciais:
+ A1. Mudanca de nome, com efeito imediato | Fonte: Prada Group, press release -- https://www.pradagroup.com/en/news-media/news-section/26-12-01-1913-group.html | Trecho: 'Prada Group ... today announces that it will be changing its name to 1913 Group, effective immediately. The new identity reflects the evolution of the Group and its expanded global portfolio' | Acesso: texto integral (curl) | Origem: original
+ A2. Sete marcas, com identidade preservada | mesma fonte | Trecho: 'Bringing together Prada, Miu Miu, Church's, Car Shoe, Versace, Marchesi 1824 and Luna Rossa, 1913 Group enters this next chapter with a shared sense of purpose - uniting its distinctive brands and businesses while preserving their unique identity and heritage.' | Acesso: texto integral | Origem: original
+ A3. A mudanca segue a compra da Versace e separa o grupo das marcas; a marca Prada responde por cerca de dois tercos da receita | Fonte: CNBC -- https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html | Trecho (resumo do buscador): 'follows Prada's Dec. 2025 acquisition of Versace ... intended to distinguish the parent group from its individual brands' e 'roughly two-thirds of group net revenue in 2025' | Acesso: trecho de busca | Origem: apuracao propria (CNBC)
+Afirmacoes acessorias:
+- A acao segue listada como "1913 HK" em Hong Kong.
+- O nome homenageia a primeira loja, de 1913.
+Limitacoes:
+- O comunicado nao explica a razao estrategica alem de "evolucao do grupo".
+- A leitura "para a Versace nao parecer subordinada" e interpretacao de imprensa.
+- Nada muda para o consumidor.
+Divergencias: nenhuma.
+Bloqueios de acesso: cnbc.com -- 403 | us.fashionnetwork.com -- 403 (Cloudflare).
+Avaliacao 1 RELEVANCIA: passa com ressalva. A marca e conhecida, mas o movimento e corporativo e de baixo impacto factual.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o fato (A1 e A2, original). Insuficiente para o porque (A3, so trecho de busca), e e o porque que sustenta a tese.
+Avaliacao 3 APLICACAO (preliminar): para quem compra ou cria uma segunda marca, decidir se a empresa-mae continua com o nome da marca principal ou adota um nome neutro de grupo. A decisao afeta a atracao de gente para as outras marcas e a percepcao da marca comprada como "filial". Serve a grupos de franquia, redes com varias bandeiras e industrias com mais de uma linha. Limite: na PME a holding e quase invisivel ao cliente.
+Repeticao: nenhuma pauta de arquitetura de marca ou holding nos 30 dias.
+
+======================================================================
+
+DESCARTADAS (titulo | fonte | motivo)
+- Americanas usa IA para recomendar prioridades ao gerente e montar escalas (Black Friday 2026) | Mercado&Consumo 25/11 | evidencia insuficiente: release unico, sem resultado medido, e o ganho de 25% e projecao. Fica perto da moral "IA na loja" ja usada (KaBuM 26/11, Walmart 25/11, Omie 30/11).
+- Savegnago oferece escala 12x36 ou 5x2 em loja nova de Campinas | Mercado&Consumo 30/11 | limite de 1 por subtema (fim da 6x1): a Portaria 2.041 (Candidata 2) tem informacao nova de alcance geral. Pode servir de exemplo complementar. A ressalva juridica da 12x36 depende de um unico artigo de opiniao (Migalhas).
+- APAS: 78% dos supermercados pequenos sem plano de continuidade; IA mais no marketing que na operacao | Exame 01/12 | a tese de continuidade repete "O apagao que veio de dentro" (16/11). Angulo de IA enviado ao banco.
+- HBR "How to Flatten Your Organization in the AI Era" | HBR | paywall (documento parcial), os principios nao estao acessiveis; perto de "O corte sanfona" (27/11).
+- Reforma tributaria em medias empresas | Seja Relevante 15/10 | publicacao antiga e tema tributario saturado no historico.
+- Ford encerra a montagem em Colonia (Alemanha) em jun/2028 | Ford (From the Road), BBC, g1 01/12 | repeticao: mesmo fato e mesma fonte original ja aprovados em 01/12 ("O investimento passado nao decide sozinho"), com tese de custo afundado. O angulo "como fechar" nao traz informacao nova suficiente.
+- ABB mantem o fechamento da fabrica de Contagem (~300 empregos) | Diario do Comercio 24/11, Hoje em Dia e ND Mais 01/12 | fora da janela da linha 7: o fato foi comunicado em 12/11 e noticiado em 24/11. O desdobramento de 01/12 ("decisao e final" e recolocacao) nao muda a decisao, e o motivo (tarifa x estrategia) e disputado.
+- Caged de outubro: saldo de 3.271 vagas, pior mes de 2026 | reproducoes do MTE (98 FM Natal, Space Money) 30/11 | repeticao: o mesmo fato, com os mesmos numeros, esteve em roteiro de saidas/2026-12-01 nas versoes 1 a 4 do dia (fonte DGABC/Estadao Conteudo) e saiu na reexecucao. Nao ha confirmacao de gravacao ou publicacao, mas o fato ja foi produzido. A nova aplicacao proposta (contratar para a 5x2) e inferencia do subagente, nao esta na fonte (o ministro nega efeito da 6x1). Os numeros vem de uma unica origem (release do MTE em reproducao), e o sumario do MTE deu 404.
+- PMI industrial de novembro em 43,4, menor desde maio/2020 | Space Money/Reuters 01/12 | a decisao (negociar reajuste de insumo) repete 03/11 (IGP-M) e 19/11 (ICEI); a industria ja apareceu em 04/11, 10/11 e 19/11; o release original da S&P Global nao foi localizado.
+- BoF-McKinsey State of Fashion 2027 | CAF (reproducao) 30/11 | evidencia insuficiente: faltam metodo e amostra (McKinsey bloqueada); enviado ao banco.
+- FDC/Evermonte Board Trends Brazil 2027: so 13,5% das empresas fechadas tem plano de sucessao | Seja Relevante 23/11 | limite de 1 por subtema (sucessao), com a Candidata 7 (Buffett) tendo o fato do dia; gancho proprio moderado. Enviado ao banco como dado de contexto.
+- Parker Hannifin fecha a fabrica de Jacarei | portais regionais | fato antigo (jul-ago/2026) republicado como novo.
+- Hugo Boss: Frasers indica novo CEO a partir de 01/01/2027 | FashionUnited | anuncio de 12/11, fora da janela.
+- Marisa reduz de 14 para 5 diretorias e fecha a flagship | NeoFeed 05/11 | fora da janela.
+- Vetorial (MS) paralisa usina de gusa (~220 empregos) | Midiamax | fato de 04-06/11, fora da janela.
+- Correios PDV de 15 mil | varios | fatos de dez/2025 a abr/2026, nada novo.
+- Intel corta TI global | IBTimes/Inc | rodada de 16-18/11, fora da janela e sem numero.
+- Remy Cointreau e Teva (listadas por rastreador de layoffs em 25/11) | ailayoffs | sem fonte original de corte novo; o rastreador mistura datas.
+- Bosch corta mais 750 na Alemanha | anews/Qatar Tribune | 05/11, fora da janela.
+- "Multinacionais que saem do Brasil" (Kohler, Isover e outras) | Portal Tempo Novo/agenciagbc | fechamentos antigos reciclados; fonte fraca.
+- L.L.Bean sai do Japao | metaintro (agregador) | marca pouco conhecida no Brasil, sem fonte primaria.
+- Trocas de CEO (Air India Express, Adobe, BARTEC, iC Consult, Protara) | press releases | anuncios antigos ou empresas sem relevancia para o publico.
+
+======================================================================
+
+TRIAGEM (resultados apenas encontrados, sem avaliacao)
+- QI Tech compra Finaxis | Brazil Journal 01/12
+- Khal capta R$ 10 mi (agentes de IA para call center) | Brazil Journal 01/12
+- Porto Saude recebe aporte do IFC para crescer entre PMEs | NeoFeed 30/11
+- Oxxo amplia foodservice e estreia Pague e Pegue | Mercado&Consumo 02/12
+- Dasa amplia parceria com Uber (+35% no atendimento domiciliar) | Mercado&Consumo 01/12
+- C6 Bank entra em beneficios corporativos | Mercado&Consumo 01/12
+- Lopes Supermercados com autoatendimento nas 32 lojas | Mercado&Consumo 25/11
+- Unilever lanca Omo e Comfort exclusivos do Supermercados BH | Exame
+- Elgin amplia fabricas robotizadas | Exame
+- "Gigante paranaense supera meta e alcanca R$ 75 bi" | Exame
+- Ada e Cia de Talentos se fundem | Exame
+- Mubadala faz OPA da Kepler Weber; OPA da Desktop | Dealflow/NeoFeed
+- HBR "The Ripple Effects of Gratitude" | HBR 01/12
+- GV-executivo "Por que projetos de IA agentica falham nas empresas brasileiras?" | GV-executivo v.25 n.4 (data nao confirmada)
+- "Exportar pode tornar a empresa mais competitiva no Brasil" | Seja Relevante 30/11
+- PIB do 3o tri de 2026 | IBGE | sai hoje as 9h, depois desta rodada
+- NFIB Small Business Optimism de novembro | NFIB | deve sair em 08/12
+- Portarias complementares da 6x1 (regimes especiais) | InfoMoney, JOTA | anunciadas para ate 02/12
+- Interoperabilidade do PAT (Decreto 12.712/2025) | Pluxee, VHSYS | prazo ja passou
+- Fundo de Compensacao de Beneficios de ICMS | escritorios | habilitacao ate 31/12/2028
+- Desenrola Empresas / Pronampe | blogs | sem fonte oficial
+- Editais PGFN/RFB 4 e 5/2026 ate 29/12 | escritorios | publico restrito
+- e-BEF ate 31/12 | Contabeis | ja usado em 13/11
+- IPC-S de novembro +0,48% | Space Money
+- McKinsey "The AI readiness gap" e "How cash optimization can make AI pay for itself" | McKinsey RSS
+- Zendesk CX Trends 2027 | Exame
+- Natal 2026: 86,7% dos lojistas do DF esperam vender mais | Fecomercio-DF
+- Fiep lanca Sondagem Industrial 2026/2027 | radios do PR
+- Serasa Experian: PMEs apontam ma gestao financeira como causa de fechamento | noticias de 01/12 (so trecho de busca)
+- Amazon corta "algumas centenas" de vagas e emite US$ 13 bi em conversiveis | GeekWire 01/12
+- SpaceX e Tesla perto de fusao so em acoes | Fortune/WSJ 01-02/12
+- Advance (Conde Nast) compra a Lindblad Expeditions | WSJ/Zacks 30/11-01/12
+- HP: memoria passa a ~40% do custo de materiais de um PC | 247wallst/Yahoo 25/11
+- Micron preve escassez de memoria ate 2028 | WSJ 01/12
+- ASR Nederland preve encolher 15% do quadro com IA | WSJ 01/12
+- Norse Atlantic pede falencia | WSJ 01/12
+- Poundstretcher a venda e risco para a Poundland | BBC 28/11-01/12
+- Singapore Airlines e Tata investem na Air India | WSJ 02/12
+- Johnson & Johnson reduz guidance pela compra da Ollin | WSJ 01/12
+- Jensen Huang depoe no Congresso dos EUA | g1/BBC/WSJ 01-02/12
+- Tencent pode desviar compras da Nvidia para chips chineses | FourWeekMBA 02/12
+- Stellantis Sochaux corta 500 temporarios | iux24 24-25/11
+- N Sports enxuga equipe | Maquina do Esporte 30/11
+- Metamat demite 47 na liquidacao | muvucapopular 30/11
+- Casas Bahia adia o balanco do 3T para 10/12 | SpaceMoney
+- Nestle e Unilever Nigeria vendem negocios | BusinessDay NG 30/11
+- Merck vai fabricar no Brasil o 2o remedio mais vendido do mundo | NeoFeed 01/12
+(47 itens)
+
+======================================================================
+
+LINHAS VAZIAS
+Nenhuma linha ficou vazia de busca. Duas linhas terminaram sem candidata no rascunho:
+- Linha 3 (macro): Caged de outubro descartado por repeticao e PMI industrial descartado por decisao repetida. O PIB do 3o tri sai hoje as 9h (ver o cabecalho).
+- Linha 7 (cortes): Ford descartada por repeticao (aprovada em 01/12) e ABB fora da janela. Consultas sem resultado util na janela: "demissoes empresa anuncia corte dezembro 2026", "PDV novembro dezembro 2026", "varejista fecha lojas Brasil dezembro 2026", "startup brasileira layoff novembro 2026", e buscas por Natura, Ambev, Vale, Magalu, Renner, Azul, Gol, Americanas, Casas Bahia, Oi, Nestle, Unilever e Heineken. O buscador devolveu sobretudo material antigo ou reciclado.
+Observacoes da linha 1: nenhum caso brasileiro dos ultimos 7 dias com efeito medido. Consultas: "empresa brasileira usa IA reduz tempo", "varejista adota tecnologia ruptura", "Banco Central Pix novidade empresas dezembro 2026".
+
+======================================================================
+
+ENVIADO AO BANCO (banco/conteudos-gestao.md)
+- FDC/Evermonte, Board Trends Brazil 2027 (23/11/2026)
+- BoF-McKinsey, The State of Fashion 2027 (30/11/2026)
+- APAS, Pesquisa de Tecnologia e Inovacao 2026 (via Exame, 01/12/2026)
+
+======================================================================
+
+BLOQUEIOS DE ACESSO (consolidado)
+- https://mitsloanreview.com.br/ -- Cloudflare (curl) / 403 (WebFetch)
+- https://www.insper.edu.br/pt/insper-conhecimento -- Akamai "You don't have permission"
+- https://www.revistadom.com.br/ -- dominio nao e o da Revista DOM/FDC; URL correta nao localizada
+- HBR (flatten, gratitude) -- paywall; https://hbr.org/feed -- 404
+- https://sloanreview.mit.edu/feed/ -- 403 | https://www.nfib.com/feed/ -- 403
+- https://agenciadenoticias.ibge.gov.br/ -- desafio Cloudflare
+- https://www.gov.br/trabalho-e-emprego/.../sumario-executivo_outubro-de-2026.pdf -- 404
+- https://www.in.gov.br/leiturajornal?data=01-12-2026&secao=do1 -- Request Rejected
+- https://tmc.com.br/... (Caged) -- 403
+- mckinsey.com (State of Fashion e PDF) -- curl http 000 / WebFetch 503
+- planalto.gov.br (CLT, LC 123) -- curl http 000 (WebFetch abriu parcialmente)
+- cnbc.com (Buffett, Prada) -- 403 | stocktitan.net -- 403 | us.fashionnetwork.com -- 403
+- fromtheroad.ford.com -- 403 via curl (WebFetch abriu)
+- RSS de InfoMoney, Exame, Guardian e CNBC -- resposta vazia
+- Relatorio original Talk/inovabra -- nao localizado
