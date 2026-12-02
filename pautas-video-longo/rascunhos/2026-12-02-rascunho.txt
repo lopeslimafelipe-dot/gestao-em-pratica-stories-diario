@@ -1,0 +1,77 @@
+RADAR DE REPERCUSSAO -- ETAPA 1 (RASCUNHO) -- 2026-12-02 (quarta-feira)
+
+Checagem de repeticao (saidas/ de 22/11 a 01/12): PIB, petroleo/Ormuz, escala 6x1 (como assunto principal) e Grupo Fictor NAO foram pauta nos ultimos 10 dias.
+Descartado por repeticao: queda de 2,08% do Ibovespa em 01/12 apos a primeira fala de Trabuco na Febraban (o "efeito Trabuco" foi a pauta de 27/11).
+Obs.: WebFetch nao foi usado; os fatos foram conferidos pelos trechos de busca (WebSearch) de mais de um veiculo.
+
+======================================================================
+CANDIDATO 1 -- PIB do 3o trimestre: a economia deve ter a primeira queda desde 2021
+Fato: O IBGE divulga HOJE (02/12/2026, 9h de Brasilia) o PIB de julho a setembro de 2026. A mediana de 63 projecoes aponta recuo de 0,2% (outras estimativas vao de -0,07% a -0,3%; Itau -0,1%). Se confirmado, sera a primeira queda trimestral desde 2021. A previa do BC (IBC-Br) recuou 0,9% no trimestre, e a producao industrial caiu 2,2% (PIM/IBGE). A agropecuaria deve ter o pior desempenho (projecoes de -0,6% a -1,9%). Causas apontadas: Selic a 13,75%, endividamento das familias e investimento em queda. Contexto: o PIB cresceu 1,1% no 1o tri e 0,5% no 2o. O IBGE tambem revisa a serie desde 2025.
+Fonte: InfoMoney -- https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/
+Apoio: ISTOE -- https://istoe.com.br/pib-do-brasil-pode-registrar-primeira-queda-trimestral-desde-2021 | TV SIM Brasil -- https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/por-que-pib-deve-cair-pela-primeira-vez | Brasil em Folhas -- https://brasilemfolhas.com.br/2026/12/ibge-divulga-hoje-pib-com-previsao-de-queda-no-3-trimestre/
+Fonte oficial a conferir apos as 9h: Agencia IBGE Noticias -- https://agenciadenoticias.ibge.gov.br/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 5/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5
+TOTAL: 33/35
+Status: VENCEDOR DO DIA
+ATENCAO ETAPA 2 (OBRIGATORIO):
+ (a) Quando esta pesquisa foi feita (~06h de Brasilia) o numero oficial AINDA NAO tinha saido. A Etapa 2 so pode usar o resultado publicado pelo IBGE. Se o PIB vier ZERO ou POSITIVO, a manchete "primeira queda desde 2021" cai: o angulo vira "economia parou / perdeu forca". Nesse caso a gravidade cai para 3-4 e o score fica perto de 30. Continua vencedor, mas sem o gancho "queda".
+ (b) Conferir a revisao da serie: o 2o tri (0,5%) pode mudar.
+ (c) Angulo sugerido: juro alto -> crediario e investimento mais caros -> familia e empresa cortam -> PIB recua. Licao para o dono de PME: caixa, estoque enxuto, renegociar divida antes de precisar, nao expandir no credito caro.
+GUARDRAIL POLITICO: o fator "Polemica adjacente" pesou 5/5 (embate sobre juros e Banco Central, transicao na Fazenda, debate fiscal). O roteiro NAO comenta governo, ministro, partido nem BC como "culpado", e NAO toma lado no debate sobre a Selic. Juro entra so como MECANISMO economico.
+
+======================================================================
+CANDIDATO 2 -- Petroleo sobe quase 5% com petroleiros atingidos por minas em Ormuz
+Fato: Em 01/12/2026 os contratos futuros de petroleo subiram quase 5% com a escalada no Oriente Medio. Segundo a Marinha da Guarda Revolucionaria do Ira, tres petroleiros atingiram minas ao tentar sair do Estreito de Ormuz, com explosoes e incendios. No Brasil, segundo a Abicom, a gasolina da Petrobras esta 9% a 10% ACIMA da paridade de importacao, o que limita o repasse por enquanto. O diesel e mais exposto: o pais importa cerca de 25% do que consome. PETR4 subiu 1,47%. (Os patamares do Brent variam entre as fontes, ~US$ 95. NAO usar o "acima de US$ 105", que aparece em matéria com data inconsistente.)
+Fonte: Reuters via Investing.com -- https://br.investing.com/news/economy-news/petroleo-sobe-quase-5-com-recuperacao-da-demanda-einterrupcao-do-abastecimento-no-oriente-medio-2142016
+Apoio: Times Brasil -- https://timesbrasil.com.br/mundo/petroleo/petroleo-dispara-5-com-escalada-das-tensoes-no-oriente-medio/ | TV SIM Brasil -- https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/02/petroleo-sobe-us-95-ataque-estreito-ormuz
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 4/5
+- Polemica adjacente: 4/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 3/5
+- Identificacao com audiencia: 4/5
+TOTAL: 28/35
+Status: runner-up
+Obs.: a crise em Ormuz vem desde marco/2026 (menos novidade). Ha varios fatores concorrentes (paridade, defasagem, cambio). O diesel ja foi tema em 23/11 (fim da subvencao). Guardrail: sem comentar guerra/lados, so efeito no custo.
+
+======================================================================
+CANDIDATO 3 -- Fim da escala 6x1: a jornada de 42h e duas folgas comeca em 16/12
+Fato: A Emenda Constitucional 141 (promulgada em 16/10/2026) substitui a escala 6x1 pela 5x2 sem reducao salarial. A escala 6x1 com 44h semanais vale ate 15/12/2026. A partir de 16/12/2026 entram os dois dias de descanso e o teto de 42h semanais. O teto cai para 40h em 16/12/2027. Ha possibilidade de compensacao de jornada por acordo ou convencao coletiva. A Natura citou impacto da 6x1 previsto para dezembro.
+Fonte: InfoMoney -- https://www.infomoney.com.br/politica/fim-da-escala-6x1-ja-foi-aprovado-veja-quando-as-novas-regras-entram-em-vigor/
+Apoio: Agencia Senado -- https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude
+Score de Repercussao:
+- Frescor: 2/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 4/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 3/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5
+TOTAL: 27/35
+Status: runner-up (forte candidato para a semana de 14 a 16/12, quando o frescor sobe)
+Obs.: as datas e jornadas divergem um pouco entre as fontes (42h agora e 40h em 2027). Confirmar no texto da EC 141. Guardrail: nao opinar sobre a mudanca, so adaptacao operacional (escala, custo de hora, contratacao).
+
+======================================================================
+CANDIDATO 4 -- Grupo Fictor: administradora judicial e MP-SP pedem a falencia
+Fato: Em 01/12/2026 a administradora judicial (Laspro) pediu que a recuperacao judicial do Grupo Fictor vire falencia, por duvidas sobre a viabilidade do plano, e a suspensao da assembleia de credores de 04/12. O MP-SP fez o mesmo pedido e aponta passivo de R$ 6,87 bi (R$ 4,29 bi sujeitos a RJ) e indicios de esvaziamento patrimonial. Ainda nao ha decisao judicial.
+Fonte: Juristas -- https://juristas.com.br/noticias/apos-operacao-do-mp-administradora-judicial-pede-falencia-do-grupo-fictor/
+Apoio: Acionista -- https://acionista.com.br/fasa-fasa3-administradora-pede-suspensao-de-assembleia-e-falencia/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 2/5
+- Gravidade: 4/5
+- Polemica adjacente: 2/5
+- Volume de cobertura: 2/5
+- Clareza do angulo: 3/5
+- Identificacao com audiencia: 3/5
+TOTAL: 21/35
+Status: descartado (marca pouco conhecida do grande publico, caso com investigacao criminal em andamento)
