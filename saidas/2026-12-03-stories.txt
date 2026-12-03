@@ -1,0 +1,63 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- Quando o canal que traz o cliente não é seu
+"A Business Insider, site americano de notícias de negócios, anunciou na quarta, 2 de dezembro, o corte de 25% do quadro. Segundo a Al Jazeera, o site sofre com a queda de visitas desde que os buscadores passaram a resumir as notícias com inteligência artificial. Num memorando divulgado pelo site Semafor, o presidente da empresa diz que ela vai ficar menor e apostar em 🟡`newsletters, eventos ao vivo e uma assinatura premium no início de 2027`🟡. Uma leitura possível: quando o canal que traz o cliente pertence a outra empresa, a regra pode mudar sem você decidir nada. É mídia, nos Estados Unidos; serve de alerta, não de receita. 🟡`Vale comparar quanto das suas vendas chega por canais que você não controla com quantos clientes você consegue chamar direto`🟡."
+Duracao: 129 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Al Jazeera (apuração própria e memorando do CEO divulgado pela Semafor) -- https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs
+Data: publicacao 02/12/2026 | fato 02/12/2026
+
+ROTEIRO 2 -- O credor pequeno espera mais
+"O Grupo Dolly, de refrigerantes, pediu recuperação extrajudicial na Justiça de São Paulo na terça, 1º de dezembro. Segundo o site Seu Dinheiro, com base em documento obtido pelo Broadcast, o plano cobre 88 milhões de reais em dívidas trabalhistas e com micro e pequenas empresas. A dívida com o Fisco, de 15,7 bilhões, fica de fora, porque a lei não permite incluí-la. A proposta para 🟡`micro e pequenas empresas sem garantia é desconto de 65%, cinco anos de carência e 40 parcelas semestrais`🟡. O plano ainda precisa da adesão de mais da metade dos créditos. Uma leitura possível: neste plano, o credor pequeno sem garantia espera anos pra começar a receber. 🟡`Vale comparar o que um único cliente te deve, sem garantia, com o tempo que o seu caixa aguenta esperar`🟡."
+Duracao: 132 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Seu Dinheiro (com base em documento obtido pelo Broadcast) -- https://www.seudinheiro.com/2026/empresas/uma-garrafa-nao-comporta-tudo-o-pedido-de-recuperacao-extrajudicial-do-grupo-dolly-ccgg/
+Data: publicacao 02/12/2026 | fato 01/12/2026 (protocolo do pedido)
+
+ROTEIRO 3 -- O trimestre que a média do ano esconde
+"O IBGE divulgou na quarta, 2 de dezembro, que 🟡`o PIB caiu 0,4% no terceiro trimestre em relação ao segundo`🟡, já descontado o efeito da época do ano. Caíram o comércio, 1,3%, e o investimento, que inclui máquinas e construção, 0,7%. A indústria cresceu. Mesmo assim, de janeiro a setembro, o PIB ainda acumula alta de 1,9%. Uma leitura possível: a média do ano pode esconder uma virada recente. É um trimestre só, e é o país inteiro; o seu setor pode estar em outro ritmo. Pra quem fecha o orçamento de 2027, 🟡`vale comparar o ritmo das suas vendas nos últimos três meses com a média do ano antes de definir a meta`🟡."
+Duracao: 114 palavras, ~50 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: IBGE, Contas Nacionais Trimestrais 3º tri/2026 (PDF oficial) -- https://biblioteca.ibge.gov.br/visualizacao/periodicos/2121/cnt_2026_3tri.pdf
+Data: publicacao 02/12/2026 | fato: 3º trimestre de 2026 (julho a setembro)
+
+ROTEIRO 4 -- Quem sai por causa do chefe
+"O Guia Salarial 2027 da Michael Page, consultoria de recrutamento, publicado em outubro, ouviu 5.762 profissionais e 1.955 empresas no Brasil. Na decisão de sair do emprego, o salário fica em terceiro lugar: 🟡`à frente vêm a falta de perspectiva de crescimento, com 69%, e a liderança desmotivadora, com 60%`🟡. Já entre as empresas, só 4% dizem que a principal estratégia pra reter gente se apoia na liderança. A consultoria não informa como a amostra foi formada, e a pesquisa mede opinião; não prova o que reduz a rotatividade. Pra quem fecha o orçamento de pessoal de 2027, 🟡`vale comparar quantos saíram por salário com quantos saíram por chefe ou falta de crescimento`🟡, antes de decidir onde pôr o dinheiro."
+Duracao: 120 palavras, ~52 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Michael Page, release do Guia Salarial 2027 (PR Newswire) -- https://www.prnewswire.com/br/comunicados-para-a-imprensa/guia-salarial-2027-revela-que-salario-abre-a-porta-mas-nao-e-ele-que-segura-302913030.html
+Data: publicacao 19/10/2026 | fato: pesquisa de 2026 (período de coleta não informado)
+
+ROTEIRO 5 -- O que vai junto com a loja
+"A Havan anunciou na quarta, 2 de dezembro, a primeira operação fora do Brasil. Segundo a Exame, o plano prevê 🟡`cerca de 250 milhões de dólares para até oito megalojas no Paraguai`🟡, em etapas e ainda sem cronograma. A rede pretende levar parte da estratégia que usa aqui: 🟡`financiamento sem juros nas compras e cartão de crédito próprio`🟡. Em entrevista anterior à Exame, Luciano Hang disse que zerar a dívida bancária permitiu manter os investimentos. Por enquanto, é anúncio, não loja aberta. Uma leitura possível: abrir em outro mercado é testar se o que faz o cliente comprar funciona lá também. 🟡`Antes de abrir em outra praça, vale comparar o que faz seu cliente comprar hoje com o que você consegue repetir lá`🟡."
+Duracao: 123 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame (apuração própria; coletiva com o governo do Paraguai) -- https://exame.com/negocios/havan-de-luciano-hang-vai-investir-r-13-bilhao-para-abrir-ate-8-megalojas-no-paraguai/
+Data: publicacao 02/12/2026 | fato 02/12/2026
+
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+PENDENTE 1 -- 31 de dezembro é o fim do aviso, não do prazo
+"Quem usa benefício fiscal federal da lista da Receita, a mesma da declaração chamada Dirbi, precisa olhar uma data. Segundo a Instrução Normativa 2.341, até 31 de dezembro a Receita só avisa quem tem irregularidade. Depois começa a intimação: 🟡`a empresa tem 30 dias úteis pra regularizar; se não regularizar, pode perder o benefício`🟡 e pagar os tributos desde o início da irregularidade, com acréscimos. Entre os requisitos estão tributos federais e FGTS em dia, CNPJ regular e adesão ao Domicílio Tributário Eletrônico, a caixa postal da Receita. Ou seja, 31 de dezembro não é o prazo pra cumprir: é o fim do período só de aviso. 🟡`Com o contador, vale comparar o que já apareceu na sua caixa postal com o que dá pra resolver em 30 dias úteis`🟡."
+Duracao: 130 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: IN RFB 2.341/2026 (cópia impressa da página oficial normas.receita.fazenda.gov.br) -- https://rotadajurisprudencia.com.br/wp-content/uploads/2026/09/norma-15.pdf ; IN RFB 2.332/2026, texto consolidado (LegisWeb) -- https://www.legisweb.com.br/legislacao/?id=497602
+Data: IN 2.332 publicada no DOU em 01/07/2026, em vigor em 01/09/2026 | IN 2.341 publicada no DOU em 01/09/2026 | período só de aviso: 01/09 a 31/12/2026 | a partir de 2027: intimação com 30 dias úteis para regularizar
+Falta conferir: os requisitos do art. 2 (tributos federais, FGTS, CNPJ e adesão ao DTE) e a lista do art. 3 (Anexo Único da IN 2.198, a da Dirbi) da IN 2.332 só foram lidos em compilação de terceiro (LegisWeb). Conferir no DOU de 01/07/2026 ou no normas.receita.fazenda.gov.br. Se o DTE não for requisito no texto oficial, a frase dos requisitos sai e o fechamento passa a falar em pendências na Receita, não na caixa postal.
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 4] "Na sua empresa, quem saiu no último ano saiu mais por:" Opções: Salário / Chefe / Falta de crescimento / Não sei.
+2. [Pergunta/Participacao, Roteiro 1] "Se o Google ou o Instagram parasse de te mandar cliente, quantos você conseguiria chamar direto? Me conta qual canal é só seu."
+3. [Virar Historia, Roteiro 2 -> Quadro Branco] Desenhar os credores do plano da Dolly em colunas, só com o que o Seu Dinheiro informou: trabalhistas até 150 salários mínimos (30% de desconto, até 36 meses), trabalhistas acima disso (65% de desconto), micro e pequenas empresas sem garantia (65%, cinco anos de carência, 40 parcelas semestrais) e o Fisco, fora do plano. Sem conta de valor recebido e sem previsão sobre o desfecho.
+
+============================================================
+OBSERVACOES DE APURACAO
+- Totais: encontrados triados 46 pela Etapa 1 (fora da conta) | avaliadas nesta etapa 8 = prontos 5 + pendentes 1 + descartadas 2. Outras 43 candidatas foram descartadas na Etapa 1 e seguem registradas no histórico (C09 a C51), fora desta conta.
+- Roteiro 1 (Business Insider): PRONTO. A1-A4 em texto integral da Al Jazeera (apuração própria + memorando via Semafor). A ligação com a IA nos buscadores é atribuída à Al Jazeera. Diferença relevante em relação a 27/11 -- A resposta da IA ganhou vitrine paga e 16/11 -- O cliente pergunta para a IA: lá a mudança era na vitrine; aqui é a decisão de quem perdeu o canal (relação direta).
+- Roteiro 2 (Dolly): PRONTO. A1-A4 em texto integral do Seu Dinheiro, com base em documento obtido pelo Broadcast. Credores MPE não chamados de fornecedores (a fonte não diz). Diferença relevante em relação a 23/11 -- Quem financia o calote (carteira inadimplente) e 02/12 -- O prazo do fornecedor também é crédito (lado do comprador): aqui é o que o credor pequeno sem garantia recebe numa reestruturação.
+- Roteiro 3 (PIB): PRONTO. A1-A4 no PDF oficial do IBGE (texto integral). "Primeira queda desde 2021" retirada (não conferida). Diferença relevante em relação a 17/11 (IBC-Br) e 26/11 -- O recorde que olha pra trás: dado oficial novo, com comércio e investimento, e decisão nova (ritmo recente x média do ano na meta de 2027).
+- Roteiro 4 (Michael Page): PRONTO. A1-A3 no release da autora (texto integral). Publicação de 19/10 dita com data; gancho é o orçamento de pessoal de 2027. Limites de amostra e de causalidade ditos no roteiro. Sem repetição.
+- Roteiro 5 (Havan): PRONTO. A1-A4 em texto integral da Exame. Retirados: área por loja (divergência 30 mil x 80 mil m²), nome do presidente paraguaio e contexto político. Diferença relevante em relação a 09/11 (megaloja 200): lá abrir no Brasil; aqui internacionalizar e replicar o crédito.
+- Pendente 1 (IN 2.332/2.341): prazo e procedimento conferidos em cópia da página oficial da Receita; requisitos e lista da IN 2.332 só em compilação de terceiro.
+- Descartadas: Macy's 3T26 -- 8-K SEC -- a comparação Reimagine x resto da rede não prova efeito do investimento e tem base ambígua; o ângulo de receita além da venda é distante de PME.
+- Descartadas: Globo 3T26 -- Tela Viva -- repete a moral e a decisão de 27/11 (Mais pedidos, mesmo caixa) e a série receita sobe, margem cai.
+- Quantidade: 5 prontos x meta 6. Acima do mínimo de 4; sem busca complementar. Causa da diferença: repetição de tese (Globo) e evidência (IN em compilação; Macy's ambígua).
+- Historico: publicação não confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: propmark.com.br 403 (acessória); normas.receita.fazenda.gov.br sem o ato da IN 2.332 na consulta; agência de notícias do IBGE bloqueada (Etapa 1; contornada pelo PDF); Semafor e Broadcast não abertos (originais citados pelas reportagens).
+- Registro completo: apuracao/2026-12-03-apuracao.txt

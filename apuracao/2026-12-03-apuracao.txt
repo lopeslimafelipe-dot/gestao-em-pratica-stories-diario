@@ -1,0 +1,220 @@
+APURACAO -- ETAPA 2 -- 2026-12-03 (quinta-feira) -- versao v1 (primeira execucao do dia; manual v3.3)
+Rascunho usado: rascunhos/2026-12-03-rascunho.txt, commit 5fc017db34cc27b71aa70aa789ca1cb2b94b4e8a
+Metodo: cada afirmacao essencial das 8 candidatas do rascunho foi reaberta nesta sessao (curl -sL --compressed; PDF do IBGE com pdftotext) e o trecho literal conferido no texto baixado. Consultas WebSearch desta etapa: 2 (texto oficial da IN 2.332 e Anexo Unico da IN 2.198). Sem busca complementar (5 prontos, acima do minimo de 4).
+As candidatas D1 (DHL) e D2 (FDC/CBS) e as demais 41 descartadas pela Etapa 1 (C09 a C51) nao foram reavaliadas: o registro e o motivo seguem no rascunho e no tsv.
+
+======================================================================
+PAUTA 1 (C03) -- Business Insider corta 25% e aposta em relacao direta com o leitor
+Linha / tipo / area de decisao: 6 / noticia empresarial / vendas -- dependencia de canal de aquisicao
+Fato central: a Business Insider (Axel Springer) anunciou em 02/12/2026 o corte de 25% da forca de trabalho, em meio a queda de trafego atribuida pela reportagem a buscadores que resumem noticias com IA; memorando do CEO (via Semafor) fala em empresa menor, conteudo em torno de jornalistas, newsletters, eventos ao vivo e assinatura premium no 1T27.
+Datas: publicacao 02/12/2026 (Al Jazeera, "Published On 2 Dec 2026") | fato 02/12/2026 ("announced on Wednesday") | por que agora: anuncio de quarta; decisao de canal atual.
+Afirmacoes essenciais (Fonte de todas: Al Jazeera -- https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs | Acesso: texto integral (curl) | Origem: apuracao propria + reproducao do memorando divulgado pela Semafor)
+ A1. Corte de 25% anunciado na quarta | Trecho: 'says it will lay off 25 percent of its workforce' ; 'The cuts announced on Wednesday' | sustentada
+ A2. Queda de trafego ligada a buscadores que resumem com IA (enquadramento da Al Jazeera) | Trecho: 'as it struggles with a drop in online traffic amid pressures from search engines switching to using artificial intelligence to sum up news' | sustentada (atribuida a Al Jazeera no roteiro)
+ A3. Newsletters e eventos ao vivo, por memorando do CEO divulgado pela Semafor | Trecho: 'according to an internal memo written by CEO Christian Baesler and shared by news website Semafor' ; 'The new product will double down on specific newsletters and live events.' | sustentada
+ A4. Empresa menor e assinatura premium no 1T27 | Trecho: 'Business Insider will become a "smaller company" as it carries out the new strategic plan, which will include a new premium subscription tier in the first quarter of 2027' | sustentada
+Afirmacoes acessorias (fora do roteiro): 5% de corte em maio/2026; cortes de midia nos EUA (Challenger, 5.559 ate outubro); estudos CJR/BBC.
+Limitacoes: numero absoluto de demitidos nao divulgado; a causa (IA nos buscadores) e enquadramento da reportagem, sem dado de trafego da propria empresa; memorando nao lido no original. Midia americana: lição apresentada como alerta, nao como regra ("serve de alerta, nao de receita").
+Divergencias: nenhuma.
+Bloqueios de acesso: Semafor nao tentado (memorando reproduzido pela Al Jazeera).
+4.1 RELEVANCIA: passa. Fato de 02/12, marca global de negocios, mudanca de modelo de aquisicao, nao so corte.
+4.2 EVIDENCIA: passa. Noticia empresarial com reportagem de apuracao propria cobrindo todas as afirmacoes essenciais, sem conflito; atribuida a Al Jazeera e a Semafor no roteiro.
+4.3 APLICACAO: responde ao problema do fato (o canal que trazia o publico deixou de trazer). Indicador: parcela das vendas vinda de canais de terceiros x clientes alcancaveis diretamente -- diagnostico, nao regra. Variaveis omitidas: custo de manter base propria, setor; nao invertem a recomendacao de medir. Nao presume consequencia comercial para o empresario ("a regra pode mudar" como leitura). Nao manda abandonar canal pago. Proporcional.
+4.4 REPETICAO: comparada com 27/11 (A resposta da IA ganhou vitrine paga), 16/11 (O cliente pergunta para a IA), 25/11 (Seu cliente ja tem outro conselheiro). Diferenca relevante em relacao a 27/11 -- A resposta da IA ganhou vitrine paga: la a mudanca era na vitrine do buscador; aqui e a reacao de uma empresa que perdeu o canal, e a decisao e medir a dependencia e a base propria. Teses de corte (saturadas) nao usadas.
+DESTINO: PRONTO. 129 palavras, ~56 s (2,3 palavras/s; estimativa).
+MAPA DO ROTEIRO:
+- "anunciou na quarta, 2 de dezembro, o corte de 25% do quadro" -> A1
+- "Segundo a Al Jazeera, o site sofre com a queda de visitas desde que os buscadores passaram a resumir as notícias com inteligência artificial" -> A2
+- "Num memorando divulgado pelo site Semafor, o presidente da empresa diz que ela vai ficar menor e apostar em newsletters, eventos ao vivo e uma assinatura premium no início de 2027" -> A3, A4
+- "site americano de notícias de negócios" -> trecho 'a business news publication owned by the German media group Axel Springer'
+- "quando o canal que traz o cliente pertence a outra empresa, a regra pode mudar..." -> interpretacao marcada ("Uma leitura possível")
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) vendas por canais que voce nao controla [1 variavel] x (2) clientes que voce chama direto [1 variavel]. OK.
+
+======================================================================
+PAUTA 2 (C05) -- Dolly: credor pequeno sem garantia leva 65% de desconto e 5 anos de carencia
+Linha / tipo / area de decisao: 7 / noticia empresarial / caixa -- credito a clientes sem garantia
+Fato central: o Grupo Dolly protocolou em 01/12/2026 pedido de recuperacao extrajudicial (R$ 88 mi: R$ 69,6 mi trabalhistas, R$ 19 mi com MPEs); divida fiscal de R$ 15,7 bi fora; MPEs sem garantia: -65%, 5 anos de carencia, 40 parcelas semestrais; adesao de 34%, abaixo dos >50% para homologar.
+Datas: publicacao 02/12/2026 ("datePublished 2026-12-02T21:52:54+00:00") | fato 01/12/2026 ("na terça-feira (1)") | por que agora: pedido desta semana, prazo de adesao correndo.
+Afirmacoes essenciais (Fonte de todas: Seu Dinheiro, Carolina Gama -- https://www.seudinheiro.com/2026/empresas/uma-garrafa-nao-comporta-tudo-o-pedido-de-recuperacao-extrajudicial-do-grupo-dolly-ccgg/ | Acesso: texto integral (curl) | Origem: reproducao de apuracao do Broadcast sobre documento do processo)
+ A1. Pedido na Justica de SP em 01/12; R$ 88 mi; Fisco fora | Trecho: 'No plano de recuperação extrajudicial do grupo, cabem R$ 88 milhões em dívidas trabalhistas e com pequenas empresas. Os R$ 15,7 bilhões que a empresa deve ao Fisco, não. É com esse plano que o grupo voltou à Justiça de São Paulo na terça-feira (1)' | sustentada
+ A2. A lei nao permite incluir tributos | Trecho: 'Os tributos ficam de fora porque a lei não permite incluí-los.' | sustentada
+ A3. Condicao das MPEs sem garantia | Trecho: 'Micro e pequenas empresas sem garantia: desconto de 65%, com cinco anos de carência e 40 parcelas semestrais.' ; 'Segundo o documento obtido pelo Broadcast' | sustentada
+ A4. Precisa de mais da metade para homologar | Trecho: 'Isso basta para pedir a recuperação, mas não para homologar o plano, porque a lei exige a adesão de mais de 50% do valor dos créditos.' | sustentada
+ A5. Grupo de refrigerantes (identificacao) | Trecho: 'Depois de oito anos em recuperação judicial, a fabricante do refrigerante tenta renegociar dívidas trabalhistas e com pequenas empresas' (linha fina) | sustentada
+Afirmacoes acessorias (fora do roteiro): R$ 69,6 mi trabalhistas e R$ 19 mi de MPEs; trabalhistas ate 150 SM com -30% e ate 36 meses (usado so na sugestao 3, com trecho: 'Trabalhistas até 150 salários mínimos: desconto de 30%, carência mínima de 30 dias após a homologação e pagamento em até 36 meses.'); RJ de 2018 encerrada em maio; pedido de falencia da PGFN e PGE-SP em julho; adesao de R$ 30,41 mi (34%).
+Limitacoes: plano nao lido nos autos; proposta pode mudar ate homologacao; a fonte nao diz que as MPEs sao fornecedores (o roteiro diz "micro e pequenas empresas"); pedido de falencia do Fisco segue em paralelo (risco, nao fato). "40 parcelas semestrais = ~20 anos" e conta da Etapa 1, nao usada.
+Divergencias: R$ 88 mi x R$ 88,6 mi (69,6 + 19) -- arredondamento, resolvida.
+Bloqueios de acesso: Estadao/Broadcast (pago) nao tentado.
+4.1 RELEVANCIA: passa. Marca conhecida; condicao concreta que atinge pequenas empresas credoras; pedido de 01/12.
+4.2 EVIDENCIA: passa. Texto integral de reportagem que reproduz documento obtido pelo Broadcast, atribuida no roteiro; sem conflito.
+4.3 APLICACAO: responde ao problema (credor pequeno sem garantia espera e recebe menos). Indicador: valor devido por um unico cliente sem garantia x folego de caixa para esperar -- diagnostico de concentracao. Variavel omitida que pode mudar a decisao: poder de barganha da PME para exigir garantia; o fechamento nao manda exigir garantia, so medir. Seguida literalmente nao induz erro. Nao presume que o plano sera aprovado (dito que depende de adesao).
+4.4 REPETICAO: comparada com 23/11 (Quem financia o calote), 02/12 (O prazo do fornecedor tambem e credito), 03/11 (Chilli Beans, recuperacao extrajudicial). Diferenca relevante em relacao a 23/11 -- Quem financia o calote: la a decisao era olhar o contas a receber em cliente ja negativado; aqui e o que o credor pequeno sem garantia recebe numa reestruturacao e a concentracao num unico cliente. Em relacao a 02/12: la o ponto de vista era o comprador. Mesma area (caixa/credito) dois dias seguidos: registrado; ponto de vista e decisao diferentes.
+DESTINO: PRONTO. 132 palavras, ~57 s.
+MAPA DO ROTEIRO:
+- "O Grupo Dolly, de refrigerantes" -> A5
+- "pediu recuperação extrajudicial na Justiça de São Paulo na terça, 1º de dezembro" -> A1
+- "Segundo o site Seu Dinheiro, com base em documento obtido pelo Broadcast" -> A3 (atribuicao)
+- "o plano cobre 88 milhões de reais em dívidas trabalhistas e com micro e pequenas empresas" -> A1
+- "A dívida com o Fisco, de 15,7 bilhões, fica de fora, porque a lei não permite incluí-la" -> A1, A2
+- "micro e pequenas empresas sem garantia é desconto de 65%, cinco anos de carência e 40 parcelas semestrais" -> A3
+- "O plano ainda precisa da adesão de mais da metade dos créditos" -> A4
+- "neste plano, o credor pequeno sem garantia espera anos pra começar a receber" -> interpretacao marcada, apoiada em A3 (5 anos de carencia)
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) o que um unico cliente deve, sem garantia [1 variavel com qualificador] x (2) tempo que o caixa aguenta esperar [1 variavel]. OK.
+
+======================================================================
+PAUTA 3 (C06) -- PIB do 3o tri cai 0,4%: comercio -1,3%, investimento -0,7%
+Linha / tipo / area de decisao: 3 / indice / estrategia -- premissa de vendas do orcamento 2027
+Fato central: IBGE, 02/12/2026: PIB -0,4% no 3o tri/2026 contra o 2o tri (com ajuste sazonal); comercio -1,3%; FBCF -0,7%; industria +1,0%; acumulado jan-set +1,9%.
+Datas: publicacao 02/12/2026 | fato: 3o tri/2026 | por que agora: dado oficial desta semana, no fechamento de orcamentos de 2027.
+Afirmacoes essenciais (Fonte de todas: IBGE, Contas Nacionais Trimestrais 3o tri/2026 -- https://biblioteca.ibge.gov.br/visualizacao/periodicos/2121/cnt_2026_3tri.pdf | Acesso: texto integral (curl + pdftotext) | Origem: original)
+ A1. PIB -0,4% com ajuste sazonal | Trecho: 'O Produto Interno Bruto (PIB) apresentou variação negativa de 0,4% na passagem do segundo para o terceiro trimestre de 2026, levando-se em consideração a série com ajuste sazonal.' | sustentada
+ A2. Comercio -1,3% | Trecho: 'caíram as atividades de Informação e comunicação (-2,3%), Comércio (-1,3%)' | sustentada
+ A3. FBCF -0,7%; industria +1,0% | Trechos: 'a Formação Bruta de Capital Fixo obteve queda de 0,7% em relação ao trimestre imediatamente anterior' ; 'Indústria cresceu 1,0% e os Serviços apresentaram uma variação de -0,4%' | sustentada
+ A4. Acumulado jan-set +1,9% | Trecho: 'De janeiro a setembro de 2026, o PIB acumulou crescimento de 1,9%.' | sustentada
+Afirmacoes acessorias (fora do roteiro): +1,1% contra 3o tri/2025; +2,0% em quatro trimestres; taxa de investimento 16,8%; revisao do 2o tri; "primeira queda desde 2021" (so reportagem; retirada); Copom 8-9/12 (trecho de busca; retirado).
+Limitacoes: um trimestre; agregado nacional; industria cresceu (dito no roteiro). "investimento, que inclui máquinas e construção" e explicacao simplificada de FBCF.
+Divergencias: contagem de "altas seguidas" (bases diferentes) -- aberta, acessoria, nao usada.
+Bloqueios de acesso: agenciadenoticias.ibge.gov.br (403/Cloudflare, Etapa 1) -- contornado pelo PDF.
+4.1 RELEVANCIA: passa. Dado oficial de 02/12.
+4.2 EVIDENCIA: passa. Todas as essenciais no documento original.
+4.3 APLICACAO: a recomendacao (comparar o ritmo dos ultimos 3 meses da propria empresa com a media do ano) responde ao fato ilustrado (media anual positiva com trimestre negativo). Nao usa o PIB como premissa direta da empresa e avisa que o setor pode estar em outro ritmo. Variaveis omitidas: sazonalidade da propria empresa (comparar 3 meses com a media pode refletir sazonalidade) -- nao inverte a recomendacao de comparar, mas registrada aqui; o fechamento fala em "ritmo", sem regra de corte. Proporcional.
+4.4 REPETICAO: assunto "freio" ja tratado (IBC-Br 17/11, PMC 16/11, PMS 18/11, confianca 19/11-25/11) e 26/11 (O recorde que olha pra trás). Diferenca relevante em relacao a 17/11 (IBC-Br, previa): dado oficial novo com comercio e investimento; e a decisao muda -- la e em 26/11 a pergunta era qual indicador olhar; aqui e comparar o ritmo recente das proprias vendas com a media do ano ao definir a meta 2027. Aplicacoes anteriores ("nao infle estoque", "refaca a conta sem juro caindo") nao repetidas.
+DESTINO: PRONTO. 114 palavras, ~50 s.
+MAPA DO ROTEIRO:
+- "o PIB caiu 0,4% no terceiro trimestre em relação ao segundo, já descontado o efeito da época do ano" -> A1
+- "Caíram o comércio, 1,3%, e o investimento, que inclui máquinas e construção, 0,7%" -> A2, A3
+- "A indústria cresceu" -> A3
+- "de janeiro a setembro, o PIB ainda acumula alta de 1,9%" -> A4
+- "a média do ano pode esconder uma virada recente" -> interpretacao marcada
+- "É um trimestre só, e é o país inteiro" -> limitacao
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) ritmo das vendas nos ultimos tres meses [1] x (2) media do ano [1]. OK.
+
+======================================================================
+PAUTA 4 (C07) -- Michael Page, Guia Salarial 2027: salario e o 3o motivo de saida
+Linha / tipo / area de decisao: 4 / pesquisa / pessoas -- orcamento de retencao 2027
+Fato central: release de 19/10/2026: 5.762 profissionais e 1.955 empresas; motivos de saida: falta de crescimento 69%, lideranca desmotivadora 60%, salario em 3o; so 4% das empresas baseiam a principal estrategia de retencao em lideranca.
+Datas: publicacao 19/10/2026 ("19 de outubro de 2026 /PRNewswire/") | fato: pesquisa de 2026, periodo nao informado | por que agora: dezembro e fechamento do orcamento de pessoal e reajustes de 2027; 45 dias da publicacao (dentro de 90); publicacao dita com data no roteiro.
+Afirmacoes essenciais (Fonte de todas: Michael Page via PR Newswire -- https://www.prnewswire.com/br/comunicados-para-a-imprensa/guia-salarial-2027-revela-que-salario-abre-a-porta-mas-nao-e-ele-que-segura-302913030.html | Acesso: texto integral (curl) | Origem: original (release da autora))
+ A1. Amostra e motivos de saida | Trecho: 'a remuneração cai para terceiro. À frente dela aparecem a falta de perspectiva de crescimento (69%) e a liderança desmotivadora (60%). A constatação é do Guia Salarial 2027, estudo anual da Michael Page, que ouviu 5.762 profissionais e 1.955 empresas em todo o país.' | sustentada
+ A2. 4% das empresas | Trecho: 'Questionadas sobre em que se baseia sua principal estratégia de retenção, apenas 4% apontam a liderança.' | sustentada
+ A3. Data | Trecho: 'SÃO PAULO , 19 de outubro de 2026 /PRNewswire/' | sustentada
+Afirmacoes acessorias (fora do roteiro): 62%/90% sobre peso da lideranca; politica salarial (30% acima do reajuste, 45% so dissidio); rotatividade >20% em 40% das empresas.
+Pesquisa: quem fez e financiou: Michael Page (recrutamento) | pesquisados: profissionais e empresas no Brasil; formacao da amostra nao informada | pais: Brasil | periodo: nao informado | tamanho: 5.762 + 1.955 | medido: opiniao declarada | desenho: descritivo; nao permite causalidade.
+Limitacoes: interesse comercial da autora; amostra possivelmente enviesada para profissionais qualificados; os 69%/60% e os 4% respondem a perguntas diferentes (o roteiro apresenta como dois lados, "Já entre as empresas", sem chamar de contradicao). Limites de amostra e causalidade ditos no roteiro.
+Divergencias: 44% (reportagem) x 30% (release) para aumento acima do reajuste -- resolvida pelo original; numero nao usado.
+Bloqueios de acesso: nenhum.
+4.1 RELEVANCIA: passa com gancho de calendario (orcamento de pessoal 2027), nao de novidade; a data de outubro e dita.
+4.2 EVIDENCIA: passa para os numeros (release original); metodo incompleto registrado e dito.
+4.3 APLICACAO: a recomendacao (separar quem saiu por salario de quem saiu por chefe ou falta de crescimento antes de alocar o dinheiro) responde ao achado sem assumir que ele vale para a empresa. Nao manda deixar de reajustar. Variavel omitida: em PME pequena o lider e o dono; operacional sai mais por salario -- o diagnostico com os proprios desligamentos cobre isso. Proporcional.
+4.4 REPETICAO: sem pauta de motivos de saida/retencao nos 30 dias (20/11 Segurar quem sabe fazer = PDV; 11/11 organograma). Sem repeticao.
+DESTINO: PRONTO. 120 palavras, ~52 s.
+MAPA DO ROTEIRO:
+- "publicado em outubro, ouviu 5.762 profissionais e 1.955 empresas no Brasil" -> A1, A3
+- "consultoria de recrutamento" -> registro de pesquisa (autora)
+- "o salário fica em terceiro lugar: à frente vêm ... 69% ... 60%" -> A1
+- "só 4% dizem que a principal estratégia pra reter gente se apoia na liderança" -> A2
+- "não informa como a amostra foi formada ... mede opinião" -> limitacoes
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) quantos sairam por salario [1] x (2) quantos sairam por chefe ou falta de crescimento [2]. OK. Complemento "antes de decidir onde pôr o dinheiro" e momento da decisao, nao variavel.
+
+======================================================================
+PAUTA 5 (C02) -- Havan anuncia ate 8 megalojas no Paraguai e leva o credito proprio
+Linha / tipo / area de decisao: 2 / noticia empresarial / estrategia -- expansao para novo mercado
+Fato central: em 02/12/2026, governo do Paraguai e diretores da Havan anunciaram ~US$ 250 mi para ate 8 megalojas, em etapas, sem cronograma; replicacao do financiamento sem juros e cartao proprio.
+Datas: publicacao 02/12/2026 ("datePublished 2026-12-02T14:10:02Z") | fato 02/12/2026 ("nesta quarta-feira, 2") | por que agora: anuncio de quarta.
+Afirmacoes essenciais (Fonte de todas: Exame -- https://exame.com/negocios/havan-de-luciano-hang-vai-investir-r-13-bilhao-para-abrir-ate-8-megalojas-no-paraguai/ | Acesso: texto integral (curl) | Origem: apuracao propria (coletiva do governo paraguaio e entrevista ao EXAME Insight))
+ A1. ~US$ 250 mi, ate 8 megalojas, anunciado em 02/12 | Trecho: 'anunciaram nesta quarta-feira, 2, que a rede abrirá lojas no Paraguai. O projeto prevê um investimento de aproximadamente 250 milhões de dólares, algo na casa dos 1,3 bilhão de reais, para a instalação de até oito megalojas no país.' | sustentada
+ A2. Em etapas, sem cronograma | Trecho: 'Os investimentos serão realizados em etapas. O cronograma de inauguração das lojas ainda não foi divulgado.' | sustentada
+ A3. Replica financiamento e cartao | Trecho: 'Parte da estratégia comercial adotada pela Havan no Brasil será replicada no país vizinho. A varejista pretende oferecer aos consumidores paraguaios condições de financiamento sem juros nas compras, além de cartões de crédito próprios.' | sustentada
+ A4. Hang: fim da divida bancaria | Trecho: '"Acabamos com a nossa dívida bancária, seguramos os nossos investimentos nos últimos quatro anos. Com isso, a Havan chega nessa época de crise e nós estamos tranquilos", afirmou Hang ao EXAME Insight.' | sustentada (entrevista anterior; dito "Em entrevista anterior")
+ A5. Primeira operacao fora do Brasil | Trecho: 'Luciano Hang já havia antecipado a intenção de internacionalizar a varejista' ; 'A operação marca um novo capítulo na história da companhia' | sustentada (a Exame trata como internacionalizacao; nao ha outra operacao externa citada)
+Afirmacoes acessorias (fora do roteiro): faturamento 2025 e projecao 2026; Uruguai; 2.000 empregos; cidades.
+Limitacoes: anuncio, nao inauguracao (dito); empresa fechada, divida informada pela propria empresa (atribuida); contexto politico do anuncio omitido de proposito (fato empresarial); escala distante de PME.
+Divergencias: (a) 8 x 30.000 m2 (Gwynn) x 80.000 m2 de area de vendas (plano) -- aberta; area nao usada. (b) "dos tiendas" em julho x ate oito agora -- evolucao do plano, nao usada. (c) nome do presidente -- nao conferido, retirado.
+Bloqueios de acesso: nenhum.
+4.1 RELEVANCIA: passa. Primeira internacionalizacao de grande varejista brasileira, anunciada em 02/12.
+4.2 EVIDENCIA: passa. Reportagem de apuracao propria cobre todas as essenciais; atribuida a Exame.
+4.3 APLICACAO: a recomendacao (antes de abrir em outra praca, comparar o que faz o cliente comprar hoje com o que se consegue repetir la) responde ao fato (a Havan leva o modelo de credito). Nao recomenda conceder credito nem diz que a expansao vai dar certo. Nao apresenta a expansao como financiada pelo caixa (a fala de Hang e atribuida e anterior). Variaveis omitidas (cambio, regulacao, inadimplencia) ficam aqui; nao invertem o diagnostico.
+4.4 REPETICAO: Havan em 09/11 (megaloja 200, fachada). Diferenca relevante em relacao a 09/11 -- loja 200: la abrir no Brasil e a fachada como propaganda; aqui internacionalizar e decidir o que se replica no novo mercado. Segunda Havan em menos de um mes: registrado.
+DESTINO: PRONTO. 123 palavras, ~53 s.
+MAPA DO ROTEIRO:
+- "anunciou na quarta, 2 de dezembro, a primeira operação fora do Brasil" -> A1, A5
+- "cerca de 250 milhões de dólares para até oito megalojas no Paraguai, em etapas e ainda sem cronograma" -> A1, A2
+- "financiamento sem juros nas compras e cartão de crédito próprio" -> A3
+- "Em entrevista anterior à Exame, Luciano Hang disse que zerar a dívida bancária permitiu manter os investimentos" -> A4
+- "é anúncio, não loja aberta" -> A2
+- "abrir em outro mercado é testar se o que faz o cliente comprar funciona lá também" -> interpretacao marcada
+- fechamento -> aplicacao proposta
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) o que faz o cliente comprar hoje [1] x (2) o que voce consegue repetir la [1]. OK.
+
+======================================================================
+PAUTA 6 (C08) -- Beneficio fiscal federal: periodo so de aviso termina em 31/12; depois, intimacao com 30 dias uteis
+Linha / tipo / area de decisao: 5 / prazo (obrigacao) / tributos e regulacao
+Fato central: IN RFB 2.332/2026 (alterada pela IN 2.341/2026) condiciona a manutencao de beneficios fiscais federais listados no Anexo Unico da IN 2.198 (Dirbi) a regularidade fiscal, Cadin, FGTS, ausencia de sancoes, adesao ao DTE e CNPJ regular; ate 31/12/2026 so aviso orientativo; depois, intimacao com 30 dias uteis; sem regularizar, perde o beneficio e recolhe os tributos desde o inicio da irregularidade.
+Datas regulatorias: publicacao do ato: IN 2.332 assinada 25/06/2026, DOU 01/07/2026 (trecho de busca e LegisWeb); IN 2.341 assinada 31/08/2026, DOU 01/09/2026 secao 1-A pag. 2 (copia da pagina oficial) | entrada em vigor: 01/09/2026 (art. 14) | prazo de adequacao: periodo orientativo 01/09-31/12/2026 (sem intimacao); apos intimacao, 30 dias uteis (60 dias de carencia para Selo Confia/Sintonia; prorrogavel quando depende de outro orgao) | prazo de declaracao: nao ha (verificacao automatizada, dispensada entrega de documentos) | ato normativo lido: IN 2.341 em copia impressa da pagina oficial (texto integral); IN 2.332 em compilacao LegisWeb (texto integral de reproducao); Anexo Unico nao lido.
+Afirmacoes essenciais:
+ A1. Requisitos (tributos federais, Cadin, FGTS; DTE; CNPJ) | Fonte: IN 2.332 consolidada -- https://www.legisweb.com.br/legislacao/?id=497602 | Trecho: 'Art. 2º Para manter incentivos, renúncias e benefícios de natureza tributária, as pessoas jurídicas deverão atender aos seguintes requisitos: I - regularidade referente: a) à quitação de tributos e contribuições federais' ... 'c) ao Fundo de Garantia do Tempo de Serviço - FGTS' ... 'III - adesão ao Domicílio Tributário Eletrônico - DTE' ... 'IV - regularidade cadastral perante o Cadastro Nacional da Pessoa Jurídica - CNPJ' | Acesso: texto integral | Origem: reproducao do ato (LegisWeb) | Situacao: BLOQUEADA -- requisito de prazo/obrigacao tributaria lido so em reproducao de terceiro; texto oficial nao localizado
+ A2. Lista = Anexo Unico da IN 2.198 (Dirbi) | Fonte: idem | Trecho: 'Art. 3º A Secretaria Especial da Receita Federal do Brasil verificará o atendimento aos requisitos estabelecidos no art. 2º em relação aos incentivos, renúncias e benefícios listados no Anexo Único da Instrução Normativa RFB nº 2.198, de 17 de junho de 2024.' | Acesso: texto integral | Origem: reproducao (LegisWeb) | Situacao: BLOQUEADA -- mesmo motivo
+ A3. Periodo orientativo ate 31/12 e intimacao depois | Fonte: IN 2.341, copia da pagina oficial normas.receita -- https://rotadajurisprudencia.com.br/wp-content/uploads/2026/09/norma-15.pdf | Trecho: 'Art. 13-A. No período de 1º de setembro de 2026 a 31 de dezembro de 2026, as pessoas jurídicas serão informadas, em caráter orientativo, a procederem ao saneamento das irregularidades identificadas. § 1º Após o período previsto no caput, serão iniciados os procedimentos relativos à intimação prevista no art. 4º.' | Acesso: texto integral | Origem: reproducao da pagina oficial (impressao do normas.receita.fazenda.gov.br, "Publicado(a) no DOU de 01/09/2026, seção 1-A, página 2"), coincidente com LegisWeb | sustentada
+ A4. 30 dias uteis | mesma fonte | Trecho: 'Art. 4º Caso seja verificado o descumprimento de requisito estabelecido no art. 2º, a pessoa jurídica será intimada para, no prazo de trinta dias úteis:' | sustentada
+ A5. Recolher tributos desde o inicio da irregularidade | mesma fonte | Trecho: 'Art. 10. Após a publicação do ato declaratório executivo ... esta deverá recolher os tributos que deixaram de ser recolhidos desde o início do período em que foi verificada a irregularidade na fruição de benefício fiscal, com os acréscimos legais.' | sustentada
+ A6. Perda do beneficio | Fonte: LegisWeb (art. 9, IN 2.332) | Trecho: 'II - beneficiária de incentivo, de renúncia ou de benefício de natureza tributária ficará proibida de manter a fruição do benefício fiscal.' | Acesso: texto integral | Origem: reproducao | BLOQUEADA ate conferir no oficial (roteiro diz "pode perder")
+Afirmacoes acessorias: validade de 90 dias da comprovacao; Cadin rechecado em 180 dias; Selo Confia/Sintonia (60 dias); prorrogacao quando depende de outro orgao; devedor contumaz sem periodo orientativo; imunes fora.
+Limitacoes: alcance depende do Anexo Unico (nao lido); Simples Nacional: fontes divergem sobre Dirbi (trecho de busca) -- roteiro remete ao contador; ponto juridico aberto sobre cobranca de periodos de 2026.
+Divergencias: nenhuma numerica.
+Bloqueios de acesso: normas.receita.fazenda.gov.br (consulta por numero devolveu pagina sem o ato); lex.com.br e contadores.cnt.br (Cloudflare, Etapa 1); DOU (in.gov.br) nao tentado nesta etapa; norma-13/14/16.pdf do mesmo repositorio (tentativa de achar a IN 2.332) -- nao eram o ato.
+4.1 RELEVANCIA: passa. Data de virada em 31/12, consequencia financeira grande, acao barata.
+4.2 EVIDENCIA: PARCIAL. Prazo e procedimento (A3-A5) em copia da pagina oficial; requisitos e alcance (A1, A2, A6) so em reproducao de terceiro. Pelo manual, obrigacao tributaria exige texto integral da fonte oficial ou do ato; por coerencia com a Portaria 2.041 (02/12), PENDENTE.
+4.3 APLICACAO: defensavel. Distingue fim do periodo de aviso (31/12) do prazo para cumprir (30 dias uteis apos intimacao) -- dito no roteiro. Nao afirma alcance sobre Simples. Fechamento: o que ja apareceu na caixa postal x o que se resolve em 30 dias uteis.
+4.4 REPETICAO: ato nao usado. Vizinho: 06/11 (exclusao do Simples por divida), 24/11 e 26/11 (transacoes). Diferenca relevante em relacao a 06/11: aqui o que se perde e o beneficio fiscal com cobranca retroativa, e o gatilho inclui DTE e cadastro.
+DESTINO: PENDENTE. 130 palavras, ~57 s. Falta conferir: A1, A2 e A6 no DOU de 01/07/2026 ou no normas.receita. Se o DTE nao for requisito, a frase sai e o fechamento muda para pendencias na Receita.
+CONTAGEM DO FECHAMENTO: 2 blocos -- (1) o que ja apareceu na caixa postal [1] x (2) o que da pra resolver em 30 dias uteis [1]. OK.
+
+======================================================================
+PAUTA 7 (C01) -- Macy's 3T26: lojas Reimagine e receitas de credito e midia
+Fonte principal: Macy's, Inc., Exhibit 99.1 do 8-K -- https://www.sec.gov/Archives/edgar/data/0000794367/000162828026076604/m-20261202xexx991.htm (texto integral, curl com User-Agent declarado; a primeira tentativa deu 403)
+Linha / tipo / area: 2 / noticia empresarial / vendas e clientes
+Datas: publicacao 02/12/2026 | fato 02/12/2026.
+Afirmacoes essenciais conferidas: A1 'Reimagine 200 locations comparable sales declined 0.3%. Performance reflected growth on a multi-year basis and these stores continued to outperform the rest of the fleet by several hundred basis points.' ; A2 'Macy’s comparable sales were flat, led by digital channel growth.' 'Bloomingdale’s comparable sales increased 5.8%' ; A3 'Credit card net revenues increased $20 million, or 12.7%, to $178 million' ; 'Macy’s Media Network net revenue increased $7 million, or 16.7%, to $49 million'. Todas texto integral, original.
+Divergencias: base da comparacao de A1 ambigua -- as lojas Reimagine caem 0,3% num trimestre em que a bandeira fica estavel (puxada pelo digital); a "vantagem de varias centenas de pontos-base" parece referir-se a base plurianual ou a lojas fisicas, nao conferido. Aberta.
+4.1 RELEVANCIA: passa (resultado de 02/12).
+4.2 EVIDENCIA: A2-A3 sustentadas; A1 com base ambigua (aberta).
+4.3 APLICACAO: falha. A tese (concentrar investimento nas unidades que respondem) depende de uma comparacao que nao separa efeito do investimento de escolha das lojas e tem base ambigua; seguida literalmente, levaria a atribuir ao investimento um resultado nao demonstrado. O angulo alternativo (receita de credito e midia acima da venda) e distante de PME e perto de 12/11 (fidelidade virou moeda).
+DESTINO: DESCARTADA -- aplicacao nao sustentada pela evidencia e distante de PME.
+
+======================================================================
+PAUTA 8 (C04) -- Globo 3T26: Copa elevou publicidade e derrubou o Ebitda
+Fonte principal: Tela Viva -- https://telaviva.com.br/01/12/2026/custos-da-copa-derrubam-ebitda-da-globo-em-65-no-terceiro-trimestre-e-aceleram-revisao-para-2027/ (texto integral, curl; apuracao propria sobre comunicado oficial; publicado 01/12/2026 21h12)
+Afirmacoes conferidas: 'os custos com direitos de transmissão e produção alcançaram R$ 4,482 bilhões entre jullho e setembro, aumento de 10% na comparação anual. Com isso, o Ebitda ajustado caiu de R$ 485 milhões no terceiro trimestre de 2025 para R$ 172 milhões neste ano — recuo de 65%' ; 'A receita publicitária cresceu 5% no terceiro trimestre, para R$ 3,258 bilhões' ; '"Em 2027, vamos avançar para uma operação mais simples e mais ágil, orientada para o futuro."' -- sustentadas.
+Bloqueios: propmark.com.br -- curl 403 (acessoria).
+4.1 RELEVANCIA: passa. 4.2 EVIDENCIA: passa.
+4.3 APLICACAO: a decisao (calcular a margem do evento com todo o custo incremental antes de aceitar) e defensavel, mas os numeros sao totais do trimestre, nao incrementais da Copa, e a Globo pode ter aceitado a Copa por razao estrategica -- risco de sugerir mau negocio sem evidencia.
+4.4 REPETICAO: falha. Mesma moral e mesma decisao de 27/11 (Mais pedidos, mesmo caixa: medir o evento pela margem, nao pelo volume) e da serie receita sobe/margem cai (03/11 Apple, 16/11 Embraer e JLR, 30/11 Mais pedidos, menos venda). Sem diferenca relevante na decisao.
+DESTINO: DESCARTADA -- repeticao de tese e decisao.
+
+======================================================================
+HISTORICO DE STATUS
+- C01 Macy's: rascunho -> descartada (aplicacao; v1)
+- C02 Havan: rascunho -> aprovada (v1)
+- C03 Business Insider: rascunho -> aprovada (v1)
+- C04 Globo: rascunho -> descartada (repeticao; v1)
+- C05 Dolly: rascunho -> aprovada (v1)
+- C06 PIB: rascunho -> aprovada (v1)
+- C07 Michael Page: rascunho -> aprovada (v1)
+- C08 IN 2.332/2.341: rascunho -> pendente (requisitos so em reproducao; v1)
+Mudancas de titulo em relacao ao rascunho: todos os titulos foram reescritos como titulos curtos de roteiro; Havan sem "R$ 1,3 bi"; Dolly sem "fornecedor" (a fonte fala em micro e pequenas empresas).
+
+======================================================================
+BUSCA COMPLEMENTAR
+Nao realizada: 5 prontos (minimo 4). Pedido complementar nao criado.
+
+======================================================================
+CONFERENCIA DE TOTAIS
+- Avaliadas nesta etapa: 8 = prontos 5 (C02, C03, C05, C06, C07) + pendentes 1 (C08) + descartadas 2 (C01, C04). 5 + 1 + 2 = 8. OK.
+- Blocos de pauta nesta apuracao: 8. OK.
+- historico/pautas.tsv, data 2026-12-03: 51 linhas = 8 avaliadas nesta etapa (5 aprovada, 1 pendente, 2 descartada) + 43 descartadas pela Etapa 1 (C09-C51). Contagem por estado: aprovada 5, pendente 1, descartada 45 (2 + 43). OK.
+- Resumo de observacoes em saidas/2026-12-03-stories.txt: 5 prontos, 1 pendente, 2 descartadas, uma linha cada. OK.
+- Encontrados triados (Etapa 1): 46, fora da conta.
