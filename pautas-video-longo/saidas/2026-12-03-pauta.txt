@@ -1,0 +1,62 @@
+PAUTA DO DIA -- 2026-12-03
+Assunto: Escala 5x2 comeca em 16/12: supermercados e lojas redesenham o horario de domingo as vesperas do Natal
+Score final: 30/35 (Frescor 4/5 | Relevancia do protagonista 4/5 | Gravidade 4/5 | Polemica adjacente 5/5 | Volume de cobertura 4/5 | Clareza do angulo 4/5 | Identificacao com audiencia 5/5)
+
+Fato central verificado:
+- Pela EC 141/2026, a partir de 16/12/2026 a jornada maxima cai de 44h para 42h semanais, com dois descansos semanais remunerados e sem reducao salarial; a jornada de 40h vale a partir de dez/2027. No comercio, a folga precisa cair no domingo pelo menos uma vez a cada tres semanas. (Gazeta do Povo/Tribuna do Parana, 02/12/2026 -- conferido via WebFetch)
+- Em 02/12/2026 a Apras (Associacao Paranaense de Supermercados) recomendou que as lojas abram das 9h as 19h aos domingos a partir de 20/12. A recomendacao NAO e obrigatoria. Fala do superintendente Mauricio Bendixen: "O periodo das 9h as 19h e o mais adequado para conciliar a organizacao das equipes com as necessidades dos clientes". (Gazeta do Povo -- conferido)
+- Em Belem, o Preco Baixo divulgou em 02/12 novos horarios em 8 lojas da regiao metropolitana: todas seguem abertas no domingo, mas so ate 13h/13h30 (ex.: Cidade Nova, Senador e BR: seg-sab 7h30-21h30, domingo 7h30-13h30). (Diario do Para -- conferido)
+- Grupo Lider: a loja de Castanhal deixou de ser 24h (agora 7h-22h, desde 15/11) e a Lider Estrela passou a fechar as 15h no domingo (antes 21h), desde 22/11 -- a rede NAO confirmou publicamente que a mudanca decorre da 5x2. Grupo Mateus estuda ajustes em ~315 lojas no pais e Assai avalia fechar as 20h/21h ou abrir mais tarde -- ambos SEM comunicado oficial. (Diario do Para -- conferido)
+- A lei NAO obriga fechar no domingo: a loja pode manter o horario desde que reorganize jornadas e folgas. (ND Mais -- conferido)
+- O STF manteve o calendario (negou adiamento). Sem acordo/convencao coletiva ate 15/12/2026, vale a regra de transicao: as 42h distribuidas em 5 dias de ate 8h24min, sem que os 24 minutos acima da 8a hora gerem hora extra (regra valida ate 15/12/2027). Ha prazo de 90 dias a partir de 16/12 para renegociar clausulas de acordos vigentes. (Portal de noticias do STF -- conferido)
+
+Cadeia causal (o que levou a isso):
+1. A emenda fixa duas folgas semanais e corta o teto de 44h para 42h ja em 16/12 -- cada funcionario passa a cobrir menos horas e menos dias da semana.
+2. Supermercado e loja de rua funcionam 7 dias, muitas vezes 13-15h por dia; com o mesmo quadro, sobram "buracos" na grade -- e o domingo e o dia mais dificil de cobrir, porque a folga no comercio precisa cair no domingo ao menos 1 vez a cada 3 semanas.
+3. A data cai no pico do ano (Natal), quando nao da pra simplesmente perder venda nem contratar e treinar gente do zero em duas semanas.
+4. Resultado: as redes passam a tratar HORARIO DE FUNCIONAMENTO como alavanca de gestao -- encurtar o domingo (Preco Baixo ate 13h30), padronizar uma janela recomendada (Apras: 9h-19h), cortar o 24h (Lider em Castanhal) ou estudar ajustes por loja (Mateus, Assai).
+5. A escolha de cada um depende do proprio dado: em que horas e dias a loja de fato vende, e quanto custa manter a porta aberta nas horas fracas.
+
+Por que esta repercutindo agora:
+- Frescor/Identificacao: a regra vale em 13 dias, em pleno Natal, e o consumidor ja ve a mudanca na porta do supermercado do bairro (identificacao 5/5 -- todo dono de PME com equipe sente).
+- Volume: cobertura regional simultanea (PR, PA, SC) e anuncios de redes conhecidas.
+- Polemica adjacente (5/5): o tema e de disputa politica ampla -- e justamente por isso o angulo aqui fica restrito a gestao (ver Ressalva).
+
+Angulo de gestao sugerido (ANGULO NOVO -- em 20/11 o canal ja falou do custo da hora; NAO repetir essa conta):
+"A lei nao mandou fechar no domingo -- quem esta decidindo isso e cada empresa, olhando a propria planilha." A licao: horario de funcionamento e escala sao decisoes de negocio, nao fatalidade. Antes de cortar ou manter o domingo, o dono precisa saber: (a) faturamento por hora e por dia da semana -- onde estao as horas que nao pagam a porta aberta; (b) quantas pessoas cada faixa de horario realmente exige; (c) se da pra concentrar equipe no pico (manha de domingo, vespera de Natal) e encurtar o resto. O Preco Baixo manteve o domingo aberto, mas so na manha; a Apras sugeriu uma janela de 10h. Sao duas respostas para o mesmo problema -- e a certa depende do dado de cada loja. Bonus pratico: quem nao fechar acordo coletivo ate 15/12 cai na regra de transicao (5 dias de ate 8h24) -- saber disso e parte do planejamento da escala de dezembro.
+
+Dados de apoio:
+- 42h a partir de 16/12/2026; 40h a partir de dez/2027; 2 descansos semanais; domingo de folga ao menos 1x a cada 3 semanas no comercio -- Gazeta do Povo: https://www.gazetadopovo.com.br/parana/supermercados-parana-horario-domingo-escala-5-2/
+- Regra de transicao sem acordo: 5 dias de ate 8h24min; prazo de acordo 15/12/2026; 90 dias para renegociar clausulas -- STF: https://noticias.stf.jus.br/?p=167784
+- Preco Baixo: 8 lojas, domingo ate 13h/13h30; Mateus estuda ~315 lojas (sem confirmacao) -- Diario do Para: https://diariodopara.com.br/seu-bolso/apos-lider-e-mateus-preco-baixo-muda-horarios-em-8-supermercados-em-belem-com-inicio-da-escala-5x2-confira/
+- Supermercados BH: 28 unidades deixam de abrir aos domingos (a rede atribui a proximidade entre lojas, nao diretamente a nova escala) -- ND Mais: https://ndmais.com.br/economia/negocios/escala-5x2-comercio-dezembro-supermercados-shoppings-fechamento-domingos
+- ESTIMATIVA DO SETOR (Abrasce/Tendencias Consultoria): com jornada de 40h (dez/2027), ate 130 mil vagas a menos (~12% do emprego em shoppings) e perda potencial de R$ 14,7 bi em vendas; o proprio estudo diz que "nao representam demissoes imediatas" -- ND Mais (mesma URL acima); tambem CNN Brasil: https://www.cnnbrasil.com.br/economia/negocios/veremos-reducao-nas-vendas-com-fim-da-escala-6x1-diz-abrasce/
+- Contraponto de gestao (caso real de quem antecipou): o Grupo Savegnago adotou 5x2 em todas as lojas em 2026 e relatou +120% de candidatos nos processos seletivos, alem de reducao de custo com vale-transporte, hora extra e alimentacao (dado da propria empresa) -- https://gironews.com/supermercado/savegnago-registra-salto-de-120-na-procura-por-vagas-com-escala-5x2/
+
+Ressalva/limite:
+- !! GUARDRAIL POLITICO (Polemica adjacente pesou 5/5): o video NAO opina se a mudanca e boa ou ruim para o pais, NAO cita governo, Congresso, partido, ministro ou qualquer figura politica, NAO entra no debate do "fim da 6x1". Falar so do efeito pratico na operacao da empresa.
+- A projecao da Abrasce e estimativa de entidade interessada e se refere a 2027 (40h) -- se citar, atribuir como "estimativa do setor", nunca como fato.
+- Lider, Mateus e Assai: nao ha confirmacao oficial de que as mudancas sao por causa da 5x2 (Lider) ou de que vao acontecer (Mateus/Assai). Usar como "estuda/avalia", ou preferir os exemplos confirmados (Preco Baixo e Apras).
+- O julgamento de merito no STF ainda nao terminou; o que vale hoje e o calendario mantido. Nao prometer como fica depois.
+- Nao repetir o angulo do custo da hora (usado em 20/11).
+- Nao e orientacao juridica: sugerir ao dono que confirme a convencao coletiva da sua categoria com o contador/advogado.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "Em 13 dias muda a escala -- e o supermercado do seu bairro ja decidiu: no domingo, so ate 13h30. A lei mandou isso? Nao."
+- Contexto/causa raiz: o que muda em 16/12 (42h, duas folgas, domingo de folga 1 a cada 3 semanas) e por que o domingo vira o dia mais dificil de cobrir.
+- Desenvolvimento da cadeia causal: mesma lei, respostas diferentes -- Preco Baixo encurta o domingo, Apras sugere 9h-19h, outras redes estudam ajustes; a regra de transicao (5 dias de ate 8h24) pra quem nao fechar acordo ate 15/12.
+- Licao de gestao (a virada): horario de funcionamento e decisao de negocio -- olhe venda por hora e por dia, concentre equipe no pico, corte a hora que nao paga a porta aberta. Quem tem esse dado escolhe; quem nao tem, chuta.
+- Fechamento + CTA: "Voce sabe qual e a hora mais fraca da sua operacao? Comenta aqui como voce esta montando a escala de dezembro."
+
+Fonte(s):
+- Gazeta do Povo / Tribuna do Parana -- https://www.gazetadopovo.com.br/parana/supermercados-parana-horario-domingo-escala-5-2/
+- Diario do Para -- https://diariodopara.com.br/seu-bolso/apos-lider-e-mateus-preco-baixo-muda-horarios-em-8-supermercados-em-belem-com-inicio-da-escala-5x2-confira/
+- ND Mais -- https://ndmais.com.br/economia/negocios/escala-5x2-comercio-dezembro-supermercados-shoppings-fechamento-domingos
+- STF (portal de noticias) -- https://noticias.stf.jus.br/?p=167784
+- CNN Brasil -- https://www.cnnbrasil.com.br/economia/negocios/veremos-reducao-nas-vendas-com-fim-da-escala-6x1-diz-abrasce/
+- Giro News -- https://gironews.com/supermercado/savegnago-registra-salto-de-120-na-procura-por-vagas-com-escala-5x2/
+
+Runners-up do dia (registro/transparencia):
+- Ford encerra producao de carros na Alemanha (Colonia) apos ~95 anos -- 28/35
+- Havan anuncia ate 8 megalojas no Paraguai (~US$ 250 mi) -- 27/35
+- Globo: custos da Copa derrubam Ebitda do 3T em 65% -- 25/35
