@@ -26,3 +26,21 @@ Itens aqui passaram por apuracao, mas nao tinham gancho atual no dia. So voltam 
 - Achados: IA concentrada no marketing (53%) e na seguranca (16%), pouca na operacao (13%) e na logistica (4%); 78% dos supermercados pequenos (1 a 5 checkouts) sem plano de continuidade.
 - Limitacoes: 245 questionarios, de 19/07 a 23/09/2026; associados, maioria paulista; declarado. A tese de continuidade repete 16/11.
 - Possivel aplicacao: levar a IA para estoque e ruptura antes do marketing.
+
+## 2026-12-03 -- ActivTrak: State of the Workplace 2026 (IA e coordenacao)
+- Fonte: ActivTrak Productivity Lab, 11/03/2026 -- https://www.activtrak.com/blog/2026-state-of-the-workplace/ (texto integral do resumo no blog). Retomado pelo HBR em 02/12/2026 ("AI Makes Individuals Faster but Teams Slower", paywall, documento parcial).
+- Achados: logs de 163.638 funcionarios em 1.111 empresas; num subconjunto de 10.584 usuarios, 180 dias antes e depois da adocao de IA, tempo em e-mail +104%, chat +145%, ferramentas de gestao +94%. Melhor produtividade em quem usa IA em 7% a 10% das horas (so 3% estao nessa faixa).
+- Limitacoes: fornecedor de software de monitoramento (interesse comercial); amostra de clientes, sobretudo EUA e escritorio; antes/depois sem grupo de controle (associacao); "produtividade" definida pela ferramenta. Fora da janela de 90 dias.
+- Possivel aplicacao: ao liberar IA, medir volume de mensagens e retrabalho de coordenacao e definir regras de canal.
+
+## 2026-12-03 -- FDC/Seja Relevante: reforma tributaria, precos, caixa e fornecedores em medias empresas
+- Fonte: Seja Relevante/FDC, 15/10/2026 -- entrevista com Felipe Pelegrini (MMAB) (texto integral via curl em 03/12/2026).
+- Achado: opiniao de especialista -- comparar fornecedores pelo custo liquido do credito de IBS/CBS; split payment reduz capital de giro; diagnostico de 5 anos e mapa de compras.
+- Limitacoes: opiniao sem dados; interesse comercial do consultor; tema tributario saturado no historico.
+- Possivel aplicacao: rever cotacao dos principais fornecedores antes do primeiro pedido sob CBS (gancho: CBS em 01/01/2027 ou data definida do split payment).
+
+## 2026-12-03 -- Coface: Latin America Payment Survey 2026
+- Fonte: Coface, 16/06/2026 -- https://www.coface.com/news-economy-and-insights/latin-america-companies-are-tightening-credit-in-the-face-of-rising-late-payments (documento parcial).
+- Achados: 79% das empresas da regiao relatam atraso de clientes (77% em 2025); Brasil e Argentina com maior prazo medio de pagamento (66 dias); prazo regional caiu de 59 para 56 dias; atraso medio de 42 para 33 dias.
+- Limitacoes: amostra e periodo nao informados; poucos numeros proprios do Brasil; seguradora de credito (interesse comercial); fora da janela de 90 dias.
+- Possivel aplicacao: comparar o prazo concedido com os 66 dias do mercado e decidir se encurta o prazo para clientes novos -- usar quando houver dado novo de inadimplencia B2B.
