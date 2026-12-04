@@ -1,10 +1,53 @@
 APURACAO -- ETAPA 2 (CONFIRMACAO, REVISAO DE GESTAO E REDACAO) -- 2026-12-04 (sexta-feira)
-Manual v3.5 (revisado em 04/12/2026) | Versao: v3 (reexecucao por mudanca de regra; v2 em apuracao/versoes/2026-12-04-apuracao-v2.txt; v1 em apuracao/versoes/2026-12-04-apuracao-v1.txt)
-Rascunho usado: rascunhos/2026-12-04-rascunho.txt -- commit 85fdefa13349b6a2c677d34920afb99411c81759 (o mesmo da v1 e da v2; sem rascunho novo).
-O que mudou desde a v2: so regra (v3.4 -> v3.5). Sem rascunho novo, fonte nova, divergencia resolvida ou candidata nova.
-Regras da v3.5 que a v2 nao cumpria: (a) 6B LEITOR INDEPENDENTE obrigatorio (a v2 registrou teste de compreensao feito por quem escreveu); (b) exemplo concreto COMPLETO (problema + o que muda + quem faz o que): roteiros 2 (tenis) e 4 (peca com defeito) so mostravam o problema; (c) 'passaram de 30%' (construcao citada no manual como de dupla leitura) no roteiro 2; (d) variacao em pontos percentuais fora por padrao (roteiro 2).
-Metodo da v3: regras reaplicadas ao REGISTRO DE EVIDENCIAS existente (abaixo, sem alteracao). Sem nova busca e sem busca complementar: a regra nova criou duvidas de CLAREZA, nao de evidencia. Nenhuma reescrita acrescentou fato sem A# (ver MAPA v3).
-Avaliadas: 10 = 0 prontos + 6 pendentes (C7, C1, C2, C4, C5, C8; clareza) + 4 descartadas (C3, C6, C9, C10).
+Manual v3.6 (revisado em 04/12/2026) | Versao: v4 (reexecucao por mudanca de regra; v3 em apuracao/versoes/2026-12-04-apuracao-v3.txt; v2 e v1 na mesma pasta)
+Rascunho usado: rascunhos/2026-12-04-rascunho.txt -- commit 85fdefa13349b6a2c677d34920afb99411c81759 (o mesmo da v1, v2 e v3; sem rascunho novo). Os commits posteriores 'Pauta do dia 2026-12-04' (eb90196, e27e8cc) sao da pasta pautas-video-longo/ e nao alteram este rascunho.
+O que mudou desde a v3: so regra (v3.5 -> v3.6). Sem rascunho novo, fonte nova, divergencia resolvida ou candidata nova.
+Regra da v3.6 que a v3 nao cumpria: 6B passa a reprovar SOMENTE erro grave (a) fato contado errado, (b) funcionamento errado, (c) acao errada ou desconhecida, (d) trecho com segunda leitura que muda fato, condicao, data ou acao. Termo entendido pelo contexto, pedido de mais informacao e preferencia de estilo NAO reprovam e viram sugestao (aplicavel sem novo teste). A v3 reprovava tambem 'termo deduzido/adivinhado ou trecho relido'.
+Metodo da v4: as respostas do leitor ja registradas na v3 (2 rodadas, subagentes independentes) foram reclassificadas pelo criterio da v3.6. Sem nova busca, sem novo teste e sem busca complementar (passo 1d: a regra nova nao cria duvida de evidencia). Registro de evidencias sem alteracao.
+Avaliadas: 10 = 2 prontos (C1, C5) + 4 pendentes (C7, C2, C4, C8; clareza, erro grave persistente) + 4 descartadas (C3, C6, C9, C10).
+
+######################################################################
+REAVALIACAO v4 (MANUAL v3.6) -- RECLASSIFICACAO DO LEITOR INDEPENDENTE
+######################################################################
+4.1, 4.2, 4.4: sem mudanca (mesmas fontes, trechos e diferencas relevantes). 4.3: sem mudanca de decisao; no C5, titulo ajustado as condicoes (ver abaixo).
+
+--- C1 -- Centauro -- O site que vende o estoque da loja ---
+Rodada 1 (v3): respostas (1)-(3) corretas. 'recorde de compras pagas' ('pagas em oposicao a que?') -> erro grave (d) (segunda leitura sobre o que foi medido); 'estoques ligados' vago -> erro grave (b) (funcionamento nao explicado); 'sistema de pedidos' (custo), 30% beneficio, 'ter quem separe' -> sugestoes/pedidos de informacao. REPROVADO (mantido).
+Rodada 2 (v3): respostas (1)-(3) corretas. 'um sistema de pedidos' (como contratar) -> pedido de informacao; 'Se o site enxerga o estoque daquela loja' (como passa a enxergar) -> pedido de informacao (o leitor explicou o funcionamento corretamente); 'centro de distribuicao' ('termo que eu deduzo ser o deposito central') -> termo entendido pelo contexto = sugestao; 30% de rede grande, 'recorde em relacao a que' -> pedidos de informacao. Nenhum erro grave. APROVADO.
+Sugestao aplicada (sem novo teste, v3.6): 'centro de distribuicao' -> 'deposito central' (mesma afirmacao A4: 'sem depender exclusivamente dos centros de distribuicao'; so vocabulario). 138 -> 137 palavras, ~60 s.
+MAPA v4: igual ao MAPA v3 do C1, com 'deposito central' -> A4.
+DESTINO: PRONTO (Roteiro 1).
+
+--- C5 -- PIM -- Fabrica de maquina cai, conserto e instalacao sobem ---
+Rodada 1 (v3): 'Os dados mostram direcoes opostas, nao que uma coisa substitua a outra' ('duas leituras') -> erro grave (d); demais -> sugestoes. REPROVADO (mantido).
+Rodada 2 (v3): respostas (1)-(3) corretas. 'instalacao cresceria se a venda caiu?' -> pedido de informacao (o texto ja diz que a leitura nao e provada); 'producao da industria' ('o conserto e producao industrial? Estranho para leigo') -> termo estranhado, sem mudar fato, funcionamento ou acao = sugestao; 'titulo mais firme que o corpo' -> sugestao que tambem e exigencia de 4.3/6 (titulo fiel as condicoes). Nenhum erro grave. APROVADO.
+Sugestoes aplicadas (sem novo teste): 1a frase 'a producao da industria brasileira em outubro' -> 'a pesquisa mensal da industria brasileira, com dados de outubro' (A4: Pesquisa Industrial Mensal, divulgada 03/12); titulo 'Maquina nova cai, conserto sobe' -> 'Fabrica de maquina cai, conserto e instalacao sobem' (descreve as duas series A2 e A3, sem sugerir causa). 112 -> 115 palavras, ~50 s.
+MAPA v4: 1a frase -> A4 | '-12%' -> A2 | '+7,2%' grupo conserto, manutencao e instalacao -> A3 | 'inclui instalacao ... um mes so' -> limitacoes do registro | 'Uma leitura possivel, que os numeros sozinhos nao provam' -> interpretacao marcada (limitacao: leitura nossa) | fechamento -> aplicacao.
+DESTINO: PRONTO (Roteiro 2).
+
+--- C7 -- CBS sobre o estoque ---
+Rodada 1: 'calcula 9,25% sobre o custo' ('custo ou preco de venda? tive de adivinhar') -> erro grave (d) (base do calculo); 'Junho e prazo para informar, nao para contar' (ordem confunde) -> erro grave (d) (funcao das datas). REPROVADO.
+Rodada 2: 'tem direito a empresa que...' ('posso ler como ou') -> erro grave (d) (duas condicoes obrigatorias lidas como alternativas -- exemplo literal do manual); '9,25% sobre o valor pago' ('inclui imposto?') -> base ainda duvidosa, (d). REPROVADO. Erro grave persistiu -> PENDENTE (mantido).
+
+--- C2 -- Abinee ---
+Rodada 1: fechamento 'meio contraditorio' (antecipar ou nao) -> erro grave (d) (acao). Rodada 2: 'nao obriga ... comprar antes da hora' x 'vale listar agora' ('fica ambiguo se devo comprar ja ou so planejar') -> erro grave (d) (acao); 'queda do valor do real frente ao dolar' -> sugestao. Persistiu -> PENDENTE (mantido).
+
+--- C4 -- Higra ---
+Rodada 1: 'cada unidade do grupo tem um diretor' (unidade x fabrica?) -> erro grave (b) (estrutura). Rodada 2: 'respondem a um diretor' ('um so? parece impossivel') -> erro grave (b)/(d) (estrutura lida como um unico diretor para todos); 'mais dificil que onde?' -> (d) (implica comparacao com unidade nao mencionada). Persistiu -> PENDENTE (mantido).
+
+--- C8 -- Hershey ---
+Rodada 1: 'continuar independente' ('se foi comprada?') -> erro grave (d) (fato lido como contradicao); 'capacidade de fabricacao', 'alcance no varejo' -> sugestoes. Rodada 2: 'presenca nas lojas' ('duas leituras: lojas proprias ou prateleiras de terceiros') -> erro grave (d) (muda o que a Hershey leva, A3 'retail reach'); 'textura' adivinhada, quais condicoes, quais autoridades, 'por enquanto' -> sugestoes/pedidos de informacao. Erro grave nas duas rodadas -> PENDENTE (mantido). Decisao conservadora: a segunda leitura muda um fato atribuido ao comunicado.
+
+######################################################################
+CABECALHO DA v3 (mantido para historico; status substituidos pela v4 acima)
+######################################################################
+# APURACAO -- ETAPA 2 (CONFIRMACAO, REVISAO DE GESTAO E REDACAO) -- 2026-12-04 (sexta-feira)
+# Manual v3.5 (revisado em 04/12/2026) | Versao: v3 (reexecucao por mudanca de regra; v2 em apuracao/versoes/2026-12-04-apuracao-v2.txt; v1 em apuracao/versoes/2026-12-04-apuracao-v1.txt)
+# Rascunho usado: rascunhos/2026-12-04-rascunho.txt -- commit 85fdefa13349b6a2c677d34920afb99411c81759 (o mesmo da v1 e da v2; sem rascunho novo).
+# O que mudou desde a v2: so regra (v3.4 -> v3.5). Sem rascunho novo, fonte nova, divergencia resolvida ou candidata nova.
+# Regras da v3.5 que a v2 nao cumpria: (a) 6B LEITOR INDEPENDENTE obrigatorio (a v2 registrou teste de compreensao feito por quem escreveu); (b) exemplo concreto COMPLETO (problema + o que muda + quem faz o que): roteiros 2 (tenis) e 4 (peca com defeito) so mostravam o problema; (c) 'passaram de 30%' (construcao citada no manual como de dupla leitura) no roteiro 2; (d) variacao em pontos percentuais fora por padrao (roteiro 2).
+# Metodo da v3: regras reaplicadas ao REGISTRO DE EVIDENCIAS existente (abaixo, sem alteracao). Sem nova busca e sem busca complementar: a regra nova criou duvidas de CLAREZA, nao de evidencia. Nenhuma reescrita acrescentou fato sem A# (ver MAPA v3).
+# Avaliadas: 10 = 0 prontos + 6 pendentes (C7, C1, C2, C4, C5, C8; clareza) + 4 descartadas (C3, C6, C9, C10).
 
 ######################################################################
 REAVALIACAO v3 (MANUAL v3.5) -- REESCRITA, MAPA E LEITOR INDEPENDENTE
@@ -445,14 +488,32 @@ v3 (manual v3.5; so mudanca de regra; leitor independente):
 2026-12-04-C5 (Roteiro 5 -> Pendente 5): aprovada -> pendente. Motivo: 2 rodadas ('producao da industria' para conserto; titulo mais firme que o texto). Texto: ressalvas de instalacao e de um mes; frase 'direcoes opostas' retirada.
 2026-12-04-C8 (Roteiro 6 -> Pendente 6): aprovada -> pendente. Motivo: 2 rodadas ('textura'; 'presenca nas lojas'). Texto: termos em fala comum; 'por enquanto'; 'ate marco de 2027'.
 
+v4 (manual v3.6; so mudanca de regra; reclassificacao do leitor independente, sem novo teste):
+2026-12-04-C1 (Pendente 2 -> Roteiro 1): pendente -> aprovada. Motivo: 2a rodada sem erro grave pelo criterio v3.6. Texto: 'centro de distribuicao' -> 'deposito central' (sugestao do leitor).
+2026-12-04-C5 (Pendente 5 -> Roteiro 2): pendente -> aprovada. Motivo: 2a rodada sem erro grave. Texto: 1a frase 'a pesquisa mensal da industria brasileira, com dados de outubro'. Titulo: 'Maquina nova cai, conserto sobe' -> 'Fabrica de maquina cai, conserto e instalacao sobem' (fiel as condicoes; o grupo inclui instalacao).
+2026-12-04-C7 (Pendente 1): pendente -> pendente. Erro grave (d) nas 2 rodadas. Texto sem mudanca.
+2026-12-04-C2 (Pendente 3 -> Pendente 2): pendente -> pendente. Erro grave (d) nas 2 rodadas. Texto sem mudanca.
+2026-12-04-C4 (Pendente 4 -> Pendente 3): pendente -> pendente. Erro grave (b/d) nas 2 rodadas. Texto sem mudanca.
+2026-12-04-C8 (Pendente 6 -> Pendente 4): pendente -> pendente. Erro grave (d) nas 2 rodadas. Texto sem mudanca.
+C3, C6, C9, C10: descartada -> descartada.
+
 ======================================================================
 BUSCA COMPLEMENTAR
 ======================================================================
 Nao realizada (v1 e v2): 6 prontos (meta 6; minimo 4). Na v2 tambem nao houve nova busca: so nova apuracao sobre o registro existente.
 v3: 0 prontos (< 4). Causa predominante: clareza dos textos no leitor independente (nao falta de candidatas, de evidencia ou de oportunidade). Busca complementar NAO feita: reexecucao so por mudanca de regra (passo 1d: buscar de novo so quando a regra nova cria duvida de evidencia, o que nao ocorreu); a causa nao se resolve com novas candidatas. Pedido complementar nao escrito por esse motivo.
+v4: 2 prontos (< 4). Causa predominante: clareza persistente em 4 textos (erro grave nas duas rodadas). Busca complementar NAO feita, pelo mesmo motivo da v3 (passo 1d; a v3.6 so mudou o criterio do leitor, sem duvida nova de evidencia). Entregue menos que a meta, com a causa explicada.
 
 ======================================================================
-CONFERENCIA DE TOTAIS (v3)
+CONFERENCIA DE TOTAIS (v4)
+======================================================================
+Encontrados triados (Etapa 1, fora da conta): 63.
+Avaliadas nesta etapa: 10 = prontos 2 (C1, C5) + pendentes 4 (C2, C4, C7, C8) + descartadas 4 (C3, C6, C9, C10).
+historico/pautas.tsv, data 2026-12-04: 51 linhas = 10 avaliadas (2 aprovada + 4 pendente + 4 descartada) + 41 descartadas na Etapa 1 (C11-C51, fora da conta). Contagem por estado no tsv do dia: 2 aprovada, 4 pendente, 45 descartada.
+Blocos de registro nesta apuracao: 10 pautas + reavaliacao v4 dos 6. Resumo em saidas/2026-12-04-stories.txt: 2 prontos, 4 pendentes, 4 descartadas. Correspondem.
+
+======================================================================
+CONFERENCIA DE TOTAIS (v3, substituida)
 ======================================================================
 Encontrados triados (Etapa 1, fora da conta): 63.
 Avaliadas nesta etapa: 10 = prontos 0 + pendentes 6 (C1, C2, C4, C5, C7, C8) + descartadas 4 (C3, C6, C9, C10).
