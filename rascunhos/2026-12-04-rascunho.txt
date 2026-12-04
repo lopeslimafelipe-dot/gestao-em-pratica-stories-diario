@@ -1,0 +1,357 @@
+RASCUNHO -- ETAPA 1 (DESCOBERTA E PRE-APURACAO) -- 2026-12-04 (sexta-feira)
+Canal: Entre Gestores | Manual v3.2
+Versao: v1 (primeira execucao do dia; nao e reexecucao)
+Busca: 3 subagentes em paralelo -- A (linhas 1/2/8, ~19 WebSearch + curl nas home pages), B (linhas 3/4/5, ~39 WebSearch), C (linhas 6/7, ~21 WebSearch + RSS do Google News via curl). Total aproximado: 79 WebSearch, alem de WebFetch e curl para abrir as fontes.
+TOTAIS: encontrados triados 63 | avaliadas 51 = rascunho 10 + descartadas 41
+Distribuicao do rascunho por area: estrategia 4 (Love Brands, Hershey, Raizen, PIM) | operacoes 2 (Centauro, Abinee) | pessoas 1 (Mosaic) | produtividade/estrutura 1 (Higra) | clientes 1 (Constant Contact) | tributos e regulacao 1 (credito de CBS sobre estoque)
+Observacoes para a Etapa 2:
+- A mais forte em evidencia e aplicacao: CANDIDATA 7 (credito presumido de CBS sobre estoque, inventario exclusivamente em 31/12/2026; decreto e NT lidos em texto integral).
+- Areas subrepresentadas no historico tiveram candidatas: operacoes (Centauro, Abinee), clientes (Constant Contact, fraca), estrutura (Higra).
+- Divergencia entre subagentes: Love Brands foi recomendada pelo subagente A e descartada pelo C (a compra da Uni.Co e de julho; o fato novo, a holding de 03/12, e sobretudo meta declarada). Mantida no rascunho com essa ressalva; a Etapa 2 decide.
+- PIM so vale com o angulo maquinas x manutencao; sem ele repete PIB/ICEI/PMI. A ligacao 'consertar em vez de comprar' e leitura nossa, nao do IBGE.
+- Black Friday saturada: a Centauro so serve pelo angulo operacional (estoque da loja atendendo o online), nao pelo recorde.
+- Linha 8 com uma so candidata; varias fontes de gestao bloqueadas (MIT SMR Brasil, Insper, McKinsey, Revista DOM).
+
+======================================================================
+CANDIDATAS NO RASCUNHO (formato REGISTRO)
+======================================================================
+
+CANDIDATA 1 -- Centauro usa o estoque das lojas fisicas para atender o e-commerce (OMS): mais de 30% das vendas digitais de novembro sairam das lojas (+10,6 p.p. em um ano), com recorde de 879 mil pedidos pagos
+Linha / tipo / area de decisao: 1 (tambem cabe na 2) / noticia empresarial / operacoes
+Fato central: a Centauro (Grupo SBF) diz que fechou novembro/2026 com 879 mil pedidos pagos, 22% acima do recorde anterior (nov/2022). O sistema de gestao de pedidos (OMS) direciona pedidos online para o estoque das lojas, sem depender so do centro de distribuicao; esse modelo respondeu por mais de 30% das vendas digitais do mes.
+Datas: publicacao 02/12/2026 (Exame) e 03/12/2026 (Mercado&Consumo) | fato novembro/2026 e Black Friday 26-29/11/2026 | por que agora: balanco da Black Friday publicado nesta semana, com numero operacional raro (fatia do online atendida pela loja); dentro da janela de 7 dias.
+Afirmacoes essenciais:
+ A1. O OMS usa o estoque das lojas para atender pedidos digitais; o modelo respondeu por mais de 30% das vendas online de novembro, +10,6 p.p. no ano | Fonte: Mercado&Consumo -- https://mercadoeconsumo.com.br/03/12/2026/noticias-varejo/black-friday-centauro-bate-recorde-com-879-mil-pedidos-pagos-em-novembro/ | Trecho: 'Em novembro, o modelo respondeu por mais de 30% das vendas online, avanco de 10,6 pontos percentuais na comparacao anual.' | Acesso: texto integral (curl) | Origem: reproducao de release da Centauro
+ A2. 879 mil pedidos pagos em novembro, 22% acima do recorde de nov/2022 | mesma fonte | Trecho: 'registrou 879 mil pedidos pagos ao longo de novembro de 2026 ... crescimento de 22% em relacao ao recorde anterior, registrado em novembro de 2022' | Acesso: texto integral | Origem: reproducao de release da Centauro
+ A3. Mecanismo | Fonte: Exame -- https://exame.com/negocios/879-mil-pedidos-como-a-centauro-usou-suas-lojas-fisicas-para-bater-recorde-de-vendas-pela-internet/ | Trecho: 'utiliza os estoques de suas lojas para atender as compras realizadas no ambiente digital, sem depender exclusivamente dos centros de distribuicao' | Acesso: texto integral (curl) | Origem: reproducao do mesmo release, com acrescimos de apuracao propria -- conta como a MESMA origem de A1/A2
+Afirmacoes acessorias: itens vendidos na Black Friday +7,5%; 116 mil clientes novos e 167 mil reativados; 59,4 mil itens faturados no CD em 27/11; hub logistico SP-MG e separacao automatizada; 31 de 101 lojas reformadas crescem 10,8 p.p. acima das comparaveis; marcas proprias e licenciadas ~20% das vendas (estes ultimos de reportagem anterior da Exame).
+Pesquisa: nao se aplica.
+Limitacoes: numeros da propria empresa, sem auditoria. Sem receita, margem ou custo por pedido: nao da para dizer que atender pela loja saiu mais barato. Recorde comparado com 2022 (2023-2025 ficaram abaixo) e itens so +7,5%. Fornecedor do OMS nao identificado. Numa PME, depende de estoque por loja confiavel no sistema.
+Divergencias: nenhuma (numeros batem nas duas reproducoes).
+Bloqueios de acesso: nenhum; release original no RI do Grupo SBF nao procurado.
+Avaliacao 1 RELEVANCIA: passa -- tecnologia nao-IA com efeito operacional medido, em area pouco coberta (operacoes).
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para numero declarado pela empresa (uma unica origem); atribuir 'segundo a Centauro'.
+Avaliacao 3 APLICACAO (preliminar): para quem tem loja fisica e venda online, decidir se o estoque da loja entra como estoque do e-commerce (envio da loja / retirada) antes de investir em CD ou em mais estoque; pre-requisito e estoque por loja confiavel. Limites: escala (~230 lojas) e setor (varejo).
+Repeticao: Black Friday aparece em 27/11 e 30/11 ('Mais pedidos, menos venda'); loja fisica em 03/12 (Macy's) e 16/11 (Magalu); conflito de canais em 01/12 ('De quem e a venda da loja'). Diferenca relevante em relacao a 01/12 -- De quem e a venda da loja: aqui o tema e estoque e operacao de atendimento, nao remuneracao de canal nem desconto. Evitar o angulo 'recorde de Black Friday'.
+
+----------------------------------------------------------------------
+
+CANDIDATA 2 -- Memoria mais cara derruba a venda de notebooks: mercado de 2026 cai 23% em unidades e a Abinee preve que o cambio pressione mais em 2027
+Linha / tipo / area de decisao: 1 / noticia empresarial (dado setorial) / operacoes (compra de equipamento) e caixa
+Fato central: o balanco 2026 da Abinee (03/12) diz que a alta global do preco da memoria, puxada pela demanda de IA, elevou o faturamento nominal de informatica (+6%) mas derrubou o volume: notebooks devem fechar 2026 com 4,6 mi de unidades (-23%) e desktops com 1,6 mi (-28%), segundo a IDC. Para 2027, a desvalorizacao cambial de novembro deve pressionar ainda mais o custo das memorias.
+Datas: publicacao 03/12/2026 (coletiva e PDF) | fato: ano de 2026 e projecao para 2027 | por que agora: divulgado ontem, antes da janela de compras e orcamento de 2027.
+Afirmacoes essenciais:
+ A1. Notebooks 4,6 mi de unidades em 2026, -23%; desktops -28% | Fonte: Abinee, 'Comportamento da industria eletrica e eletronica em 2026' -- https://www.abinee.org.br/wp-content/uploads/2026/12/aval2026.pdf | Trecho: 'o mercado de notebooks devera somar 4,6 milhoes de unidades em 2026, queda de 23% em relacao ao verificado em 2025' | Acesso: texto integral (curl + pdftotext) | Origem: original (Abinee, citando IDC)
+ A2. Causa: preco da memoria | mesma fonte | Trecho: 'o expressivo aumento global nos precos de memorias resultou em crescimentos no faturamento nominal ... a alta dos precos ... provocou uma forte retracao no consumo desses itens em unidades' | Acesso: texto integral | Origem: original
+ A3. 2027: cambio pressiona mais | mesma fonte | Trecho: 'a desvalorizacao cambial observada a partir de novembro devera pressionar ainda mais os custos dos insumos, principalmente de memorias, dificuldade que devera permanecer em 2027' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: 62% das empresas do setor ja reajustaram precos; importacao de maquinas de processamento de dados +85% em dolar; queda de ate ~8% em notebooks e 4-8% em celulares em 2027 (Mercado&Consumo -- https://mercadoeconsumo.com.br/03/12/2026/tecnologia/abinee-vendas-de-eletronicos-devem-cair-ate-8-com-chips-de-memoria-mais-caros/ , texto integral, reproducao de Estadao Conteudo); PIB 2027 ~0,5% (Abinee).
+Pesquisa: nao se aplica (dado setorial; sondagem interna da Abinee sem amostra informada).
+Limitacoes: mercado consumidor e corporativo somados; o PDF nao isola preco medio para empresas. Previsao de 2027 e projecao de entidade setorial. A causa e IA, mas o efeito e em hardware: deixar claro para nao virar 'mais uma de IA'.
+Divergencias: ABERTA -- Mercado&Consumo/Estadao atribui os +6% de faturamento de desktops/notebooks ao 'proximo ano'; no PDF os +6% de Informatica sao de 2026 (R$ 46.563 mi para R$ 49.496 mi). Possivel periodo trocado na reproducao ou fala diferente na coletiva; nao verificado.
+Bloqueios de acesso: https://www.abinee.org.br/wp-content/uploads/2026/12/fimano26.pdf -- 404 (URL hipotetica; o documento certo e aval2026.pdf).
+Avaliacao 1 RELEVANCIA: passa com ressalva -- tecnologia como custo de operacao (renovacao do parque de computadores), nao como forma de operar.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para 2026 (original); previsao de -8% em 2027 depende so de reproducao.
+Avaliacao 3 APLICACAO (preliminar): decidir o calendario de troca de notebooks e celulares de 2027 -- antecipar reposicao programada, estender vida util/manutencao ou avaliar locacao -- sabendo que preco e cambio tendem a subir. Limite: pesa para quem tem parque grande ou troca programada.
+Repeticao: chips aparecem no historico so pelo lado da oferta (Amazon/Decart 30/11). Preco de hardware para o comprador nao aparece. Sem repeticao.
+
+----------------------------------------------------------------------
+
+CANDIDATA 3 -- Dona da Piticas cria a holding Love Brands (Piticas, Puket, Imaginarium, BandUP!) com 410 franquias e meta de mais de 600 lojas em 3 a 5 anos, cinco meses apos comprar a Uni.Co da Americanas
+Linha / tipo / area de decisao: 2 / noticia empresarial / estrategia (crescimento por consolidacao)
+Fato central: a BandUP!, que comprou a Uni.Co (Imaginarium e Puket) da Americanas em julho por R$ 162 mi, cria a holding Love Brands: 410 franquias, GMV de R$ 580 mi, meta de passar de 600 lojas em 3 a 5 anos, integracao de backoffice e fornecedores, venda cruzada e novas aquisicoes. Os socios dizem que a Uni.Co estava travada durante a venda.
+Datas: publicacao 03/12/2026 (NeoFeed) | fato: anuncio da holding em 03/12/2026; compra da Uni.Co concluida em julho/2026 | por que agora: anuncio de ontem.
+Afirmacoes essenciais:
+ A1. Holding com 410 franquias, GMV de R$ 580 mi, potencial de mais de 600 lojas em 3-5 anos | Fonte: NeoFeed -- https://neofeed.com.br/negocios/apos-comprar-ativos-da-americanas-dona-da-piticas-une-marcas-em-nova-holding-e-mira-600-lojas/ | Trecho: 'A operacao nasce com 410 franquias, um GMV de R$ 580 milhoes' / 'temos potencial de passar de 600 lojas num horizonte de tres a cinco anos' | Acesso: texto integral (curl) | Origem: apuracao propria (entrevista com CEO e socio)
+ A2. Paralisia durante a venda | mesma fonte | Trecho: '"Durante o processo do M&A, o foco foi preservar o caixa e manter a Uni.Co rodando, o que segurou um pouco o nosso crescimento"' e '"Estava faltando tomada de decisao na Uni.Co, em funcao dessa questao da Americanas. Mas, desde julho, ja voltamos a crescer."' | Acesso: texto integral | Origem: apuracao propria (declaracao)
+ A3. Tese de consolidacao | mesma fonte | Trecho: '"Temos uma oportunidade enorme no mercado com marcas que seguem sozinhas, sem participar de um grupo maior e mais seguro"' | Acesso: texto integral | Origem: apuracao propria (declaracao)
+Afirmacoes acessorias: compra da Uni.Co por R$ 162 mi; Piticas com 40 aberturas em 2026 (183 lojas no fim do ano) e meta de 40 em 2027; Puket a 216 em 2027; Imaginarium (30) em rebranding; GMV projetado de R$ 667 mi em 2027; BandUP! em 2,3 mil multimarcas e 200+ licencas; sinergias com fornecedores na China.
+Pesquisa: nao se aplica.
+Limitacoes: plano e meta, nao resultado; GMV e venda da rede, nao receita da holding; 'voltamos a crescer' sem numero; uma unica origem.
+Divergencias: entre subagentes -- o subagente C descartou por considerar que o fato principal (compra) e de julho e o novo sao metas declaradas; o A recomendou pelo fato da holding (03/12). Situacao: aberta para a Etapa 2. O nome 'Love Brands' ja existia como bandeira de franquia da Uni.Co (NeoFeed confirma) -- resolvida.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- estrategia de crescimento com aquisicao, franquia e sinergia (area pouco coberta).
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para fato e metas atribuidos a empresa; teses sao declaracoes.
+Avaliacao 3 APLICACAO (preliminar): (a) para dono de marca pequena ou rede de franquias: o que se ganha juntando backoffice, fornecedor e logistica com marcas complementares e o que se perde de autonomia; (b) uma unidade 'em venda' para de decidir -- quem poe uma operacao a venda ou em reestruturacao deve definir quem decide durante a transicao. (b) e inferencia a partir de uma declaracao.
+Repeticao: expansao de rede (Havan 03/12, 09/11), M&A de diversificacao (JBS/Flora 12/11), fundo para empresas sem sucessor (18/11). Consolidacao de marcas pequenas pos-RJ e paralisia durante a venda nao aparecem. Diferenca relevante em relacao a 03/12 -- Havan Paraguai: crescimento por juncao de marcas e backoffice, nao por abertura propria em novo pais.
+
+----------------------------------------------------------------------
+
+CANDIDATA 4 -- Higra (bombas, RS) cresce com 'chefe zero': divide a empresa em unidades menores, cada uma com um diretor e sem chefias intermediarias
+Linha / tipo / area de decisao: 8 (case com o 'como') / aplicacao / produtividade e estrategia (estrutura e decisao)
+Fato central: a fabricante gaucha Higra (~250 funcionarios, previsao de R$ 250 mi em 2026) separou a operacao de mineracao em 2023 e virou grupo de unidades; cada unidade tem um diretor e as equipes trabalham sem camadas intermediarias, com cobranca por entrega. O CEO admite que a adaptacao e mais dificil na fabrica de Caxias do Sul.
+Datas: publicacao 03/12/2026 (Exame) | fato: pratica em curso desde 2023; entrevista recente | por que agora: case publicado ha 1 dia (janela de 7 dias).
+Afirmacoes essenciais:
+ A1. Unidades com um diretor e sem camadas intermediarias | Fonte: Exame -- https://exame.com/negocios/com-chefe-zero-fabricante-de-bombas-que-drenou-enchente-no-rs-vai-faturar-r-250-milhoes/ | Trecho: 'Cada unidade tem um diretor, e as equipes trabalham sem camadas intermediarias de chefia.' | Acesso: texto integral (curl) | Origem: apuracao propria (entrevista com o CEO)
+ A2. O como: crescer sem alongar a cadeia de decisao e contratar quem decide | mesma fonte | Trecho: 'quer crescer sem alongar o caminho entre quem identifica um problema e quem pode resolve-lo' / 'Na contratacao, Geremia diz buscar pessoas dispostas a decidir por conta propria.' | Acesso: texto integral | Origem: apuracao propria (declaracao)
+ A3. O limite | mesma fonte | Trecho: 'Na fabrica de Caxias do Sul, por exemplo, o CEO diz que a adaptacao e mais dificil porque a equipe esta mais habituada a receber ordens de uma chefia direta.' | Acesso: texto integral | Origem: apuracao propria (declaracao)
+Afirmacoes acessorias: receita +30% em 2024 e 2025, sem lucro em 2025, previsao de +10-15% com margem recuperada em 2026; equipamento 30-40% mais caro que o chines, vendido pelo custo de operacao; exportacao 5% com meta de 25%; enchente de 2024.
+Pesquisa: nao se aplica.
+Limitacoes: relato do proprio CEO, sem medida antes/depois de velocidade de decisao ou produtividade. 'Chefe zero' tem diretor por unidade (nao e ausencia de hierarquia). Sem lucro em 2025: nao atribuir sucesso financeiro ao modelo. 'R$ 250 mi ate 2026' no resumo x 'em 2026' no corpo (redacao).
+Divergencias: nenhuma numerica relevante.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- pratica de estrutura em media empresa brasileira, com o 'como' e com o limite.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para descrever a pratica como relato da empresa; insuficiente para afirmar resultado do modelo.
+Avaliacao 3 APLICACAO (preliminar): quando a empresa cresce, em vez de inserir gerentes intermediarios, separar negocios ou fabricas em unidades com um responsavel cada e cobrar entrega; variaveis: perfil da equipe, contratacao, clareza de meta. Angulo alternativo (vendas): competir com produto 30-40% mais caro vendendo custo total de operacao.
+Repeticao: 'camadas' apareceu como CORTE (Fiserv 06/11, PVH 16/11, Canva 04/11, 'Cortar pra decidir mais rapido' 11/11) e como IA x autoridade ('O gargalo esta no organograma' 11/11); HBR Flatten descartada em 02/12. Diferenca relevante em relacao a 11/11 -- Cortar pra decidir mais rapido: PME que nunca criou as camadas e cresce dividindo unidades, sem corte e sem IA. Tese vizinha; aplicacao diferente.
+
+----------------------------------------------------------------------
+
+CANDIDATA 5 -- PIM outubro/2026: industria recua 0,2%; fabricacao de maquinas cai 12% no ano contra ano enquanto manutencao/reparacao de maquinas sobe 7,2%
+Linha / tipo / area de decisao: 3 / indice / estrategia (vendas B2B para a industria; operacoes)
+Fato central: em outubro a producao industrial variou -0,2% sobre setembro (com ajuste sazonal) e -2,8% sobre out/2025; desde maio acumula perda de 4,5%; no ano, +0,1%. Bens de capital: -0,8% m/m e -8,1% a/a. Fabricacao de maquinas e equipamentos (CNAE 3.28) a/a: mai -9,5 | jun -2,2 | jul -8,2 | ago -6,8 | set -9,0 | out -12,0 (acumulado -8,2%). Manutencao, reparacao e instalacao de maquinas (CNAE 3.33): ago +5,3 | set +5,5 | out +7,2 (acumulado +3,5%).
+Datas: publicacao 03/12/2026 | fato outubro/2026 | por que agora: divulgado ontem, antes do Copom de 9-10/12 e do fechamento dos orcamentos de 2027.
+Afirmacoes essenciais:
+ A1. -0,2% m/m; perda de 4,5% desde maio | Fonte: IBGE, API de noticias (servicodados.ibge.gov.br/api/v3/noticias), release 'Producao industrial varia -0,2% em outubro' | Trecho: 'Em outubro de 2026, a producao industrial nacional teve variacao negativa de -0,2% frente a setembro, permanecendo com o comportamento predominantemente negativo desde maio de 2026, periodo em que acumulou perda de 4,5%' | Acesso: documento parcial (so a introducao) | Origem: original
+ A2. -2,8% a/a; +0,1% no ano | Fonte: SIDRA tabela 8888 -- https://apisidra.ibge.gov.br/values/t/8888/n1/all/v/11601,11602,11603,11604/p/last%203/c544/129314/f/u | Trecho: '"V": "-2.8" ... "PIMPF - Variacao mes/mesmo mes do ano anterior (M/M-12)" ... "outubro 2026"' | Acesso: texto integral (dado) | Origem: original
+ A3. Maquinas -12,0% a/a e -8,2% no ano; manutencao/reparacao +7,2% e +3,5% | Fonte: SIDRA tabela 8888, variaveis 11602/11603, c544 | Trecho: '3.28 Fabricacao de maquinas e equipamentos | -12.0' / '3.33 Manutencao, reparacao e instalacao de maquinas e equipamentos | 7.2'; acumulado '-8.2' / '3.5' | Acesso: texto integral (dado) | Origem: original
+ A4. Bens de capital -0,8% m/m e -8,1% a/a | Fonte: SIDRA tabela 8887 | Trecho: '1 Bens de capital | -0.8' (M/M-1); '1 Bens de capital | -8.1' (M/M-12) | Acesso: texto integral (dado) | Origem: original
+Afirmacoes acessorias: duraveis -2,6% no mes; semi e nao duraveis +0,4%; metalurgia -3,4%; extrativa +1,6% a/a e transformacao -3,7%.
+Pesquisa: nao se aplica.
+Limitacoes: 'a industria esta consertando em vez de comprar maquina' e LEITURA NOSSA -- a serie mostra direcoes opostas, nao substituicao, e o IBGE nao afirma isso no trecho acessado. A divisao 3.33 inclui instalacao. Comparacoes a/a por atividade sem ajuste sazonal.
+Divergencias: setembro -0,8% m/m (Forbes, novembro) x -0,9% no SIDRA atual; a/a -2,5% x -2,6%. Resolvida como revisao da serie (reportagem fala em 'dado revisado', so em trecho de busca); numeros desta pauta do SIDRA atual.
+Bloqueios de acesso: agenciadenoticias.ibge.gov.br (noticias 48864 e 48863) -- WebFetch 403; curl caiu em pagina Cloudflare 'Just a moment'. Contorno: API de noticias e API SIDRA.
+Avaliacao 1 RELEVANCIA: passa -- dado oficial da ultima semana que afeta quem vende para a industria e quem compra maquina.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para os numeros (A2-A4 original integral); A1 parcial; a interpretacao de substituicao deve ser apresentada como associacao.
+Avaliacao 3 APLICACAO (preliminar): (a) fornecedor de maquina, ferramenta ou componente: orcamento 2027 com menos venda de equipamento novo e mais receita de pecas, assistencia, retrofit e contrato de manutencao; (b) industria que adia a compra: negociar manutencao preventiva com o fornecedor. Limites: setor, porte, mercado regional.
+Repeticao: industria fraca ja apareceu em PMI (04/11), ICEI (19/11), PIB 3T (03/12, com aplicacao citando quem vende maquina). Diferenca relevante em relacao a 03/12 -- PIB do 3o tri: o contraste maquinas novas x manutencao e a decisao de mix de receita do fornecedor. Sem esse angulo, repete.
+
+----------------------------------------------------------------------
+
+CANDIDATA 6 -- Constant Contact: 75% dos consumidores querem comprar de um pequeno negocio novo no fim de ano, mas mais de 70% dos donos nao planejam trazer esse cliente para a lista de contato ou programa de fidelidade
+Linha / tipo / area de decisao: 4 / pesquisa / clientes
+Fato central: no 'Small Business Now Holiday Report', mais de 70% dos donos nao planejam convidar o comprador novo para lista de e-mail ou fidelidade; 22% nao tem nenhum plano; so 39% planejam e-mail de oferta no ano novo; 53,4% dizem que mais de 1/4 dos clientes de fim de ano sao recorrentes; 75% dos consumidores querem comprar de um pequeno negocio novo.
+Datas: publicacao 03/11/2026 (31 dias) | fato: pesquisa de 2026 (campo nao informado) | por que agora: entre a Black Friday e o Natal, quando o cliente novo esta entrando e a captura do contato ainda pode ser decidida.
+Afirmacoes essenciais:
+ A1. Mais de 70% sem plano para trazer o comprador novo | Fonte: release Constant Contact/PR Newswire, copia no Webull -- https://www.webull.com/news/15860201163365376 | Trecho: 'more than 70% have no plan to invite new shoppers to join their email list or loyalty program' | Acesso: texto integral | Origem: reproducao integral do release da Constant Contact (original bloqueado)
+ A2. 75% dos consumidores querem comprar de um negocio novo | mesma fonte | Trecho: 'With 75% of shoppers looking to buy from a new small business this year' | Acesso: texto integral | Origem: idem
+ A3. So 39% planejam follow-up; 22% sem plano | mesma fonte | Trecho: 'Only 39% plan to send follow-up emails for offers in the new year' / 'With 22% of small businesses having no plan' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: 77,2% confiantes em bater a meta; 68% vao usar IA; inflacao e a principal preocupacao (31,5% consumidores, 30,1% empresas); 38,1% lideram com desconto.
+Pesquisa: quem fez: Constant Contact (plataforma de e-mail marketing) | quem financiou: a propria empresa | amostra: 1.800+ donos de pequenos negocios e 2.600+ consumidores; formacao da amostra nao informada | paises: EUA, Canada, Reino Unido, Australia, Nova Zelandia | periodo: nao informado | metodo e empresa de campo: nao informados (edicoes anteriores usaram Ascend2, so trecho de busca) | mede: intencao e plano declarado | desenho: descritivo, sem associacao causal.
+Limitacoes: interesse comercial forte e direto (a conclusao vende o produto da empresa); sem Brasil; sem metodologia publica; 'sem plano' e intencao declarada.
+Divergencias: 53% x 53,4% -- resolvida (arredondamento).
+Bloqueios de acesso: constantcontact.com/news/2026-11-03-... -- WebFetch 403; news.constantcontact.com -- curl 403.
+Avaliacao 1 RELEVANCIA: passa no limite -- clientes e area subrepresentada; momento do pico de fim de ano.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para os numeros do release (reproducao integral); insuficiente na metodologia.
+Avaliacao 3 APLICACAO (preliminar): no varejo e servicos, criar ja um mecanismo de captura do contato do comprador de primeira vez em dezembro (cadastro no WhatsApp no caixa, cupom de retorno em janeiro), com meta de quantos voltam ate fevereiro. Distancia: paises de lingua inglesa e canal e-mail; no Brasil o canal provavel e WhatsApp.
+Repeticao: nenhuma pauta tratou de reter o cliente novo de fim de ano. 'Fidelidade virou moeda' (12/11) era programa de grande rede; ARCOS/FDC (02/12) citou retencao na meta de 2027. Sem repeticao. Recomendacao: fraca; usar so se faltar pauta de clientes.
+
+----------------------------------------------------------------------
+
+CANDIDATA 7 -- Credito presumido de CBS sobre o estoque: quem esta no regime cumulativo de PIS/Cofins (em regra, lucro presumido) precisa fazer inventario EXCLUSIVAMENTE em 31/12/2026 para ter credito de 9,25% sobre o estoque
+Linha / tipo / area de decisao: 5 / prazo (oportunidade com obrigacao de procedimento) / tributos e regulacao (e caixa)
+Fato central: o contribuinte do regime regular da CBS pode apropriar credito presumido sobre o estoque de bens materiais existente em 01/01/2027 se, em 31/12/2026, estava no regime cumulativo de PIS/Cofins (ou tinha bens monofasicos/ST nos casos listados). Credito de 9,25% sobre o custo de aquisicao; inventario so em 31/12/2026, uma unica vez; escrituracao ate 30/06/2027; uso em 12 parcelas, so contra CBS.
+Datas: publicacao dos atos: LC 214/2025 (art. 381; nao lido no original); Decreto 12.955 de 29/04/2026, arts. 605-611 (LIDO); NT EFD-Contribuicoes 13/2026, PDF de 05/11/2026 (LIDA) | entrada em vigor: 01/01/2027 (estoque de abertura) | prazo de adequacao: inventario exclusivamente em 31/12/2026 (quinta-feira), daqui a 27 dias | prazo de declaracao: EFD-Contribuicoes, registro F150, numa unica escrituracao entre janeiro e junho de 2027 (ate 30/06/2027); uso em 12 parcelas mensais | por que agora: data unica e sem segunda chance, a 27 dias.
+Afirmacoes essenciais:
+ A1. Quem tem direito | Fonte: Decreto 12.955/2026, art. 605 -- https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-publicacaooriginal-179077-pe.html | Trecho: 'O contribuinte sujeito ao regime regular da CBS podera apropriar credito presumido ... sobre o estoque de bens materiais existente em 1o de janeiro de 2027 ... I - caso o contribuinte, em 31 de dezembro de 2026, estivesse sujeito ao regime de apuracao cumulativa' | Acesso: texto integral | Origem: original
+ A2. Inventario so em 31/12 | mesma fonte, art. 608 | Trecho: '1o de janeiro de 2027 esta excluido da contagem do inventario, devendo este ser realizado exclusivamente em 31 de dezembro de 2026' e 'sera realizado uma unica vez' | Acesso: texto integral | Origem: original
+ A3. Valor e uso | mesma fonte, art. 607, par. 3o e 4o | Trecho: 'aplicacao do percentual de 9,25% ... sobre o valor do estoque'; 'apurado e apropriado ate o ultimo dia de junho de 2027'; 'doze parcelas mensais'; 'compensado exclusivamente com debitos da CBS, sendo vedada sua compensacao com outros tributos ou o pedido de ressarcimento' | Acesso: texto integral | Origem: original
+ A4. Exclusoes e documentacao | mesma fonte, arts. 606-607 e 609 | Trecho: 'exclusivamente aos bens novos adquiridos de pessoa juridica'; excluidos bens com 'aliquota zero, isencao, suspensao ou nao incidencia', uso e consumo, imobilizado e imoveis; 'deverao estar respaldados por documentacao fiscal idonea'; valoracao 'pelo custo de aquisicao'; em produto acabado e em processo, so materia-prima e embalagem | Acesso: texto integral | Origem: original
+ A5. Como declarar | Fonte: NT EFD-Contribuicoes 13/2026 -- https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-contribuicoes/documentos-tecnicos/nota-tecnica-013_2026-alteracoes-efd-contribuicoes-para-rtc-2027.pdf/@@display-file/file | Trecho: 'O contribuinte devera levantar o inventario em 31 de dezembro de 2026 e realizar a escrituracao do mesmo na EFD ICMS/IPI e informar os seus estoques nos registros apropriados da ECF' e 'Este registro so deve ser preenchido em uma unica escrituracao, entre os meses de janeiro e junho de 2027' | Acesso: texto integral | Origem: original (SPED/Receita)
+Afirmacoes acessorias: devolucoes do estoque de abertura apos 01/01/2027 ajustam o credito (art. 611 e NT); documentacao guardada por 5 anos.
+Pesquisa: nao se aplica.
+Limitacoes: (1) empresa do Simples Nacional, em regra, NAO se enquadra no art. 605, I -- leitura nossa, a confirmar com contador. (2) Credito so compensa CBS: com pouco debito de CBS, uso demora. (3) Exemplo ilustrativo (conta nossa): R$ 500 mil de estoque elegivel = R$ 46,25 mil em 12 parcelas. (4) Afirmacao de blog de que migrar ao lucro real antes do fim de 2026 tira o direito: nao verificada. LC 214, art. 381, nao lida no original: 'ato normativo precisa ser lido' apenas para conferir o texto da lei (o decreto regulamentador foi lido).
+Divergencias: blogs citam 'arts. 605 a 607/611/613'; texto lido e NT citam 605 a 611 -- resolvida.
+Bloqueios de acesso: planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm -- curl sem resposta (000); WebFetch truncado no art. 233.
+Avaliacao 1 RELEVANCIA: passa -- dinheiro na mesa para PME do lucro presumido com estoque (comercio, distribuidora, industria), com data fixa e sem segunda chance.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente (decreto e NT em texto integral, original).
+Avaliacao 3 APLICACAO (preliminar): empresa do lucro presumido com estoque agenda contagem fisica em 31/12/2026, valorada pelo custo de aquisicao com nota de entrada por item, separando nacional e importado, e combina com o contador a escrituracao do F150 ate junho/2027; pesa tambem na decisao de compra de dezembro. Limites: regime tributario, tipo de bem, documentacao.
+Repeticao: CBS em 01/01/2027 apareceu em 27/11; FDC/CBS fornecedor descartada em 03/12; beneficio fiscal/31/12 (03/12, pendente) e outro tema. Diferenca relevante em relacao a 27/11 -- PIS e Cofins acabam em 01/01/2027: acao nova (inventario em 31/12 para credito sobre estoque), com data propria e publico especifico (lucro presumido com estoque).
+
+----------------------------------------------------------------------
+
+CANDIDATA 8 -- Hershey compra a BUILT Brands (barras de proteina) por US$ 2,8 bi para comprar capacidade que nao tem e somar a distribuicao que ja tem
+Linha / tipo / area de decisao: 6 / noticia empresarial / estrategia
+Fato central: a Hershey assinou acordo definitivo para comprar a BUILT Brands por US$ 2,8 bi em dinheiro mais ate US$ 400 mi condicionados. A BUILT deve vender ~US$ 500 mi em 2026 (+17%). Argumento: trazer formulacao, textura, inovacao e fabricacao propria da BUILT e somar o alcance de varejo da Hershey; a BUILT segue independente, com a gestao atual.
+Datas: publicacao 03/12/2026 | fato 03/12/2026 (assinatura; fechamento previsto no 1o tri/2027) | por que agora: anuncio de ontem, marca conhecida, logica de compra explicita.
+Afirmacoes essenciais:
+ A1. Preco | Fonte: Hershey, 8-K Ex. 99.1 -- https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm | Trecho: 'entered into a definitive agreement to acquire BUILT Brands ... for $2.8 billion in cash and contingent consideration of up to $400 million' | Acesso: texto integral (curl) | Origem: original
+ A2. Vendas da BUILT | mesma fonte | Trecho: 'expected to generate approximately $500 million in net sales in calendar year 2026, representing year-over-year growth of approximately 17%' | Acesso: texto integral | Origem: original
+ A3. Logica | mesma fonte | Trecho (CEO Kirk Tanner): 'BUILT adds a compelling growth platform to Hershey, along with proprietary formulation, texture, innovation and manufacturing capabilities. By combining those strengths with Hershey's retail reach...' | Acesso: texto integral | Origem: original
+ A4. Gestao mantida | mesma fonte | Trecho: 'BUILT Brands is initially expected to operate independently under the leadership of its existing management team' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: ~US$ 2,3 bi liquido de beneficios fiscais; 15% das vendas da BUILT diretas ao consumidor/e-commerce; marca no 2 de barras de proteina nos EUA (Circana); financiamento com caixa e divida de curto prazo; multiplo ~5,6x vendas (conta nossa, nao da fonte).
+Pesquisa: nao se aplica.
+Limitacoes: anuncio, nao fechamento (aprovacao regulatoria); sinergias sao projecao; escala e mercado americano; o release nao fala de cacau -- nao atribuir a compra ao preco do cacau.
+Divergencias: nenhuma.
+Bloqueios de acesso: thehersheycompany.com/en_us/home/newsroom/press-releases.html -- 404 (contornado pelo 8-K na SEC).
+Avaliacao 1 RELEVANCIA: passa -- marca conhecida no Brasil, aquisicao com logica declarada em documento original.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente (original, texto integral).
+Avaliacao 3 APLICACAO (preliminar): antes de comprar ou fazer parceria com uma empresa (concorrente pequeno, fornecedor, marca de nicho), listar (a) que capacidade estou comprando que nao consigo construir, (b) o que eu somo que ela nao tem, (c) quem toca o negocio depois. Limites: escala, EUA, nao concluida.
+Repeticao: Hershey/BUILT sem ocorrencia. Proximas: 'O brinde que custava caro' (19/11, parcela atrelada a metas -- evitar angulo earnout); 'O dinheiro de IA comprou uma empresa comum' (04/11); SLC 'diversificar so com competencia transferivel' (02/12). Diferenca relevante em relacao a 02/12 -- SLC: aqui a capacidade e comprada (formulacao e fabrica) e somada a distribuicao, mantendo o fundador, em vez de construida organicamente.
+
+----------------------------------------------------------------------
+
+CANDIDATA 9 -- Raizen, que planejava 19-20 usinas de etanol de 2a geracao, concentra a producao em 1 das 4 e 'preserva' as outras
+Linha / tipo / area de decisao: 7 / noticia empresarial / estrategia (investimento)
+Fato central: em comunicado de 03/12 a Raizen (em recuperacao extrajudicial) revisou a operacao das plantas de E2G e concentra a producao na Univalem (Valparaiso-SP), uma de 4 unidades dedicadas (82 mi L/ano); as demais ficam 'preservadas' para manter flexibilidade. Producao de abr-set/2026 caiu 25%. Em 2022 a empresa falava em 19 plantas ate 2030/31.
+Datas: publicacao 03/12/2026 | fato 03/12/2026 | por que agora: comunicado de ontem.
+Afirmacoes essenciais:
+ A1. Concentracao na Univalem por portfolio e mercado | Fonte: InfoMoney (texto da Reuters) -- https://www.infomoney.com.br/mercados/raizen-passara-a-concentrar-producao-de-e2g-na-unidade-univalem-em-sao-paulo/ | Trecho: 'decidiu revisar o modelo de operacao de suas plantas de etanol de segunda geracao (E2G) e passara a concentrar sua producao na unidade Univalem' / 'com vistas a readequacao de seu portfolio de ativos e diante das atuais condicoes de mercado' | Acesso: texto integral (curl) | Origem: reproducao de Reuters (cita o comunicado)
+ A2. Demais plantas preservadas | mesma fonte | Trecho: 'As demais plantas de E2G serao preservadas, de modo a assegurar a integridade dos ativos e a flexibilidade da Companhia quanto a estrategia do E2G' | Acesso: texto integral | Origem: reproducao de Reuters
+ A3. 1 de 4 unidades, 82 mi L/ano | Fonte: Money Times -- https://www.moneytimes.com.br/raizen-raiz55-passara-a-concentrar-producao-de-e2g-na-unidade-univalem-em-sao-paulo/ | Trecho: 'concentrar sua producao em uma de suas quatro unidades' / 'capacidade de producao de 82 milhoes de litros por ano' | Acesso: texto integral | Origem: provavelmente reproducao de Reuters ampliada (assinatura nao capturada) -- tratar como a mesma origem
+ A4. Plano antigo de 19 plantas | mesma fonte | Trecho: 'Em um relatorio em 2022, a empresa chegou a afirmar que planejava construir 19 plantas de E2G ate 2030/31.' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: producao abr-set de 49 mi L (-25%); safra 2025/26 de 120,2 mi L; ~R$ 2 bi em dois projetos em 2022; contratos mantidos 'incluindo eventuais ajustes contratuais'; efeitos contabeis a informar; segundo a AgFeed (03/12, documento parcial, apuracao propria), o plano era prioridade do ex-CEO Ricardo Mussa e a expansao foi congelada no inicio de 2025.
+Pesquisa: nao se aplica.
+Limitacoes: sem custo, baixa contabil ou numero de empregados afetados; 'condicoes de mercado' vago; reestruturacao de divida acima de R$ 65 bi -- decisao tambem e de caixa; escala muito acima da PME. 82 mi L/ano de capacidade abaixo dos 120 mi L produzidos em 2025/26: inferencia, nao usar sem checar.
+Divergencias: 19 plantas (relatorio de 2022) x 20 (AgFeed; comunicado de 2023 citado por buscador) -- aberta; provavelmente anuncios diferentes. Citar 'cerca de 20' ou a fonte de cada numero.
+Bloqueios de acesso: ri.raizen.com.br/informacoes-financeiras/comunicados-e-fatos-relevantes/ -- 404; ri.raizen.com.br/resultados-e-documentos/fatos-relevantes-e-comunicados -- pagina em JS sem lista. Comunicado original nao lido.
+Avaliacao 1 RELEVANCIA: passa -- empresa conhecida, recuo grande de aposta de escala com decisao especifica (concentrar e preservar).
+Avaliacao 2 EVIDENCIA (preliminar): suficiente com ressalva -- essencial depende de reproducoes da Reuters (UMA origem); comunicado original nao aberto.
+Avaliacao 3 APLICACAO (preliminar): antes de replicar uma unidade (2a loja, 2a linha, nova planta), definir a meta que a unidade 1 precisa bater, e por quanto tempo, para liberar a 2; angulo secundario: 'pausar e preservar' como opcao entre manter e fechar. Limites: escala, tecnologia nova, crise de divida.
+Repeticao: Raizen so em 17/11 (Logum). ATENCAO: 'O investimento passado nao decide sozinho' (Ford, 01/12) e tese de custo afundado -- nao usar esse angulo. Diferenca relevante em relacao a 01/12 -- O investimento passado nao decide sozinho: escalar antes de provar (plano de ~20 que chegou a 1) e preservar a opcao; 'Riscos de escalar cedo (HBR)' foi descartado em 01/12, entao o angulo esta livre no historico aprovado.
+
+----------------------------------------------------------------------
+
+CANDIDATA 10 -- Mosaic: fabrica parada por falta de enxofre; empregados aprovam PDV que paga mais que a demissao futura (quadro de Uberaba de 790 para ate 300)
+Linha / tipo / area de decisao: 7 / noticia empresarial / pessoas (com causa de operacoes/suprimento)
+Fato central: em 02/12, 96,7% dos empregados da Mosaic em Uberaba (MG) aprovaram acordo com PDV (adesao de 09/12 a 18/12): 3 salarios-base, abono de R$ 3.500 e 90 dias de plano de saude, sem seguro-desemprego. O acordo ja fixa a regra das demissoes coletivas de 09/01 a 28/02/2027: 2 salarios-base, 90 dias de plano e direito ao seguro-desemprego. A unidade esta parada pela crise de oferta de enxofre; a paralisacao de Catalao, Tapira e Uberaba foi prorrogada sem prazo em 24/11. O sindicato estima reducao de 790 para 250-300.
+Datas: publicacao 03/12/2026 | fato 02/12/2026 (votacao); prorrogacao 24/11; adesao 09-18/12 | por que agora: acordo de ontem, prazo de adesao aberto.
+Afirmacoes essenciais:
+ A1. Termos do PDV e da demissao futura | Fonte: g1 Triangulo -- https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/03/trabalhadores-da-mosaic-fertilizantes-aprovam-proposta-com-plano-de-demissao-voluntaria-em-uberaba.ghtml | Trecho: 'Quem aderir recebera 3 salarios-base, abono de R$ 3.500 e plano de saude por 90 dias.' / 'Neste caso, a pessoa nao tera direito ao seguro-desemprego.' / demitidos futuramente: 'o valor correspondente a dois salarios-base' | Acesso: texto integral (curl) | Origem: apuracao propria
+ A2. Causa e paralisacao sem prazo | mesma fonte | Trecho: 'A unidade esta em hibernacao desde setembro por causa da crise no fornecimento de enxofre. A paralisacao foi prorrogada por tempo indeterminado.' | Acesso: texto integral | Origem: apuracao propria
+ A3. Posicao da empresa | Fonte: Forbes Agro, 24/11 -- https://forbes.com.br/forbes-agro/2026/11/mosaic-estende-paralisacao-de-unidades-em-go-e-mg-por-tempo-indeterminado/ | Trecho: 'restricoes globais na oferta e dos precos elevados do enxofre'; decisao 'estritamente conjuntural'; reativacao 'assim que as condicoes comerciais permitirem' | Acesso: texto integral (WebFetch) | Origem: reproducao de comunicado da Mosaic
+ A4. 790 para ate 300 | g1 | Trecho: 'O quadro de funcionarios da empresa em Uberaba deve ser reduzido de 790 para ate 300 pessoas.' | Acesso: texto integral | Origem: apuracao propria, com base no sindicato
+Afirmacoes acessorias: 96,7% de aprovacao; multa de 100% da ultima remuneracao para quem esta em layoff; Mosaic lanca linha de credito de R$ 350 mi para clientes (CNN Brasil 02/12, so titulo); ligacao com a guerra no Ira (Folha 13/07, so titulo).
+Pesquisa: nao se aplica.
+Limitacoes: 'nao volta em 2027' e a reducao para 300 sao avaliacao do sindicato; a Mosaic nao foi ouvida pelo g1. O desenho do PDV vale para qualquer empresa com operacao suspensa; o mecanismo de insumo vale para quem depende de insumo unico/importado. Industria quimica, acordo sindical, escala.
+Divergencias: inicio da hibernacao em Uberaba -- g1 'desde setembro' x JM Online (09/07) e Diario do Comercio (anuncio em julho) -- aberta; possivelmente anuncio em julho e layoff a partir de setembro. Nao datar sem conferir.
+Bloqueios de acesso: nenhum relevante; comunicado da Mosaic de 24/11 nao aberto direto (usada a Forbes Agro).
+Avaliacao 1 RELEVANCIA: passa -- crise com causa operacional especifica (insumo que faltou) e decisao de pessoas especifica (layoff -> PDV com incentivo maior que a demissao futura -> regra escrita).
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para os termos do acordo e a causa; numeros de reducao dependem do sindicato.
+Avaliacao 3 APLICACAO (preliminar): (A pessoas) quando a parada temporaria nao tem data de volta, definir prazo-limite da suspensao e oferecer saida voluntaria com condicao melhor que a demissao futura, com a regra escrita antes; (B suprimento) mapear insumos sem os quais a operacao para e que vem de uma so fonte ou rota.
+Repeticao: Mosaic/enxofre sem ocorrencia. Proximas: 'Qual e o seu minerio?' (Gerdau 05/11, custo do insumo); 'O quarto PDV em quatro anos' (GM 17/11). Diferenca relevante em relacao a 17/11 -- O quarto PDV em quatro anos: aqui o insumo faltou (nao encareceu) e o foco e o desenho da transicao layoff -> PDV -> regra de demissao. Evitar os angulos 'custo do insumo' e 'PDV repetido'.
+
+======================================================================
+DESCARTADAS (titulo | fonte | motivo) -- 41 no total
+======================================================================
+Next Fit vendida a ABC Fitness (Thoma Bravo), 20 mil academias clientes | NeoFeed 03/12, texto integral | case de estrategia de nicho com numeros so declarados, angulo PME indireto (interessa mais ao ecossistema de startups); estrategia ja tem 4 candidatas; angulo 'agente de IA converte mais que recepcionista' e IA saturada
+Desoneracao da folha: 2027 ultimo ano da transicao, opcao no pagamento de janeiro | Lei 14.973/2024 e Lei 12.546/2011 (texto integral) | regra conhecida desde 2024, sem fato novo; prazo de opcao (fev/2027) com data exata nao conferida; vale so para 17 setores; tributos ja tem candidata mais forte -- reavaliar em janeiro
+BMW passa a produzir o X3 em Araquari (SC) | BMW Group newsroom e Motor1, texto integral | aplicacao fraca (produzir o que mais vende) e tom de lancamento; sem custo comparado; saida do X5 PHEV com uma fonte so
+Veste (Le Lis, Dudalina): canetas emagrecedoras mudam a grade de tamanhos | Exame 03/12, texto integral | declaracao do CEO sem numero; base BoF-McKinsey descartada em 02/12; reserva da linha 2
+Moda e GLP-1 / State of Fashion 2027 | Mercado&Consumo 04/12, reproducao | relatorio ja descartado em 02/12; sem amostra nem pais no texto
+Arezzo estreia no TikTok Shop; lives das vendedoras a partir de mar/2027 | Mercado&Consumo 04/12 | fato pequeno, sem resultado; dado de pesquisa com interesse comercial
+Meros Capital compra a Glassec (carve-out da Apogee) | Brazil Journal 03/12 | noticia de private equity; angulo proximo do fundo para empresas sem sucessor (18/11); sem licao operacional
+Petrobahia troca controle manual do patio por fluxos no Pipefy | Baguete 02/12 | case de fornecedor (interesse comercial), sem linha de base; vendido como IA agentica
+Sodexo testa venda direta ao consumidor em restaurante no Rio | Valor 03/12 | teste de uma unidade, sem meta nem investimento
+IBGC: 46,3% veem ambiente de negocios desfavoravel | Valor 03/12 | pesquisa de percepcao (203 respondentes); tema credito saturado
+Seja Relevante: 'Mudancas nas cadeias globais abrem oportunidades para medias' | sejarelevante.fdc.org.br 03/12 | opiniao de professor em webinar, recomendacoes genericas (avaliada por A e B)
+Seja Relevante: ARCOS / funil de vendas (27/11) | sejarelevante.fdc.org.br | ja usado em 02/12
+Exame: 'Crescer ficou mais caro: a nova matematica da expansao' | Exame 02/12 | opiniao de consultora com dados antigos de terceiros
+Exame: 'Como a Smart Fit abre uma academia por dia sem perder margem' | Exame 10/11 | fora da janela, conteudo com chamada de MBA, Smart Fit ja usada
+MIT SMR 'Dethroning Loyalty' e demais artigos da home | sloanreview.mit.edu | fora de 90 dias ou sem gancho
+Pix Automatico (adesao de empresas) | trecho de busca | sem dado novo na janela
+Microsoft 365: aumento de precos comerciais | trecho de busca | reajuste de 01/07/2026, sem fato novo
+Gartner: 74% dos CSOs dizem que o comprador recebe propostas de valor inconsistentes | gartner.com (403), agregador | evidencia insuficiente: original bloqueado, sem amostra nem metodo
+Agendor: Panorama das Vendas Industriais 2026 | agendor.com.br, texto integral | publicado em 06/08/2026, fora de 90 dias -> BANCO
+Serasa: 49,3% das PMEs priorizam margem ao reajustar preco | Seu Dinheiro (reproducao) 04/11 | achado declaratorio raso, aplicacao generica; custo/margem saturado
+Vale-refeicao aceito em qualquer maquininha (Decreto 12.712/2025) | trecho de busca | prazo ja passou; obrigacao de operadoras, nao do empregador; ato nao lido
+Termo de exclusao do Simples por debito | gov.br/Fazenda (marco/2026) | janelas de 2026 ja passaram; sem prazo aberto conferido
+IODE-PMEs/Omie outubro: faturamento real das PMEs -4,8% | reproducoes | divulgado ~16/11, fora da janela de macro
+Sondagem Omie das PMEs, 2o semestre de 2026 | PDF Omie | foco em expectativas e reforma tributaria (saturado); interesse comercial
+HBR 'Don't Underestimate the Power of Customer Referrals' | hbr.org (parcial) | perto/alem de 90 dias; paywall; coautor com interesse comercial
+Apple: Tim Cook sai, John Ternus assume | RSS datado 02/12 | anuncio de 20/04/2026, posse 01/09/2026; data errada no agregador
+Microsoft oferece saida voluntaria a 60 mil | Jornal de Brasilia / G1 | fato de 26/10/2026, fora da janela; IA saturada
+Assai reduz expansao e avalia venda de lojas | Times Brasil | publicado em 12/02/2026 (lido como 02/12 pelo agregador)
+Primo Tedesco fecha fabrica de papelao em Lages | ND Mais 02-03/12, texto integral | motivo nao informado; numero de demitidos divergente (100 x 200); evidencia insuficiente
+Coca-Cola tira contrato da Regal Cinemas da PepsiCo | Reuters/WSJ/Bloomberg, so titulos | texto nao acessado; evidencia insuficiente
+Honda leva EV para a India apos cancelar planos nos EUA | Reuters 02/12, titulo | cancelamento e de marco/2026; fato novo e lancamento de produto
+Goodyear fecha fabrica de Fayetteville | scanx / Manufacturing Dive | anuncio desde maio/2026; tese proxima de Ford (01/12)
+Children's Place fecha todas as 495 lojas | Independent/Daily Beast 03/12 | desfecho de caso usado em 09/11; marca pouco conhecida no Brasil
+Skydance/Warner: plano de cortes amplos | LA Times/IGN 03-04/12 | relato a investidores, sem anuncio oficial; cortes saturados
+Warner Bros. Discovery encerra 4 canais de TV paga no Brasil | Omelete/Meio e Mensagem 29-30/11 | pouca aplicacao para PME
+Grupo Edson Queiroz anuncia Andre Inserra como CEO | Exame/Diario do Nordeste 02/12, titulos | sucessao sem mudanca de rumo; sucessao usada em 02-03/12
+Twitch troca de CEO | CNBC/GeekWire, titulos | sucessao sem decisao de negocio informada
+Inspire Brands (Dunkin') troca de CEO | QSR Web, titulo | sucessao interna rotineira
+Grupo Lala fecha operacao na Costa Rica | trecho de busca | marca pouco conhecida no Brasil
+Cemig: novo CEO promete cortar custos | Brazil Journal/Estado de Minas 03/12 | estatal com componente politico (filtro)
+Microsoft, Amazon, Cisco/LinkedIn, Business Insider, Globo, Flock, Ford Colonia, ABB, Metalgrafica Iguacu, Dolly, SAP | RSS 01-04/12 | ja avaliados em 03/12; sem fato novo relevante
+
+======================================================================
+TRIAGEM (resultados so encontrados, sem avaliacao) -- 63
+======================================================================
+ABF: franquias faturam R$ 83,3 bi no 3o tri (+8,8%); lavanderias +15,5% (Exame, 03/12)
+Shopify BFCM 2026: US$ 18,1 bi (+24%); trafego vindo de IA 5,8x (01/12)
+Santander planeja cortar ate 1.176 postos na Espanha por automacao (Bloomberg Linea, 02/12)
+TIM acaba com a escala 6x1 nas lojas (Exame, data nao vista)
+Startupi: ajuste fiscal vai a sancao e pode exigir mais caixa de empresas que usam creditos tributarios
+Mercado&Consumo: erros de boa-fe na reforma tributaria nao terao multa, diz Receita (03/12)
+Mercado&Consumo: varejo deve abrir 103,3 mil vagas temporarias; 5x2 pode dificultar efetivacao (03/12)
+Valor: venda de 26 lojas no caso Petz/Cobasi fica para o 2o sem/2027 (03/12)
+Valor: Absolar preve queda de 34% em novos projetos solares em 2027 (03/12)
+Valor: MCMV puxa alta de distratos no 3o tri (03/12)
+Bloomberg Linea: Jetour (Chery) investe R$ 400 mi em SUVs eletricos no Brasil
+Bloomberg Linea: JF dos irmaos Batista tem receita +68% com custo pesando no lucro
+Bloomberg Linea: Iguatemi encurta prazo e eleva juro de oferta de R$ 800 mi
+Brazil Journal: 'Seu Ebitda vai bem. E o seu caixa?'
+Brazil Journal: CFO da Minerva diz que juro volatil tira sentido da meta de alavancagem
+Brazil Journal: Khal automatiza call center com IA
+Exame: Wedy (portal de casamentos) vira marketplace
+Exame: franqueada McDonald's com 6 lojas e 500 funcionarios
+Baguete: AWS otimista com o Brasil em 2027
+Baguete: Lenovo cresce 363% em storage no Brasil
+SAP sofre ataque hacker no GitHub (27/11)
+Gartner: 'Cost Is Where AI Delivers the Least Value for CPOs' (01/12)
+McKinsey (via ANI, 04/12): IA pode liberar caixa preso em estoque e recebiveis
+J.D. Power 2026 U.S. Small Business Credit Card Satisfaction (01/12)
+Amex Shop Small Impact Study 2026
+Olist: PMEs movimentam R$ 8 bi no mes da Black Friday (+14%)
+Serasa: 37,6% das PMEs esperavam vender mais na Black Friday
+Reclame Aqui Black Friday 2026: queixas -34% na parcial
+CNDL/SPC Natal 2026: R$ 82,9 bi
+Amcham 'Panorama Lideranca 2026' (662 executivos)
+KPMG Global Family Business Report 2026 (agosto)
+6sense Buyer Experience 2026 (10/09)
+Springer/Eurasian Business Review: 'Who benefits most from structured management practices?'
+McKinsey State of Organizations 2026
+FGV Ibre: produtividade do trabalho do 3T/2026 (ainda nao divulgada)
+EY AI Sentiment Study (data inconsistente)
+Mixue chega ao ABC e acelera no Brasil (Mercado&Consumo 03/12)
+Starbucks Brasil faz 20 anos e mira expansao apos a RJ (Folha 30/11)
+Starbucks (CFO) aberta a aquisicoes alem do cafe (WSJ 02/12)
+Netflix cria selo de cinema com ex-chefes da Warner (30/11)
+Kering entra no mercado chines de joias de ouro (Reuters 03/12)
+Cargill fecha planta de carne em Quebec, 460 vagas (03/12)
+Syngenta fecha site de Grangemouth, 377 vagas (BBC 02/12)
+Greencore fecha fabrica, ~650 vagas (The Times 01/12)
+Conagra se reorganiza em tres unidades (Reuters 01/12)
+Amazon fecha a loja Kindle da India (Reuters 01/12)
+Amazon UK: John Boumphrey deixa o cargo (Reuters 03/12)
+Walmart/Flipkart nomeia ex-BlackRock como CEO (Reuters 03/12)
+Air France-KLM vai se chamar Aravel Group (Reuters 03/12)
+Micron sai do NAND de smartphones para focar SSD de data center (02-03/12)
+Hikvision sai do mercado americano de cameras (02/12)
+Disney: CEO D'Amaro apresenta 5 principios de cultura (02/12)
+Hormel: perspectiva fraca para 2027 (Reuters 03/12)
+Victoria's Secret e American Eagle cortam previsoes (02-03/12)
+Tesla e SpaceX negociam fusao (CNBC 03/12, rumor)
+Challenger: anuncios de corte nos EUA sobem em novembro (03/12)
+Americanas fecha lojas tradicionais no Rio e vende mais 1 Hortifruti ao Oba (03-04/12)
+BYD confirma producao do Dolphin GT hibrido flex e da picape Mako no Brasil (03-04/12)
+Raizen vende operacao no Paraguai, US$ 60 mi (01/12)
+Danone fecha fabrica de iogurte de 54 anos, 230 vagas (03/12, local e data nao conferidos)
+'Gigante das cozinhas planejadas' entra em liquidacao judicial (O Antagonista 03/12, empresa nao identificada)
+Rede de moveis de luxo acusada de calote de R$ 190 mi (Band 30/11)
+Sipolatti fecha 5 lojas na BA
+
+======================================================================
+LINHAS VAZIAS
+======================================================================
+Nenhuma linha totalmente vazia. Linha 8 com uma unica candidata (segunda vaga vazia). Consultas: Seja Relevante (home e 3 artigos), GV-executivo v25n4 (quase toda sobre IA), MIT SMR em ingles (sem gancho), HBR dezembro (paywall), MIT SMR Brasil (Cloudflare), Insper (403), Revista DOM (dominio aponta para outra publicacao; 404 na FDC), WebSearch McKinsey/Insper/MIT SMR Brasil (nada datado na janela).
+Linha 3: so 1 candidata por regra; Copom (9-10/12) e IPCA de novembro (~10/12) ainda nao sairam; IAEmp/FGV de novembro nao encontrado; Serasa sem indicador novo em dezembro.
+
+======================================================================
+ENVIADO AO BANCO (banco/conteudos-gestao.md)
+======================================================================
+- Agendor: Panorama das Vendas Industriais 2026 (06/08/2026)
+- GV-executivo: 'Marketing de influencia: o que os dados nao capturam' (03/11/2026)
+
+======================================================================
+BLOQUEIOS DE ACESSO RELEVANTES
+======================================================================
+agenciadenoticias.ibge.gov.br -- 403/Cloudflare (contornado por API SIDRA e API de noticias)
+gartner.com -- 403 (WebFetch e curl)
+constantcontact.com e news.constantcontact.com -- 403
+planalto.gov.br -- curl 000; WebFetch truncou a LC 214 antes do art. 381
+ri.raizen.com.br -- 404 / pagina em JS (comunicado original da Raizen nao lido)
+reuters.com -- curl devolveu 771 bytes (bloqueio)
+mitsloanreview.com.br -- Cloudflare; insper.edu.br -- 403; mckinsey.com -- sem resposta; hbr.org -- paywall
+thehersheycompany.com newsroom -- 404 (contornado pelo 8-K na SEC)

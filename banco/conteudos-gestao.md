@@ -44,3 +44,15 @@ Itens aqui passaram por apuracao, mas nao tinham gancho atual no dia. So voltam 
 - Achados: 79% das empresas da regiao relatam atraso de clientes (77% em 2025); Brasil e Argentina com maior prazo medio de pagamento (66 dias); prazo regional caiu de 59 para 56 dias; atraso medio de 42 para 33 dias.
 - Limitacoes: amostra e periodo nao informados; poucos numeros proprios do Brasil; seguradora de credito (interesse comercial); fora da janela de 90 dias.
 - Possivel aplicacao: comparar o prazo concedido com os 66 dias do mercado e decidir se encurta o prazo para clientes novos -- usar quando houver dado novo de inadimplencia B2B.
+
+## 2026-12-04 -- Agendor: Panorama das Vendas Industriais 2026
+- Fonte: Agendor, 06/08/2026 -- https://www.agendor.com.br/pesquisas/panorama-vendas-industria-2026 (texto integral).
+- Achados: 215 industrias B2B (49% venderam mais, 38% menos); 46% das que cresceram mais de 5% tem processo de vendas documentado e seguido, contra 17% das que cairam mais de 5%; em 73% o pos-venda depende do vendedor; quem tinha plano de contingencia teve saldo +18 contra -22 de quem improvisou; 36% dos vendedores dizem que ha processo, contra 22% dos gestores.
+- Limitacoes: amostra de conveniencia na base do Agendor (vende CRM; interesse comercial; vies para empresas digitalizadas); questionario online de maio-junho/2026; os autores dizem que e associacao, nao causalidade; 63% Sudeste; 51% faturam ate R$ 5 mi; fora da janela de 90 dias em 04/12.
+- Possivel aplicacao: escrever o processo comercial minimo e o rito de pos-venda (recompra da carteira ativa) antes de comprar ferramenta. Gancho futuro: dado novo de industria fraca (PIM) ou de vendas B2B.
+
+## 2026-12-04 -- GV-executivo: 'Marketing de influencia: o que os dados nao capturam'
+- Fonte: GV-executivo v25n4, 03/11/2026 (documento parcial: so o resumo).
+- Achado: modelo para escolher influenciador por congruencia simbolica com a marca, nao so por alcance e engajamento.
+- Limitacoes: pesquisa-acao qualitativa numa unica empresa brasileira de bens de consumo (anonimizada), jun/2024-mai/2025, 107.852 videos analisados com IA generativa; sem medida de venda no resumo.
+- Possivel aplicacao: PME que contrata influenciador avalia encaixe com a marca, nao so seguidores. Gancho futuro: Arezzo e criadores no TikTok Shop (mar/2027).
