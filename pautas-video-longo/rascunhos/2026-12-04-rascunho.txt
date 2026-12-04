@@ -1,0 +1,71 @@
+RADAR DE REPERCUSSAO -- ETAPA 1 (PESQUISA E PONTUACAO) -- 2026-12-04 (sexta-feira)
+Pesquisa feita por volta das 06h (horario de Brasilia). Checagem de repeticao: pautas-video-longo/saidas/ de 24/11 a 03/12.
+
+CANDIDATO 1 -- Reforma tributaria a 27 dias da largada: novas regras de nota fiscal e credito, "carencia" de multa em 2027 e pedido de adiamento no STF
+Fato: A CBS comeca a ser cobrada em 01/01/2027 e substitui PIS e Cofins. Em 02/12/2026, a Receita Federal e o CGIBS publicaram tres coisas:
+  (a) o Decreto 13.194 e a Resolucao CGIBS 23, que mudam as regras de nota fiscal e credito para 2027. A empresa pode substituir nota emitida com erro, e o credito de quem comprou fica protegido. Em pagamento antecipado, a nota deve sair em ate 5 dias. Ha regras novas para imoveis, cooperativas (opcao ate 15/12/2026), agro e Zona Franca;
+  (b) o Programa Nacional de Conformidade Tributaria (PNCT). Ate 31/12/2027, erro de boa-fe na apuracao de IBS/CBS nao leva multa, desde que a empresa cumpra 5 condicoes. O imposto que deixou de pagar continua sendo cobrado. A adesao e automatica e, em 2026, quem for notificado tem 60 dias para corrigir sem multa;
+  (c) no mesmo dia, o ministro Dias Toffoli (STF) deu 5 dias para governo e Congresso se manifestarem sobre a acao de CNA, CNC e CNT que pede o adiamento da reforma. Ainda nao ha decisao de adiar.
+  A Fazenda diz que as mudancas nao criam tributo nem aumentam a carga.
+Fonte: InfoMoney -- https://www.infomoney.com.br/minhas-financas/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/
+       Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita
+       InfoMoney (Estadao Conteudo) -- https://www.infomoney.com.br/politica/toffoli-pede-manifestacao-de-governo-e-congresso-sobre-adiamento-da-tributaria/
+Score de Repercussao:
+- Frescor: 4/5 (atos de 02/12, noticiados em 02 e 03/12)
+- Relevancia do protagonista: 3/5 (Receita/STF/"reforma tributaria" sao conhecidos, mas nao e uma marca)
+- Gravidade: 4/5 (maior mudanca de imposto sobre consumo em decadas, que comeca em 27 dias, e agora com um pedido formal de adiamento)
+- Polemica adjacente: 4/5 (esta no debate fiscal e tributario do pais e ha disputa entre confederacoes e governo no STF)
+- Volume de cobertura: 4/5 (InfoMoney, Agencia Brasil, Estadao Conteudo e outros portais em 02-03/12)
+- Clareza do angulo: 4/5 (o que muda em 01/01 -> onde a PME erra (nota, credito, sistema) -> como usar a "carencia" de multa sem cair no imposto devido. Atencao: tem detalhe tecnico, entao o video deve focar em 2 ou 3 pontos)
+- Identificacao com audiencia: 5/5 (toda empresa emite nota e vai ter a CBS em janeiro; e dor direta do dono de PME e do contador)
+TOTAL: 28/35
+Status: VENCEDOR DO DIA
+Obs. GUARDRAIL: o fator Polemica adjacente pesa aqui. O roteiro NAO deve opinar sobre o embate politico em torno da reforma nem sobre a acao no STF (so citar como fato: "existe pedido de adiamento, mas por enquanto a data esta mantida"). O foco e pratico: prazo, nota fiscal, credito, documentar decisoes e falar com o contador.
+
+CANDIDATO 2 -- Novo pacote fiscal (PEC + projeto de lei) anunciado hoje, 04/12
+Fato: Em 03/12, Lula, Alcolumbre (presidente do Senado) e Hugo Motta (presidente da Camara) combinaram anunciar nesta sexta (04/12) um novo pacote fiscal, com uma PEC e ao menos um projeto de lei. A imprensa fala em corte e contencao de gastos, aumento de receita, reducao de emendas, gatilhos em beneficios e possivel tributacao de lucros e dividendos. As fontes divergem sobre o BPC. Na vespera, os juros futuros subiram com noticias sobre gastos. O texto e os numeros ainda nao eram publicos quando a pesquisa foi feita.
+Fonte: InfoMoney -- https://www.infomoney.com.br/politica/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal-na-sexta-feira/
+       Times Brasil -- https://timesbrasil.com.br/brasil/lula-alcolumbre-e-motta-acertam-apresentacao-de-pacote-fiscal-para-sexta-feira/
+       InfoMoney (mercado) -- https://www.infomoney.com.br/mercados/taxas-sobem-apos-noticia-de-que-lula-teria-bloqueado-discussao-sobre-gastos-publicos/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 4/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 2/5 (o conteudo ainda e desconhecido e envolve muitas medidas ao mesmo tempo)
+- Identificacao com audiencia: 3/5 (efeito indireto via juros e cambio; sobe se a tributacao de dividendos for confirmada)
+TOTAL: 28/35
+Status: runner-up. Empatou em pontos e ganharia no desempate por frescor, mas FOI DESCARTADO COMO VENCEDOR pela regra de nao repeticao: o tema "ajuste fiscal e caixa da empresa" saiu em 24/11, e "expectativa fiscal -> juro e cambio" saiu em 27/11, os dois dentro da janela de 10 dias. Alem disso, o texto ainda nao tinha sido publicado. Se o anuncio de hoje trouxer tributacao de dividendos com numeros claros, vale como pauta futura, a partir de ~05/12.
+Obs. GUARDRAIL: o tema e politico por natureza. Qualquer uso futuro deve tratar so do efeito pratico (imposto do socio, juros, cambio), sem comentar governo nem Congresso.
+
+CANDIDATO 3 -- Industria encolhe de novo: producao industrial cai 0,2% em outubro e acumula -4,5% desde maio
+Fato: Pela PIM, do IBGE, divulgada em 03/12/2026, a producao industrial caiu 0,2% em outubro sobre setembro e 2,8% sobre outubro de 2025. Desde maio, a perda acumulada e de 4,5%, o que apagou os ganhos do comeco do ano. O nivel esta abaixo do pre-pandemia (fev/2020), algo que nao acontecia desde maio/2024. Recuaram 15 dos 25 ramos, com destaque para metalurgia (-3,4%) e veiculos (-2,0%). A producao de bens de capital caiu 0,8%. O IBGE atribui o resultado a politica monetaria restritiva: credito caro, familias endividadas e inadimplencia.
+Fonte: Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro
+       CNN Brasil -- https://www.cnnbrasil.com.br/economia/money/macroeconomia/producao-de-bens-de-capital-cai-08-em-outubro-revela-ibge/
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5
+- Polemica adjacente: 4/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 4/5 (juro alto -> credito caro -> menos investimento e consumo de duraveis)
+- Identificacao com audiencia: 4/5
+TOTAL: 26/35
+Status: runner-up. Fica parecido demais com o angulo do PIB de 02/12 (economia desacelerando por causa dos juros).
+
+CANDIDATO 4 -- Natura (NATU3) cai 92% desde o topo de 2021 e pode voltar ao preco do IPO de 2004
+Fato: Em 01/12/2026, a acao da Natura fechou a R$ 4,41 (-6,57% no dia), 92,35% abaixo da maxima de R$ 57,68 (jul/2021) e com queda de 40,81% em 2026. O Santander rebaixou o papel para venda, prevendo uma recuperacao mais lenta.
+Fonte: InfoMoney -- https://www.infomoney.com.br/mercados/natura-natu3-cai-92-desde-topo-pode-voltar-minima-historica-do-ipo-de-2004/
+Score de Repercussao:
+- Frescor: 3/5
+- Relevancia do protagonista: 5/5
+- Gravidade: 3/5
+- Polemica adjacente: 1/5
+- Volume de cobertura: 2/5
+- Clareza do angulo: 3/5 (o materia e de analise tecnica; a causa de fundo, a expansao internacional com aquisicoes, Avon e The Body Shop, precisaria de mais apuracao)
+- Identificacao com audiencia: 3/5 (licao: crescer comprando empresas com divida)
+TOTAL: 20/35
+Status: runner-up
+
+Outros vistos e nao pontuados (pouca repercussao ou pouca ligacao com PME): cortes de vagas nos EUA +71% (Challenger, CNN 03/12); depoimento do CEO da Nvidia no Senado americano; franquias faturam R$ 83 bi no 3o tri (ABF via Exame, +8,8%), um bom tema para o Curador.
