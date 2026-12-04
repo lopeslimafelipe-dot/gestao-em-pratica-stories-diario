@@ -1,0 +1,87 @@
+PAUTA DO DIA -- 2026-12-04
+Assunto: Reforma tributaria a 27 dias da largada: governo muda regras de nota fiscal e credito para 2027, cria "carencia" de multa para erro de boa-fe e o STF analisa pedido de adiamento (sem decisao)
+Score final: 28/35 (Frescor 4/5 | Relevancia do protagonista 3/5 | Gravidade 4/5 | Polemica adjacente 4/5 | Volume de cobertura 4/5 | Clareza do angulo 4/5 | Identificacao com audiencia 5/5)
+Obs.: empatou em 28/35 com o pacote fiscal (Candidato 2), que foi descartado pela regra de nao repeticao (temas de 24/11 e 27/11) e por ainda nao ter texto publico.
+
+Fato central verificado:
+Em 02/12/2026, a Receita Federal e o Comite Gestor do IBS (CGIBS) publicaram dois blocos de regras para a largada da reforma tributaria. Em 01/01/2027, a CBS substitui o PIS e a Cofins.
+(1) O Decreto 13.194 e a Resolucao CGIBS 23 mudam as regras de nota fiscal e de credito:
+    - a empresa pode substituir nota emitida com erro, e o credito de quem comprou fica preservado;
+    - a norma define quando a nota e obrigatoria ou dispensada e trata de assinatura eletronica e correcao;
+    - em pagamento antecipado, a nota sai em ate 5 dias, sem passar do 3o dia do periodo de apuracao seguinte;
+    - cooperativas tem ate 15/12/2026 para optar pelo regime especifico, prazo fixado por decisao judicial;
+    - ha procedimentos novos para bancos e meios de pagamento eletronico facilitarem o aproveitamento de credito.
+    A Fazenda diz que as normas nao criam tributo, nao aumentam a carga e nao geram renuncia.
+(2) Um ato conjunto publicado no DOU de 02/12/2026 cria o Programa Nacional de Conformidade Tributaria (PNCT):
+    - ate 31/12/2027, o erro de boa-fe na apuracao de IBS/CBS nao gera multa;
+    - para isso, a empresa precisa cumprir 5 condicoes AO MESMO TEMPO:
+      a) havia duvida relevante e nenhuma orientacao oficial na data da operacao;
+      b) a interpretacao adotada foi razoavel e tem justificativa tecnica;
+      c) nao houve intencao de fraude ou de reduzir tributo indevidamente;
+      d) a empresa apresentou todas as informacoes relevantes;
+      e) a conduta nao dificultou a identificacao da operacao e do tributo;
+    - a adesao e automatica e a empresa pode recusar expressamente;
+    - o imposto que deixou de ser pago CONTINUA sendo cobrado: o programa protege so da multa;
+    - em 2026, empresa intimada por falha em obrigacao acessoria de IBS/CBS tem 60 dias para corrigir, e a multa e extinta.
+(3) Tambem em 02/12/2026, o relator no STF deu 5 dias corridos para governo e Congresso se manifestarem sobre a acao da CNA, CNC e CNT que pede o adiamento da reforma. Depois, AGU e PGR tem 3 dias. A decisao e so processual: nao ha decisao sobre o adiamento, e a data de 01/01/2027 continua valendo.
+Conferido via WebFetch nas 3 materias citadas no rascunho (InfoMoney e Agencia Brasil, 03/12/2026). Os numeros batem com o rascunho.
+
+Cadeia causal (o que levou a isso):
+Passo 1 -- 2026 foi o "ano de teste": CBS de 0,9% e IBS de 0,1% destacados na nota, compensados com o PIS/Cofins do mesmo mes. Em 01/01/2027 a cobranca passa a valer de verdade: a CBS substitui PIS e Cofins, e o IPI vai a zero (com excecoes da Zona Franca).
+->
+Passo 2 -- As regras foram saindo aos poucos. As notas tecnicas e as tabelas de classificacao mudaram varias vezes, e os modulos de debito e credito da apuracao assistida nao foram liberados por completo.
+->
+Passo 3 -- Empresas e softwares de emissao de nota nao conseguiram estabilizar sistemas, leiautes e cadastros a tempo. Em 06/11/2026, 74 entidades do setor produtivo pediram, em carta aberta, testes ate o fim de 2027 e cobranca so em 2028. Em seguida, as confederacoes CNA, CNC e CNT levaram o pedido ao STF.
+->
+Passo 4 -- Faltando um mes, a Receita e o CGIBS publicam ajustes operacionais: substituicao de nota com erro sem perda de credito, prazos de emissao e a "carencia" de multa de boa-fe. Com isso, o risco de multa cai em 2027, mas o risco de imposto devido e de perda de credito continua.
+->
+Passo 5 -- Efeito pratico na PME: o erro em 2027 nao vira multa automaticamente, mas vira imposto cobrado depois e pode gerar glosa de credito do cliente, o que estraga a relacao comercial. A protecao so vale para quem DOCUMENTA a duvida e a justificativa tecnica no momento da operacao.
+
+Por que esta repercutindo agora:
+- Gravidade + prazo: a maior mudanca no imposto sobre consumo em decadas comeca em 27 dias e mexe em toda nota fiscal emitida.
+- Identificacao com audiencia (5/5): toda PME emite nota e vai lidar com a CBS em janeiro. A dor e direta para o dono e para o contador.
+- Volume de cobertura: InfoMoney, Agencia Brasil, Estadao Conteudo e varios portais em 02 e 03/12. Tres fatos sairam no mesmo dia (regras de nota, PNCT e despacho no STF).
+- Polemica adjacente: existe disputa institucional sobre adiar ou nao. Isso aumenta o interesse, mas NAO e o angulo do video (ver Ressalva).
+
+Angulo de gestao sugerido:
+"Em 2027, errar no imposto novo nao vai dar multa. Mas so para quem conseguir provar boa-fe, e o imposto continua sendo cobrado."
+Licao pratica para o dono de PME:
+(a) Para a "carencia" valer, e preciso ter documentacao. Registre por escrito cada duvida de classificacao ou credito e a justificativa tecnica (parecer do contador, consulta, data). Sem esse registro, nao ha como mostrar as 5 condicoes.
+(b) Nota errada agora tem conserto: a substituicao preserva o credito do cliente. Combine com o contador e o fornecedor do sistema um fluxo para corrigir rapido, porque o seu cliente tambem depende desse credito.
+(c) Revise o caixa de janeiro. Pagamento antecipado exige nota em ate 5 dias, e a CBS entra no preco e no fluxo. A carencia so afasta a multa: o imposto que ficar faltando volta como cobranca.
+(d) Nao espere o adiamento. Ha pedido no STF, mas nenhuma decisao, e a data de 01/01/2027 esta mantida. Planeje como se a CBS comecasse em janeiro.
+(e) Cooperativas tem prazo proprio: opcao pelo regime especifico ate 15/12/2026.
+
+Dados de apoio:
+- A aliquota de referencia da CBS foi calculada pelo TCU em 28/10/2026 em 11,3468% (arredondada para 11,3%). O valor foi enviado ao Senado, que fixa a aliquota por resolucao. Folha de Pernambuco -- https://www.folhape.com.br/economia/tcu-aprova-calculo-da-aliquota-de-referencia-da-cbs-em-113/521104/
+- A carta das 74 entidades estima esses 11,3% em cerca de 2 pontos acima das estimativas iniciais. Agrolink -- https://agrolink.com.br/noticias/74-entidades-pedem-adiamento-da-reforma-tributaria_520863.html
+- A carta aberta de 06/11/2026, assinada por 74 entidades, pede testes ate o fim de 2027 e cobranca da CBS a partir de 01/01/2028. Os motivos sao a apuracao assistida incompleta, os modulos de debito e credito nao liberados e as mudancas sucessivas de notas tecnicas. A carta tambem diz que o split payment nao estara operacional entre empresas em 2027 e que a adocao facultativa traz risco de glosa de credito e pressao no caixa. Agrolink (link acima)
+- Calendario: IBS fica em 0,1% (0,05% estadual + 0,05% municipal) em 2027 e 2028 e sobe aos poucos a partir de 2029. A substituicao de ICMS e ISS termina em 2033. InfoMoney (link da fonte principal) e cobertura especializada (Migalhas -- https://www.migalhas.com.br/depeso/465114/reforma-tributaria--ibs-e-cbs-em-2027-aliquotas-e-proximos-passos)
+- O ministro da Fazenda descartou publicamente adiar o inicio de 01/01/2027 (registro factual de cobertura de nov/2026; nao usar como debate).
+
+Ressalva/limite:
+- GUARDRAIL POLITICO (regra dura): o fator Polemica adjacente pesou 4/5. O video NAO opina sobre a disputa em torno da reforma, NAO comenta a acao no STF, os ministros, governo, Congresso ou confederacoes, e NAO toma lado sobre adiar. Cite so o fato neutro: "existe um pedido de adiamento no STF, ainda sem decisao; por enquanto a data de 1o de janeiro esta mantida".
+- A aliquota de 11,3% e REFERENCIA calculada pelo TCU. A aliquota efetiva de 2027 depende de resolucao do Senado (prevista ate 15/12/2026) e de regras de transicao. Nao apresentar 11,3% como numero final.
+- PNCT: protege da MULTA, nao do IMPOSTO. Deixe isso explicito para nao passar a ideia de "erro liberado".
+- E tema tecnico: nao detalhar imoveis, agro e Zona Franca. Focar em 2 ou 3 pontos (documentar a boa-fe, substituicao de nota/credito, caixa de janeiro) e mandar o espectador validar com o contador.
+- Nao e recomendacao de investimento.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: "Em 27 dias, o imposto da sua nota fiscal muda. O governo acabou de dizer que, em 2027, errar nao da multa. So que tem uma pegadinha."
+- Contexto/causa raiz: 2026 foi ano de teste. Em janeiro a CBS substitui PIS/Cofins. As regras sairam aos poucos e os sistemas nao estabilizaram. Ha pedido de adiamento, mas a data esta mantida (fato neutro, uma frase).
+- Desenvolvimento da cadeia causal: o que saiu em 02/12 (substituicao de nota sem perder credito, nota em 5 dias no pagamento antecipado) -> a "carencia" de multa ate 31/12/2027 -> as 5 condicoes -> o imposto continua sendo cobrado -> o risco real esta no caixa e no credito do cliente.
+- Licao de gestao (a virada): "A carencia nao protege quem errou, protege quem documentou." Monte agora um registro de duvidas e justificativas com o contador, ajuste o fluxo de correcao de nota e revise o caixa de janeiro.
+- Fechamento + CTA: "Manda esse video pro seu contador e combina essa semana como voces vao registrar as decisoes de 2027." + CTA do canal.
+
+Fonte(s):
+- InfoMoney -- https://www.infomoney.com.br/minhas-financas/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/
+- Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita
+- InfoMoney (Estadao Conteudo) -- https://www.infomoney.com.br/politica/toffoli-pede-manifestacao-de-governo-e-congresso-sobre-adiamento-da-tributaria/
+- Folha de Pernambuco -- https://www.folhape.com.br/economia/tcu-aprova-calculo-da-aliquota-de-referencia-da-cbs-em-113/521104/
+- Agrolink -- https://agrolink.com.br/noticias/74-entidades-pedem-adiamento-da-reforma-tributaria_520863.html
+- STF (noticia sobre a acao das confederacoes) -- https://noticias.stf.jus.br/?p=168237
+
+Runners-up do dia (registro/transparencia):
+- Novo pacote fiscal (PEC + PL) anunciado em 04/12 -- 28/35 (descartado pela regra de nao repeticao e porque o texto ainda nao era publico)
+- Producao industrial cai 0,2% em outubro e acumula -4,5% desde maio (IBGE) -- 26/35
+- Natura (NATU3) cai 92% desde o topo de 2021 -- 20/35
