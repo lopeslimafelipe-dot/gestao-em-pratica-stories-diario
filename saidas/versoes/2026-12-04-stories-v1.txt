@@ -1,0 +1,66 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- O estoque de 31 de dezembro pode virar crédito
+"Contar o estoque no último dia do ano pode render crédito de imposto. Pelo Decreto 12.955, a empresa que em 31 de dezembro estiver no regime cumulativo de PIS e Cofins, aquele sem crédito nas compras, e que em 2027 apurar a CBS no regime regular, pode ter crédito presumido sobre o estoque. 🟡`O crédito é de 9,25% do custo de aquisição do estoque comprado no Brasil`🟡, com nota fiscal, e só abate CBS; itens com alíquota zero ou isenção ficam de fora. A condição: 🟡`o inventário tem que ser feito exclusivamente em 31 de dezembro de 2026`🟡. Junho de 2027 é só o prazo pra informar o crédito, não pra contar. Com o contador, 🟡`vale comparar o crédito que o seu estoque com nota geraria com o trabalho de contar e documentar item por item`🟡."
+Duracao: 136 palavras, ~59 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Decreto 12.955/2026, arts. 605 a 611 (texto integral, Câmara dos Deputados) -- https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-publicacaooriginal-179077-pe.html ; Nota Técnica EFD-Contribuições 13/2026 (SPED/Receita) -- https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-contribuicoes/documentos-tecnicos/nota-tecnica-013_2026-alteracoes-efd-contribuicoes-para-rtc-2027.pdf/@@display-file/file
+Data: publicacao: Decreto 12.955 de 29/04/2026; NT 13/2026 de 05/11/2026 | fato: inventário exclusivamente em 31/12/2026 (cumprir); crédito informado na EFD-Contribuições, em uma única escrituração, até 30/06/2027 (informar); uso em 12 parcelas mensais
+
+ROTEIRO 2 -- A loja que vira estoque do site
+"A Centauro, rede de artigos esportivos, divulgou no começo de dezembro o balanço de novembro. Segundo a empresa, foram 879 mil pedidos pagos no digital, recorde. Mas o dado operacional é outro: a rede usa um sistema de gestão de pedidos que manda a compra feita na internet pro estoque das lojas físicas, sem depender só do centro de distribuição. 🟡`Em novembro, esse modelo respondeu por mais de 30% das vendas online, 10,6 pontos a mais que um ano antes`🟡. A empresa não informou custo nem margem, então não dá pra dizer que saiu mais barato. Uma leitura possível: isso depende de o sistema saber, com precisão, o estoque de cada loja. Pra quem vende na loja e na internet, 🟡`vale comparar o que falta no estoque do online com o que fica parado nas lojas`🟡."
+Duracao: 136 palavras, ~59 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Mercado&Consumo (reprodução do comunicado da Centauro) -- https://mercadoeconsumo.com.br/03/12/2026/noticias-varejo/black-friday-centauro-bate-recorde-com-879-mil-pedidos-pagos-em-novembro/
+Data: publicacao 03/12/2026 | fato: novembro de 2026
+
+ROTEIRO 3 -- O computador da equipe ficou mais caro
+"A Abinee, associação da indústria eletroeletrônica, divulgou na quinta, 3 de dezembro, o balanço do setor em 2026. Segundo a entidade, a alta global no preço das memórias, os chips que guardam dados, encareceu computadores e celulares, e as vendas em unidades caíram. Com dados da consultoria IDC, 🟡`o mercado de notebooks deve fechar 2026 com 4,6 milhões de unidades, 23% a menos que em 2025`🟡. Pra 2027, a Abinee prevê que a desvalorização do real, a partir de novembro, pressione ainda mais o custo das memórias. É previsão, não preço fechado. Pra quem planeja trocar os computadores da equipe em 2027, 🟡`vale comparar o preço de trocar agora com o custo de manter as máquinas atuais por mais tempo, em conserto e parada`🟡."
+Duracao: 124 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Abinee, 'Comportamento da indústria elétrica e eletrônica em 2026' (PDF oficial, dados da IDC) -- https://www.abinee.org.br/wp-content/uploads/2026/12/aval2026.pdf
+Data: publicacao 03/12/2026 | fato: ano de 2026 (projeção de fechamento) e perspectiva para 2027
+
+ROTEIRO 4 -- Crescer sem criar chefe no meio
+"A Higra, fabricante de bombas de São Leopoldo, no Rio Grande do Sul, tem cerca de 250 funcionários e prevê faturar 250 milhões de reais em 2026. Segundo reportagem da Exame publicada na quinta, 3 de dezembro, o CEO aplica o que chama de chefe zero: 🟡`cada unidade do grupo tem um diretor, e as equipes trabalham sem camadas intermediárias de chefia`🟡. A ideia é encurtar o caminho entre quem vê o problema e quem resolve. O CEO admite que na fábrica de Caxias do Sul a adaptação é mais difícil, porque a equipe está acostumada a receber ordens. É relato da empresa, sem medida de resultado. Antes de criar um novo nível de chefia, 🟡`vale comparar quanto tempo um problema leva pra chegar a quem decide com o quanto sua equipe está preparada pra decidir sozinha`🟡."
+Duracao: 137 palavras, ~60 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame (apuração própria; entrevista com o CEO) -- https://exame.com/negocios/com-chefe-zero-fabricante-de-bombas-que-drenou-enchente-no-rs-vai-faturar-r-250-milhoes/
+Data: publicacao 03/12/2026 | fato: prática em curso desde 2023 (separação da unidade de mineração)
+
+ROTEIRO 5 -- Máquina nova cai, manutenção sobe
+"O IBGE divulgou na quinta, 3 de dezembro, a produção industrial de outubro: queda de 0,2% sobre setembro, já descontado o efeito da época do ano. Dentro da indústria, dois números andaram em sentidos opostos. Na comparação com outubro do ano passado, 🟡`a fabricação de máquinas e equipamentos caiu 12%, e a manutenção, reparação e instalação de máquinas subiu 7,2%`🟡. Os dados mostram direções opostas, não que uma coisa substitui a outra. Uma leitura possível: parte das indústrias pode estar adiando a máquina nova e cuidando mais da que já tem. Pra quem vende máquina, peça ou serviço pra indústria, 🟡`vale comparar quanto da sua receita depende de equipamento novo com quanto vem de manutenção e assistência`🟡."
+Duracao: 117 palavras, ~51 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: IBGE, Pesquisa Industrial Mensal - Produção Física, tabela SIDRA 8888 -- https://apisidra.ibge.gov.br/values/t/8888/n1/all/v/11601,11602,11603/p/last%201/c544/all/f/a
+Data: publicacao 03/12/2026 | fato: outubro de 2026
+
+ROTEIRO 6 -- O que a compra traz e o que você soma
+"A Hershey, dos chocolates, anunciou na quinta, 3 de dezembro, acordo pra comprar a BUILT Brands, de barras de proteína, por 2,8 bilhões de dólares em dinheiro, mais até 400 milhões condicionados. A BUILT deve vender cerca de 500 milhões de dólares em 2026. No comunicado, o CEO da Hershey diz que 🟡`a BUILT traz formulação própria, textura, inovação e fabricação`🟡, e que a Hershey soma o alcance no varejo. A BUILT deve seguir independente, com a gestão atual. O negócio ainda depende de aprovação e deve ser concluído no primeiro trimestre de 2027. É escala americana; a lógica serve como pergunta, não como receita. Antes de comprar uma empresa ou fechar uma parceria, 🟡`vale comparar o que ela sabe fazer que você não sabe com o que você entrega que ela não tem`🟡."
+Duracao: 134 palavras, ~58 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: The Hershey Company, comunicado (8-K, Ex. 99.1, SEC) -- https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm
+Data: publicacao 03/12/2026 | fato 03/12/2026 (assinatura do acordo; conclusão prevista no 1º tri/2027)
+
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+nenhum
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 4] "Na sua empresa, um problema da operação chega a quem pode resolver em quanto tempo?" Opções: No mesmo dia / Em alguns dias / Mais de uma semana / Depende de quem está.
+2. [Pergunta/Participacao, Roteiro 2] "Se o cliente do site pedir um produto que só tem na sua loja, hoje você consegue atender? Me conta como você faz."
+3. [Virar Historia, Roteiro 1 -> Quadro Branco] Desenhar a linha do tempo só com o que o decreto e a nota técnica dizem: 31/12/2026, contar o estoque (cumprir); 01/01/2027, começa a CBS; até 30/06/2027, informar o crédito na escrituração (informar); depois, uso em 12 parcelas, só contra CBS. Sem exemplo de valor e sem dizer quem se enquadra; fechar com 'confirme com o contador'.
+
+============================================================
+OBSERVACOES DE APURACAO
+- Totais: encontrados triados 63 pela Etapa 1 (fora da conta) | avaliadas nesta etapa 10 = prontos 6 + pendentes 0 + descartadas 4. Outras 41 candidatas foram descartadas na Etapa 1 e seguem registradas no histórico (C11 a C51), fora desta conta.
+- Roteiro 1 (crédito de CBS sobre estoque): PRONTO. A1-A5 no Decreto 12.955 (arts. 605-611) e na NT 13/2026, texto integral. Data de cumprir (inventário em 31/12/2026) separada da data de informar (até 30/06/2027). Exemplo numérico e menção ao Simples retirados (leitura nossa). Diferença relevante em relação a 27/11 -- 35 dias pro fim do PIS e da Cofins: ação nova, com data única (inventário) e público específico (regime cumulativo com estoque).
+- Roteiro 2 (Centauro): PRONTO. A1-A4 em texto integral do Mercado&Consumo e da Exame (reproduções do mesmo comunicado; uma origem, atribuída à empresa). Ângulo de recorde de Black Friday evitado; dito que não há custo nem margem. Diferença relevante em relação a 01/12 -- De quem é a venda da loja: lá a remuneração do canal; aqui o estoque da loja atendendo o online.
+- Roteiro 3 (Abinee): PRONTO. A1-A3 no PDF oficial da Abinee (texto integral). Previsão de queda de 4-8% em 2027 e os +6% de faturamento retirados (divergência de período aberta entre Estadão/Mercado&Consumo e o PDF; acessória). Sem repetição.
+- Roteiro 4 (Higra): PRONTO. A1-A5 em texto integral da Exame (apuração própria). Dito que é relato da empresa, sem medida de resultado; ausência de lucro em 2025 fica na apuração (não se atribui resultado ao modelo). Diferença relevante em relação a 11/11 -- Cortar pra decidir mais rápido: PME que cresce dividindo em unidades, sem corte e sem IA.
+- Roteiro 5 (PIM): PRONTO. A1-A3 na API SIDRA do IBGE (dado integral). A ligação 'adiar máquina nova e cuidar da que tem' apresentada como leitura possível; dito que os dados não mostram substituição. Diferença relevante em relação a 03/12 -- O trimestre que a média do ano esconde e 19/11 -- O freio chegou na indústria: dado novo por atividade e decisão nova (mix de receita do fornecedor da indústria).
+- Roteiro 6 (Hershey): PRONTO. A1-A5 no comunicado oficial (8-K na SEC, texto integral). Anúncio não concluído e escala americana ditos no roteiro; cacau e múltiplo de vendas fora. Diferença relevante em relação a 30/11 -- Comprou o time, não a vitrine: lá comprar competência para depender menos de fornecedor; aqui a checagem de complementaridade (o que a compra traz contra o que você soma).
+- Descartadas: Love Brands (Piticas/Uni.Co) -- NeoFeed -- fato novo é anúncio de holding com metas; ganhos de integração só declarados e aplicação ('juntar-se a um grupo' / 'quem decide durante a venda') é inferência a partir de uma declaração.
+- Descartadas: Constant Contact Holiday Report -- release via Webull -- pesquisa de fornecedor de e-mail marketing com interesse comercial direto, sem metodologia, fora do Brasil, 31 dias; aplicação dependeria de transpor e-mail para WhatsApp sem evidência.
+- Descartadas: Raízen concentra E2G na Univalem -- InfoMoney/Reuters -- aplicação ('escalar antes de provar') é inferência que a fonte não sustenta (a empresa cita portfólio e condições de mercado); comunicado original não lido; tese vizinha de 01/12 (Ford).
+- Descartadas: Mosaic/PDV em Uberaba -- g1 Triângulo -- aplicação para PME dependeria de acordo coletivo e regras de suspensão de contrato não apuradas; empresa não ouvida pelo g1; o ângulo de insumo (falta global de enxofre) não se resolve com outra fonte, e 'PDV' repete 17/11.
+- Quantidade: 6 prontos x meta 6. Sem busca complementar (acima do mínimo de 4).
+- Historico: publicação não confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: agenciadenoticias.ibge.gov.br bloqueada (contornada pela API SIDRA); LC 214/2025 art. 381 não lida no planalto.gov.br (decreto regulamentador e NT lidos); Mercado&Consumo e Exame reproduzem o mesmo comunicado da Centauro (uma origem).
+- Registro completo: apuracao/2026-12-04-apuracao.txt
