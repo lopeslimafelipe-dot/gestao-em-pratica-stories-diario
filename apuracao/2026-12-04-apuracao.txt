@@ -1,0 +1,245 @@
+APURACAO -- ETAPA 2 (CONFIRMACAO, REVISAO DE GESTAO E REDACAO) -- 2026-12-04 (sexta-feira)
+Manual v3.3 | Versao: v1 (primeira execucao do dia; nao e reexecucao)
+Rascunho usado: rascunhos/2026-12-04-rascunho.txt -- commit 85fdefa13349b6a2c677d34920afb99411c81759 ('Rascunho do dia 2026-12-04')
+Metodo: o REGISTRO de cada candidata parte do rascunho da Etapa 1 (campos completos la). Nesta etapa a sessao principal baixou de novo cada fonte essencial (curl; PDF via pdftotext; API SIDRA) e conferiu o trecho literal de cada afirmacao essencial. Abaixo: registro conferido, avaliacoes 4.1 a 4.4, destino, contagem e mapa do roteiro.
+Avaliadas nesta etapa: 10 (C1 a C10 do rascunho). C11 a C51 foram descartadas na Etapa 1 e seguem no historico, fora desta conta.
+
+======================================================================
+PAUTA C7 -> ROTEIRO 1 -- Credito presumido de CBS sobre o estoque (inventario exclusivamente em 31/12/2026)
+======================================================================
+Fonte principal: Decreto 12.955/2026, arts. 605-611 -- https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-publicacaooriginal-179077-pe.html ; NT EFD-Contribuicoes 13/2026 -- https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-contribuicoes/documentos-tecnicos/nota-tecnica-013_2026-alteracoes-efd-contribuicoes-para-rtc-2027.pdf/@@display-file/file
+Linha / tipo / area de decisao: 5 / prazo com procedimento / tributos e caixa
+Fato central: contribuinte do regime regular da CBS que em 31/12/2026 estava no regime cumulativo de PIS/Cofins pode apropriar credito presumido de CBS sobre o estoque de abertura (9,25% do custo de aquisicao, bens nacionais), com inventario exclusivamente em 31/12/2026.
+Datas: publicacao 29/04/2026 (decreto); NT 13/2026 (PDF de 05/11/2026) | fato: inventario em 31/12/2026 | por que agora: data unica, a 27 dias, sem segunda chance.
+Datas regulatorias: publicacao do ato 29/04/2026 | entrada em vigor da CBS e do estoque de abertura 01/01/2027 | prazo de adequacao (cumprir): inventario exclusivamente em 31/12/2026, uma unica vez | prazo de declaracao (informar): EFD-Contribuicoes, registro F150, em uma unica escrituracao entre janeiro e junho de 2027 (ate o ultimo dia de junho/2027); uso em 12 parcelas mensais | atos lidos: Decreto 12.955 arts. 605-611 (texto integral) e NT 13/2026 (texto integral); LC 214/2025 art. 381 nao lido no original (planalto inacessivel), mas o decreto regulamenta e cita o artigo.
+Afirmacoes essenciais (todas conferidas nesta etapa em texto integral, origem original):
+ A1. Quem tem direito | Decreto art. 605, I | Trecho: 'O contribuinte sujeito ao regime regular da CBS podera apropriar credito presumido ... sobre o estoque de bens materiais existente em 1o de janeiro de 2027 ... I - caso o contribuinte, em 31 de dezembro de 2026, estivesse sujeito ao regime de apuracao cumulativa ... em relacao aos bens em estoque sobre os quais nao houve apuracao de creditos ... em razao da sujeicao ao referido regime' | Situacao: sustentada
+ A2. Inventario so em 31/12/2026 | art. 608, par. 1o e 2o | Trecho: '1o de janeiro de 2027 esta excluido da contagem do inventario, devendo este ser realizado exclusivamente em 31 de dezembro de 2026' / 'sera realizado uma unica vez' | sustentada
+ A3. Valor e uso | art. 607, par. 3o, I e par. 4o | Trecho: 'para bens adquiridos no mercado interno, mediante aplicacao do percentual de 9,25% ... sobre o valor do estoque'; 'apurado e apropriado ate o ultimo dia de junho de 2027'; 'utilizado em doze parcelas mensais'; 'compensado exclusivamente com debitos da CBS' | sustentada
+ A4. Exclusoes e documentacao | arts. 606 par. 2o, 607 caput e par. 1o, 609 | Trecho: 'deverao estar respaldados por documentacao fiscal idonea'; 'bens novos adquiridos de pessoa juridica'; 'Nao sera admitida ... aliquota zero, isencao, suspensao ou nao incidencia'; 'valorar o estoque de abertura em 31 de dezembro de 2026 pelo custo de aquisicao' | sustentada
+ A5. Como informar | NT 13/2026, Registro F150 | Trecho: 'O credito presumido devera ser escriturado e transmitido atraves da EFD-Contribuicoes ate o ultimo dia de junho de 2027. O contribuinte devera levantar o inventario em 31 de dezembro de 2026' / 'Este registro so deve ser preenchido em uma unica escrituracao, entre os meses de janeiro e junho de 2027.' | sustentada
+Afirmacoes acessorias: devolucoes apos 01/01/2027 estornam/ajustam o credito (art. 611; NT); guarda de documentos por 5 anos (art. 606, par. 3o); hipoteses II (monofasicos/ST) e III do art. 605.
+Limitacoes: Simples Nacional, em regra, fora (leitura nossa; nao vai ao roteiro). Credito so compensa CBS: com pouco debito de CBS o uso e lento. Exemplo numerico do rascunho retirado (conta nossa). Afirmacao de blog sobre migracao para o lucro real nao verificada (fora).
+Divergencias: numeracao de artigos em blogs (605-607/611/613) x texto lido (605-611) -- resolvida pelo texto oficial.
+Bloqueios: planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm -- curl 000 (Etapa 1).
+4.1 RELEVANCIA: passa. Dinheiro em jogo para empresa do regime cumulativo com estoque, data unica em 31/12/2026, publicada em ato oficial; oportuno agora pela proximidade.
+4.2 EVIDENCIA: passa. A1-A5 em texto integral dos atos oficiais aplicaveis; datas de cumprir e de informar diferenciadas; a qual publico se aplica (regime cumulativo + regime regular da CBS em 2027) conferido no art. 605.
+4.3 APLICACAO: a decisao e fazer ou nao a contagem documentada em 31/12. Indicador (credito estimado x esforco de contar e documentar) e suficiente para essa decisao. Variaveis que mudam a decisao e estao no roteiro: so abate CBS; so estoque com nota; exclusoes; enquadramento a confirmar com o contador. Nao ha regra universal; o roteiro nao diz quem se enquadra alem do texto do decreto. Risco de leitura literal: alguem do Simples achar que tem direito -> mitigado pela condicao 'regime cumulativo de PIS e Cofins' e 'regime regular' + 'com o contador'.
+4.4 REPETICAO: CBS em 01/01/2027 apareceu em 27/11 ('35 dias pro fim do PIS e da Cofins'). Diferenca relevante em relacao a 27/11 -- 35 dias pro fim do PIS e da Cofins: acao nova (inventario em 31/12 para credito sobre estoque), data propria, publico especifico. 01/12 ('O credito que nao existia') trata de creditos cedidos por terceiros -- outro tema.
+DESTINO: PRONTO.
+Contagem: 136 palavras, ~59 s (estimativa).
+MAPA DO ROTEIRO:
+ 'Contar o estoque no ultimo dia do ano pode render credito de imposto.' -> A2, A3 (abertura; inventario em 31/12 gera credito)
+ 'Pelo Decreto 12.955, a empresa que em 31 de dezembro estiver no regime cumulativo de PIS e Cofins, aquele sem credito nas compras, e que em 2027 apurar a CBS no regime regular, pode ter credito presumido sobre o estoque.' -> A1
+ 'O credito e de 9,25% do custo de aquisicao do estoque comprado no Brasil, com nota fiscal, e so abate CBS;' -> A3, A4
+ 'itens com aliquota zero ou isencao ficam de fora.' -> A4
+ 'A condicao: o inventario tem que ser feito exclusivamente em 31 de dezembro de 2026.' -> A2
+ 'Junho de 2027 e so o prazo pra informar o credito, nao pra contar.' -> A3 (par. 4o, I), A5
+ Fechamento -> aplicacao (sem A#; nao afirma fato).
+Fechamento: 'vale comparar [o credito que o seu estoque com nota geraria] com [o trabalho de contar e documentar item por item]' -> 2 blocos; bloco 1: 1 variavel (credito estimado); bloco 2: 2 variaveis (contar; documentar). OK.
+
+======================================================================
+PAUTA C1 -> ROTEIRO 2 -- Centauro: estoque das lojas atende o e-commerce
+======================================================================
+Fonte principal: Mercado&Consumo, 03/12/2026 -- https://mercadoeconsumo.com.br/03/12/2026/noticias-varejo/black-friday-centauro-bate-recorde-com-879-mil-pedidos-pagos-em-novembro/ (de Redacao; reproducao do comunicado da Centauro)
+Linha / tipo / area: 1 / noticia empresarial / operacoes
+Fato central: segundo a Centauro, 879 mil pedidos pagos em novembro (recorde, +22% sobre nov/2022); o OMS que usa o estoque das lojas para atender pedidos digitais respondeu por mais de 30% das vendas online (+10,6 p.p. no ano).
+Datas: publicacao 03/12/2026 (M&C); 02/12/2026 (Exame) | fato novembro/2026 | por que agora: balanco publicado nesta semana, dentro da janela.
+Afirmacoes essenciais (conferidas nesta etapa, texto integral via curl):
+ A1. OMS usa estoque das lojas para pedidos digitais | Trecho: 'o uso do OMS (Order Management System), tecnologia que permite utilizar o estoque das lojas fisicas para atender pedidos feitos no ambiente digital' | Origem: reproducao do comunicado da Centauro | sustentada
+ A2. >30% das vendas online, +10,6 p.p. | Trecho: 'Em novembro, o modelo respondeu por mais de 30% das vendas online, avanco de 10,6 pontos percentuais na comparacao anual.' | sustentada
+ A3. 879 mil pedidos, recorde | Trecho: 'A Centauro registrou 879 mil pedidos pagos ao longo de novembro de 2026, o maior volume ja alcancado pela companhia.' | sustentada
+ A4. Sem depender so do CD | Fonte: Exame, 02/12/2026 (datePublished 2026-12-02T22:35) -- https://exame.com/negocios/879-mil-pedidos-como-a-centauro-usou-suas-lojas-fisicas-para-bater-recorde-de-vendas-pela-internet/ | Trecho: 'a varejista utiliza os estoques de suas lojas para atender as compras realizadas no ambiente digital, sem depender exclusivamente dos centros de distribuicao' | Acesso: texto integral (curl --compressed, nesta etapa) | Origem: mesmo comunicado (uma origem com A1-A3) | sustentada
+Limitacoes: numeros da empresa, sem auditoria; sem custo, margem ou custo por pedido; escala (~230 lojas) e setor; depende de estoque por loja confiavel.
+Divergencias: nenhuma.
+4.1 RELEVANCIA: passa -- operacao com numero raro (fatia do online atendida pela loja), area pouco coberta.
+4.2 EVIDENCIA: passa -- uma origem (comunicado), atribuida a empresa no roteiro ('segundo a empresa').
+4.3 APLICACAO: a decisao e onde buscar estoque para o online (lojas x mais compra/CD). Comparar ruptura do online com estoque parado nas lojas e diagnostico simples, nao regra. Variavel que muda a decisao (precisao do estoque por loja) dita antes do fechamento; 'nao da pra dizer que saiu mais barato' evita inferencia de custo. Ganho comercial nao presumido.
+4.4 REPETICAO: Black Friday em 27/11 e 30/11 (angulo recorde/desconto, evitado). Diferenca relevante em relacao a 01/12 -- De quem e a venda da loja: la remuneracao do canal; aqui estoque e atendimento.
+DESTINO: PRONTO.
+Contagem: 136 palavras, ~59 s.
+MAPA DO ROTEIRO:
+ 'A Centauro, rede de artigos esportivos, divulgou no comeco de dezembro o balanco de novembro.' -> A3 (publicacao 02-03/12)
+ 'Segundo a empresa, foram 879 mil pedidos pagos no digital, recorde.' -> A3
+ 'a rede usa um sistema de gestao de pedidos que manda a compra feita na internet pro estoque das lojas fisicas, sem depender so do centro de distribuicao.' -> A1, A4
+ 'Em novembro, esse modelo respondeu por mais de 30% das vendas online, 10,6 pontos a mais que um ano antes.' -> A2
+ 'A empresa nao informou custo nem margem' -> limitacao (ausencia verificada no texto do M&C)
+ 'Uma leitura possivel: isso depende de o sistema saber ... o estoque de cada loja.' -> interpretacao marcada
+Fechamento: 'vale comparar [o que falta no estoque do online] com [o que fica parado nas lojas]' -> 2 blocos, 1 variavel cada. OK.
+
+======================================================================
+PAUTA C2 -> ROTEIRO 3 -- Abinee: memoria mais cara, notebooks -23% em unidades
+======================================================================
+Fonte principal: Abinee, 'Comportamento da industria eletrica e eletronica em 2026' -- https://www.abinee.org.br/wp-content/uploads/2026/12/aval2026.pdf (texto integral via curl + pdftotext; original, com dados da IDC)
+Linha / tipo / area: 1 / dado setorial / compras e caixa
+Datas: publicacao 03/12/2026 (coletiva na quinta, 3; M&C: 'apresentadas nesta quinta-feira, 3') | fato: 2026 e perspectiva 2027.
+Afirmacoes essenciais (conferidas nesta etapa):
+ A1. Notebooks 4,6 mi, -23% | Trecho: 'Conforme dados da IDC, o mercado de notebooks devera somar 4,6 milhoes de unidades em 2026, queda de 23% em relacao ao verificado em 2025.' | sustentada
+ A2. Preco das memorias e queda em unidades | Trecho: 'o expressivo aumento global nos precos de memorias resultou em crescimentos no faturamento nominal ... No entanto, a alta dos precos ... provocou uma forte retracao no consumo desses itens em unidades.' | sustentada
+ A3. 2027 | Trecho: 'a desvalorizacao cambial observada a partir de novembro devera pressionar ainda mais os custos dos insumos, principalmente de memorias, dificuldade que devera permanecer em 2027' | sustentada
+ A4. Data e autoria da divulgacao | M&C 03/12: 'As projecoes foram apresentadas nesta quinta-feira, 3, por diretores da ... Abinee' | sustentada (reproducao Estadao Conteudo; so para data)
+Acessorias retiradas: queda de 4-8% em 2027 e '+6% de faturamento no proximo ano' (Estadao/M&C) -- DIVERGENCIA ABERTA com o PDF (+6% de Informatica e de 2026); acessorias, fora do roteiro.
+Limitacoes: mercado consumidor e corporativo somados; previsao e projecao de entidade setorial.
+4.1 RELEVANCIA: passa -- custo de equipamento para qualquer empresa, antes do orcamento de 2027.
+4.2 EVIDENCIA: passa -- original em texto integral; divergencia so em acessoria retirada.
+4.3 APLICACAO: decisao de calendario de troca de computadores. Comparacao trocar agora x manter mais tempo (conserto e parada) e diagnostico, nao regra; 'e previsao, nao preco fechado' evita tratar a alta de 2027 como certa. Nao recomenda antecipar compra.
+4.4 REPETICAO: chips so pelo lado da oferta (30/11 Amazon/Decart). Sem repeticao.
+DESTINO: PRONTO.
+Contagem: 124 palavras, ~54 s.
+MAPA DO ROTEIRO:
+ 'A Abinee ... divulgou na quinta, 3 de dezembro, o balanco do setor em 2026.' -> A4
+ 'a alta global no preco das memorias ... encareceu computadores e celulares, e as vendas em unidades cairam.' -> A2
+ 'o mercado de notebooks deve fechar 2026 com 4,6 milhoes de unidades, 23% a menos que em 2025' -> A1
+ 'Pra 2027, a Abinee preve que a desvalorizacao do real, a partir de novembro, pressione ainda mais o custo das memorias.' -> A3
+Fechamento: 'vale comparar [o preco de trocar agora] com [o custo de manter as maquinas atuais por mais tempo, em conserto e parada]' -> 2 blocos; bloco 1: 1 variavel; bloco 2: 2 variaveis (conserto, parada). OK.
+
+======================================================================
+PAUTA C4 -> ROTEIRO 4 -- Higra: 'chefe zero'
+======================================================================
+Fonte principal: Exame, 03/12/2026 (datePublished 2026-12-03T09:01) -- https://exame.com/negocios/com-chefe-zero-fabricante-de-bombas-que-drenou-enchente-no-rs-vai-faturar-r-250-milhoes/ (texto integral via curl --compressed; apuracao propria, entrevista com o CEO)
+Linha / tipo / area: 8 / case / estrutura e decisao
+Afirmacoes essenciais (conferidas nesta etapa):
+ A1. Estrutura | Trecho: 'Cada unidade tem um diretor, e as equipes trabalham sem camadas intermediarias de chefia.' | sustentada
+ A2. Porte e local | Trecho: 'Com cerca de 250 funcionarios e previsao de faturar R$ 250 milhoes em 2026, o grupo de Sao Leopoldo, no Rio Grande do Sul' | sustentada
+ A3. Objetivo | Trecho: 'quer crescer sem alongar o caminho entre quem identifica um problema e quem pode resolve-lo' | sustentada
+ A4. Limite | Trecho: 'Na fabrica de Caxias do Sul, por exemplo, o CEO diz que a adaptacao e mais dificil porque a equipe esta mais habituada a receber ordens de uma chefia direta.' | sustentada
+ A5. Nome | Trecho: 'uma regra de gestao que o CEO, Alexsandro Geremia, chama de "chefe zero"' | sustentada
+Acessorias: receita +30% em 2024 e 2025; 'Nesse segundo ano, o grupo ficou sem lucro'; exportacao 5% -> meta 25%.
+Limitacoes: relato do CEO, sem medida antes/depois; ha diretor por unidade (nao e ausencia de hierarquia); sem lucro em 2025 -> nao atribuir resultado financeiro ao modelo.
+4.1 RELEVANCIA: passa -- media empresa brasileira com o 'como' e o limite.
+4.2 EVIDENCIA: passa para descrever a pratica como relato; nenhuma afirmacao de resultado no roteiro.
+4.3 APLICACAO: decisao de criar ou nao nova camada de chefia ao crescer. Comparar tempo ate a decisao com o preparo da equipe e diagnostico; o limite (equipe habituada a ordens) esta no roteiro e no fechamento. Nao vira regra universal ('e relato da empresa, sem medida de resultado').
+4.4 REPETICAO: camadas como corte (11/11 PepsiCo, 06/11, 16/11) e IA x autoridade (11/11). Diferenca relevante em relacao a 11/11 -- Cortar pra decidir mais rapido: PME que cresce sem criar a camada, dividindo em unidades; sem corte e sem IA.
+DESTINO: PRONTO.
+Contagem: 137 palavras, ~60 s.
+MAPA DO ROTEIRO:
+ 'A Higra, fabricante de bombas de Sao Leopoldo ... cerca de 250 funcionarios e preve faturar 250 milhoes de reais em 2026.' -> A2
+ 'Segundo reportagem da Exame publicada na quinta, 3 de dezembro, o CEO aplica o que chama de chefe zero' -> A5
+ 'cada unidade do grupo tem um diretor, e as equipes trabalham sem camadas intermediarias de chefia' -> A1
+ 'A ideia e encurtar o caminho entre quem ve o problema e quem resolve.' -> A3
+ 'O CEO admite que na fabrica de Caxias do Sul a adaptacao e mais dificil...' -> A4
+ 'E relato da empresa, sem medida de resultado.' -> limitacao
+Fechamento: 'vale comparar [quanto tempo um problema leva pra chegar a quem decide] com [o quanto sua equipe esta preparada pra decidir sozinha]' -> 2 blocos, 1 variavel cada. OK.
+
+======================================================================
+PAUTA C5 -> ROTEIRO 5 -- PIM outubro: maquinas -12% x manutencao +7,2%
+======================================================================
+Fonte principal: IBGE, SIDRA tabela 8888 (API) -- conferida nesta etapa: https://apisidra.ibge.gov.br/values/t/8888/n1/all/v/11601,11602,11603,11604/p/last%201/c544/129314,129342,129347/f/u e .../v/11602,11603/p/last%201/c544/all/f/a
+Linha / tipo / area: 3 / indice oficial / vendas B2B e estrategia
+Datas: publicacao 03/12/2026 (release do IBGE, via API de noticias, Etapa 1) | fato outubro/2026.
+Afirmacoes essenciais (conferidas nesta etapa, dado integral, original):
+ A1. Industria geral -0,2% m/m com ajuste sazonal | SIDRA: 'Variacao mes/mes imediatamente anterior, com ajuste sazonal (M/M-1) | outubro 2026 | 1 Industria geral | -0.2' | sustentada
+ A2. 3.28 Fabricacao de maquinas e equipamentos -12,0% a/a | SIDRA: 'M/M-12 | 3.28 Fabricacao de maquinas e equipamentos | -12.0' | sustentada
+ A3. 3.33 Manutencao, reparacao e instalacao +7,2% a/a | SIDRA: 'M/M-12 | outubro 2026 | 3.33 Manutencao, reparacao e instalacao de maquinas e equipamentos | 7.2' | sustentada
+ A4. Data de divulgacao 03/12 | API de noticias do IBGE (Etapa 1, documento parcial: introducao do release) | sustentada para a data
+Acessorias: acumulado no ano -8,2% (3.28) e +3,5% (3.33); serie 3.33 a/a: mai 2,7 | jun -2,1 | jul 2,6 | ago 5,3 | set 5,5 | out 7,2 (conferida); -2,8% a/a e +0,1% no ano (industria geral); bens de capital -0,8% m/m.
+Limitacoes: a relacao 'adiar maquina nova e cuidar da existente' e LEITURA NOSSA (associacao temporal, nao substituicao); 3.33 inclui instalacao; comparacoes a/a sem ajuste sazonal.
+Divergencias: setembro -0,8% (imprensa) x -0,9% (SIDRA atual) -- resolvida como revisao da serie; nao usada.
+Bloqueios: agenciadenoticias.ibge.gov.br -- 403/Cloudflare (Etapa 1).
+4.1 RELEVANCIA: passa -- dado oficial da semana, por atividade.
+4.2 EVIDENCIA: passa -- numeros em dado integral do SIDRA.
+4.3 APLICACAO: decisao de mix de receita do fornecedor da industria. Comparar dependencia de equipamento novo com receita de manutencao/assistencia e diagnostico; o roteiro diz que os dados nao mostram substituicao e marca a leitura como possivel. Diferencas de setor e regiao: o fechamento e sobre a propria receita, nao sobre o mercado.
+4.4 REPETICAO: industria fraca em 04/11 (PMI), 19/11 (ICEI), 03/12 (PIB). Diferenca relevante em relacao a 03/12 -- O trimestre que a media do ano esconde: dado novo por atividade e decisao nova (mix de receita), nao meta de vendas.
+DESTINO: PRONTO.
+Contagem: 117 palavras, ~51 s.
+MAPA DO ROTEIRO:
+ 'O IBGE divulgou na quinta, 3 de dezembro, a producao industrial de outubro: queda de 0,2% sobre setembro, ja descontado o efeito da epoca do ano.' -> A4, A1
+ 'a fabricacao de maquinas e equipamentos caiu 12%, e a manutencao, reparacao e instalacao de maquinas subiu 7,2%' (na comparacao com outubro do ano passado) -> A2, A3
+ 'Os dados mostram direcoes opostas, nao que uma coisa substitui a outra.' -> limitacao
+ 'Uma leitura possivel: ...' -> interpretacao marcada
+Fechamento: 'vale comparar [quanto da sua receita depende de equipamento novo] com [quanto vem de manutencao e assistencia]' -> 2 blocos; bloco 1: 1 variavel; bloco 2: 2 variaveis. OK.
+
+======================================================================
+PAUTA C8 -> ROTEIRO 6 -- Hershey compra a BUILT Brands
+======================================================================
+Fonte principal: Hershey, 8-K Ex. 99.1 -- https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm (texto integral via curl; original)
+Linha / tipo / area: 6 / noticia empresarial / estrategia (comprar x construir)
+Datas: publicacao 03/12/2026 ('HERSHEY, Pa., December 3, 2026') | fato 03/12/2026.
+Afirmacoes essenciais (conferidas nesta etapa):
+ A1. Preco | Trecho: 'entered into a definitive agreement to acquire BUILT Brands ... for $2.8 billion in cash and contingent consideration of up to $400 million' | sustentada
+ A2. Vendas | Trecho: 'BUILT Brands is expected to generate approximately $500 million in net sales in calendar year 2026' | sustentada
+ A3. Logica (CEO) | Trecho: '"BUILT adds a compelling growth platform to Hershey, along with proprietary formulation, texture, innovation and manufacturing capabilities. By combining those strengths with Hershey's retail reach..."' | sustentada
+ A4. Gestao | Trecho: 'BUILT Brands is initially expected to operate independently under the leadership of its existing management team' | sustentada
+ A5. Conclusao | Trecho: 'The transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions.' | sustentada
+Acessorias (fora do roteiro): beneficio fiscal ~US$ 500 mi; no 2 em barras de proteina nos EUA; multiplo (conta nossa); cacau (nao citado pela fonte).
+Limitacoes: anuncio, nao fechamento; sinergias projetadas; escala e mercado americano.
+4.1 RELEVANCIA: passa -- marca conhecida, logica de compra explicita em documento original.
+4.2 EVIDENCIA: passa -- original, texto integral.
+4.3 APLICACAO: decisao de comprar empresa ou fazer parceria. Comparacao de complementaridade (o que ela sabe fazer x o que voce entrega) e pergunta, nao regra; roteiro diz 'serve como pergunta, nao como receita' e que o negocio nao foi concluido. Nao presume sucesso da compra.
+4.4 REPETICAO: 30/11 'Comprou o time, nao a vitrine' (comprar competencia para depender menos de fornecedor); 02/12 SLC (diversificar com competencia transferivel). Diferenca relevante em relacao a 30/11 -- Comprou o time, nao a vitrine: aqui a decisao e checar complementaridade (capacidade comprada x o que o comprador soma), nao reduzir dependencia de fornecedor.
+DESTINO: PRONTO.
+Contagem: 134 palavras, ~58 s.
+MAPA DO ROTEIRO:
+ 'A Hershey ... anunciou na quinta, 3 de dezembro, acordo pra comprar a BUILT Brands ... por 2,8 bilhoes de dolares em dinheiro, mais ate 400 milhoes condicionados.' -> A1
+ 'A BUILT deve vender cerca de 500 milhoes de dolares em 2026.' -> A2
+ 'No comunicado, o CEO da Hershey diz que a BUILT traz formulacao propria, textura, inovacao e fabricacao, e que a Hershey soma o alcance no varejo.' -> A3
+ 'A BUILT deve seguir independente, com a gestao atual.' -> A4
+ 'O negocio ainda depende de aprovacao e deve ser concluido no primeiro trimestre de 2027.' -> A5
+Fechamento: 'vale comparar [o que ela sabe fazer que voce nao sabe] com [o que voce entrega que ela nao tem]' -> 2 blocos, 1 variavel cada. OK.
+
+======================================================================
+PAUTA C3 -- Love Brands (Piticas, Puket, Imaginarium, BandUP!) -- DESCARTADA
+======================================================================
+Fonte: NeoFeed, 03/12/2026 -- https://neofeed.com.br/negocios/apos-comprar-ativos-da-americanas-dona-da-piticas-une-marcas-em-nova-holding-e-mira-600-lojas/ (texto integral conferido: 'nasce com 410 franquias e GMV de R$ 580 milhoes'; '"Estava faltando tomada de decisao na Uni.Co, em funcao dessa questao da Americanas."')
+4.1 RELEVANCIA: passa no limite (anuncio de 03/12; compra de julho).
+4.2 EVIDENCIA: suficiente para fato e metas atribuidos; ganhos de integracao sao declaracoes.
+4.3 APLICACAO: falha -- (a) 'juntar marca pequena a um grupo' depende de variaveis nao apuradas (controle, valor, condicoes); (b) 'definir quem decide durante a venda' e inferencia a partir de uma frase do socio.
+4.4 REPETICAO: expansao/estrategia ja com Havan (03/12) e Hershey hoje.
+DESTINO: DESCARTADA -- fato novo e anuncio com metas; aplicacao inferencial.
+
+======================================================================
+PAUTA C6 -- Constant Contact Holiday Report -- DESCARTADA
+======================================================================
+Fonte: release reproduzido no Webull -- https://www.webull.com/news/15860201163365376 (original constantcontact.com 403). Nao reconferida nesta etapa (descartada por aplicacao/relevancia).
+4.1 RELEVANCIA: fraca -- publicada em 03/11 (31 dias), paises de lingua inglesa.
+4.2 EVIDENCIA: numeros do release; metodologia, periodo e formacao da amostra nao informados; interesse comercial direto da autora.
+4.3 APLICACAO: falha -- transpor de e-mail (EUA/UK) para WhatsApp no Brasil sem evidencia.
+DESTINO: DESCARTADA.
+
+======================================================================
+PAUTA C9 -- Raizen concentra E2G na Univalem -- DESCARTADA
+======================================================================
+Fonte: InfoMoney (texto da Reuters) -- https://www.infomoney.com.br/mercados/raizen-passara-a-concentrar-producao-de-e2g-na-unidade-univalem-em-sao-paulo/ (conferido: 'As demais plantas de E2G serao preservadas, de modo a assegurar a integridade dos ativos e a flexibilidade'); comunicado original nao lido (ri.raizen.com.br 404/JS).
+4.1 RELEVANCIA: passa.
+4.2 EVIDENCIA: uma origem (Reuters); divergencia 19 x 20 plantas aberta.
+4.3 APLICACAO: falha -- 'escalar antes de provar' e inferencia; a empresa cita portfolio e condicoes de mercado, em meio a reestruturacao de divida. O angulo de custo afundado repete 01/12 (Ford).
+DESTINO: DESCARTADA.
+
+======================================================================
+PAUTA C10 -- Mosaic: PDV em Uberaba -- DESCARTADA
+======================================================================
+Fonte: g1 Triangulo -- https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/03/trabalhadores-da-mosaic-fertilizantes-aprovam-proposta-com-plano-de-demissao-voluntaria-em-uberaba.ghtml (conferido: 'Quem aderir recebera 3 salarios-base, abono de R$ 3.500 e plano de saude por 90 dias'; 'Neste caso, a pessoa nao tera direito ao seguro-desemprego'; 'reduzido de 790 para ate 300 pessoas'); Forbes Agro 24/11 ('estritamente conjuntural').
+Divergencia de data resolvida em parte: g1 diz 'hibernacao parcial em setembro' (layoff a partir de setembro); anuncio anterior em julho -- nao usada.
+4.1 RELEVANCIA: passa.
+4.2 EVIDENCIA: termos do acordo sustentados; reducao do quadro e avaliacao do sindicato; empresa nao ouvida pelo g1.
+4.3 APLICACAO: falha -- (A) desenho de PDV x demissao futura depende de acordo coletivo e das regras de suspensao de contrato (layoff), nao apuradas; risco de aplicacao literal por PME; (B) insumo: a falta e global, diversificar fonte nao resolveria -- aplicacao generica.
+4.4 REPETICAO: PDV em 17/11 ('O quarto PDV em quatro anos').
+DESTINO: DESCARTADA.
+
+======================================================================
+HISTORICO DE STATUS
+======================================================================
+2026-12-04-C1 Centauro: rascunho -> aprovada (Roteiro 2), v1.
+2026-12-04-C2 Abinee: rascunho -> aprovada (Roteiro 3), v1. Previsao 2027 de -4/-8% e +6% retirados (divergencia aberta, acessorios).
+2026-12-04-C3 Love Brands: rascunho -> descartada, v1 (aplicacao inferencial).
+2026-12-04-C4 Higra: rascunho -> aprovada (Roteiro 4), v1.
+2026-12-04-C5 PIM: rascunho -> aprovada (Roteiro 5), v1.
+2026-12-04-C6 Constant Contact: rascunho -> descartada, v1.
+2026-12-04-C7 CBS estoque: rascunho -> aprovada (Roteiro 1), v1. Exemplo numerico e mencao ao Simples retirados.
+2026-12-04-C8 Hershey: rascunho -> aprovada (Roteiro 6), v1.
+2026-12-04-C9 Raizen: rascunho -> descartada, v1.
+2026-12-04-C10 Mosaic: rascunho -> descartada, v1.
+Titulos: todos novos nesta versao (titulos do rascunho sao descritivos).
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao realizada: 6 prontos (meta 6; minimo 4).
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Encontrados triados (Etapa 1, fora da conta): 63.
+Avaliadas nesta etapa: 10 = prontos 6 (C1, C2, C4, C5, C7, C8) + pendentes 0 + descartadas 4 (C3, C6, C9, C10).
+historico/pautas.tsv, data 2026-12-04: 51 linhas = 10 avaliadas nesta etapa (6 aprovada + 4 descartada) + 41 descartadas na Etapa 1 (C11-C51, fora da conta).
+Blocos nesta apuracao: 10 (6 PRONTO + 4 DESCARTADA). Resumo em saidas/2026-12-04-stories.txt: 6 roteiros, 0 pendentes, 4 descartadas. Correspondem.
