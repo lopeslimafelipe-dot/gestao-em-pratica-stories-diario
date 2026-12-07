@@ -1,0 +1,91 @@
+RADAR DE REPERCUSSAO -- ETAPA 1 (PESQUISA E PONTUACAO) -- 2026-12-07 (segunda-feira)
+PERIODO COBERTO: 04/12/2026 (sexta) a 07/12/2026 (segunda), incluindo o fim de semana. Execucao anterior: 2026-12-04.
+Pesquisa feita por volta das 06h (horario de Brasilia). Checagem de repeticao: pautas-video-longo/saidas/ de 27/11 a 06/12
+(ja saiu: expectativa fiscal -> juro/cambio [27/11], desemprego, Black Friday, rotativo do cartao, Caged, PIB, escala 5x2, reforma tributaria).
+
+CANDIDATO 1 -- Cibercrime tira ate R$ 57,8 bi do PIB e 77% do prejuizo das empresas cai sobre micro, pequenas e medias
+Fato: Estudo "Cibercrime no Brasil: do golpe ao impacto na economia" (2a edicao), do Instituto Nacional de Combate ao Cibercrime e Terrorismo (INCC), com apoio tecnico da Global Anti-Scam Alliance (Gasa), divulgado em 04/12/2026. Estima perdas de ate R$ 57,8 bi no PIB em 12 meses (simulacao com matriz insumo-produto do IBGE, nao perda ja medida). Perdas das empresas: ate R$ 45,8 bi; MPMEs concentram 77,2% das perdas privadas (~R$ 33,5 bi), e as microempresas sozinhas respondem por mais da metade disso. Comercio e industria de transformacao somam 42,9% das perdas operacionais. ~622,6 mil empregos sob risco. 81% dos adultos receberam tentativa de golpe em 12 meses; ~16,5 mi tiveram prejuizo (media R$ 1.287). Subnotificacao: a ANPD recebeu so 255 notificacoes de incidentes de empresas privadas em 2025 (~0,23% do estimado). Entre as 13 propostas: programa de protecao digital para MPEs com o Sebrae.
+Data do fato: 04/12/2026
+Fonte: Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro
+       InfoMoney -- https://www.infomoney.com.br/brasil/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/
+       Times Brasil (CNBC) -- https://timesbrasil.com.br/brasil/cibercrime-pode-custar-r-578-bilhoes-ao-pib-e-limitar-geracao-de-623-mil-empregos/
+       IstoE -- https://istoe.com.br/crimes-digitais-impacto-57-bilhoes-economia-brasileira
+Score de Repercussao:
+- Frescor: 4/5 (divulgado na sexta 04/12; ainda circulando em varios portais no fim de semana)
+- Relevancia do protagonista: 2/5 (estudo de instituto; nao ha marca famosa -- mas "golpe" e tema que todo mundo conhece)
+- Gravidade: 4/5 (dezenas de bilhoes, 600 mil empregos em risco, recorte que mostra a PME como a maior vitima)
+- Polemica adjacente: 2/5 (encosta no debate de seguranca publica/regulacao digital, mas sem carga politica forte)
+- Volume de cobertura: 4/5 (Agencia Brasil, InfoMoney, Times Brasil, IstoE, Diario do Comercio, Consumidor Moderno, Convergencia Digital e outros)
+- Clareza do angulo: 5/5 (golpe/invasao -> perda de caixa e de dado -> PME e alvo porque nao tem processo nem treinamento -> licao: 3 ou 4 controles baratos: dupla checagem em pagamento/troca de dados bancarios de fornecedor, autenticacao em dois fatores, backup, treinar quem paga e quem atende)
+- Identificacao com audiencia: 5/5 (dono de PME e exatamente o grupo que concentra 77% das perdas; golpe do boleto/PIX falso e de fornecedor e dor real)
+TOTAL: 26/35
+Status: VENCEDOR DO DIA
+Obs.: o vencedor de score bruto foi o Candidato 2 (28/35), descartado pela regra de nao repeticao (ver abaixo). Cuidado na Etapa 2: o R$ 57,8 bi e ESTIMATIVA/simulacao -- dizer "ate" e "segundo estudo". Nao somar R$ 45,8 bi + R$ 16,2 bi (metodologias distintas). Gancho extra: Pluxee (cartoes VR/VA) teve invasao de sistema no fim de novembro -- pode ilustrar, conferindo os fatos antes.
+
+CANDIDATO 2 -- Dolar sobe 3,5% na semana, Ibovespa cai 3,56%: mercado a espera do pacote fiscal, adiado de sexta para hoje (07/12)
+Fato: O dolar fechou 04/12 a R$ 5,708 (+3,50% na semana, quinta alta seguida); o Ibovespa fechou a 170.284 pontos (-3,56% na semana, quarta queda seguida). Motivo apontado: cautela com a politica fiscal. O pacote (PEC + projeto de lei, impacto de ate R$ 80 bi, com reducao de emendas e gatilhos em Previdencia/BPC; tributacao de bancos/dividendos especulada, sem confirmacao) estava previsto para sexta e foi adiado para esta segunda (07/12). Copom decide a Selic (hoje 13,75%) na quarta (09/12).
+Data do fato: 04/12/2026 a 07/12/2026
+Fonte: Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana
+       InfoMoney -- https://www.infomoney.com.br/mercados/novo-pacote-fiscal-focus-pib-europa-071222026/
+       Correio Braziliense -- https://www.correiobraziliense.com.br/economia/2026/12/7548789-governo-prepara-anuncio-de-novo-pacote-de-ajuste-fiscal-nesta-sexta-feira.html
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 4/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 2/5 (conteudo do pacote ainda nao publico na hora da pesquisa; muitas medidas ao mesmo tempo)
+- Identificacao com audiencia: 3/5 (efeito indireto via cambio e juro; subiria se a tributacao de dividendos se confirmar)
+TOTAL: 28/35
+Status: runner-up -- DESCARTADO COMO VENCEDOR pela regra de nao repeticao: "expectativa fiscal -> juro e cambio" saiu em 27/11 (dentro da janela de 10 dias), e o texto do pacote ainda nao era publico. Reavaliar na proxima execucao (quinta, 10/12): se o pacote trouxer medida concreta que afete a empresa diretamente (ex.: dividendos) e junto com o Copom de 09/12, vira pauta nova e fora da janela.
+Obs. GUARDRAIL: tema politico por natureza (Planalto x Congresso). Qualquer uso futuro trata so do efeito pratico (cambio, juro, imposto do socio), sem comentar governo, Congresso ou partidos.
+
+CANDIDATO 3 -- Governo libera ate R$ 3 bi de credito para aereas e adia tarifas de navegacao (MP de 04/12)
+Fato: MP publicada em 04/12/2026 cria linha de ate R$ 3 bi para capital de giro das companhias aereas via Banco do Brasil (juros e prazos a definir pelo CMN), exige comprovar impacto da alta dos combustiveis (conflito no Oriente Medio) e ter quitado emprestimos anteriores. Adia para 28/12 as tarifas de navegacao de set-nov e mantem em 3% (em vez de 15%) o IR sobre arrendamento de aeronaves em 2027 (custo de R$ 741 mi). Em abril, Gol e Azul ja tinham recebido R$ 330 mi cada.
+Data do fato: 03/12/2026 (anuncio) e 04/12/2026 (MP publicada)
+Fonte: InfoMoney -- https://www.infomoney.com.br/politica/governo-publica-mp-com-credito-de-r-3-bi-para-aereas-e-adia-pagamento-de-tarifas/
+       Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 4/5 (Gol, Azul, Latam)
+- Gravidade: 3/5
+- Polemica adjacente: 4/5 (socorro com dinheiro publico em meio a debate de ajuste fiscal)
+- Volume de cobertura: 3/5
+- Clareza do angulo: 4/5 (custo que voce nao controla -- combustivel -- engole o caixa -> capital de giro curto -> socorro. Licao: margem para choque de custo e reserva de giro)
+- Identificacao com audiencia: 3/5
+TOTAL: 25/35
+Status: runner-up
+Obs. GUARDRAIL: se usado, nao opinar se o socorro e certo ou errado; so o mecanismo de caixa.
+
+CANDIDATO 4 -- Morte de Warren Buffett (96 anos) e a sucessao planejada da Berkshire
+Fato: Buffett morreu em 01/12/2026, aos 96 anos, segundo comunicado da Berkshire Hathaway; foi sepultado em 03/12 em Omaha em cerimonia restrita; o filho Howard anunciou homenagem publica na assembleia de 2027 (noticia de 05/12, ainda "em alta" no InfoMoney). A sucessao ja estava executada: Greg Abel e CEO desde 01/01/2026.
+Data do fato: 01/12/2026 (morte); 03/12/2026 (sepultamento, noticiado em 05/12)
+Fonte: Exame -- https://exame.com/invest/mercados/oraculo-de-omaha-warren-buffett-morre-aos-96-anos/
+       InfoMoney (Estadao Conteudo) -- https://www.infomoney.com.br/mundo/warren-buffett-e-sepultado-em-omaha-filho-anuncia-homenagem-publica-em-2027/
+Score de Repercussao:
+- Frescor: 2/5 (morte em 01/12, antes do periodo; segue comentada, mas ja esfriando)
+- Relevancia do protagonista: 5/5
+- Gravidade: 4/5
+- Polemica adjacente: 1/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 4/5 (fundador sai, empresa nao treme porque a sucessao foi feita em vida -> licao para empresa familiar/PME)
+- Identificacao com audiencia: 4/5 (sucessao e dor real de dono de 30-50 anos com empresa familiar)
+TOTAL: 25/35
+Status: runner-up (empata com o Candidato 3; perde no desempate por frescor). Bom tema "perene" se a Etapa 2 quiser guardar.
+
+CANDIDATO 5 -- Bitcoin despenca 14% em 24h e chega perto de US$ 40 mil
+Fato: Em 05/12/2026, o bitcoin caiu 14,31% em 24h, a US$ 43.926 (Binance), 65,2% abaixo da maxima de US$ 126.198; indice de medo e ganancia em 2 ("medo extremo"). Causas citadas: temor com computacao quantica, saida de US$ 715,6 mi dos ETFs a vista nos EUA em 03/12 e corte de previsao do Standard Chartered (de US$ 100 mil para US$ 60 mil no fim de 2026).
+Data do fato: 05/12/2026
+Fonte: InfoMoney -- https://www.infomoney.com.br/mercados/slug-bitcoin-cai-14-por-cento-24-horas-maxima-historica/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 4/5
+- Polemica adjacente: 1/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 3/5 (varias causas ao mesmo tempo)
+- Identificacao com audiencia: 1/5 (pouca ligacao com a gestao da PME)
+TOTAL: 22/35
+Status: runner-up (fraco para o canal)
+
+Outros vistos e descartados: regras das jornadas especiais da escala 6x1/5x2 (04/12 -- repete a pauta de 03/12); pobreza no menor nivel da serie (IBGE, 04/12 -- sem angulo de gestao); balanca comercial de novembro (2o maior superavit); Perola Supermercados fecha lojas em Anapolis (~150 vagas, local demais).
