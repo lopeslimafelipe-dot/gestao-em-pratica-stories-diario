@@ -1,0 +1,415 @@
+RASCUNHO -- ETAPA 1 (DESCOBERTA E PRE-APURACAO) -- 2026-12-07 (segunda-feira)
+Canal: Entre Gestores | Manual v4.1
+PERIODO COBERTO: 04/12/2026 (sexta, data do rascunho anterior) a 07/12/2026 (segunda), inclusive -- 4 dias, com o fim de semana.
+Versao: v1 (primeira execucao do dia; nao e reexecucao)
+Busca: 3 subagentes em paralelo -- A (linhas 1/2/8: ~9 WebSearch + feeds RSS e API wp-json de Exame, InfoMoney, NeoFeed, Mercado&Consumo, Folha, Valor etc.), B (linhas 3/4/5: ~34 WebSearch + atos oficiais), C (linhas 6/7: ~18 WebSearch + ~25 consultas RSS Google News). Total aproximado: 61 WebSearch.
+TOTAIS: encontrados triados 41 | avaliadas 65 = rascunho 13 + descartadas 52
+Distribuicao do rascunho por area: pessoas 3 (Mercedes, ASML, Portaria 2.141) | operacoes 4 (LG, Casas Bahia/contrato, Polachini, Mangels) | caixa 1 (fim do regime de caixa) | tributos e regulacao 1 (PGDAS-D receitas anteriores) | vendas 1 (Google Ads) | clientes 1 (Growth) | tecnologia 2 (Chrome P-256, cibercrime INCC)
+Observacoes para a Etapa 2:
+- Mais fortes em evidencia e aplicacao: CANDIDATA 10 (fim do regime de caixa no Simples: saldo a receber em 31/12 entra no DAS de dezembro; Res. CGSN 196 lida em texto integral), CANDIDATA 1 (Mercedes: sacrificio trocado por garantia com prazo; comunicados originais lidos), CANDIDATA 6 (Google Ads +2,9% + CBS/IBS em 01/01; pagina do Google e apuracao propria da Folha).
+- Areas subrepresentadas tiveram candidatas: vendas (Google Ads), clientes (Growth), operacoes (Polachini, Casas Bahia, LG), tecnologia nao-IA (Chrome).
+- Subtema seguranca digital: LG (ataque) e INCC (cibercrime) -- 2, no limite. Chrome P-256 e outro subtema (certificado de site).
+- Subtema Simples 2027: candidatas 10 e 11 -- 2, no limite; se houver excesso de tributos, preferir a 10.
+- Linha 3 (macro) vazia em pratica: Focus, IGP-DI e IVAR de 07/12 ainda nao tinham saido na coleta; Copom so em 09/12 e IPCA em 11/12. Dolar e IBGE-idosos avaliados e descartados.
+- Tema 6x1 perto da saturacao: a Portaria 2.141 (candidata 12) so vale pelo angulo novo (telemarketing 36h, categorias especiais).
+- Mangels (candidata 13) tem evidencia insuficiente e risco politico (Gas do Povo); fica como reserva.
+- Ha risco de mudanca ate a gravacao: LG (retomada), Mercedes (aprovacao dos orgaos), Casas Bahia (defesa), Simples/reforma (Fiesp quer adiar para 2028; Fazenda nega).
+
+======================================================================
+CANDIDATAS NO RASCUNHO (formato REGISTRO)
+======================================================================
+
+CANDIDATA 1 -- Mercedes desiste de fechar fabricas na Alemanha: empregados trabalham 2,5 h a mais por semana sem pagamento, com prazo ate 2031, e a empresa se compromete a investir mais de 7 bi de euros
+Linha / tipo / area de decisao: 6 / noticia empresarial / pessoas (tambem caixa e operacoes)
+Fato central: em 05/12, Mercedes-Benz, conselho geral de empresa, IG Metall e Sudwestmetall fecharam pacote que mantem todas as fabricas alemas da Mercedes-Benz AG e preve investimento acima de 7 bi de euros. Em troca, +2,5 h semanais sem compensacao salarial e fim de adicional de convencao (T-ZUG B) a partir de 01/01/2027. Regras valem no maximo ate 31/12/2031. Em novembro a empresa havia congelado investimentos na Alemanha e ameacava fechar fabricas.
+Datas: publicacao 05/12/2026 | fato 05/12/2026 | por que agora: acordo do fim de semana, desfecho de ameaca de fechamento. Pode mudar: depende da aprovacao dos orgaos das duas partes.
+Afirmacoes essenciais:
+ A1. Todas as fabricas ficam; investimento acima de 7 bi de euros | Fonte: Mercedes-Benz Group -- https://group.mercedes-benz.com/unternehmen/news/zukunftspaket.html | Trecho: 'den Erhalt aller deutschen Mercedes-Benz AG Produktionsstandorte ... Vereinbart sind Investitionen von über 7 Milliarden Euro' | Acesso: texto integral | Origem: original
+ A2. Contrapartida: +2,5 h/semana sem pagamento e corte de adicional | mesma fonte | Trecho: 'bringen die Beschäftigten pro Woche zusätzliche 2,5 Arbeitsstunden ohne Entgeltausgleich ein ... Der tarifliche Zusatzbetrag (T-ZUG B) entfällt ab dem 1. Januar 2027' | Acesso: texto integral | Origem: original
+ A3. Prazo maximo e aprovacao pendente | mesma fonte | Trecho: 'Diese Regelungen gelten maximal bis zum 31.12.2031 ... steht unter dem Vorbehalt der Zustimmung der dafür zuständigen Gremien' | Acesso: texto integral | Origem: original
+ A4. Conselho de empregados aceitou porque as medidas tem prazo | IG Metall BW, nota 54/2026 -- https://baden-wuerttemberg.igmetall.de/2026/2026-12-05-pressemitteilung-54-2026 | Trecho (Ergun Lümali): 'Für uns war entscheidend, dass alle Maßnahmen, die unsere Kolleginnen und Kollegen betreffen, befristet sind' | Acesso: texto integral | Origem: original (texto conjunto -- mesma origem de A1-A3)
+ A5. Empresa chama o pacote de minimo | mesma fonte | Trecho (Britta Seeger): 'Dieses Paket ist das absolute Minimum, um Investitionen in die deutschen Standorte zu ermöglichen' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: congelamento de investimentos em novembro (heise 13/11, trecho de busca); custo da hora 'ate cinco vezes' o do Leste Europeu (trecho de busca, nao usar); Reuters 05/12 (so titulo).
+Pesquisa: nao se aplica.
+Limitacoes: comunicado conjunto, sem avaliacao independente; sem numero de empregados afetados nem economia estimada. No Brasil, hora sem pagamento e ilegal: a licao fica na logica da troca (concessao com prazo por compromisso verificavel), cujo instrumento local e acordo coletivo (reducao de jornada/salario, banco de horas) com garantia de emprego ou investimento.
+Divergencias: resolvida -- manchetes falam em 'fim da semana de 35 h'; o fato e +2,5 h temporarias. Nao usar '37,5 h' sem fonte oficial.
+Bloqueios de acesso: nenhum nas fontes essenciais (WebSearch nao aceita filtro de dominio para reuters.com, spiegel.de, sueddeutsche.de).
+Avaliacao 1 RELEVANCIA: passa -- marca global com fabrica no Brasil; decisao contraria ao corte, troca condicionada.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- comunicados originais em texto integral.
+Avaliacao 3 APLICACAO (preliminar): quando a empresa pede sacrificio a equipe (banco de horas, adiar reajuste/PLR, reduzir jornada), amarrar o pedido a compromisso verificavel (manter postos, investimento) e a data de fim. Limites: legislacao brasileira, sindicato, porte.
+Repeticao: Diferenca relevante em relacao a 24/11 -- Volkswagen pede dois anos sem aumento ('O custo de quem fica'): ali era pedido em negociacao; aqui e acordo fechado com contrapartida e prazo de validade. Tese nova: sacrificio trocado por garantia.
+
+----------------------------------------------------------------------
+
+CANDIDATA 2 -- ASML corta 441 vagas na Holanda, nao as ~1.300 previstas, porque deu prioridade aos atingidos nas vagas internas
+Linha / tipo / area de decisao: 7 / noticia empresarial / pessoas
+Fato central: a ASML anunciara em janeiro ate 1.700 cortes no mundo, ~1.300 na divisao de tecnologia holandesa, para reduzir burocracia. Agora serao 441, dos quais 110 por saida voluntaria -- no maximo 331 compulsorias. Motivos citados: ajuste do plano, crescimento que abriu vagas e plano social com prioridade interna aos afetados. A divisao reestruturada comeca em 07/12.
+Datas: publicacao 03-04/12/2026 | fato 03/12/2026 (anuncio, um dia antes do periodo) | por que agora: a nova divisao comeca em 07/12, dentro do periodo.
+Afirmacoes essenciais:
+ A1. De ~1.300 para 441, 110 voluntarios, maximo 331 compulsorios | IamExpat -- https://www.iamexpat.nl/career/employment-news/asml-cut-significantly-fewer-jobs-netherlands-planned | Trecho: 'This figure has now been reduced to 441, of whom 110 have opted for a voluntary departure scheme ... This leaves a maximum of 331 employees facing compulsory redundancy' | Acesso: texto integral | Origem: reproducao de ANP/Omroep Brabant
+ A2. Vagas internas abertas aos afetados | mesma | Trecho: '"We were able to give employees the opportunity to apply for more vacancies," ASML said in a statement' | Acesso: texto integral | Origem: reproducao de comunicado via Omroep Brabant
+ A3. Prioridade interna no plano social | mesma | Trecho: 'a social plan aimed at preventing compulsory redundancies wherever possible, giving affected employees priority when applying for internal vacancies' | Acesso: texto integral | Origem: reproducao de ANP
+ A4. Nova divisao em 07/12 | mesma | Trecho: 'The company's restructured technology division is set to launch on December 7' | Acesso: texto integral
+Afirmacoes acessorias: porta-voz diz que o objetivo era simplificar, nao cortar custo; afetados na folha ate 01/05/2027 (so trecho de busca -- nao usar); The Star/Reuters 04/12 (documento parcial).
+Pesquisa: nao se aplica.
+Limitacoes: numero global final nao divulgado; empresa em crescimento realoca mais facil que PME em retracao. Comunicado original nao localizado.
+Divergencias: numero holandes original 1.300 (Reuters/IamExpat) x 1.400 (titulo Omroep Brabant) -- aberta; usar 'cerca de 1.300 previstos' com atribuicao.
+Bloqueios de acesso: https://nltimes.nl/?s=ASML -- sem link extraivel.
+Avaliacao 1 RELEVANCIA: passa -- empresa relevante (linha 7), decisao diferente: o corte encolheu. Pouco conhecida do publico geral.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente com atribuicao; uma origem (agencia), falta o original.
+Avaliacao 3 APLICACAO (preliminar): numa reestruturacao, abrir primeiro as vagas internas com prioridade para quem seria cortado, e a saida voluntaria antes da compulsoria -- custa menos que demitir e recontratar. Limite: exige vagas abertas em outra area.
+Repeticao: sem repeticao de fato. Diferenca relevante em relacao a 04/12 -- Microsoft saida voluntaria a 60 mil (descartada): aqui o diferencial e a realocacao interna que reduziu o corte. Evita a moral 'cortar com lucro recorde'.
+
+----------------------------------------------------------------------
+
+CANDIDATA 3 -- Chrome deixa de confiar em certificados de autoridades com chave ECDSA P-256 em 15/03/2027: visitante vera aviso de pagina inteira
+Linha / tipo / area de decisao: 1 / noticia empresarial (mudanca tecnica com data) / tecnologia (secundaria: vendas -- site e loja virtual)
+Fato central: o Google anunciou que, a partir de 15/03/2027, o Chrome deixa de confiar em CAs que usam chave ECDSA P-256; sites cuja cadeia dependa delas exibirao aviso de seguranca de pagina inteira. No periodo: Mozilla diz que tambem vai abandonar P-256, sem prazo (04-05/12); alerta conjunto de big techs por criptografia pos-quantica (03/12).
+Datas: publicacao do blog do Google 03/12/2026 (um dia antes do periodo) | desdobramentos 04-05/12 | prazo tecnico 15/03/2027 | por que agora: o proprio Google pede troca do certificado antes do prazo; nao envelhece ate a gravacao.
+Afirmacoes essenciais:
+ A1. Data e alcance | Google Security Blog -- https://blog.google/security/keeping-https-connections-safe-in-chrome/ | Trecho: 'As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1).' | Acesso: texto integral | Origem: original
+ A2. Aviso de pagina inteira | mesma | Trecho: 'Chrome will display a full-page interstitial to users' | Acesso: texto integral | Origem: original
+ A3. Acao recomendada ao dono do site | mesma | Trecho: 'work with their CA or hosting provider to acquire and install a replacement certificate before March 15, 2027' | Acesso: texto integral | Origem: original
+ A4. Mozilla tambem, sem prazo | Folha 05/12 -- https://www1.folha.uol.com.br/tec/2026/12/google-e-mozilla-vao-abandonar-padrao-criptografico-apos-alerta-de-agencia.shtml | Trecho: 'também está trabalhando para abandonar os certificados que utilizam a P-256 [...] embora não tenha fornecido um prazo' | Acesso: texto integral | Origem: reproducao de agencia (provavel Reuters)
+Afirmacoes acessorias: Brazil Journal 03/12 (alerta conjunto de big techs; Bitcoin -14%); C-Level Folha 05/12 (Anthropic e OpenAI antecipam migracao para 1o sem/2027 -- documento parcial); estimativa de 27,5% dos certificados de novembro e Let's Encrypt fora (comentario de leitor no BleepingComputer -- NAO usar).
+Pesquisa: nao se aplica.
+Limitacoes: Google nao diz quantos sites sao afetados; sem dado Brasil. O que muda e a chave da CA na cadeia, nao necessariamente o certificado do proprio site -- explicar com cuidado. Nenhum ataque pratico a P-256 demonstrado publicamente: evitar alarmismo. Vinculo com descobertas feitas com IA e da imprensa, nao do post do Google.
+Divergencias: Mozilla -- Folha fala em certificados; trecho de busca fala em troca de chaves -- aberta (a pauta se apoia no Chrome).
+Bloqueios de acesso: nenhum nas essenciais.
+Avaliacao 1 RELEVANCIA: passa -- tecnologia nao-IA com data, atinge qualquer empresa com site ou loja virtual.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para fato e acao; insuficiente para alcance.
+Avaliacao 3 APLICACAO (preliminar): pedir a agencia/hospedagem/TI que confira qual CA e algoritmo estao na cadeia do certificado do site e da loja, e agende a troca antes de 15/03/2027. Limite: quem usa hospedagem gerenciada ou Let's Encrypt pode nao ser afetado.
+Repeticao: nada sobre criptografia/certificados no historico; 16/11 (apagao Microsoft 365) e outro fato e outra decisao.
+
+----------------------------------------------------------------------
+
+CANDIDATA 4 -- LG Energy Solution desliga sistemas e suspende todas as fabricas no mundo apos ataque cibernetico
+Linha / tipo / area de decisao: 1 (pode ir para a 6) / noticia empresarial / operacoes (secundaria: tecnologia)
+Fato central: a LG Energy Solution detectou ataque no domingo (06/12), 'desligou proativamente os sistemas em todas as suas operacoes globais' e suspendeu a producao. Na segunda (07/12) disse ter concluido a adocao de uma solucao em todos os sistemas.
+Datas: publicacao 07/12/2026 | fato 06-07/12/2026 | por que agora: fato de hoje. ATENCAO: pode mudar rapido (retomada, causa, impacto) -- reconferir antes de gravar.
+Afirmacoes essenciais:
+ A1. Suspensao da producao no mundo apos ataque no dia anterior | Folha -- https://www1.folha.uol.com.br/mercado/2026/12/lg-suspende-producao-de-baterias-no-mundo-apos-ataque-hacker.shtml | Trecho: 'anunciou nesta segunda-feira (7) a suspensão da produção em suas fábricas ao redor do mundo após detectar um ataque cibernético no dia anterior' | Acesso: texto integral (nota curta) | Origem: reproducao de agencia ou comunicado (nao identificada)
+ A2. Desligamento foi decisao preventiva | mesma | Trecho: '"desligou proativamente os sistemas em todas as suas operações globais para evitar danos maiores"' | Acesso: texto integral | Origem: reproducao do comunicado da empresa
+ A3. Confirmacao | Valor -- https://valor.globo.com/empresas/noticia/2026/12/07/ataque-ciberntico-leva-lg-energy-solution-a-suspender-fbricas-no-mundo.ghtml | Trecho: 'suspendeu as operações de todas as suas fábricas, na Coreia do Sul e no exterior, após sofrer um ataque cibernético no domingo (6)' | Acesso: documento parcial (lide) | Origem: reproducao (provavel agencia) -- mesma origem de A1
+Afirmacoes acessorias: fabrica na Georgia (EUA) em parceria com a Hyundai.
+Pesquisa: nao se aplica.
+Limitacoes: sem duracao da parada, custo ou tipo de ataque; comunicado original nao lido; empresa de baterias distante da PME.
+Divergencias: nenhuma.
+Bloqueios de acesso: Valor -- paywall (so lide).
+Avaliacao 1 RELEVANCIA: passa com ressalva -- a licao e a decisao de desligar tudo para conter o dano.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o fato basico; insuficiente para duracao e impacto. Buscar comunicado da LG.
+Avaliacao 3 APLICACAO (preliminar): definir antes do incidente quem pode mandar desligar sistemas, quais operacoes seguem sem sistema (contingencia manual de faturar e expedir) e onde fica o backup fora da rede. Limite: escala industrial; vale como plano de resposta.
+Repeticao: Diferenca relevante em relacao a 16/11 -- O apagao que veio de dentro (Microsoft 365): la a falha foi do fornecedor; aqui e ataque externo e a decisao foi da propria empresa de parar tudo. 25/11 iFood trata de vazamento de dados de cliente (outra decisao).
+
+----------------------------------------------------------------------
+
+CANDIDATA 5 -- Cibercrime custou ate R$ 45,8 bi as organizacoes no Brasil; 77,2% das perdas privadas ficam com micro, pequenas e medias empresas (INCC/GASA)
+Linha / tipo / area de decisao: 4 / pesquisa / operacoes (secundarias: tecnologia, caixa)
+Fato central: a 2a edicao de 'Cibercrime no Brasil: do golpe ao impacto na economia' (INCC, colaboracao tecnica GASA) estima ate R$ 45,8 bi de perdas diretas das organizacoes, ate R$ 57,8 bi de PIB nao realizado e 1,25 milhao de empresas afetadas. MPMEs concentram 77,2% das perdas privadas (R$ 33,5 bi); microempresas sozinhas, 51% (R$ 22 bi). Comercio (R$ 12,5 bi) e industria de transformacao (R$ 7 bi) somam 42,9%. ANPD recebeu so 255 notificacoes de empresas privadas em 2025.
+Datas: publicacao/lancamento 04/12/2026 | periodo de referencia '12 meses' (Agencia Brasil) ou '2025' (Mobile Time) | por que agora: estudo lancado no periodo, pico de golpes no fim de ano.
+Afirmacoes essenciais:
+ A1. Concentracao nas MPMEs | Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro | Trecho: 'As micro, pequenas e médias empresas concentram 77,2% das perdas privadas estimadas, o equivalente a R$ 33,5 bilhões. As microempresas respondem sozinhas por mais da metade dos prejuízos.' | Acesso: texto integral | Origem: apuracao propria (cobertura do lancamento)
+ A2. Valores nao somaveis | mesma | Trecho: 'Como têm origens metodológicas distintas, os valores não devem ser somados como uma única estimativa consolidada.' | Acesso: texto integral | Origem: apuracao propria
+ A3. Metodo | Mobile Time -- https://www.mobiletime.com.br/noticias/04/12/2026/cibercrime-46-bi-reais/ | Trecho: 'Taxas de incidência e custos médios obtidos em pesquisas oficiais e estrangeiras; Cadastro Central de Empresas (Cempre), PNAD Contínua e Tabela de Recursos e Usos, do IBGE' | Acesso: texto integral | Origem: apuracao propria
+ A4. Subnotificacao | Agencia Brasil (mesma URL) | Trecho: 'a Agência Nacional de Proteção de Dados (ANPD) recebeu apenas 255 notificações de incidentes de segurança de empresas privadas' | Acesso: texto integral | Origem: apuracao propria
+Afirmacoes acessorias: divulgacao conjunta com Fecomercio, ABES e Forum Brasileiro de Seguranca Publica; 13 recomendacoes no PDF (nao lido).
+Pesquisa: quem fez: INCC com GASA | quem financiou: nao informado | amostra: parte de empresas e MODELAGEM (taxas de incidencia e custos medios de pesquisas oficiais e estrangeiras aplicados ao Cempre/PNAD, matriz insumo-produto); parte de consumidores e pesquisa Opinium/GASA com 1.170 adultos (mar-abr/2026) | pais: Brasil | periodo: 12 meses (2025) | tamanho: documento de 77 paginas | o que mede: estimativa modelada de perda (nao resultado observado em empresas) | desenho: estimativa por cenario, nem associacao nem causalidade.
+Limitacoes: numeros sao teto ('ate'); taxa de incidencia importada pode nao refletir PMEs brasileiras; PDF original nao acessado; INCC tem interesse institucional no tamanho do problema; 'empresas afetadas' inclui entidades sem fins lucrativos e orgaos publicos.
+Divergencias: R$ 57,8 bi x R$ 58 bi e 1.170 x 1,1 mil -- arredondamento, resolvidas. '12 meses' x '2025' -- aberta.
+Bloqueios de acesso: https://incc.org.br/ e /estudos -- 403 (curl e WebFetch).
+Avaliacao 1 RELEVANCIA: passa -- dimensiona problema concentrado na PME.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente com a ressalva 'estimativa'; tentar o PDF.
+Avaliacao 3 APLICACAO (preliminar): instituir antes do fim de ano regra de dupla checagem por outro canal para qualquer mudanca de dados bancarios de fornecedor ou pagamento fora do padrao, e registrar incidentes. O 'como' nao vem do estudo (que so dimensiona); a Etapa 2 deve conferir se as 13 recomendacoes sustentam a aplicacao.
+Repeticao: tese nova (nenhuma pauta de fraude/golpe contra empresa nos 30 dias). Ver triagem: C-Level Folha 06/12 'incidentes ciberneticos podem custar R$ 46 bi' parece ser o mesmo estudo.
+
+----------------------------------------------------------------------
+
+CANDIDATA 6 -- Google reajusta Google Ads e Reservas YouTube no Brasil em 01/01/2027: ajuste de 2,9% mais CBS/IBS por cima; aumento pode chegar a cerca de 14,5%
+Linha / tipo / area de decisao: 2 / noticia empresarial / vendas (secundarias: caixa, tributos e regulacao)
+Fato central: a partir de 01/01/2027, o Google aplica 'Local Ads Adjustment' de 2,9% a Google Ads e Reservas YouTube faturados no Brasil, e CBS/IBS incidem sobre o novo preco. Simples tradicional, MEI e pessoa fisica nao aproveitam credito e pagam o aumento inteiro; quem esta no regime regular de CBS/IBS pode creditar.
+Datas: publicacao Folha 06/12/2026 | pagina do Google sem data visivel | vigencia 01/01/2027 | por que agora: orcamento de midia de janeiro e plano de 2027 sao decididos agora. Pode mudar com a definicao da aliquota da CBS ou esclarecimento sobre DV360.
+Afirmacoes essenciais:
+ A1. 2,9% a partir de 01/01/2027 | Google Ads Help -- https://support.google.com/google-ads/answer/18857390 | Trecho: 'Beginning January 1, 2027' (resumo do WebFetch indica 'a flat 2.9%' chamado Local Ads Adjustment) | Acesso: texto integral (via resumo com trechos do WebFetch) | Origem: original
+ A2. Com CBS, aumento total de ~14,5% | Folha C-Level -- https://c-level.folha.uol.com.br/negocios/2026/12/google-eleva-preco-de-anuncios-em-2027-e-aumento-pode-chegar-a-quase-15-com-tributos.shtml | Trecho: 'Uma CBS (Contribuição sobre Bens e Serviços) de 11,3% a partir de janeiro, levaria ao aumento total de 14,5% nos preços dos serviços pós-pagos.' | Acesso: texto integral | Origem: apuracao propria
+ A3. Simples tradicional, MEI e PF arcam com o reajuste integral | mesma | Trecho: 'Pessoas físicas, empresas do Simples Nacional tradicional e MEIs [...] arcam com o reajuste integral.' | Acesso: texto integral | Origem: apuracao propria
+ A4. Pre-pago: de cada R$ 100, sobram R$ 88,09 | Folha (mesma) e pagina do Google | Trecho: 'de cada R$ 100 depositados pelos clientes, restarão R$ 88,09' | Acesso: texto integral | Origem: apuracao propria + original
+Afirmacoes acessorias: precos atuais nao incluiam PIS/Cofins de 9,25% (absorvidos); os 2,9% equivalem ao ISS; Meta passou a repassar tributos em jan/2026 (Folha).
+Pesquisa: nao se aplica.
+Limitacoes: aliquota da CBS nao fixada; o 'quase 15%' e simulacao; efeito liquido depende do regime do anunciante.
+Divergencias: (1) CBS 11,3% (Folha) x 'CIBS' 11,4% (exemplo do Google) -- aberta, simulacoes. (2) DV360: pagina do Google lista como afetado; nota a Folha diz que nao -- aberta. (3) termo 'ajuste operacional' (Folha) x 'Local Ads Adjustment' (pagina em ingles) -- aberta, pode haver pagina em portugues nao lida.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- fornecedor nomeado muda preco com data; efeito direto no custo de aquisicao de cliente da PME.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- original + apuracao propria. Conferir o percentual na pagina em portugues.
+Avaliacao 3 APLICACAO (preliminar): refazer o orcamento de midia de janeiro e o custo por cliente adquirido com o preco novo conforme o regime; empresa do Simples comparar custo efetivo do Google com outros canais (indicacao, base propria, WhatsApp). Limites: regime tributario e aliquota final. Pauta e custo de marketing, nao imposto.
+Repeticao: 27/11 'Google anuncios nas respostas de IA' e outro fato. Diferenca relevante em relacao as pautas de reforma tributaria (27/11 '35 dias pro fim do PIS e da Cofins' e outras): aqui o fato e aumento de preco de fornecedor de midia e a decisao e orcamento de vendas.
+
+----------------------------------------------------------------------
+
+CANDIDATA 7 -- Casas Bahia x fundo imobiliario: Justica nega despejo imediato do CD de Jundiai (aluguel de R$ 4,6 mi/mes); disputa expoe fiador que saiu em 2020, sublocacao sem autorizacao e AVCB vencido
+Linha / tipo / area de decisao: 2 / noticia empresarial / operacoes (secundaria: caixa)
+Fato central: o Maua Capital Logistica (MCLO11) pediu despejo em 15 dias da Casas Bahia (em recuperacao judicial) de tres galpoes em Jundiai; a juiza negou a liminar. O fundo cobra R$ 34,1 mi, quase tudo multa. Pontos do contrato em disputa: o fiador (GPA) se diz exonerado desde abril/2020 e ninguem exigiu substituto por cinco anos; sublocacao de parte do galpao sem autorizacao; AVCB vencido desde 11/10/2025.
+Datas: publicacao 06/12/2026 | fato: decisao 'na ultima semana' (dia exato nao informado); acoes de 24/11 | por que agora: Casas Bahia tem 15 dias da citacao para contestar; decisao pode ser revista.
+Afirmacoes essenciais:
+ A1. Despejo negado; cobranca de R$ 34,1 mi | Exame -- https://exame.com/mercado-imobiliario/casas-bahia-pode-ser-despejada-a-briga-por-um-galpao-que-custa-r-46-milhoes-por-mes/ | Trecho: 'A Justiça de São Paulo negou o pedido de um fundo imobiliário para despejar em 15 dias o Grupo Casas Bahia [...] O fundo cobra R$ 34,1 milhões da empresa, quase tudo em multas.' | Acesso: texto integral (API WordPress) | Origem: apuracao propria ('A EXAME teve acesso à decisão e à petição inicial')
+ A2. Fiador exonerado desde 2020 | mesma | Trecho: 'a companhia afirmou estar exonerada da fiança desde abril de 2020 e recusou o pagamento' | Acesso: texto integral | Origem: apuracao propria
+ A3. Contrato seguiu cinco anos sem novo fiador | mesma | Trecho: 'o contrato seguiu por mais de cinco anos depois da saída do GPA sem que ninguém exigisse outro fiador' | Acesso: texto integral | Origem: apuracao propria
+ A4. AVCB vencido | mesma | Trecho: 'Auto de Vistoria do Corpo de Bombeiros (AVCB) vencido desde 11 de outubro de 2025' | Acesso: texto integral | Origem: apuracao propria
+Afirmacoes acessorias: aluguel de R$ 1,9 mi (2010) para R$ 4,6 mi; contrato ate jun/2030; cobrancas suspensas ate 15/02/2027 exceto dividas posteriores ao pedido. Outros veiculos (Poder360/UOL 06/12) falam em despejo de 3 CDs e R$ 58,5 mi -- valor nao conferido.
+Pesquisa: nao se aplica.
+Limitacoes: decisao judicial nao lida diretamente; alegacoes de sublocacao e falhas sao do fundo, nao provadas; grande empresa em RJ. Evitar parecer aconselhamento juridico.
+Divergencias: divida pre-RJ R$ 9,1 mi (Casas Bahia) x R$ 14,4 mi (fundo) -- aberta (disputa entre partes). R$ 34,1 mi (Exame) x R$ 58,5 mi (outros, so titulos) -- aberta, provavel diferenca de escopo.
+Bloqueios de acesso: decisao judicial sem numero de processo na materia; nao tentada.
+Avaliacao 1 RELEVANCIA: passa -- case nomeado com fato no periodo, area operacoes.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente (apuracao com acesso a documentos).
+Avaliacao 3 APLICACAO (preliminar): revisar o contrato de aluguel do ponto ou galpao: a garantia (fiador/seguro-fianca) ainda vale? Ha cessao ou sublocacao sem autorizacao escrita? AVCB e alvaras em dia? Quanto custa a multa de rescisao? A lei do inquilinato e a mesma para a PME.
+Repeticao: Diferenca relevante em relacao a 13/11 -- Quebrou na mesa do aluguel (David Jones): la o tema era aluguel caro para o faturamento; aqui e garantia e conformidade do contrato. O subagente C descartou o mesmo fato sob o angulo 'aluguel/crise Casas Bahia' por repetir 13/11; mantido aqui so pelo angulo do contrato.
+
+----------------------------------------------------------------------
+
+CANDIDATA 8 -- Growth Suplementos: fundadores passaram 17 anos no SAC, investigavam cada cliente que deixava de comprar e acompanhavam recompra (>70%), clientes novos e margem
+Linha / tipo / area de decisao: 8 / aplicacao / clientes (secundaria: vendas)
+Fato central: Fernando e Eduardo Dasi contam que a Growth faturou mais de R$ 2 bi em 2025 sem metas fixas de faturamento; no lugar: donos no SAC, conversas com clientes guiando produto, marketing e operacao, investigacao de cada cliente perdido e acompanhamento de recompra, clientes novos e margem.
+Datas: publicacao 05/12/2026 | fato: relato em podcast (data do episodio nao verificada) | por que agora: materia do periodo; dezembro/janeiro e epoca de definir metas de 2027.
+Afirmacoes essenciais:
+ A1. Sem metas de faturamento | InfoMoney -- https://www.infomoney.com.br/business/gestao-growth-sem-metas-faturamento-sac/ | Trecho: '"A gente nunca trabalhou com metas de faturamento, metas de crescimento, metas de investimento"' | Acesso: texto integral | Origem: apuracao propria (podcast Do Zero ao Topo)
+ A2. 17 anos no SAC | mesma | Trecho: 'os fundadores passaram 17 anos no SAC' | Acesso: texto integral | Origem: apuracao propria
+ A3. Cliente perdido investigado; recompra acima de 70% | mesma | Trecho: 'a saída de um cliente era motivo para procurar uma explicação' / 'a recompra recebia atenção especial. Segundo os fundadores, a taxa superava 70%' | Acesso: texto integral | Origem: apuracao propria
+Afirmacoes acessorias: SAC revelou motivos de compra (preco por dose, concentracao de proteina, comprar direto) que guiaram a publicidade; funcionario que aponta problema nao e punido.
+Pesquisa: nao se aplica.
+Limitacoes: autodeclaracao, sem auditoria, vies de sobrevivente; fundadores sairam da operacao em 2026; 'sem metas' nao e metodo replicavel (nao diz como a equipe era cobrada).
+Divergencias: nenhuma.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- caso nomeado com o 'como' sobre clientes.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente como experiencia documentada, nao como prova de causa.
+Avaliacao 3 APLICACAO (preliminar): dono com horas fixas por semana no atendimento; ligar para quem parou de comprar e buscar padrao nos motivos; acompanhar recompra, clientes novos e margem separadamente, nao so faturamento. Limite: favorece consumivel de recompra frequente; B2B tem outro ciclo.
+Repeticao: Diferenca relevante em relacao a 11/11 -- Tamanho nao, rentabilidade sim (Renner sem projecao de receita): o angulo aqui e SAC e cliente perdido (decisao de clientes), nao a forma da meta -- evitar a manchete 'sem metas'. Diferenca em relacao a 02/12 -- ARCOS (FDC): la rotina comercial e meta com retencao; aqui escuta direta do dono.
+
+----------------------------------------------------------------------
+
+CANDIDATA 9 -- Grupo Polachini (17 franquias Bob's/KFC na Zona Leste de SP) troca relatorio mensal por vendas por turno e fechamento diario, mais reuniao semanal de gerentes
+Linha / tipo / area de decisao: 8 / aplicacao / operacoes (secundaria: produtividade)
+Fato central: depois de fechar sete lojas em um mes na pandemia, o multifranqueado passou de relatorios de fim de mes para vendas informadas a cada troca de turno e no fechamento diario, acompanhando tempo de atendimento, avaliacoes, faltas e diferencas de caixa, com reuniao semanal de gerentes ('Segunda Sagrada'). Resultados informados: vendas brutas de R$ 21,7 mi para R$ 26,1 mi (+20% em 12 meses), lucro liquido +63%, despesas operacionais +1,4%.
+Datas: publicacao 04/12/2026 | fato: processo 2022-2026 | por que agora: materia do periodo; nao envelhece.
+Afirmacoes essenciais:
+ A1. Do mensal para turno e diario | Exame -- https://exame.com/negocios/depois-de-fechar-sete-lojas-ele-reinventou-a-gestao-e-chegou-a-r-26-milhoes-com-17-unidades/ | Trecho: 'Antes, a gestão dependia mais dos relatórios consolidados no fim do mês. Com a reorganização, cada unidade passou a informar as vendas nas trocas de turno e no fechamento diário.' | Acesso: texto integral (API WordPress) | Origem: apuracao propria (entrevista)
+ A2. Indicadores | mesma | Trecho: 'tempo de atendimento, avaliações dos clientes, faltas de funcionários e diferenças de caixa' | Acesso: texto integral | Origem: apuracao propria
+ A3. Resultados | mesma | Trecho: 'o lucro líquido avançou 63%, enquanto as despesas operacionais cresceram apenas 1,4%' | Acesso: texto integral | Origem: apuracao propria (numeros do empresario)
+Afirmacoes acessorias: loja KFC que comecou no prejuizo quase triplicou vendas em 4 anos; meta 2027 de +20% e 2-3 lojas novas; delivery +400%.
+Pesquisa: nao se aplica.
+Limitacoes: numeros do empresario, sem auditoria; materia ligada ao Premio Multi (Exame/CommUnit) -- interesse do veiculo; nao separa efeito da rotina de outras mudancas (marketing, delivery).
+Divergencias: nenhuma.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- 'como' concreto na escala da PME, area subrepresentada.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente como experiencia documentada; associacao, nao causa.
+Avaliacao 3 APLICACAO (preliminar): quem tem mais de uma loja ou turno le venda, ticket, diferenca de caixa e faltas por turno e por dia, e reune gerentes semanalmente sobre esses numeros. Limite: exige PDV que entregue o dado e gerente que o leia; varejo e food service.
+Repeticao: Diferenca relevante em relacao a 02/12 -- ARCOS (rotina comercial) e 04/12 -- Higra (estrutura 'chefe zero'): aqui a decisao e frequencia e tipo de indicador operacional da loja.
+
+----------------------------------------------------------------------
+
+CANDIDATA 10 -- Fim do regime de caixa no Simples: o que foi vendido ate 31/12 e ainda nao recebido (inclusive parcelas a vencer) entra no DAS de dezembro, pago em janeiro
+Linha / tipo / area de decisao: 5 / prazo / caixa (secundaria: tributos e regulacao)
+Fato central: a ME/EPP do Simples que apurou pelo regime de caixa em 2026 tera de somar a base de dezembro/2026 tudo o que vendeu ou prestou ate 31/12 e nao recebeu, inclusive parcelas nao vencidas. A partir de 2027 o regime de caixa deixa de existir no Simples: a base passa a ser a receita faturada.
+Datas: publicacao do ato 24/11/2026 (Res. CGSN 196, DOU Ed. 220, Secao 1, p. 38) | vigencia do art. 1o imediata | fim do caixa em 01/01/2027 (LC 214/2025, art. 517; Res. CGSN 190/2026) | data de corte 31/12/2026 | declaracao e pagamento do periodo 12/2026: 20/01/2027 (prazo normal do PGDAS-D; texto do prazo nao conferido em ato) | por que agora: faltam 24 dias para a data de corte; o imposto da carteira inteira a receber cai num DAS so, junto com 13o e ferias. Ato lido: Res. CGSN 196, art. 144-C, texto integral.
+Afirmacoes essenciais:
+ A1. Saldo nao recebido em 31/12 entra em dezembro | Res. CGSN 196/2026 (impressao do DOU republicada) -- https://rotadajurisprudencia.com.br/wp-content/uploads/2026/11/RESOLUCAO-CGSN-No-196-DE-16-de-NOVEMBRO-DE-2026-RESOLUCAO-CGSN-No-196-DE-16-de-NOVEMBRO-DE-2026-DOU-Imprensa-Nacional.pdf | Trecho: 'A ME ou a EPP optante pelo regime de caixa no ano-calendário de 2026 que, em 31 de dezembro de 2026, possua valores não recebidos, ainda que de parcelas não vencidas, relativos à prestação de serviços ou a operações com mercadorias realizadas até essa data, deverá integrá-los à base de cálculo do mês de dezembro de 2026.' | Acesso: texto integral (conferido tambem pelo orquestrador no texto extraido) | Origem: original (copia do DOU; rodape 'não substitui o publicado na versão certificada')
+ A2. Recebimento posterior nao e tributado de novo | mesma | Trecho: '§ 1º O posterior recebimento dos valores de que trata o caput não implicará nova inclusão na receita bruta mensal.' | Acesso: texto integral | Origem: original
+ A3. Vigencia imediata | mesma | Trecho: 'produzirá efeitos: I - imediatamente, em relação aos art. 1º, 4º, 5º e 6º' | Acesso: texto integral | Origem: original
+ A4. Em 2027, receita no faturamento, inclusive adiantamentos | mesma, art. 2o, §9o | Trecho: '§ 9º Aplica-se o disposto no inciso I, § 8º, deste artigo, também na hipótese de valores recebidos adiantadamente.' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: PGDAS-D deixa de perguntar o regime a partir de 11/2026 (eSimples, documento parcial); guias anteriores (Econet, eSimples) ja recomendavam incluir o saldo com base no art. 20 da Res. 140.
+Pesquisa: nao se aplica.
+Limitacoes: so alcanca quem optou pelo caixa em 2026 (sem numero de empresas); MEI nao afetado; prazo de 20/01/2027 nao conferido em ato. Risco: Fiesp (04/12) quer adiar a reforma para 2028 e o fim do caixa vem da LC 214 -- Fazenda nega adiamento.
+Divergencias: resolvida -- guias anteriores a 24/11 diziam nao haver regra expressa; a Res. 196 criou o art. 144-C.
+Bloqueios de acesso: contadores.cnt.br -- 403 ('Enable JavaScript and cookies'); in.gov.br -- 404/502.
+Avaliacao 1 RELEVANCIA: passa -- caixa de janeiro de toda PME do Simples no regime de caixa que vende a prazo.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- ato lido em texto integral.
+Avaliacao 3 APLICACAO (preliminar): ate 31/12, levantar o saldo faturado e nao recebido (inclusive parcelas futuras), simular o DAS de dezembro e provisionar o caixa de janeiro; decidir se antecipa recebiveis ou pede entrada maior nas vendas de dezembro; revisar crediario/prazo de 2027, porque o imposto passa a vencer antes de o cliente pagar. Limites: tamanho da carteira a prazo, faixa do Simples.
+Repeticao: nada nos 30 dias sobre fim do regime de caixa. Diferenca relevante em relacao a 10/11, 18/11, 01/12 -- Simples ate 20/12 (cancelar opcao de regime): outra obrigacao; aqui a decisao e de caixa.
+
+----------------------------------------------------------------------
+
+CANDIDATA 11 -- PGDAS-D: quem entra no Simples em 01/01/2027 (inclusive ex-MEI) tem ate 20/12 para conferir receita e folha pre-preenchidas, que definem a aliquota de 2027
+Linha / tipo / area de decisao: 5 / prazo / tributos e regulacao (secundaria: caixa)
+Fato central: entrou no ar o modulo 'Receitas Anteriores a Opcao' do PGDAS-D. Sem manifestacao no prazo, valem os valores pre-preenchidos pela Receita (EFD-Contribuicoes e eSocial), usados inclusive para a aliquota efetiva de 2027. A folha do eSocial pode omitir pro-labore, encargos e FGTS, o que mexe no Fator r.
+Datas: noticia da Receita 03/12/2026 | roteiro 01/12, atualizado 02/12 | prazos: ate 20/12/2026 para dez/2025 a nov/2026; ate 20/01/2027 para dez/2026 | base: Res. CGSN 140, arts. 144-D e 144-E (incluidos pela Res. 190; efeito pela Res. 196) -- ATO NORMATIVO PRECISA SER LIDO (arts. 144-D/144-E nao lidos) | por que agora: vence em 13 dias; 20/12 e domingo e nao ha mencao a prorrogacao -- prazo util sexta, 18/12.
+Afirmacoes essenciais:
+ A1. Obrigados | Receita Federal -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao | Trecho: 'O preenchimento é obrigatório para empresas que entrarão no Simples Nacional em 1º de janeiro de 2027' | Acesso: texto integral | Origem: original
+ A2. Prazos | Roteiro oficial -- https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf | Trecho: 'Até 20/12/2026 Confirmar, corrigir ou complementar os dados de receitas e folha de salários das competências de dezembro/2025 a novembro/2026.' | Acesso: texto integral | Origem: original
+ A3. Sem manifestacao, valem os pre-preenchidos, inclusive para aliquota | mesma | Trecho: 'Na falta de manifestação do contribuinte dentro do prazo, serão utilizados os valores pré-preenchidos pela administração tributária, inclusive para o cálculo da alíquota efetiva.' | Acesso: texto integral | Origem: original
+ A4. Folha pode estar incompleta | mesma | Trecho: 'incluir eventuais parcelas que não constem no eSocial, mas que integrem o conceito legal de folha de salários (como pró-labore, encargos patronais incidentes, FGTS recolhido...)' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: dispensa para quem abriu em 2026 e ficou no Simples o ano todo; erro de digitacao na noticia ('20 de aneiro de 20277'), roteiro confirma 20/01/2027.
+Pesquisa: nao se aplica.
+Limitacoes: publico restrito (entrantes de 2027 e ex-MEI); sem numero de empresas afetadas.
+Divergencias: nenhuma.
+Bloqueios de acesso: in.gov.br -- 404/502.
+Avaliacao 1 RELEVANCIA: passa -- erro na folha pode mover a empresa do Anexo III para o V pelo Fator r.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente (noticia e roteiro oficiais); ler arts. 144-D/144-E.
+Avaliacao 3 APLICACAO (preliminar): quem entra no Simples em janeiro (ou ex-MEI desenquadrado) confere mes a mes, ate 18/12, receita e principalmente folha (somando pro-labore e FGTS) e simula se o Fator r fica acima de 28% antes de aceitar o pre-preenchimento.
+Repeticao: Diferenca relevante em relacao a 30/11 -- O MEI ficou 36% maior (teto do MEI): aqui e obrigacao nova com prazo que define a aliquota de quem sai do MEI ou entra no Simples. Subtema Simples 2027 com a candidata 10 (limite de 2).
+
+----------------------------------------------------------------------
+
+CANDIDATA 12 -- Portaria MTE 2.141: regras do fim da 6x1 para telemarketing (36h semanais a partir de 16/12), motoristas de longa distancia e outros regimes especiais
+Linha / tipo / area de decisao: 5 / prazo / pessoas (secundaria: operacoes)
+Fato central: a portaria complementa o Decreto 13.173 e a Portaria 2.041. Telefonistas, telemarketing, jornalistas, radialistas, artistas, mineiros de subsolo e auxiliares de transporte aereo podem compensar jornada por convencao ou acordo coletivo (media mensal do limite constitucional e dois dias de repouso). Telemarketing, por acordo/convencao: 16/12/2026-15/12/2027 ate 7h12/dia e 36h/semana; 16/12/2027-15/12/2028 ate 6h48 e 34h; a partir de 16/12/2028 no maximo 6h/dia e 30h/semana, pausas incluidas. Exige revisar AEP/AET e PGR. Motoristas de longa distancia, petroleiros, aquaviarios, aeronautas e mineiros em local remoto podem diferir repouso por ciclo, com acordo coletivo tratando cinco pontos obrigatorios.
+Datas: publicacao DOU 03/12/2026 (edicao extra 227-C) | nota do MTE 04/12 | vigencia na publicacao; exigibilidade conforme EC 141 (16/12/2026) | adequacao: acordo/convencao antes de usar a compensacao; NR-17 a partir de 16/12/2028 | por que agora: nova jornada comeca em 16/12 e a regra dessas categorias so saiu agora. Ato lido: texto integral.
+Afirmacoes essenciais:
+ A1. Compensacao por acordo coletivo | Portaria MTE 2.141 -- https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf | Trecho: 'poderá, excepcionalmente, ser compensada mediante convenção ou acordo coletivo de trabalho, observado, no mês-calendário, a média de duração de trabalho correspondente ao limite de trabalho semanal constitucional e o repouso semanal de dois dias' | Acesso: texto integral | Origem: original
+ A2. Transicao do telemarketing | mesma (item 11.2 do Anexo II da NR-17) | Trecho: 'jornadas diárias de até 7h12 (sete horas e doze minutos), respeitado o limite de 36 (trinta e seis) horas semanais ... no período de 16 de dezembro de 2026 a 15 de dezembro de 2027' | Acesso: texto integral | Origem: original
+ A3. Revisao ergonomica | mesma | Trecho: 'revisar a Avaliação Ergonômica Preliminar - AEP e, quando cabível, a Análise Ergonômica do Trabalho - AET' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: na rescisao, repouso diferido nao usufruido e quitado sem prejuizo do pagamento em dobro; nota do MTE e Agencia Brasil (04/12) confirmam (texto integral).
+Pesquisa: nao se aplica.
+Limitacoes: publico setorial (SAC/call center proprio ou terceirizado, transportadoras, mineracao, midia); regime 'excepcional'.
+Divergencias: Agencia Brasil de 05/11 dizia 'entra em vigor em 15 de dezembro'; a portaria fala em 16/12 -- resolvida a favor do ato. Conciliacao no STF (CNC e CNI) nao acompanhada -- aberta.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa para empresas com central de atendimento ou frota de longa distancia.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente.
+Avaliacao 3 APLICACAO (preliminar): quem tem SAC/televendas proprio redesenha escalas para ate 36h antes de 16/12 (jornada de 7h12 so com acordo e revisao da AEP) e recalcula quantas posicoes cobrem o mesmo horario; quem terceiriza pergunta ao fornecedor como cobrira a reducao (preco pode mudar); transportadora preve no acordo o repouso diferido.
+Repeticao: tema 6x1 em 17/11, 01/12, 02/12 (Portaria 2.041, divisor 210). Diferenca relevante em relacao a 02/12 -- Portaria MTE 2.041 (divisor 210 e comissionados): ato novo, categorias diferentes, regra especifica de 36h no telemarketing. Tema perto da saturacao.
+
+----------------------------------------------------------------------
+
+CANDIDATA 13 -- Mangels, maior fabricante de botijoes do pais, para a linha em Tres Coracoes porque nao tem pedido para 2027 (RESERVA)
+Linha / tipo / area de decisao: 7 / noticia empresarial / operacoes (secundarias: vendas, clientes)
+Fato central: a Mangels (MGEL4) para a linha de botijoes em Tres Coracoes (MG). Segundo o CEO, a carteira de 2027 esta vazia porque as distribuidoras passaram a importar da China, no contexto do programa Gas do Povo. Ja cortou 400 vagas (~2.200 para ~1.800); parada de 14/12/2026 a 21/01/2027.
+Datas: publicacao 04/12/2026 | fato 04/12/2026 | por que agora: parada comeca em 14/12; pedidos de mudanca de tarifa aguardam a Camex.
+Afirmacoes essenciais:
+ A1. Carteira vazia | Rio Times -- https://riotimesonline.com/mangels-gas-cylinder-production-halt-brazil | Trecho: 'Ciruelos said: "I really have no cylinder to make next year, the factory has no more orders"' | Acesso: texto integral | Origem: nao identificada (reproduz declaracoes do CEO)
+ A2. Producao caiu; precisa de 90 dias de carteira | mesma | Trecho: 'Output fell from 170,000 cylinders a month to 40,000 over the last four months ... he needs an order book 90 days before production starts' | Acesso: texto integral | Origem: idem
+ A3. Cortes e parada | mesma | Trecho: 'Mangels cut 400 jobs, from 2,200 staff until August to about 1,800 now, and staff leave runs from 14 December 2026 to 21 January 2027' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: importacoes chinesas de 29 mil unidades (2025) para 1,311 mi (jan-set/2026), dados do Sindigas citados pela Mangels; aco e 57% do custo.
+Pesquisa: nao se aplica.
+Limitacoes: fonte estrangeira de origem indefinida; falta veiculo brasileiro com apuracao propria. RISCO pelo FILTRO POLITICO: envolve Gas do Povo e disputa de tarifa.
+Divergencias: '45 vezes' (Rio Times, jan-set) x '52 vezes' (Tribuna PR, periodo nao conferido) -- aberta.
+Bloqueios de acesso: nenhum alem dos citados.
+Avaliacao 1 RELEVANCIA: passa (empresa listada, lider do setor), com risco politico.
+Avaliacao 2 EVIDENCIA (preliminar): INSUFICIENTE ate haver fonte brasileira com apuracao propria ou fato relevante da empresa.
+Avaliacao 3 APLICACAO (preliminar): carteira de pedidos com antecedencia (90 dias) como alarme; quando poucos clientes grandes mudam de fornecedor por regra externa, a parada e decidida antes de o caixa acabar. Limite: depende de politica publica.
+Repeticao: sem Mangels/botijao no historico; importado chines tangencial (26/11 Shein, 17/11 McKinsey). Nao repete.
+
+======================================================================
+DESCARTADAS (titulo | fonte | motivo) -- 52 no total
+======================================================================
+Bunge encerra trading de acucar apos ele voltar com a Viterra | InvestNews/Bloomberg 04/12 | repete tese e decisao de 19/11 (Rede D'Or vende o que veio junto); sem diferenca relevante
+Nissan declara fim da fase de cortes e promete plano em fevereiro | Vrum/Carscoops 03-04/12 | fato maduro so em fevereiro; montadoras saturadas
+Grupo Cativa (SC) contrata consultoria e preve demissoes | ND Mais 05/12 | anuncio sem conteudo; aplicacao generica; numero divergente (200 x nao divulgado)
+Bimbo fecha em Guarapuava fabrica herdada da Wickbold | Tribuna PR 04/12 | fato de 02/12, fora do periodo; criterio nao informado
+Dona da Tok&Stok e Mobly pede recuperacao judicial | CNN Brasil 05/12 | republicacao de fato de maio/2026
+Rede de papelarias de 451 lojas obtem aval para reestruturacao | O Antagonista 05/12 | e a TG Jones (Reino Unido), homologada em 07/2026; fato antigo
+L'Oreal corta vagas em Urban Decay, IT Cosmetics e Youth to the People | Bloomberg/Bloomberg Linea 03-05/12 | fato de 03/12, corte pontual nao quantificado
+BRB: PDV de ate 500 e economia de R$ 141 mi/ano | Correio da Manha 04-07/12 | banco estatal ligado a crise do Master (tema politico)
+Globo demite Miriam Leitao; TV Gazeta e Band enxugam | varios 03-07/12 | midia, sem decisao nova; Globo ja descartada em 03-04/12
+Danone fecha fabrica de iogurte na Alemanha (230) | iG/NSC 03-04/12 | fato de 03/12, sem decisao diferente
+Ford Colonia, Children's Place, Skydance/Warner, Microsoft (saida voluntaria, prazo 09/12), Apple/Ternus, Twitch, Inspire, Edson Queiroz, Goodyear, Primo Tedesco, ABB Contagem, Metalgrafica/CSN, Marcopolo, Mosaic | RSS 03-07/12 | ja avaliados em 03-04/12; sem fato novo
+Cargill fecha frigorifico em Quebec (460) | Yahoo 03/12 | fora do periodo; pouco conhecido
+Bridgestone sai da Firestone Fibers & Textiles | Business Journals 04/12 | local nos EUA
+L.L.Bean sai do Japao | Yahoo 04/12 | marca pouco conhecida no Brasil
+Archer Aviation corta 20% apos comprar a Wisk | Flying 05/12 | empresa pouco conhecida
+Scale AI, Playtika, Cisco (3a rodada) | RSS 04-07/12 | tech/IA saturado, baixa relevancia
+Nubank nega fim de atividades (mensagem enviada por erro) | CNN Brasil 07/12 | falha de comunicacao, nao reestruturacao
+Onlog e Next se fundem para ocupar ociosidade de motoboys | Exame 05/12 | tom promocional de franquia; aplicacao fraca
+Ferrero planeja o Natal com 12-18 meses de antecedencia | Exame 04/12 | marketing de grande marca; consumo de fim de ano saturado
+PepsiCo: 'o Brasil pode ser duas vezes maior' | Exame-in 05/12 | entrevista estrategica sem decisao aplicavel a PME
+Severo (hamburgueria) testa robo garcom e volta a priorizar lojas proprias | Exame 06/12 | robo e detalhe; tese proxima de Polachini e casos anteriores
+Woolworths (Australia): dados de ate 14 mi de clientes expostos | G1 04/12 | pouco conhecida; repete 25/11 (iFood, dado de cliente)
+Hi Platform: WhatsApp no 11/11 74% acima da Black Friday | Mobile Time 04/12 | Black Friday saturada; dado de fornecedor
+Brazil FoodHub/RoxCode: tecnologia para cadeia de alimentos | InfoMoney 05/12 | lancamento promocional sem resultado
+PolliAna (Poli Digital): IA que monitora atendimento | Mobile Time 04/12 | produto promocional com IA
+Falae: feedback de cliente em bares e restaurantes | Mobile Time 04/12 | apresentacao de startup sem caso
+HomeNow negocia prazo com fornecedores | Exame 05/12 | repete 02/12 (O prazo do fornecedor tambem e credito)
+L'Oreal: fabrica de SP com agua 100% reciclada em utilidades, conta -37% | Exame 06/12 | caso industrial de grande porte, longe da PME
+Unilever reformula o OMO | Exame 04/12 | marketing de grande marca
+Cooperativas: opcao pelo regime especifico de IBS/CBS prorrogada ate 15/12 | Receita Federal 03/12 | publico restrito; reforma tributaria saturada
+Dolar volta a R$ 5,70 (+3,5% na semana) | Agencia Brasil/Forbes-Reuters 04/12 | perecivel e politico (pacote fiscal); reavaliar apos Copom
+IBGE SIS: ocupacao de idosos recorde (24,8%) | Agencia Brasil 04/12 | dado anual descritivo; aplicacao fraca
+IBGE SIS: quase 4 em 10 com nivel superior em ocupacao que nao exige | IBGE 04/12 (documento parcial) | evidencia insuficiente (sem numero e ano conferidos)
+Erros de boa-fe na reforma nao terao multa (PNCT) | Agencia Brasil/Receita 02/12 | fora do periodo; reforma saturada
+NT 2025.002 da NF-e amplia tolerancias | Receita 04/12 | sem prazo de acao nem decisao
+Fiesp vai recorrer para adiar a reforma para 2028 | Mercado&Consumo 05/12 | nao e prazo; usado como risco nas candidatas 10 e 11
+Credito e adiamento de tarifas para aereas (MP de 04/12) | O Liberal/Agencia Brasil | setorial, sem alcance de PME
+Programa Comprei com novas regras (Portaria PGFN 3.154) | Fazenda 02/12 | sem prazo
+CBS em 45% das notas; 62% dos fornecedores nao destacam (V360) | Agencia Brasil 02/12 | fora do periodo; interesse comercial; reforma saturada
+Firjan: El Nino pode reduzir PIB em 1,1% | Agencia Brasil 01/12 | fora do periodo
+Balanca comercial de novembro US$ 7,66 bi | Agencia Brasil 04/12 | commodities, sem decisao de PME
+Fazenda mantem PIB em 1,9% | Agencia Brasil 02/12 | fora do periodo
+FGV Ibre: inflacao simulada com nova cesta do IPCA | Portal Ibre 02/12 | fora do periodo, sem decisao de empresa
+McKinsey: IA em manufatura libera caixa | the420.in 04/12 | IA saturada; reproducao sem metodologia
+HBR 'AI Makes Individuals Faster but Teams Slower' e 'Organizing Work Around Agents' | HBR 02-03/12 | fora do periodo, IA saturada
+WEF: IA e o que mais cria e desloca empregos ate 2032 | Mercado&Consumo 06/12 | IA saturada; original nao verificado
+IBGC: 46,3% veem ambiente desfavoravel | Corporis 05/12 | ja descartado em 04/12
+Salario minimo 2027 | buscas | decreto nao publicado (depende do INPC de 11/12)
+Agenda tributaria de dezembro (DCTFWeb anual 18/12, Dirbi 20/12, DeRE 15/12) | blogs | rotina sem fato novo
+Transacao da Receita ate 30/12 e beneficios fiscais 31/12 (IN 2.341) | blogs | ja usados em 20/11 e 03/12
+RGC Anatel: planos antigos extintos ate 31/12 | transmitter.com.br (trecho de busca) | setorial, sem fato novo
+Sebrae/ES edital de turismo ate 10/12 | trecho de busca | regional e setorial
+
+======================================================================
+TRIAGEM (resultados so encontrados, sem avaliacao) -- 41
+======================================================================
+Heineken USA e Lagunitas fundem equipes; CEO Maggie Timoney sai em 01/04 (Brewbound 04/12)
+SK Hynix/Solidigm desiste de fabrica de US$ 45 bi em Nova York (Reuters/CNBC 04/12)
+Lactalis: herdeiro de 28 anos entra no conselho (Bloomberg Linea 06/12)
+KKR encerra o controle dos fundadores (NeoFeed 06/12)
+Samsung negocia compra de empresa de refrigeracao de data centers por US$ 15 bi (Bloomberg Linea 06/12)
+Micron sai de NAND para celulares (Yahoo 05/12)
+Volvo Cars: CEO fala da divisao China/Ocidente (Automotive News 06/12)
+Stellantis Windsor pode cortar o 3o turno (CBC 06/12)
+Shein: pequenos pacotes na UE caem 70% e empresa redesenha distribuicao (Textile Today 05/12) -- desdobramento de 26/11
+Starbucks renova mais de 2.000 lojas em 2027 (comunicado de 02/12)
+EssilorLuxottica: semana curta para 8 mil operarios sem reducao de salario (Il Sole 24 Ore 03/12)
+BMP liquidada pelo Banco Central (NeoFeed 04/12)
+Petrobras vai rever plano de investimento de US$ 122 bi (InvestNews, data nao conferida)
+Casas Bahia adia balanco para 18/12 (Investidor10 04/12)
+Fim da 6x1: comercios reduzem horario em vez de contratar -- supermercados do ES (G1 04/12), Leroy Merlin Fortaleza (Diario do Nordeste 03/12), Acats SC (NSC)
+Restaurantes e padarias de SP trocam 6x1 por 5x2 e planejam 4x3 (Folha 05/12)
+Ofner mira R$ 95 mi no Natal, mas 5x2 pode ser obstaculo (Exame 05/12)
+Construtoras freiam lancamentos para 2027 com juros, cambio e falta de mao de obra (Folha 06/12)
+H.I.G. coloca a Kora Saude a venda (Folha 06/12)
+Empresas resistem a abandonar papelada no comercio internacional (Folha 05/12)
+Standard Chartered suspende servicos digitais na Asia e Africa (Valor 06/12, documento parcial)
+CFO da Minerva: juro volatil tira sentido de meta de alavancagem (Brazil Journal, data nao verificada)
+Casa Reserva vira modelo franqueavel (Estadao 04/12, aparenta conteudo de marca)
+Coluna 'Quando a Experiencia Contradiz o Algoritmo' (Estadao 05/12)
+Cultura Inglesa abre 12 franquias; Lupo entra em tenis casuais; Magalu integra vendas ao Muse (Mercado&Consumo 05-07/12)
+Cacau Show rumo aos R$ 10 bi; Academia Gavioes 24h a 230 unidades; Espacolaser com Unilever (Exame 05/12)
+Cinepolis assume o cinema do Ibirapuera (Exame 06/12)
+Fim da 6x1 favorece parques; Ibirapuera fecha a conta com patrocinio (Bloomberg Linea 05/12)
+HBR 'Board reviews should look beyond the boardroom' (03/12)
+McKinsey Author Talks: 'Why broken hierarchies are so hard to fix' (04/12)
+Seja Relevante: 'IA gera valor quando resolve problemas reais' (04/12)
+Made4net: software de fulfillment em 25 lojas IKEA (01/12, release de fornecedor)
+Univ. of Illinois (Gies) 'Workplace Wellbeing' outono 2026: 57%/61% 'languishing'; autonomia 74% x 25% quando o gestor compartilha informacao (Inc./Fast Company, trecho de busca, 403)
+Workstatus Employee Productivity Benchmark 2026 (fonte comercial, 03/12)
+PwC: so 5% dos conselhos olham indicadores de burnout (wisevoter 03/12, trecho de busca)
+KPMG American Worker Survey 2026 (01/12)
+Gallup: engajamento nos EUA em 29% no 3o tri, menor desde 2011 (Journal of Accountancy, nov)
+IBGE SIS: nem-nem no menor nivel desde 2012; pobreza 24,8% (04/12)
+Serasa: agente de IA para cobranca de PMEs; confraternizacoes (03/12)
+Fenabrave preve alta de 12,8%; CNI corta PIB para 1,6% (Agencia Brasil, data nao conferida)
+Carreira Muller: 72,83% de 486 empresas veem impacto alto da 6x1 (~81 dias)
+
+======================================================================
+LINHAS VAZIAS
+======================================================================
+Linha 3 (macro/indice): nenhuma candidata no rascunho. Consultas: Focus 07/12 (ainda nao publicado na coleta; API do BC so ate 27/11), Copom (decisao em 09/12), IPCA de novembro (11/12), IGP-DI e IVAR (07/12, nao saidos), IAEmp FGV, Serasa, CNI, PTAX, calendario IBGE, Agencia Brasil. Avaliados e descartados: dolar a R$ 5,70 (perecivel/politico) e ocupacao de idosos (aplicacao fraca). Motivo: sem indice forte com decisao clara no periodo. Sugestao: quinta (10/12) cobrir Copom de 09/12 e, se sair, Focus.
+Todas as outras linhas tiveram ao menos uma candidata.
+
+======================================================================
+ENVIADO AO BANCO (banco/conteudos-gestao.md)
+======================================================================
+- MIT SMR: 'Designing Customization Journeys to Build More Valuable Customer Relationships' (17/11/2026)
+- CNI: 'Produtividade na Industria' (02/12/2026)
+
+======================================================================
+BLOQUEIOS DE ACESSO RELEVANTES
+======================================================================
+- https://incc.org.br/ e /estudos -- 403 (PDF do estudo de cibercrime nao acessado)
+- https://agenciadenoticias.ibge.gov.br/ -- 403 (curl, curl com UA e WebFetch)
+- https://www.in.gov.br/leiturajornal -- 404/502
+- https://www.contadores.cnt.br/legislacoes/resolucao-cgsn-no-196-de-16-11-2026.html -- 403
+- https://valor.globo.com/ (LG, Standard Chartered) -- paywall, so lide
+- https://mitsloanreview.com.br/ -- 403; sloanreview.mit.edu via curl -- Cloudflare
+- https://www.inc.com/... e https://www.fastcompany.com/... -- 403
+- https://www.bcb.gov.br/content/focus/focus/R20261207.pdf -- 404 (ainda nao publicado)
+- WebSearch com allowed_domains reuters.com/spiegel.de/sueddeutsche.de/politico.eu -- 400
+- Feeds de HBR, MIT SMR, Insper Conhecimento e Revista DOM -- vazios
+- Links de artigo do Google News via curl nao resolvem para a URL original

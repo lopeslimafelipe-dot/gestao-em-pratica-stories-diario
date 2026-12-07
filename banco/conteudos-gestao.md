@@ -56,3 +56,15 @@ Itens aqui passaram por apuracao, mas nao tinham gancho atual no dia. So voltam 
 - Achado: modelo para escolher influenciador por congruencia simbolica com a marca, nao so por alcance e engajamento.
 - Limitacoes: pesquisa-acao qualitativa numa unica empresa brasileira de bens de consumo (anonimizada), jun/2024-mai/2025, 107.852 videos analisados com IA generativa; sem medida de venda no resumo.
 - Possivel aplicacao: PME que contrata influenciador avalia encaixe com a marca, nao so seguidores. Gancho futuro: Arezzo e criadores no TikTok Shop (mar/2027).
+
+## 2026-12-07 -- MIT SMR: 'Designing Customization Journeys to Build More Valuable Customer Relationships'
+- Fonte: MIT Sloan Management Review, 17/11/2026, Rebecca W. Hamilton e Suh Yeon Kim (Georgetown) (documento parcial: resumo via WebFetch; curl bloqueado por Cloudflare).
+- Achados: em nove anos de transacoes de um varejista de roupas, quem personalizou ao menos uma vez voltou mais, comprou mais e gastou mais nos 24 meses seguintes; em tres experimentos (429, 440 e 378 participantes), quem personalizou avaliou melhor produto e loja e teve mais que o dobro de chance de personalizar de novo; dizer que quem personaliza fica mais satisfeito elevou a escolha de personalizar de 28% para 52%.
+- Limitacoes: um unico varejista nos dados de transacao (associacao, autosselecao); experimentos com produtos simples (cartoes, adesivos), nos EUA.
+- Possivel aplicacao: oferecer personalizacao simples com poucas opcoes, incentivo na primeira vez e 'refazer' em vez de reembolso como ferramenta de recompra. Gancho futuro: fato de varejo/recompra.
+
+## 2026-12-07 -- CNI: 'Produtividade na Industria'
+- Fonte: CNI, divulgado em 02/12/2026 (so reproducao Brasil 61 em trecho de busca; metodologia nao lida).
+- Achado: produtividade total dos fatores da industria acumulou queda de 10,2% entre 2000 e 2024; eficiencia e inovacao renderiam US$ 385,6 bi.
+- Limitacoes: entidade setorial defendendo agenda; original nao lido.
+- Possivel aplicacao: pauta de produtividade (area subrepresentada) quando houver gancho, por exemplo a jornada de 40h em 2027.
