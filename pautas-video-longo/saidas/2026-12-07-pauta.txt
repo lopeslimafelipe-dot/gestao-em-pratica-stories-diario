@@ -1,0 +1,61 @@
+PAUTA -- 2026-12-07 (periodo coberto: 04/12 a 07/12)
+Assunto: Cibercrime tira ate R$ 57,8 bi do PIB -- e 77% do prejuizo das empresas cai no colo da micro, pequena e media
+Data do fato: 04/12/2026 | Situacao em 2026-12-07: sem novidade (estudo divulgado na sexta 04/12; nenhum desmentido ou revisao dos numeros encontrado ate a manha de 07/12; segue repercutindo em portais regionais)
+Score final: 26/35 (Frescor 4 | Relevancia do protagonista 2 | Gravidade 4 | Polemica adjacente 2 | Volume de cobertura 4 | Clareza do angulo 5 | Identificacao com audiencia 5)
+
+Fato central verificado: O estudo "Cibercrime no Brasil: do golpe ao impacto na economia" (2a edicao), do Instituto Nacional de Combate ao Cibercrime e Terrorismo (INCC), com colaboracao tecnica da Global Anti-Scam Alliance (Gasa), divulgado em 04/12/2026, estima que crimes digitais provocaram perdas de ATE R$ 57,8 bilhoes no PIB brasileiro em 12 meses. Perdas das organizacoes: ate R$ 45,8 bi. Micro, pequenas e medias empresas concentram 77,2% das perdas privadas (~R$ 33,5 bi), e as microempresas sozinhas respondem por mais da metade disso. Comercio e industria de transformacao somam 42,9% das perdas operacionais; SP, MG e PR reunem 50,8% dos prejuizos empresariais. Os prejuizos as empresas podem comprometer ~622,6 mil postos de trabalho. Conferido no fact-check -- todos os numeros do rascunho batem com Agencia Brasil e InfoMoney.
+  Fontes: Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro
+          InfoMoney -- https://www.infomoney.com.br/brasil/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/
+
+Cadeia causal (o que levou a isso):
+1. O golpe virou industria e escala: 81% dos adultos receberam ao menos uma tentativa de golpe em 12 meses; criminosos ja usam IA (voz clonada, video manipulado) pra parecer o fornecedor, o banco ou o proprio chefe.
+2. O alvo mais facil e quem nao tem processo: na PME quem paga boleto, troca dado bancario de fornecedor e atende o "gerente do banco" costuma ser a mesma pessoa, sem dupla checagem. Pesquisa Sebrae/FGV: so 17% dos pequenos negocios tem medidas estruturadas e orientacao regular contra golpe, contra 72% das medias e grandes.
+3. Por isso o golpe pega mais e doi mais: quando a fraude se concretiza, 31% dos pequenos negocios tem prejuizo financeiro (22% nas medias/grandes) e 45% dizem que um golpe relevante teria impacto grave ou muito grave (22% nas maiores). A PME nao tem caixa pra absorver.
+4. O prejuizo nao para na empresa: o dinheiro desviado e caixa que deixa de ir pra fornecedor, salario e investimento -- efeito domino na cadeia (o estudo usa a matriz insumo-produto do IBGE pra medir esse efeito direto, indireto e induzido). Dai os ~622,6 mil empregos sob risco.
+5. E quase ninguem conta: a ANPD recebeu so 255 notificacoes de incidentes de empresas privadas em 2025 (~0,23% das organizacoes com 10+ empregados afetadas no cenario conservador). Sem registro, sem dado; sem dado, o problema fica invisivel -- inclusive dentro da propria empresa.
+6. Licao: o principal vetor nas MPEs e o fator humano, nao uma falha tecnologica complexa (Sebrae). Logo, a defesa mais barata e processo + treinamento, nao software caro.
+
+Por que esta repercutindo: pesou sobretudo Clareza do angulo (5) e Identificacao com audiencia (5) -- o dono de PME e exatamente o grupo que concentra 77% das perdas, e golpe do boleto/PIX/fornecedor e dor conhecida. Gravidade (4) e Volume de cobertura (4) vieram do numero-manchete (dezenas de bilhoes, 600 mil empregos) replicado em Agencia Brasil, InfoMoney, Times Brasil (CNBC), IstoE, Diario do Comercio e portais regionais. O caso recente da Pluxee (VR/VA) deixou o tema ainda mais proximo de quem administra empresa.
+
+Angulo de gestao sugerido: "Golpe e problema de processo, nao de TI." O dono de PME nao precisa virar especialista em ciberseguranca; precisa fechar as 4 portas por onde o dinheiro sai:
+  (a) Regra de dupla checagem: nenhum pagamento acima de um valor-limite e nenhuma troca de dado bancario de fornecedor sem confirmar por um segundo canal (ligar no numero ja cadastrado, nunca no que veio na mensagem);
+  (b) Autenticacao em dois fatores em banco, e-mail e sistemas de gestao;
+  (c) Backup fora da maquina principal e testado;
+  (d) Treinar 15 minutos por mes quem paga, quem compra e quem atende -- e combinar uma "palavra de seguranca" pra pedidos urgentes do dono por WhatsApp/telefone.
+  Fechamento da ideia: e mais barato separar quem pede de quem paga do que recuperar um PIX.
+
+Dados de apoio:
+- 44% dos pequenos negocios e 47% das medias/grandes sofreram tentativa de golpe digital ou por telefone em 12 meses; boleto falso e o golpe que mais preocupa os pequenos (38%), seguido de golpe por telefone (31%); pesquisa Sebrae + FGV IBRE com 4.466 empreendedores, divulgada em 27/07/2026 -- Agencia Sebrae -- https://agenciasebrae.com.br/cultura-empreendedora/quase-metade-dos-pequenos-negocios-no-pais-ja-enfrentou-tentativas-de-golpes-digitais-ou-por-telefone/
+- So 17% dos pequenos negocios tem medidas estruturadas e orientacao regular contra golpe, contra 72% das medias e grandes; prejuizo financeiro entre vitimas: 31% (pequenos) x 22% (medias/grandes) -- mesma fonte Sebrae/FGV acima.
+- Pessoas fisicas: ~16,5 mi de adultos (10%) tiveram prejuizo com golpe em 12 meses; perda media R$ 1.287 (mediana R$ 296); so 42% confiam na propria capacidade de identificar golpe, contra 60% na media global (pesquisa Opinium/Gasa, 1.170 adultos, mar-abr/2026) -- Agencia Brasil (URL acima).
+- Golpes contra consumidores tiraram R$ 16,2 bi de consumo e podem afetar indiretamente ~160,3 mil empregos; cada R$ 1 roubado pode deixar de gerar ate R$ 0,76 de PIB -- InfoMoney (URL acima).
+- Entre as 13 propostas do estudo: programa de protecao digital para MPEs com o Sebrae; empresas incorporarem indicadores de seguranca digital a governanca; contratantes exigirem auditoria e clausulas de seguranca de fornecedores -- Agencia Brasil (URL acima).
+- Caso ilustrativo -- Pluxee (beneficios VR/VA): acesso nao autorizado a parte dos sistemas no Brasil identificado em 25/11/2026 e confirmado pela empresa em 29/11; foram expostos nome, CPF e numero de cartao (sem senhas/biometria, segundo a empresa); cartoes virtuais cancelados e operacoes com plataformas parceiras (iFood, 99Food, Keeta) suspensas temporariamente; empresa diz nao ter identificado transacoes indevidas. A Pluxee atende 156 mil empresas e 7,7 mi de usuarios no Brasil (total da base, NAO numero de afetados) -- Times Brasil (CNBC) -- https://timesbrasil.com.br/empresas-e-negocios/pluxee-incidente-seguranca-cpfs-cartoes-clientes/
+
+Ressalva/limite:
+- O R$ 57,8 bi e ESTIMATIVA/simulacao (matriz insumo-produto do IBGE, modelo fechado), nao perda medida pelas estatisticas oficiais. Sempre "ate" e "segundo estudo do INCC".
+- NAO somar R$ 45,8 bi (empresas) + R$ 16,2 bi (consumo): o proprio estudo diz que as metodologias sao distintas.
+- Os 622,6 mil empregos sao postos "que podem ser comprometidos", nao demissoes ocorridas.
+- Caso Pluxee: dizer que a empresa nao divulgou quantos clientes foram afetados; nao usar os 7,7 mi como numero de vitimas; nao afirmar que houve prejuizo financeiro a usuarios. Usar so como exemplo de que ate empresa grande e alvo e que o fornecedor da sua empresa tambem e porta de entrada.
+- Polemica adjacente (2/5): o tema encosta no debate de seguranca publica e regulacao digital (propostas ao Congresso, Ministerio da Justica, policias). NAO comentar politica de seguranca publica, atuacao de governo/Congresso ou cobrar autoridades. Angulo e SO o que o dono de empresa controla dentro de casa.
+- Nao recomendar produto/marca de seguranca especifico.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "Um estudo calculou que o golpe digital pode ter tirado ate R$ 57,8 bilhoes da economia em um ano. E adivinha quem paga a maior parte da conta das empresas? Nao e banco nem multinacional: e a micro, pequena e media -- 77% do prejuizo."
+- Contexto/causa raiz: o que o estudo do INCC mediu e por que a PME e o alvo preferido (mesma pessoa pede, aprova e paga; so 17% dos pequenos tem processo e treinamento contra golpe, segundo Sebrae/FGV).
+- Desenvolvimento da cadeia causal: como o golpe funciona na pratica (boleto adulterado, troca de conta de fornecedor, voz clonada do dono pedindo PIX urgente) -> o caixa some -> fornecedor nao recebe, folha aperta -> efeito domino, ~622 mil empregos em risco -> e ninguem registra (255 notificacoes a ANPD em 2025). Exemplo de que ate empresa grande e alvo: o incidente da Pluxee no fim de novembro.
+- Licao de gestao (a virada): "Golpe e problema de processo, nao de TI" -- as 4 portas: dupla checagem com segundo canal, dois fatores, backup testado, treino curto + palavra de seguranca.
+- Fechamento + CTA: "E mais barato separar quem pede de quem paga do que tentar recuperar um PIX. Manda esse video pra quem cuida do financeiro da sua empresa." (sem 'hoje'/'ontem': o video pode ser gravado dias depois)
+
+Fonte(s):
+- Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro
+- InfoMoney -- https://www.infomoney.com.br/brasil/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/
+- Times Brasil (CNBC) -- https://timesbrasil.com.br/brasil/cibercrime-pode-custar-r-578-bilhoes-ao-pib-e-limitar-geracao-de-623-mil-empregos/
+- Agencia Sebrae (pesquisa Sebrae/FGV IBRE) -- https://agenciasebrae.com.br/cultura-empreendedora/quase-metade-dos-pequenos-negocios-no-pais-ja-enfrentou-tentativas-de-golpes-digitais-ou-por-telefone/
+- Times Brasil (CNBC), caso Pluxee -- https://timesbrasil.com.br/empresas-e-negocios/pluxee-incidente-seguranca-cpfs-cartoes-clientes/
+
+Runners-up (registro/transparencia):
+- Dolar +3,5% e Ibovespa -3,56% na semana a espera do pacote fiscal adiado para 07/12 -- 28/35 (descartado pela regra de nao repeticao; reavaliar em 10/12 junto com o Copom de 09/12)
+- MP libera ate R$ 3 bi de credito para aereas e adia tarifas de navegacao -- 25/35
+- Morte de Warren Buffett e a sucessao planejada da Berkshire -- 25/35
+- Bitcoin despenca 14% em 24h e chega perto de US$ 40 mil -- 22/35
