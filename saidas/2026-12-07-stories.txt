@@ -1,0 +1,89 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- Até 20 de dezembro: os números que a Receita já preencheu
+"Se a sua empresa entra no Simples em janeiro, inclusive quem deixa de ser MEI, pode haver uma conferência para fazer antes do Natal. A Receita Federal colocou no sistema do Simples os números de faturamento e de folha de pagamento dos últimos meses dessas empresas, já preenchidos com dados que ela tem. Esses números servem para calcular o imposto de 2027. 🟡`Se ninguém conferir até 20 de dezembro, a Receita usa o que ela mesma preencheu`🟡, mesmo que esteja faltando algum valor. Mas nem toda empresa precisa fazer isso: depende de quando ela entrou no Simples e se ficou nele o ano todo. 🟡`Até 20 de dezembro, pergunte ao seu contador se a sua empresa precisa fazer essa conferência`🟡."
+Duracao: 120 palavras, ~52 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Receita Federal, noticia 'Modulo de Receitas Anteriores do PGDAS-D entra em producao' -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao ; Roteiro oficial do modulo (Portal do Simples Nacional, atualizado em 02/12/2026) -- https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf
+Data: publicacao 03/12/2026 (noticia) e 01-02/12/2026 (roteiro) | fato: prazo ate 20/12/2026 (meses de dez/2025 a nov/2026). Gravar ate 17/12.
+
+ROTEIRO 2 -- Quem pode desligar tudo
+"Se a sua empresa sofrer um ataque de hackers, alguém vai precisar decidir rápido se desliga os sistemas. A LG Energy Solution, fabricante de baterias da Coreia do Sul, informou que 🟡`suspendeu a produção em todas as suas fábricas no mundo`🟡 depois de detectar um ataque. Segundo a agência Reuters, a empresa desligou a rede por precaução, para evitar mais danos, e disse que volta a produzir depois de checar a segurança dos sistemas. Funciona como fechar o registro de água ao ver um vazamento: a casa fica sem água por um tempo, mas o estrago para de crescer. Numa empresa pequena, a pergunta é quem tem autorização para dar essa ordem, inclusive de madrugada ou no fim de semana. Deixe combinado: 🟡`quem na sua empresa pode mandar desligar os sistemas?`🟡"
+Duracao: 131 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Reuters, reproduzida por The Sun (Malasia) -- https://thesun.my/news/cyberattack-shuts-lg-energy-solution-plants-worldwide-other-lg-firms-report-intrusions/
+Data: publicacao 07/12/2026 | fato 06-07/12/2026. Gravar ate 10/12 (antes, conferir se houve retomada ou fato novo).
+
+ROTEIRO 3 -- O sacrifício com prazo para acabar
+"Se você pensa em pedir um esforço extra à sua equipe num momento difícil, vale ver o que a Mercedes-Benz ofereceu em troca. Na Alemanha, a montadora fechou um acordo com o sindicato, que ainda depende da aprovação dos dois lados. Segundo o comunicado, os funcionários vão trabalhar 🟡`duas horas e meia a mais por semana sem receber por isso`🟡. Em troca, a empresa mantém todas as fábricas alemãs e promete investir bilhões de euros nelas. Para o representante dos empregados, o que pesou foi que todas as medidas têm prazo para acabar. No Brasil a regra é outra: hora a mais precisa ser paga ou compensada em folga, e reduzir salário exige acordo com o sindicato. Se você pedir um esforço, 🟡`diga o que a empresa garante em troca e até quando`🟡."
+Duracao: 133 palavras, ~58 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Mercedes-Benz Group, comunicado conjunto -- https://group.mercedes-benz.com/unternehmen/news/zukunftspaket.html ; IG Metall Baden-Wuerttemberg, nota 54/2026 -- https://baden-wuerttemberg.igmetall.de/2026/2026-12-05-pressemitteilung-54-2026
+Data: publicacao 05/12/2026 | fato 05/12/2026 (acordo sujeito a aprovacao dos orgaos das duas partes)
+
+ROTEIRO 4 -- A venda a prazo entra na guia de dezembro
+"Se a sua empresa é do Simples e vende a prazo, o imposto sobre vendas que o cliente ainda não pagou pode cair todo numa guia só. Existe uma forma de calcular o Simples em que o imposto só é pago quando o cliente paga. Essa forma acaba em 2027. Uma resolução do comitê que cuida do Simples definiu a passagem: 🟡`o que foi vendido até 31 de dezembro e ainda não foi recebido, inclusive parcelas que vencem no ano que vem, entra no imposto do mês de dezembro`🟡. Quando o cliente pagar depois, esse valor não é cobrado de novo. Mas isso só vale para quem escolheu calcular o imposto pelo recebimento em 2026. 🟡`Antes de 31 de dezembro, pergunte ao seu contador se a sua empresa está nesse caso e quanto precisa reservar para essa guia`🟡."
+Duracao: 138 palavras, ~60 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Resolucao CGSN 196/2026 (DOU 24/11/2026, Ed. 220, Secao 1, p. 38), art. 144-C da Res. CGSN 140 -- impressao do DOU em https://rotadajurisprudencia.com.br/wp-content/uploads/2026/11/RESOLUCAO-CGSN-No-196-DE-16-de-NOVEMBRO-DE-2026-RESOLUCAO-CGSN-No-196-DE-16-de-NOVEMBRO-DE-2026-DOU-Imprensa-Nacional.pdf (original: https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-745832719)
+Data: publicacao 24/11/2026 | fato: data de corte 31/12/2026; base de calculo de dezembro/2026. Gravar ate 23/12.
+
+ROTEIRO 5 -- O aviso que pode aparecer no seu site
+"Se a sua empresa tem site ou loja virtual, um cliente pode dar de cara com um aviso de perigo antes de ver os seus produtos. O certificado de segurança é o que faz o navegador mostrar que o site é confiável, e ele é emitido por empresas especializadas. O Google informou que, a partir de 15 de março de 2027, o navegador Chrome vai deixar de confiar em certificados emitidos por empresas que usam um certo tipo de chave. Nesses casos, quem entrar no site pelo Chrome vai ver 🟡`um aviso que ocupa a página inteira`🟡. Nem todo site é afetado: depende de quem emitiu o seu certificado. Peça a quem cuida do seu site, seja a agência, a hospedagem ou o técnico, 🟡`que confira se o certificado precisa ser trocado antes de 15 de março`🟡."
+Duracao: 137 palavras, ~60 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Google, blog oficial ('Keeping HTTPS connections safe in Chrome') -- https://blog.google/security/keeping-https-connections-safe-in-chrome/
+Data: publicacao 03/12/2026 | fato: mudanca em 15/03/2027
+
+ROTEIRO 6 -- O cliente que parou de comprar
+"Se um cliente para de comprar de você, pode ser que ninguém na empresa saiba o motivo. Os fundadores da Growth Suplementos contaram, num podcast do InfoMoney, que passaram 🟡`17 anos atendendo o SAC da empresa`🟡. Segundo eles, a saída de um cliente era motivo para procurar uma explicação. Eles juntavam os relatos e procuravam o que se repetia, como um concorrente que atendia melhor uma necessidade específica. Quando a empresa resolvia o problema, avisava quem tinha ido embora. Imagine uma loja de ração em que alguns clientes param de comprar no mesmo mês e, ao conversar com eles, você descobre que todos foram atrás de entrega em casa. 🟡`Escolha alguns clientes que deixaram de comprar e pergunte a cada um o motivo`🟡."
+Duracao: 123 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: InfoMoney (podcast Do Zero ao Topo, entrevista com Fernando e Eduardo Dasi) -- https://www.infomoney.com.br/business/gestao-growth-sem-metas-faturamento-sac/
+Data: publicacao 05/12/2026 | fato: pratica relatada pelos fundadores (ate 2026)
+
+ROTEIRO 7 -- O anúncio do Google fica mais caro em janeiro
+"Se você anuncia no Google ou no YouTube, o orçamento de janeiro pode não comprar o mesmo que compra agora. O Google informou que, a partir de 1º de janeiro de 2027, aplica 🟡`um ajuste de preço de 2,9%`🟡 nos anúncios das contas pagas em reais no Brasil. Além desse ajuste, entram os novos impostos sobre consumo, a CBS e o IBS, que vão aparecer separados na fatura. Imagine quem coloca mil reais por mês em anúncios: com o mesmo valor, sobra menos para o anúncio em si. Segundo o Google, a taxa final desses impostos ainda não foi definida. Antes de fechar o orçamento de janeiro, refaça a conta: 🟡`quanto do valor que você paga vai virar anúncio?`🟡"
+Duracao: 119 palavras, ~52 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Google Ads, Central de Ajuda ('Ajuste Local de Precos de Anuncios no Brasil') -- https://support.google.com/google-ads/answer/18857390?hl=pt-BR
+Data: publicacao: pagina sem data visivel (noticiada em 06/12/2026) | fato: vigencia em 01/01/2027. Gravar ate 28/12.
+
+ROTEIRO 8 -- A diferença de caixa no mesmo dia
+"Se você tem mais de uma loja ou mais de um turno, um problema pode passar semanas sem aparecer no relatório. O Grupo Polachini, que tem 🟡`17 lanchonetes Bob's e KFC`🟡 na Zona Leste de São Paulo, mudou isso, segundo reportagem da Exame. Antes, a gestão dependia mais do relatório de fim de mês. Agora, cada loja informa as vendas a cada troca de turno e no fechamento do dia, e o grupo acompanha também tempo de atendimento, faltas de funcionários e diferenças de caixa. Toda segunda-feira, os gerentes se reúnem para discutir esses números. Imagine uma diferença de caixa no turno da noite: ela aparece no dia seguinte, e não no fim do mês. Para isso, o caixa precisa registrar a venda separada por turno. Na sua empresa: 🟡`em quanto tempo você descobre uma diferença no caixa?`🟡"
+Duracao: 138 palavras, ~60 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame (apuracao propria; entrevista com Leonardo Polachini) -- https://exame.com/negocios/depois-de-fechar-sete-lojas-ele-reinventou-a-gestao-e-chegou-a-r-26-milhoes-com-17-unidades/
+Data: publicacao 04/12/2026 | fato: rotina adotada desde a reorganizacao (2022-2026)
+
+ROTEIRO 9 -- O fiador que saiu do contrato
+"Se você aluga o imóvel da sua empresa, a garantia do contrato pode não valer mais, sem que ninguém tenha percebido. Um fundo dono de galpões em Jundiaí pediu na Justiça o despejo da Casas Bahia, e a juíza negou a saída imediata, segundo reportagem da Exame. Na disputa apareceu um detalhe: a empresa que era fiadora do aluguel diz que 🟡`deixou de ser fiadora em 2020`🟡, e desde então, segundo a reportagem, ninguém pediu outro fiador. Imagine uma loja alugada cujo fiador fechou a empresa: no papel há fiador, mas na prática ninguém garante o aluguel. O caso ainda está em disputa na Justiça. Se você aluga um imóvel para a sua empresa, ou tem um imóvel alugado para alguém, 🟡`confira: a garantia do contrato ainda vale?`🟡"
+Duracao: 128 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame (reportagem com detalhes da decisao e da peticao) -- https://exame.com/mercado-imobiliario/casas-bahia-pode-ser-despejada-a-briga-por-um-galpao-que-custa-r-46-milhoes-por-mes/
+Data: publicacao 06/12/2026 | fato: decisao judicial da semana anterior (dia exato nao informado)
+
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+nenhum
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 4] "Sua empresa do Simples vende a prazo?" -- opções: "Sim, e já falei com o contador" / "Sim, vou perguntar" / "Não vendo a prazo".
+2. [Pergunta/Participacao, Roteiro 8] "Em quanto tempo você descobre uma diferença no caixa: no mesmo dia, na semana ou só no fim do mês? Responde aqui."
+3. [Virar Historia, Roteiro 2 -> Quadro Branco] Desenhar quatro caixas em sequência -- ataque detectado, alguém decide, sistemas desligados, checagem antes de religar -- e deixar a segunda caixa em branco com a pergunta "quem é essa pessoa na sua empresa?". Sem prometer que desligar evita prejuízo.
+
+============================================================
+OBSERVACOES DE APURACAO
+- Periodo coberto: 04/12 a 07/12/2026.
+- Totais: encontrados triados 41 pela Etapa 1 (fora da conta) | avaliadas 13 = prontos 9 + pendentes 0 + reservas 1 + descartadas 3. Outras 52 candidatas foram descartadas na Etapa 1 e seguem no historico (C14 a C65), fora desta conta.
+- Roteiro 1 (PGDAS-D, C11): PRONTO, ALERTA. Noticia e roteiro oficiais da Receita/Simples; sem lista de condicoes; data de agir 20/12; verificacao com o contador.
+- Roteiro 2 (LG, C4): PRONTO, EXPLICACAO. Reuters (reproducao integral); fato pode evoluir -- gravar ate 10/12 e conferir retomada antes.
+- Roteiro 3 (Mercedes, C1): PRONTO, EXPLICACAO. Comunicado conjunto e nota da IG Metall em texto integral; acordo sujeito a aprovacao, dito no texto; ressalva unica: a regra brasileira.
+- Roteiro 4 (fim do regime de caixa, C10): PRONTO, ALERTA. Res. CGSN 196 lida em texto integral (art. 144-C); vale so para quem apurou pelo recebimento em 2026; data de agir 31/12.
+- Roteiro 5 (Chrome, C3): PRONTO, EXPLICACAO. Blog oficial do Google em texto integral; sem numero de sites afetados (nao informado).
+- Roteiro 6 (Growth, C8): PRONTO, EXPLICACAO. InfoMoney (entrevista); relato dos fundadores, atribuido; sem resultado atribuido a pratica.
+- Roteiro 7 (Google Ads, C6): PRONTO, EXPLICACAO. Pagina oficial do Google; numero de 2,9% so; simulacao de 14,5% e exemplo de R$ 88,09 fora (aliquota nao definida; exemplo do Google nao fecha com as taxas citadas).
+- Roteiro 8 (Polachini, C9): PRONTO, EXPLICACAO. Exame (apuracao propria); resultados financeiros fora (numeros so do empresario, sem separar efeito da rotina).
+- Roteiro 9 (Casas Bahia, C7): PRONTO, EXPLICACAO. Exame; alegacoes atribuidas; caso em disputa dito no texto.
+- Reserva: ASML corta 441 vagas, nao as ~1.300 previstas, com prioridade interna aos atingidos -- IamExpat (ANP) -- aprovada no leitor; ficou fora do teto de 9 por variedade (segunda pauta de pessoas no lote, ao lado de Mercedes).
+- Descartadas: Cibercrime custa ate R$ 45,8 bi (INCC/GASA) -- Agencia Brasil -- estimativa modelada; recomendacao do estudo generica (governanca/indicadores) e aplicacao proposta (dupla checagem de dados bancarios) nao vem da fonte; PDF bloqueado (403).
+- Descartadas: Portaria MTE 2.141 (regimes especiais e telemarketing) -- Portaria em texto integral (gov.br/MTE) -- regra e faculdade por acordo coletivo, nao obrigacao nova; publico setorial; tema 6x1 em 17/11, 01/12 e 02/12; o '36h a partir de 16/12' do rascunho e impreciso (a portaria permite distribuir ate 36h em dias de ate 7h12, mediante acordo).
+- Descartadas: Mangels para linha de botijoes -- Rio Times e reproducoes -- sem veiculo brasileiro com apuracao propria lido; pauta presa a disputa de politica publica (Gas do Povo, tarifa na Camex).
+- Leitor independente: rodada 1 com os 10 textos -> 9 sem erro grave (sugestoes aplicadas em C10 'imposto sobre vendas que o cliente ainda nao pagou', C3 criterio unico 'depende de quem emitiu', C7 'aluga um imovel para a sua empresa, ou tem um imovel alugado'); 1 reprovado por erro grave (d): C1 Mercedes (o fechamento poderia levar a pedir horas sem pagamento no Brasil). Reescrito da ficha e testado com novo subagente (rodada 2, junto com C3 e C7 revisados): sem erro grave. Nenhum pendente. Depois da rodada 2, o exemplo de C7 trocou 'vendeu o imovel dado em garantia' por 'fechou a empresa' (sugestao do leitor, sem fato novo).
+- Quantidade: 9 prontos = meta 9. Busca complementar nao necessaria.
+- Historico: publicacao nao confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: Folha e Folha C-Level bloqueadas para leitura (WebFetch) -- LG sustentada pela Reuters e Google Ads pela pagina oficial; Res. CGSN 140 arts. 144-D/144-E (PGDAS-D) nao lidos no texto consolidado: prazos e consequencia sustentados no roteiro oficial, que cita essa base legal; Exame nao diz como obteve a decisao do caso Casas Bahia; alegacoes de sublocacao e AVCB nao usadas. Duracoes sao estimativas.
+- Registro completo: apuracao/2026-12-07-apuracao.txt

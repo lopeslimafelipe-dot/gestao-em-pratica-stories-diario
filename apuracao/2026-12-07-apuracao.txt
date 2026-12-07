@@ -1,0 +1,211 @@
+APURACAO -- ETAPA 2 (CONFIRMACAO, REVISAO DE GESTAO E REDACAO) -- 2026-12-07 (segunda-feira)
+Manual v4.1 (04/12/2026) | Versao: v1 (primeira execucao do dia)
+Rascunho usado: rascunhos/2026-12-07-rascunho.txt -- commit 13e4e5cb79888224393bb6101eb4c7d64751ae57
+Periodo coberto: 04/12/2026 a 07/12/2026.
+Avaliadas: 13 = 9 prontos (C11, C04, C01, C10, C03, C08, C06, C09, C07) + 0 pendentes + 1 reserva (C02) + 3 descartadas (C05, C12, C13).
+Metodo: cada afirmacao essencial do rascunho foi conferida de novo pela Etapa 2 na fonte (WebFetch/Read de PDF); onde a fonte nao abriu, isso esta dito. Repeticao conferida em historico/pautas.tsv (aprovadas de 07/11 a 04/12) e saidas/ dos ultimos 30 dias.
+
+######################################################################
+C11 -- PGDAS-D: conferir receitas e folha pre-preenchidas ate 20/12 -> ROTEIRO 1 (ALERTA)
+######################################################################
+Fonte principal: Receita Federal (noticia 03/12/2026) + Roteiro oficial do modulo (01/12, atualizado 02/12/2026)
+Area de decisao: tributos e regulacao (secundaria: caixa)
+Fato central: entrou em producao o modulo 'Receitas Anteriores a Opcao' do PGDAS-D 2027; empresas que entram no Simples em 01/01/2027 (inclusive ex-MEI desenquadrados) devem confirmar, corrigir ou complementar receitas e folha pre-preenchidas; sem manifestacao, valem os valores pre-preenchidos, inclusive para a aliquota efetiva.
+Datas: publicacao 03/12/2026 | prazos: ate 20/12/2026 (dez/2025 a nov/2026); ate 20/01/2027 (dez/2026) | por que agora: prazo em 13 dias.
+Obrigacao/prazo: ato-base citado no roteiro: Res. CGSN 140, art. 144-D, I e §1o; art. 144-E, §3o; Res. CGSN 196, art. 2o, VII. Vigencia: modulo em producao desde 03/12. Prazo para cumprir: 20/12/2026 (e 20/01/2027 para dez/2026). Ato lido: Roteiro oficial (paginas 1-4 e 8-10) e noticia da Receita; texto consolidado dos arts. 144-D/144-E NAO lido (limitacao; o roteiro oficial transcreve alcance, dispensa e consequencia com a base legal).
+ A1. Quem deve preencher: optantes com efeitos em 01/01/2027 que em 2026 nao estiveram no regime ou estiveram so em parte; MEI desenquadrado do Simei | Roteiro oficial -- https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf | Trecho: 'Deverão prestar as informações os contribuintes cuja opção pelo Simples Nacional produza efeitos em 01/01/2027 ... a. Não tenham estado enquadrados no regime; ou b. Tenham estado enquadrados no regime em apenas parte do ano-calendário' / 'Deverão prestar as informações os MEI que passarem a ser optantes ... em razão de desenquadramento do ... (Simei)' | Acesso: texto integral | Origem: original | sustentada
+ A2. Dispensa: quem iniciou em 2026 e ficou no Simples desde a inscricao | mesma | Trecho: 'A empresa que iniciou suas atividades em 2026 e permaneceu no Simples Nacional desde a inscrição no CNPJ até 31/12/2026 fica dispensada de preencher o módulo.' | texto integral | original | sustentada
+ A3. Prazo 20/12/2026 | mesma, item 4 | Trecho: 'Até 20/12/2026 Confirmar, corrigir ou complementar os dados de receitas e folha de salários das competências de dezembro/2025 a novembro/2026.' | texto integral | original | sustentada
+ A4. Sem manifestacao, valem os pre-preenchidos | mesma, item 5 | Trecho: 'Na falta de manifestação do contribuinte dentro do prazo, serão utilizados os valores pré-preenchidos pela administração tributária, inclusive para o cálculo da alíquota efetiva.' | texto integral | original | sustentada
+ A5. Pre-preenchimento pode omitir parcelas da folha | mesma, item 6.1 | Trecho: 'incluir eventuais parcelas que não constem no eSocial, mas que integrem o conceito legal de folha de salários (como pró-labore, encargos patronais incidentes, FGTS recolhido...)' | texto integral | original | sustentada
+ A6. Dados servem ao calculo de 2027 | mesma, item 1 | Trecho: 'disponibilização, a partir de janeiro de 2027, das alíquotas efetivas' | texto integral | original | sustentada
+Limitacoes: correcao posterior e possivel ('As informações poderão ser corrigidas posteriormente, com a apuração de eventuais diferenças a pagar' -- item 5), nao dita no roteiro falado (nao muda a acao: conferir no prazo). 20/12/2026 cai num domingo; sem mencao a prorrogacao; o roteiro falado diz 'ate 20 de dezembro' e a gravacao vai ate 17/12. Sem numero de empresas afetadas.
+Divergencias: noticia traz '20 de aneiro de 20277' (erro de digitacao); o roteiro oficial confirma 20/01/2027 -- resolvida.
+Avaliacao: RELEVANCIA passa (prazo proximo, efeito na aliquota de 2027). EVIDENCIA sustentada (fonte oficial). APLICACAO: perguntar ao contador se a empresa precisa fazer a conferencia, ate 20/12 -- especifica, proporcional; a verificacao evita acao de quem esta dispensado. REPETICAO: 30/11 'O MEI ficou 36% maior' (teto do MEI) e 10/11-19/11 (prazo de opcao/cancelamento) -- diferenca relevante: obrigacao nova com prazo, para quem entra no Simples.
+FICHA: (1) dono de empresa que entra no Simples em janeiro, inclusive ex-MEI. (2) A Receita colocou no sistema do Simples faturamento e folha ja preenchidos para essas empresas conferirem. (3) Receita preenche com dados que tem -> empresa confere ou corrige ate 20/12 -> os numeros calculam o imposto de 2027; sem conferencia, valem os da Receita. (4) Perguntar ao contador, ate 20/12, se a empresa precisa conferir. (5) Nem toda empresa precisa: depende de quando entrou no Simples e se ficou o ano todo. (6) ALERTA.
+MAPA: abertura -> situacao | 'A Receita Federal colocou no sistema do Simples os numeros de faturamento e de folha de pagamento dos ultimos meses dessas empresas, ja preenchidos com dados que ela tem' -> A1, A3, A5 (origem EFD-Contribuicoes/eSocial) | 'Esses numeros servem para calcular o imposto de 2027' -> A4, A6 | 'Se ninguem conferir ate 20 de dezembro, a Receita usa o que ela mesma preencheu, mesmo que esteja faltando algum valor' -> A3, A4, A5 | 'depende de quando ela entrou no Simples e se ficou nele o ano todo' -> A1, A2 | fechamento -> aplicacao.
+Leitor r1: (1)(2)(3) corretos (perguntar ao contador antes de 20/12). 4a: criterios, valor faltando, ex-MEI -> pedidos de informacao (formato ALERTA). Sem erro grave. APROVADO.
+DESTINO: PRONTO.
+
+######################################################################
+C04 -- LG Energy Solution suspende producao no mundo apos ataque -> ROTEIRO 2 (EXPLICACAO)
+######################################################################
+Fonte principal: Reuters (reproducao integral em The Sun, 07/12/2026)
+Area de decisao: operacoes (secundaria: tecnologia)
+Fato central: a LG Energy Solution suspendeu a producao em todas as fabricas no mundo depois de detectar ataque externo na madrugada de domingo (06/12) e desligou preventivamente seus sistemas de rede; diz que retoma apos checagem de seguranca.
+Datas: publicacao 07/12/2026 | fato 06-07/12/2026 | por que agora: fato do periodo.
+ A1. Suspensao em todas as fabricas | Reuters via The Sun -- https://thesun.my/news/cyberattack-shuts-lg-energy-solution-plants-worldwide-other-lg-firms-report-intrusions/ | Trecho: 'LG Energy Solution said on Monday it had suspended production at all of its plants worldwide' | Acesso: texto integral | Origem: reproducao de Reuters (apuracao propria da agencia) | sustentada
+ A2. Desligamento preventivo para evitar mais danos | mesma | Trecho: 'had preemptively shut down its network systems to prevent further damage' | texto integral | Reuters | sustentada
+ A3. Ataque detectado no domingo | mesma | Trecho: 'after detecting an external cyberattack early on Sunday' | texto integral | Reuters | sustentada
+ A4. Retomada apos checagem | mesma | Trecho: 'Plant operations will resume once security checks on systems have been completed' | texto integral | Reuters | sustentada
+ A5. Confirmacao (Folha/Valor) -- registrada pela Etapa 1; Folha NAO aberta pela Etapa 2 (WebFetch recusado); nao usada como base. Busca de desdobramento (07/12): sem data de retomada; producao a ser retomada 'em fases' (trecho de busca, nao usado).
+Limitacoes: tipo de ataque, duracao e custo nao informados; empresa industrial grande -- a licao e a decisao de quem desliga, nao a escala. Pode envelhecer: 'Gravar ate 10/12' e conferir retomada.
+Divergencias: nenhuma.
+Avaliacao: RELEVANCIA passa (fato atual; decisao de plano de resposta). EVIDENCIA sustentada (agencia com apuracao propria, atribuida). APLICACAO: definir quem pode mandar desligar os sistemas -- especifica, nao presume resultado. REPETICAO: 16/11 'O apagao que veio de dentro' (falha de fornecedor) e 25/11 'Dado de cliente e reputacao' -- diferenca relevante: ataque externo e decisao da propria empresa de parar.
+FICHA: (1) dono de empresa que depende de sistemas e nunca pensou num ataque. (2) A LG suspendeu a producao no mundo depois de detectar um ataque. (3) Ataque detectado -> empresa desliga a rede para o dano nao se espalhar -> checa os sistemas -> volta a produzir. (4) Definir quem pode mandar desligar os sistemas. (5) nenhuma. (6) EXPLICACAO.
+MAPA: abertura -> situacao | 'A LG Energy Solution, fabricante de baterias da Coreia do Sul, informou que suspendeu a producao em todas as suas fabricas no mundo depois de detectar um ataque' -> A1, A3 | 'Segundo a agencia Reuters, a empresa desligou a rede por precaucao, para evitar mais danos, e disse que volta a produzir depois de checar a seguranca dos sistemas' -> A2, A4 | registro de agua -> exemplo didatico (comparacao) | 'inclusive de madrugada ou no fim de semana' -> hipotese (o ataque foi detectado na madrugada de domingo, A3) | fechamento -> aplicacao.
+Leitor r1: (1)(2)(3) corretos. 4a: quem checa e quanto tempo; como combinar -> pedidos de informacao. Sem erro grave. APROVADO.
+DESTINO: PRONTO (Gravar ate 10/12).
+
+######################################################################
+C01 -- Mercedes: +2,5 h sem pagamento em troca de manter fabricas e investir, com prazo -> ROTEIRO 3 (EXPLICACAO)
+######################################################################
+Fonte principal: Mercedes-Benz Group, comunicado conjunto (05/12/2026)
+Area de decisao: pessoas (secundarias: caixa, operacoes)
+Fato central: acordo entre Mercedes-Benz, conselho geral de empresa, IG Metall e Sudwestmetall mantem todas as fabricas alemas da Mercedes-Benz AG e preve investimento acima de 7 bi de euros; empregados trabalham 2,5 h a mais por semana sem compensacao salarial; regras valem no maximo ate 31/12/2031; sujeito a aprovacao dos orgaos das duas partes.
+Datas: publicacao 05/12/2026 | fato 05/12/2026.
+ A1. Fabricas mantidas; investimento acima de 7 bi | https://group.mercedes-benz.com/unternehmen/news/zukunftspaket.html | Trecho: 'den Erhalt aller deutschen Mercedes-Benz AG Produktionsstandorte' / 'Investitionen von über 7 Milliarden Euro in die deutschen Aufbau- und Komponentenwerke' | texto integral | original | sustentada
+ A2. +2,5 h sem pagamento | mesma | Trecho: 'bringen die Beschäftigten pro Woche zusätzliche 2,5 Arbeitsstunden ohne Entgeltausgleich ein' | texto integral | original | sustentada
+ A3. Prazo maximo e aprovacao pendente | mesma | Trecho: 'Diese Regelungen gelten maximal bis zum 31.12.2031.' / 'Das Ergebnis steht unter dem Vorbehalt der Zustimmung der dafür zuständigen Gremien beider Seiten.' | texto integral | original | sustentada
+ A4. Representante dos empregados: o decisivo foi o prazo | IG Metall BW nota 54/2026 -- https://baden-wuerttemberg.igmetall.de/2026/2026-12-05-pressemitteilung-54-2026 | Trecho (Ergun Lümali): 'Für uns war entscheidend, dass alle Maßnahmen, die unsere Kolleginnen und Kollegen betreffen, befristet sind' | texto integral (lido pela Etapa 1; mesma origem conjunta de A1-A3) | original | sustentada
+ A5. Regra brasileira (ressalva do roteiro): hora alem da jornada e paga ou compensada; reducao salarial so por convencao ou acordo coletivo | Constituicao Federal, art. 7o, VI ('irredutibilidade do salário, salvo o disposto em convenção ou acordo coletivo'), XIII e XVI; CLT art. 59 (banco de horas/compensacao) | Acesso: texto legal conhecido, nao relido nesta execucao (limitacao) | Origem: original | sustentada como regra geral
+Limitacoes: comunicado das partes, sem avaliacao independente; sem numero de empregados afetados. Busca de desdobramento (07/12): nada sobre aprovacao ou rejeicao.
+Avaliacao: RELEVANCIA passa. EVIDENCIA sustentada. APLICACAO: ao pedir esforco, dizer o que a empresa garante e ate quando -- especifica; a ressalva brasileira evita a acao errada (pedir hora sem pagamento). REPETICAO: 24/11 'O custo de quem fica' (Volkswagen pede 2 anos sem aumento) -- diferenca relevante: acordo fechado com contrapartida e prazo; decisao e como estruturar o pedido.
+FICHA: (1) dono que pensa em pedir esforco extra a equipe num aperto. (2) A Mercedes fechou acordo: 2,5 h a mais sem pagamento, em troca de manter fabricas e investir, com prazo. (3) Empregados dao horas -> empresa garante fabricas e investimento -> tudo com data de fim; acordo ainda aprovado pelos dois lados. (4) Ao pedir esforco, dizer o que a empresa garante e ate quando. (5) No Brasil, hora a mais e paga ou compensada; reduzir salario exige acordo com o sindicato. (6) EXPLICACAO.
+MAPA: 'fechou um acordo com o sindicato, que ainda depende da aprovacao dos dois lados' -> A3 (IG Metall e parte; o conselho de empresa tambem -- simplificado como 'sindicato') | 'duas horas e meia a mais por semana sem receber por isso' -> A2 | 'mantem todas as fabricas alemas e promete investir bilhoes de euros nelas' -> A1 | 'Para o representante dos empregados, o que pesou foi que todas as medidas tem prazo para acabar' -> A4 | 'No Brasil a regra e outra...' -> A5 | fechamento -> aplicacao.
+Leitor r1 (texto anterior): (1)(2) corretos; 4a: o fechamento 'pode me levar a pedir horas extras sem pagamento' -> erro grave (d) (acao). REPROVADO. Corte: 'muitas vezes' (vago). Reescrito da ficha: ressalva brasileira dita de forma direta ('hora a mais precisa ser paga ou compensada em folga, e reduzir salario exige acordo com o sindicato').
+Leitor r2 (subagente novo): (1)(2)(3) corretos (pediria conferencia da regra brasileira antes de pedir hora extra). 4a: quem publicou, alcance do prazo, sindicato -> pedidos de informacao. Sem erro grave. APROVADO.
+DESTINO: PRONTO.
+
+######################################################################
+C10 -- Fim do regime de caixa no Simples: saldo a receber em 31/12 entra em dezembro -> ROTEIRO 4 (ALERTA)
+######################################################################
+Fonte principal: Resolucao CGSN 196/2026 (DOU 24/11/2026, Ed. 220, Secao 1, p. 38)
+Area de decisao: caixa (secundaria: tributos e regulacao)
+Fato central: ME/EPP optante pelo regime de caixa em 2026 que em 31/12/2026 tenha valores nao recebidos, inclusive parcelas nao vencidas, de operacoes realizadas ate essa data, deve inclui-los na base de dezembro/2026; recebimento posterior nao gera nova inclusao; em 2027 a receita passa a ser reconhecida no faturamento, inclusive adiantamentos.
+Obrigacao/prazo: publicacao do ato 24/11/2026 | vigencia do art. 1o imediata (art. de efeitos lido pela Etapa 1; Etapa 2 leu paginas 1-3) | prazo de cumprir: data de corte 31/12/2026, base de dezembro/2026 | prazo de informar/pagar: PGDAS-D de 12/2026 (data nao conferida em ato; nao dita no roteiro) | ato lido: Res. CGSN 196, paginas 1-3 (impressao do DOU).
+ A1. Saldo nao recebido entra em dezembro | Res. CGSN 196 -- https://rotadajurisprudencia.com.br/wp-content/uploads/2026/11/RESOLUCAO-CGSN-No-196-DE-16-de-NOVEMBRO-DE-2026-RESOLUCAO-CGSN-No-196-DE-16-de-NOVEMBRO-DE-2026-DOU-Imprensa-Nacional.pdf | Trecho: 'A ME ou a EPP optante pelo regime de caixa no ano-calendário de 2026 que, em 31 de dezembro de 2026, possua valores não recebidos, ainda que de parcelas não vencidas, relativos à prestação de serviços ou a operações com mercadorias realizadas até essa data, deverá integrá-los à base de cálculo do mês de dezembro de 2026.' | texto integral (impressao do DOU, 'Publicado em: 24/11/2026 | Edição: 220 | Seção: 1 | Página: 38') | original | sustentada
+ A2. Recebimento posterior nao tributado de novo | mesma, §1o | Trecho: 'O posterior recebimento dos valores de que trata o caput não implicará nova inclusão na receita bruta mensal.' | texto integral | original | sustentada
+ A3. Em 2027, receita no faturamento | mesma, art. 2o (art. 2o, §8o, I e §9o da Res. 140) | Trecho: 'consideram-se auferidas: ... I - no momento do faturamento da operação' / '§ 9º Aplica-se o disposto no inciso I, § 8º, deste artigo, também na hipótese de valores recebidos adiantadamente.' | texto integral | original | sustentada
+ A4. Fim do regime de caixa em 01/01/2027 (LC 214/2025, art. 517; Res. CGSN 190) -- registrado pela Etapa 1; coerente com A1 e A3 | Acesso: nao relido (limitacao) | sustentada pelo proprio art. 144-C, que trata o regime de caixa como so de 2026.
+Limitacoes: so alcanca quem optou pelo regime de caixa em 2026; sem numero de empresas; Fiesp quer adiar a reforma (Fazenda nega) -- risco registrado, nao dito.
+Avaliacao: RELEVANCIA passa (caixa de janeiro de quem vende a prazo). EVIDENCIA sustentada (ato em texto integral). APLICACAO: perguntar ao contador se a empresa esta no caso e quanto reservar, antes de 31/12. REPETICAO: nada nos 30 dias sobre fim do regime de caixa; 01/12 e 03/12 tratam de outros pontos da reforma (credito de estoque e outras) -- decisao diferente (reserva de caixa). Subtema Simples 2027 com C11: 2 no lote, decisoes diferentes.
+FICHA: (1) dono de empresa do Simples que vende a prazo. (2) Uma resolucao definiu que, com o fim do calculo pelo recebimento em 2027, o que foi vendido e nao recebido ate 31/12 entra no imposto de dezembro. (3) Hoje o imposto sai quando o cliente paga -> em 31/12 tudo o que falta receber entra na guia de dezembro -> quando o cliente pagar, nao paga de novo. (4) Perguntar ao contador, antes de 31/12, se a empresa esta no caso e quanto reservar. (5) So vale para quem calculou pelo recebimento em 2026. (6) ALERTA.
+MAPA: abertura -> situacao | 'Existe uma forma de calcular o Simples em que o imposto so e pago quando o cliente paga. Essa forma acaba em 2027' -> A1 ('optante pelo regime de caixa no ano-calendário de 2026'), A3, A4 | 'Uma resolucao do comite que cuida do Simples definiu a passagem: o que foi vendido ate 31 de dezembro e ainda nao foi recebido, inclusive parcelas que vencem no ano que vem, entra no imposto do mes de dezembro' -> A1 | 'Quando o cliente pagar depois, esse valor nao e cobrado de novo' -> A2 | 'so vale para quem escolheu calcular o imposto pelo recebimento em 2026' -> A1 | fechamento -> aplicacao.
+Leitor r1: (1)(2)(3) corretos. 4a: 'imposto de vendas' confuso; qual forma; como calcular -> sugestoes (termo). Sem erro grave. APROVADO. Sugestao aplicada: 'o imposto sobre vendas que o cliente ainda nao pagou'.
+DESTINO: PRONTO (Gravar ate 23/12).
+
+######################################################################
+C03 -- Chrome deixa de confiar em CAs com chave ECDSA P-256 em 15/03/2027 -> ROTEIRO 5 (EXPLICACAO)
+######################################################################
+Fonte principal: Google Security Blog (03/12/2026)
+Area de decisao: tecnologia (secundaria: vendas)
+Fato central: a partir de 15/03/2027, o Chrome pretende deixar de confiar em chaves de autoridades certificadoras ECDSA P-256; sites cujo certificado encadeia nessas CAs terao aviso de pagina inteira; donos devem trocar o certificado antes.
+Datas: publicacao 03/12/2026 (um dia antes do periodo; prazo proximo e desdobramentos de 04-05/12 justificam) | fato 15/03/2027.
+ A1. Data e alcance | https://blog.google/security/keeping-https-connections-safe-in-chrome/ | Trecho: 'As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1).' | texto integral | original | sustentada
+ A2. Aviso de pagina inteira | mesma | Trecho: 'display a full-page interstitial to users visiting sites' (certificados que encadeiam em CA ECDSA P-256) | texto integral | original | sustentada
+ A3. Acao: checar a cadeia e trocar com a CA ou hospedagem antes do prazo | mesma | Trecho: 'will need a new certificate to stay trusted by default in Chrome' / 'work with their CA or hosting provider to acquire and install a replacement certificate before March 15, 2027' | texto integral | original | sustentada
+Limitacoes: o Google nao diz quantos sites sao afetados; 'intends' (pretende) -- dito como 'informou que vai'; Mozilla sem prazo (nao usado).
+Avaliacao: RELEVANCIA passa (qualquer empresa com site). EVIDENCIA sustentada. APLICACAO: pedir a quem cuida do site que confira se o certificado precisa ser trocado antes de 15/03 -- especifica. REPETICAO: nada sobre certificados nos 30 dias.
+FICHA: (1) dono de empresa com site ou loja virtual. (2) O Google informou que o Chrome deixa de confiar, em 15/03/2027, em certificados de emissoras que usam certo tipo de chave. (3) Emissora gera o certificado -> navegador confia e mostra o site como seguro -> sem confianca, aviso de pagina inteira. (4) Pedir a quem cuida do site que confira se precisa trocar antes de 15/03. (5) Nem todo site e afetado: depende de quem emitiu o certificado. (6) EXPLICACAO.
+MAPA: 'O certificado de seguranca e o que faz o navegador mostrar que o site e confiavel, e ele e emitido por empresas especializadas' -> explicacao do termo (A1, 'Certification Authority') | 'a partir de 15 de marco de 2027, o navegador Chrome vai deixar de confiar em certificados emitidos por empresas que usam um certo tipo de chave' -> A1 | 'quem entrar no site pelo Chrome vai ver um aviso que ocupa a pagina inteira' -> A2 | 'depende de quem emitiu o seu certificado' -> A1, A3 | fechamento -> A3/aplicacao.
+Leitor r1: (1)(2)(3) corretos. 4a: tipo de chave; 'depende dessa chave' x 'depende de quem emitiu' parecem dois criterios -> sugestao. Sem erro grave. Sugestao aplicada (criterio unico; 'agencia, hospedagem ou tecnico'). Leitor r2 (texto revisado, subagente novo): (1)(2)(3) corretos; 4a pedidos de informacao. Sem erro grave. APROVADO.
+DESTINO: PRONTO.
+
+######################################################################
+C08 -- Growth: fundadores 17 anos no SAC, investigavam cada cliente perdido -> ROTEIRO 6 (EXPLICACAO)
+######################################################################
+Fonte principal: InfoMoney (05/12/2026), entrevista ao podcast Do Zero ao Topo
+Area de decisao: clientes (secundaria: vendas)
+ A1. 17 anos no SAC | https://www.infomoney.com.br/business/gestao-growth-sem-metas-faturamento-sac/ | Trecho: 'os fundadores passaram 17 anos no SAC' | texto integral | apuracao propria (entrevista) | sustentada
+ A2. Saida de cliente como motivo de investigacao | mesma | Trecho: 'a saída de um cliente era motivo para procurar uma explicação' | texto integral | sustentada
+ A3. Procuravam padroes; ex.: concorrente que atendia melhor uma necessidade; avisavam ex-clientes quando havia solucao | mesma | (resumo do texto integral via WebFetch: busca de padroes nos relatos, concorrente atendendo necessidade especifica, aviso a ex-clientes quando a solucao ficava disponivel) | texto integral | sustentada (redacao do roteiro mantida no nivel do texto)
+Limitacoes: autodeclaracao, sem auditoria; o artigo nao diz se ligavam para os clientes (o roteiro nao afirma isso; 'conversar' so no exemplo hipotetico); recompra >70% e 'sem metas' fora.
+Avaliacao: RELEVANCIA passa (pratica com 'como'). EVIDENCIA sustentada como relato atribuido. APLICACAO: perguntar o motivo a clientes que pararam -- especifica, proporcional. REPETICAO: 11/11 'Tamanho nao, rentabilidade sim' (metas) e 02/12 ARCOS (rotina comercial) -- diferenca: escuta do cliente perdido.
+FICHA: (1) dono que nao sabe por que clientes param de comprar. (2) Os fundadores da Growth contam que passaram 17 anos no SAC e tratavam cada cliente perdido como algo a explicar. (3) Cliente sai -> empresa procura o motivo -> junta relatos e acha o que se repete -> resolve e avisa quem saiu. (4) Escolher alguns clientes que pararam e perguntar o motivo. (5) nenhuma. (6) EXPLICACAO.
+MAPA: 'contaram, num podcast do InfoMoney, que passaram 17 anos atendendo o SAC da empresa' -> A1 | 'a saida de um cliente era motivo para procurar uma explicacao' -> A2 | 'juntavam os relatos e procuravam o que se repetia, como um concorrente que atendia melhor uma necessidade especifica' -> A3 | 'Quando a empresa resolvia o problema, avisava quem tinha ido embora' -> A3 | loja de racao -> exemplo didatico | fechamento -> aplicacao.
+Leitor r1: (1)(2)(3) corretos. 4a: como identificar/abordar -> pedidos de informacao. Sem erro grave. APROVADO.
+DESTINO: PRONTO.
+
+######################################################################
+C06 -- Google Ads: ajuste de 2,9% em 01/01/2027 e CBS/IBS na fatura -> ROTEIRO 7 (EXPLICACAO)
+######################################################################
+Fonte principal: Google Ads, Central de Ajuda (pt-BR)
+Area de decisao: vendas (secundarias: caixa)
+ A1. Ajuste de 2,9% a partir de 01/01/2027 em contas faturadas no Brasil em reais | https://support.google.com/google-ads/answer/18857390?hl=pt-BR | Trechos: 'A partir de 1º de janeiro de 2027' / 'um Ajuste Local de Preços de Anúncios de 2,9%' / 'faturada no Brasil por meio do Google Brasil (pagando em BRL)' | texto integral (via WebFetch) | original | sustentada
+ A2. Produtos: Google Ads, DV360, Reservas do YouTube | mesma | Trecho: 'suas contas do Google Ads, Display & Video 360 (DV360) ou Reservas do YouTube faturadas no Brasil' | sustentada
+ A3. IBS/CBS independentes do ajuste, na fatura | mesma | Trecho: 'os novos impostos locais (IBS/CBS), que são independentes deste ajuste' | sustentada
+ A4. Aliquota definitiva nao definida | mesma | Trecho: 'a alíquota definitiva da CBS/IBS ainda não foi definida' | sustentada
+ BLOQUEADAS: 'aumento total de ~14,5%' (Folha C-Level; nao aberta pela Etapa 2; simulacao) e 'de R$ 100 sobram R$ 88,09' (exemplo do Google com 11,4% + 2,9% nao fecha: 100/1,029/1,114 = 87,24; nao resolvido) -- fora do roteiro. 'Simples/MEI arcam com reajuste integral' (Folha, nao aberta) -- fora.
+Divergencias: DV360 (Google lista; Folha diz que nao) -- o roteiro fala em Google e YouTube, sem DV360.
+Avaliacao: RELEVANCIA passa (fornecedor nomeado muda preco com data). EVIDENCIA sustentada no original. APLICACAO: refazer a conta do orcamento de janeiro -- especifica. REPETICAO: 27/11 (anuncios em respostas de IA) e pautas de reforma -- fato e decisao diferentes.
+FICHA: (1) dono que anuncia no Google/YouTube. (2) O Google aplica ajuste de 2,9% em 01/01/2027 e os novos impostos aparecem na fatura. (3) Empresa paga a fatura -> parte vira ajuste e impostos -> o resto vira anuncio. (4) Refazer o orcamento de janeiro: quanto do valor vira anuncio. (5) A taxa final dos impostos ainda nao foi definida (atribuida ao Google). (6) EXPLICACAO.
+MAPA: 'a partir de 1o de janeiro de 2027, aplica um ajuste de preco de 2,9% nos anuncios das contas pagas em reais no Brasil' -> A1 | 'Alem desse ajuste, entram os novos impostos sobre consumo, a CBS e o IBS, que vao aparecer separados na fatura' -> A3 | mil reais -> exemplo didatico sem valor resultante | 'a taxa final desses impostos ainda nao foi definida' -> A4 | fechamento -> aplicacao.
+Leitor r1: (1)(2)(3) corretos. 4a: impostos por cima ou incluidos; quanto sobra -> pedidos de informacao. Sem erro grave. APROVADO.
+DESTINO: PRONTO (Gravar ate 28/12).
+
+######################################################################
+C09 -- Grupo Polachini: vendas por turno e fechamento diario -> ROTEIRO 8 (EXPLICACAO)
+######################################################################
+Fonte principal: Exame (04/12/2026), reportagem de Isabela Rovaroto
+Area de decisao: operacoes
+ A1. Do mensal para turno e diario | https://exame.com/negocios/depois-de-fechar-sete-lojas-ele-reinventou-a-gestao-e-chegou-a-r-26-milhoes-com-17-unidades/ | Trecho: 'cada unidade passou a informar as vendas nas trocas de turno e no fechamento diário' (antes: 'relatórios consolidados no fim do mês') | texto integral | apuracao propria | sustentada
+ A2. Indicadores | mesma | Trecho: 'tempo de atendimento, avaliações dos clientes, faltas de funcionários e diferenças de caixa' | sustentada
+ A3. Reuniao semanal | mesma | Trecho: 'rotina semanal de treinamento com os gestores' (as segundas, 'Segunda Sagrada', para discutir indicadores) | sustentada
+ A4. 17 unidades Bob's e KFC na Zona Leste de SP | mesma (titulo '17 unidades'; registro da Etapa 1) | sustentada
+Limitacoes: resultados (+63% lucro, vendas de R$ 21,7 mi para R$ 26,1 mi) sem fonte nomeada e sem separar efeito da rotina -- fora do roteiro; materia ligada ao Premio Multi (Exame/CommUnit).
+Avaliacao: RELEVANCIA passa. EVIDENCIA sustentada como pratica relatada. APLICACAO: saber em quanto tempo se descobre uma diferenca de caixa -- especifica. REPETICAO: 02/12 ARCOS e 04/12 Higra -- decisao diferente (frequencia do indicador de loja).
+FICHA: (1) dono com mais de uma loja ou turno. (2) O Polachini trocou o relatorio de fim de mes por vendas por turno e fechamento diario. (3) Loja informa vendas a cada troca de turno e no fechamento -> grupo acompanha tambem atendimento, faltas e caixa -> gerentes discutem toda segunda. (4) Ver em quanto tempo se descobre uma diferenca no caixa. (5) O caixa precisa registrar a venda por turno. (6) EXPLICACAO.
+MAPA: '17 lanchonetes Bob's e KFC na Zona Leste de Sao Paulo ... segundo reportagem da Exame' -> A4 | 'Antes, a gestao dependia mais do relatorio de fim de mes' -> A1 | 'cada loja informa as vendas a cada troca de turno e no fechamento do dia ... tempo de atendimento, faltas de funcionarios e diferencas de caixa' -> A1, A2 | 'Toda segunda-feira, os gerentes se reunem para discutir esses numeros' -> A3 | turno da noite -> exemplo didatico | 'o caixa precisa registrar a venda separada por turno' -> ressalva (condicao pratica) | fechamento -> aplicacao.
+Leitor r1: (1)(2)(3) corretos. 4a: a quem a loja informa -> pedido de informacao. Sem erro grave. APROVADO.
+DESTINO: PRONTO.
+
+######################################################################
+C07 -- Casas Bahia x fundo: despejo negado; fiador saiu em 2020 -> ROTEIRO 9 (EXPLICACAO)
+######################################################################
+Fonte principal: Exame (06/12/2026)
+Area de decisao: operacoes (secundaria: caixa)
+ A1. Despejo em 15 dias negado | https://exame.com/mercado-imobiliario/casas-bahia-pode-ser-despejada-a-briga-por-um-galpao-que-custa-r-46-milhoes-por-mes/ | Trecho: 'negou o pedido de um fundo imobiliário para despejar em 15 dias' | texto integral | apuracao propria (a materia detalha a fundamentacao da juiza; nao diz como obteve) | sustentada com atribuicao
+ A2. GPA diz estar exonerada da fianca desde abril/2020 | mesma | Trecho: 'estar exonerada da fiança desde abril de 2020' | sustentada (alegacao atribuida)
+ A3. Contrato seguiu mais de cinco anos sem exigencia de novo fiador (observacao da juiza, segundo a Exame) | mesma | sustentada com atribuicao
+ A4. Fundo dono de galpoes em Jundiai (Maua Capital Logistica) | mesma e rascunho | sustentada
+Limitacoes: decisao nao lida diretamente; sublocacao e AVCB sao alegacoes do fundo (fora); R$ 34,1 mi x R$ 58,5 mi (escopo) -- fora. Desdobramento (busca 07/12): nada novo.
+Avaliacao: RELEVANCIA passa. EVIDENCIA sustentada com atribuicao. APLICACAO: conferir se a garantia do contrato ainda vale -- especifica, vale para inquilino e locador. REPETICAO: 13/11 'Quebrou na mesa do aluguel' (aluguel caro) -- diferenca: garantia do contrato.
+FICHA: (1) dono que aluga imovel para a empresa ou aluga imovel a alguem. (2) Num pedido de despejo da Casas Bahia, apareceu que a fiadora diz ter saido em 2020 e ninguem pediu outro fiador. (3) Contrato tem garantia (fiador) -> fiador sai -> se ninguem repoe, o contrato segue sem garantia de fato. (4) Conferir se a garantia do contrato ainda vale. (5) O caso ainda esta em disputa. (6) EXPLICACAO.
+MAPA: 'Um fundo dono de galpoes em Jundiai pediu na Justica o despejo da Casas Bahia, e a juiza negou a saida imediata, segundo reportagem da Exame' -> A1, A4 | 'a empresa que era fiadora do aluguel diz que deixou de ser fiadora em 2020' -> A2 | 'desde entao, segundo a reportagem, ninguem pediu outro fiador' -> A3 | fiador que fechou a empresa -> exemplo didatico | 'O caso ainda esta em disputa na Justica' -> ressalva | fechamento -> aplicacao.
+Leitor r1: (1)(2)(3) corretos. 4a: 'como inquilino ou como dono' confuso; exemplo mistura -> sugestoes. Sem erro grave. Sugestao aplicada (publico dito de forma direta). Leitor r2 (subagente novo): (1)(2)(3) corretos; 4a: exemplo com imovel dado em garantia mistura tipos de garantia -> sugestao; aplicada depois da r2 (exemplo trocado para 'fiador fechou a empresa'; sem fato novo).
+DESTINO: PRONTO.
+
+######################################################################
+C02 -- ASML corta 441 vagas, nao ~1.300, com prioridade interna -> RESERVA
+######################################################################
+Fonte: IamExpat (04/12/2026), cifras da ANP | https://www.iamexpat.nl/career/employment-news/asml-cut-significantly-fewer-jobs-netherlands-planned
+ A1. 1.300 -> 441; 110 voluntarios; maximo 331 compulsorios | Trecho: 'This figure has now been reduced to 441, of whom 110 have opted for a voluntary departure scheme' | texto integral | reproducao de ANP | sustentada
+ A2. 'We were able to give employees the opportunity to apply for more vacancies' (ASML, via Omroep Brabant) | sustentada
+ A3. Plano social acordado com sindicatos da prioridade interna | Trecho: 'giving affected employees priority when applying for internal vacancies' | sustentada
+ A4. Divisao reestruturada lanca em 07/12 | sustentada
+Avaliacao: relevancia, aplicacao e repeticao aprovadas; leitor r1 sem erro grave. FICHA: (1) dono que precisa enxugar uma area. (2) ASML cortou bem menos que o previsto, dando prioridade interna aos atingidos. (3) Vaga interna aberta -> atingido se candidata com prioridade -> menos demissao. (4) Antes de demitir, conferir vaga aberta que alguem da equipe ocupe. (5) Depende de existir vaga em outra area. (6) EXPLICACAO.
+DESTINO: RESERVA (estado candidata, motivo 'reserva') -- teto de 9 prontos; segunda pauta de pessoas no lote, ao lado de C01. Texto testado guardado aqui:
+"Se a sua empresa precisa enxugar uma área, pode haver vaga aberta em outra que caberia para quem seria cortado. A ASML, fabricante holandesa de máquinas para fazer chips, tinha anunciado um corte grande na Holanda. Segundo a agência de notícias holandesa ANP, o corte final ficou em 441 vagas, bem menos que o previsto. A empresa disse que conseguiu dar aos funcionários a chance de se candidatar a mais vagas internas, e o plano combinado com os sindicatos dava prioridade a quem seria atingido. Imagine alguém do financeiro, cuja função vai acabar, assumindo uma vaga aberta no comercial que a empresa ia preencher com alguém de fora. Isso depende de existir vaga em outra área. Antes de demitir, confira se há vaga aberta que alguém da equipe poderia ocupar." (130 palavras)
+
+######################################################################
+DESCARTADAS
+######################################################################
+C05 -- Cibercrime custa ate R$ 45,8 bi; MPMEs com 77,2% das perdas (INCC/GASA) -- Agencia Brasil (texto integral lido: 77,2%; valores nao somaveis; 255 notificacoes a ANPD; recomendacao a empresas: 'incorporar indicadores de segurança digital à governança corporativa'). Pesquisa: INCC com GASA; financiamento nao informado; modelagem com taxas de incidencia de pesquisas oficiais e estrangeiras aplicadas a dados do IBGE; Brasil; 12 meses; mede perda estimada (nao observada); nao permite falar em causa. Motivo: a recomendacao do estudo e generica e a aplicacao do rascunho (dupla checagem de dados bancarios) nao vem da fonte; PDF bloqueado (403); segunda pauta de seguranca digital no lote (C04 tem decisao mais concreta).
+C12 -- Portaria MTE 2.141 -- texto integral lido (gov.br/MTE; DOU 03/12/2026, Ed. 227-C). Art. 3o: regimes especiais 'poderá, excepcionalmente, ser compensada mediante convenção ou acordo coletivo'; art. 11 (item 11.2 da NR-17 Anexo II): acordo/convencao 'poderá ... estabelecer regime compensatório ... em jornadas diárias de até 7h12 ..., respeitado o limite de 36 ... horas semanais' de 16/12/2026 a 15/12/2027; art. 12: 6h/30h a partir de 16/12/2028. Motivo: faculdade por acordo coletivo, nao obrigacao nova; publico setorial; 6x1 tratado em 17/11, 01/12 e 02/12; o titulo do rascunho ('36h semanais a partir de 16/12') e impreciso; nao cabe em video curto sem omitir condicao essencial.
+C13 -- Mangels para linha de botijoes por falta de pedidos para 2027 -- Rio Times (origem indefinida) e reproducoes brasileiras (Bem Parana/Jornal de Brasilia, trecho de busca). Motivo: sem veiculo brasileiro com apuracao propria lido; pauta presa a disputa de politica publica (programa Gas do Povo, tarifa de importacao na Camex) -- filtro politico.
+
+######################################################################
+REGISTRO DO LEITOR INDEPENDENTE
+######################################################################
+Rodada 1 (subagente modelo menor, so titulos e textos; 10 roteiros): C11, C04, C10, C03, C08, C06, C09, C07, C02 sem erro grave; C01 erro grave (d) -- fechamento podia levar a pedir horas sem pagamento no Brasil. Sugestoes aplicadas: C10, C03, C07.
+Rodada 2 (subagente novo; C01 reescrito da ficha + C03 e C07 revisados): os tres sem erro grave. Sugestao de exemplo em C07 aplicada depois (sem fato novo).
+Nenhum pendente por clareza.
+
+######################################################################
+HISTORICO DE STATUS (2026-12-07, v1)
+######################################################################
+C01 rascunho -> aprovada (Roteiro 3) | C02 rascunho -> candidata (reserva) | C03 rascunho -> aprovada (Roteiro 5) | C04 rascunho -> aprovada (Roteiro 2) | C05 rascunho -> descartada | C06 rascunho -> aprovada (Roteiro 7) | C07 rascunho -> aprovada (Roteiro 9) | C08 rascunho -> aprovada (Roteiro 6) | C09 rascunho -> aprovada (Roteiro 8) | C10 rascunho -> aprovada (Roteiro 4) | C11 rascunho -> aprovada (Roteiro 1) | C12 rascunho -> descartada | C13 rascunho -> descartada.
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao realizada: 9 prontos depois do leitor (minimo 7; meta 9).
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Encontrados triados (Etapa 1, fora da conta): 41.
+Avaliadas nesta etapa: 13 = prontos 9 + pendentes 0 + reservas 1 + descartadas 3.
+historico/pautas.tsv, data 2026-12-07: 65 linhas = 13 avaliadas nesta etapa (9 aprovada + 1 candidata/reserva + 3 descartada) + 52 descartadas na Etapa 1 (C14-C65, fora da conta).
+Resumo em saidas/2026-12-07-stories.txt: 9 prontos, 0 pendentes, 1 reserva, 3 descartadas. Correspondem.
