@@ -1,0 +1,79 @@
+PAUTA -- 2026-12-10 (periodo coberto: 07/12 a 10/12)
+Assunto: CIDE-Digital de 5%: o imposto "das big techs" que tende a chegar na comissao do lojista de marketplace
+Data do fato: 07/12/2026 (envio do PL 6.155/2026) e 08/12/2026 (urgencia na Camara + reacao do Mercado Livre) | Situacao em 2026-12-10: DESDOBRAMENTO -- a Camara APROVOU o texto (substitutivo do relator) na noite de 09/12/2026, por 361 x 122 (2 abstencoes); destaques rejeitados, inclusive o que baixava a aliquota de 5% para 2,5%. O texto segue para o SENADO -- ainda NAO e lei. Nenhuma plataforma anunciou, ate esta data, valor de reajuste de comissao por causa da CIDE (o Mercado Livre diz que vai subir tarifas, sem dizer quanto).
+Score final: 33/35 (Frescor 5/5, Relevancia do protagonista 5/5, Gravidade 4/5, Polemica adjacente 5/5, Volume de cobertura 5/5, Clareza do angulo 4/5, Identificacao com audiencia 5/5) -- mantido do rascunho; a aprovacao na Camara reforca Frescor e Gravidade.
+
+Fato central verificado:
+- O PL 6.155/2026, enviado ao Congresso em 07/12/2026 dentro do pacote fiscal, cria a CIDE-Digital: 5% sobre a receita bruta obtida no Brasil com servicos digitais -- intermediacao (marketplaces), publicidade digital, exploracao de dados de usuarios. Alcanca grupos com receita global a partir de EUR 750 milhoes e receita digital no Brasil a partir de R$ 100 milhoes (Exame, Mobile Time, InfoMoney; obs.: a Agencia Brasil resume o corte como "faturamento global acima de R$ 3 bilhoes/ano" -- usar a formula EUR 750 mi + R$ 100 mi, que e a do texto citada pela maioria das fontes). Inclui empresas brasileiras.
+- Fora da base: venda direta de estoque proprio (1P), servicos financeiros regulados, telecom, entre outros.
+- No marketplace, a CIDE incide SO sobre a remuneracao da plataforma (comissao), nao sobre o valor da venda. Exemplo do proprio texto: produto de R$ 100, plataforma fica com R$ 15 e repassa R$ 85 ao vendedor -> a CIDE incide sobre os R$ 15 (5% de R$ 15 = R$ 0,75).
+- Reducao de aliquota para empresas com uso intensivo de mao de obra formal no Brasil, com criterios a definir em regulamento (fontes divergem no tamanho: ate 50%, para 2,5%, segundo Agencia Brasil e Exame; 75%, para 1,25%, segundo Mobile Time -- no video, dizer apenas "pode ter desconto para quem emprega muito no Brasil, regra ainda a definir").
+- Vigencia: se sancionada e publicada em dezembro/2026, passa a valer em 01/04/2027 (Exame; Brazil Journal).
+- Votacao: urgencia aprovada em 08/12 (318 x 153); merito aprovado em 09/12 (361 x 122, 2 abstencoes). Vai ao Senado.
+- Reacao: Magalu (MGLU3) fechou o pregao de 07/12 em queda de 12,6% (InfoMoney). Mercado Livre, em 08/12: "A CIDE-Digital foi apresentada como uma medida para as big techs, mas a conta nao para nelas" (Ricardo Leite, diretor de Relacoes Governamentais); "seremos forcados a reavaliar nosso plano de investimentos e contratacoes no Brasil para 2027" (Fernando Yunes, VP executivo). Em entrevista ao Brazil Journal (09/12), Yunes chamou a medida de "bomba atomica no modelo" que "vai afetar os pequenos e medios vendedores" e disse que o repasse aos vendedores sera inevitavel se o texto nao mudar.
+Fontes conferidas: Mobile Time (10/12), Agencia Brasil (09/12), Exame, InfoMoney (08/12), CidadeMarketing (09/12), Brazil Journal (09/12), NeoFeed (09/12) -- URLs na secao Fonte(s).
+
+Cadeia causal (o que levou a isso):
+1. Necessidade de receita extra no Orcamento de 2027 -> o pacote fiscal de 07/12 combina corte de despesas com novas receitas; a CIDE-Digital e uma delas (governo estima R$ 7 bi em 2027 e ~R$ 30 bi ate 2030, segundo NeoFeed).
+2. O tributo incide sobre a RECEITA da plataforma (comissao, publicidade, dados), nao sobre o lucro -> e custo direto, que reduz margem desde o primeiro real faturado.
+3. O marketplace vive de take rate (a fatia que fica de cada venda): ML cobra 10-14% (classico) e 15-19% (premium); Amazon 10-15% + programas; Shopee 20% + taxa fixa. Um custo de 5% sobre essa fatia pressiona o resultado da plataforma (Itau BBA: corte de 8% a 16% no lucro global do ML em 2027; ML estima custo de ~R$ 1,5 bi em 2027).
+4. A plataforma tem tres saidas: absorver, cortar custos ou repassar -> analistas (BTG, JPMorgan) veem repasse ao menos parcial via comissao e tarifa fixa; o ML ja disse que vai subir tarifas a vendedores e cortar comissoes de afiliados. Itau BBA calcula que o ML precisaria subir o take rate entre 0,67 e 1,32 ponto percentual para compensar.
+5. Isso cai num lojista que ja vinha absorvendo reajustes de tarifa no segundo semestre (Shopee: taxa fixa de R$ 4 para R$ 4,50 em produtos abaixo de R$ 80, em outubro; Amazon: "Mais Vantagens" de 1,5% para 2,5%, fim de outubro) -> margem do seller encolhe de novo.
+6. O seller escolhe: repassar ao preco (Itau BBA: alta de 0,9% a 1,8% nos precos do ML se tudo for repassado), perder competitividade, ou aceitar margem menor -> quem depende de um unico canal tem menos poder de escolha.
+
+Por que esta repercutindo:
+- Protagonistas que todo mundo conhece (Mercado Livre, Magalu, Shopee, Amazon) e um numero forte (queda de 12,6% de uma acao do Ibovespa num dia; "bomba atomica" dito pelo chefe do maior marketplace do pais).
+- Tramitacao rapidissima: enviado em 07/12, urgencia em 08/12, aprovado na Camara em 09/12 -- assunto vivo a semana inteira, agora indo ao Senado.
+- Identificacao direta: comissao de marketplace e o custo que o dono de PME de varejo sente todo mes.
+- Encosta num debate politico maior ("taxar big techs") -- o que aumenta o volume de cobertura, mas NAO entra no video (ver Ressalva).
+
+Angulo de gestao sugerido:
+"Seu maior custo variavel pode mudar por decisao de terceiros -- e voce precisa estar preparado." Licao pratica para o dono de empresa que vende em marketplace:
+(1) Saiba sua margem por canal e por produto DEPOIS de comissao, taxa fixa, frete e imposto -- quem nao sabe isso nao sabe quanto aguenta de reajuste.
+(2) Faca o teste de estresse: "e se a comissao subir 1 ponto?" (faixa estimada pelo Itau BBA para o ML). Exemplo ilustrativo: quem fatura R$ 100 mil/mes no canal pagaria R$ 670 a R$ 1.320 a mais por mes -- de onde sai isso?
+(3) Precifique com folga para mudanca de tarifa e revise a tabela de precos sempre que a plataforma mexer em taxa (ja foram dois reajustes de grandes plataformas so em outubro).
+(4) Reduza dependencia de canal unico: distribua vendas entre marketplaces e construa canal proprio (loja virtual, WhatsApp, base de clientes) -- marketplace e vitrine alugada; quem define o aluguel e o dono do imovel.
+Ponto forte para a virada: o imposto nem e sobre o lojista, mas o lojista e quem pode pagar a conta -- porque o custo anda pela cadeia ate quem tem menos poder de negociacao.
+
+Dados de apoio:
+- Aliquota 5% sobre receita bruta; no marketplace, so sobre a comissao (R$ 0,75 num produto de R$ 100 com comissao de R$ 15) -- Mobile Time / Exame.
+- Aprovacao na Camara: 361 x 122, 2 abstencoes, em 09/12/2026; destaque que reduzia para 2,5% rejeitado -- Mobile Time; Agencia Brasil.
+- Vigencia em 01/04/2027 se publicada em dez/2026 -- Exame.
+- Arrecadacao estimada da CIDE: R$ 7 bi em 2027, ~R$ 30 bi ate 2030 -- NeoFeed.
+- Custo estimado para o ML: ~R$ 1,5 bi em 2027; Itau BBA: corte de 8% a 16% do lucro global do ML em 2027; XP: 7% a 14% do EBIT de 12 meses -- Brazil Journal.
+- Para compensar, ML teria de subir take rate em 0,67 a 1,32 p.p.; repasse total ao consumidor elevaria precos em 0,9% a 1,8% -- Itau BBA via Brazil Journal.
+- Magalu: -12,6% em 07/12; empresa diz que a CIDE atingiria menos de 5% da sua receita bruta e que o custo pode ser repassado parcial ou totalmente; 1P (fora da base) e ~75% do GMV -- InfoMoney.
+- JPMorgan: impacto de ~9% no lucro por acao do Magalu em 2028 se absorver tudo; considera improvavel absorver -- InfoMoney.
+- Comissoes atuais: ML 10-14% (classico) e 15-19% (premium); Amazon 10-15% + "Mais Vantagens" que subiu de 1,5% para 2,5%; Shopee 20% + taxa fixa que subiu de R$ 4 para R$ 4,50 (abaixo de R$ 80) -- num item de R$ 60, custo efetivo foi de 26,7% para 27,5% -- NeoFeed.
+- ML: ~100 mil funcionarios diretos no Brasil; R$ 57 bi de investimento em 2026 -- CidadeMarketing (dados da empresa).
+
+Ressalva/limite:
+- GUARDRAIL POLITICO (Polemica adjacente pesou 5/5): o video NAO comenta se o pacote fiscal ou a CIDE sao certos ou errados, NAO cita governo, ministros, parlamentares ou partidos, NAO toma lado no "taxar ou nao big techs" nem repete as falas mais inflamadas como argumento politico. Usar a fala do Mercado Livre so como sinal de repasse ("a plataforma ja disse que vai subir tarifas"), nao como tese. Angulo exclusivamente de gestao.
+- Ainda NAO e lei: aprovado na Camara, falta o Senado (e sancao). Usar "se virar lei" / "se for sancionada". O texto ainda pode mudar no Senado -- conferir antes de gravar.
+- Repasse ao lojista e PROJECAO (analistas + declaracao do ML), nao reajuste anunciado com numero. Nao afirmar "sua comissao vai subir X%". O exemplo de R$ 670-1.320/mes e ilustrativo (calculo sobre a faixa do Itau BBA), deixar claro.
+- Fontes divergem em dois detalhes: corte de faturamento (EUR 750 mi + R$ 100 mi vs. "R$ 3 bi global") e tamanho do desconto por emprego (50% vs 75%). Nao citar esses numeros no video ou citar de forma generica.
+- Nada de recomendacao sobre acoes (MGLU3, MELI): a queda do Magalu entra so como termometro de gravidade.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "Criaram um imposto de 5% pras gigantes da internet. O chefe do Mercado Livre chamou de 'bomba atomica' -- e disse quem vai pagar: o pequeno vendedor."
+- Contexto/causa raiz: o que e a CIDE-Digital em 20 segundos (5% sobre a receita das plataformas; no marketplace, sobre a comissao; aprovada na Camara, agora no Senado; se virar lei, vale a partir de abril/2027).
+- Desenvolvimento da cadeia causal: imposto sobre a receita da plataforma -> plataforma tem 3 saidas (absorver, cortar, repassar) -> analistas e o proprio ML apontam repasse via tarifa -> isso em cima dos reajustes que Shopee e Amazon ja fizeram em outubro -> margem do lojista aperta. Numero de impacto: "estimativa de banco: comissao do ML pode subir ate 1,3 ponto pra compensar".
+- Licao de gestao (a virada): "O imposto nem e sobre voce -- mas a conta anda pela cadeia ate quem tem menos poder de negociar. Quem depende de um canal so nao escolhe, aceita." Margem por canal, teste de estresse de +1 ponto, folga no preco, canal proprio.
+- Fechamento + CTA: "Faz a conta agora: se a comissao subir 1 ponto, quanto sai do seu lucro por mes? Comenta quanto do seu faturamento depende de marketplace."
+(nao usar "hoje"/"ontem"; preferir "nesta semana de dezembro" ou datas)
+
+Fonte(s):
+- Mobile Time (aprovacao na Camara, regras do substitutivo) -- https://www.mobiletime.com.br/noticias/10/12/2026/cide-digital-aprovada-1/
+- Agencia Brasil (aprovacao na Camara) -- https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo
+- Exame (vigencia, limiares, base no marketplace, desconto por emprego) -- https://exame.com/brasil/cide-pode-cair-para-25-para-empresas-que-empregam-formalmente-no-brasil-propoe-relator/
+- InfoMoney (queda do Magalu, JPMorgan, Goldman) -- https://www.infomoney.com.br/mercados/por-que-a-acao-do-magalu-caiu-mais-de-12-apos-o-anuncio-do-pacote-de-ajuste-fiscal/
+- CidadeMarketing (posicionamento do Mercado Livre) -- https://www.cidademarketing.com.br/marketing/2026/12/09/mercado-livre-alerta-que-cide-digital-pode-elevar-precos-reduzir-contratacoes-e-investimentos-no-brasil/
+- Brazil Journal (entrevista Fernando Yunes, Itau BBA, XP) -- https://braziljournal.com/cide-e-bomba-atomica-nos-marketplaces-diz-chefe-do-meli
+- NeoFeed (BTG, comissoes e tarifas atuais, arrecadacao) -- https://neofeed.com.br/negocios/novo-pacote-fiscal-entrega-a-conta-aos-marketplaces/
+- E-Commerce Brasil (urgencia) -- https://www.ecommercebrasil.com.br/noticias/camara-aprova-urgencia-para-pl-que-taxa-big-techs
+
+Runners-up (registro/transparencia):
+- Copom mantem Selic em 13,75% pela 2a vez seguida e nao sinaliza cortes -- 30/35
+- Pacote fiscal 2a etapa: trava de gastos, corte de emendas e CSLL de bancos -- 29/35
+- Simples "hibrido": prazo para desistir do IBS/CBS por fora do DAS termina em 20/12 -- 21/35
+- Banco do Brasil dispara 7,45% com especulacao sobre novo CEO -- 20/35 (descartado: fato nao confirmado)
