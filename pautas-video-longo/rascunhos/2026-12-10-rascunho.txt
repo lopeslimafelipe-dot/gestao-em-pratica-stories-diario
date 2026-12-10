@@ -1,0 +1,91 @@
+RADAR DE REPERCUSSAO -- ETAPA 1 (PESQUISA E PONTUACAO) -- 2026-12-10 (quinta-feira)
+PERIODO COBERTO: 07/12/2026 (segunda) a 10/12/2026 (quinta). Execucao anterior: 2026-12-07.
+Pesquisa feita por volta das 06h (horario de Brasilia). Checagem de repeticao: pautas-video-longo/saidas/ de 30/11 a 09/12
+(ja saiu: desemprego/rotativo do cartao [30/11], Caged [01/12], PIB 3o tri [02/12], escala 5x2 [03/12], reforma tributaria/nota fiscal [04/12], cibercrime [07/12]).
+Obs.: o runner-up do dia 07/12 ("dolar/bolsa a espera do pacote fiscal", angulo juro/cambio) foi reavaliado: o pacote saiu em 07/12 e a medida com efeito DIRETO sobre o publico foi a CIDE-Digital (Candidato 1) -- angulo novo, fora da janela de repeticao.
+
+CANDIDATO 1 -- CIDE-Digital de 5%: o imposto "das big techs" que pode chegar na comissao do lojista de marketplace
+Fato: No pacote fiscal anunciado em 07/12/2026, o governo enviou o PL 6.155/2026, que cria a CIDE-Digital: 5% sobre a receita bruta de servicos digitais -- intermediacao (comissoes de marketplace), publicidade digital, monetizacao de dados, lojas de aplicativos. Alcanca grupos com receita global acima de EUR 750 mi e receita digital acima de R$ 100 mi no Brasil (inclui empresas brasileiras). Vendas de estoque proprio (1P) e servicos financeiros regulados ficam fora. Governo estima R$ 7 bi em 2027 e ~R$ 30 bi ate 2030. Se aprovada, vale a partir do 4o mes apos publicacao (abril/2027). A Camara aprovou URGENCIA em 08/12 (318 x 153) -- merito ainda nao votado.
+Reacao: Magalu (MGLU3) fechou o pregao de 07/12 em queda de 12,6% (InfoMoney). Mercado Livre divulgou posicionamento em 08/12: "A CIDE-Digital foi apresentada como uma medida para as big techs, mas a conta nao para nelas" (Ricardo Leite); diz que tera de aumentar precos e "reavaliar nosso plano de investimentos e contratacoes no Brasil para 2027" (Fernando Yunes), e que a medida atinge "milhoes de pequenos e medios empreendedores"; pede exclusao do e-commerce do PL. Analistas (BTG, citados pela NeoFeed) veem repasse parcial via comissoes e tarifas fixas mais altas. Contexto ja existente: Shopee subiu a taxa fixa de R$ 4 para R$ 4,50 em produtos abaixo de R$ 80; Amazon subiu a taxa do "Mais Vantagens" de 1,5% para 2,5%; comissoes do ML: 10-14% (classico) e 15-19% (premium).
+Data do fato: 07/12/2026 (anuncio) / 08/12/2026 (urgencia na Camara e reacao do Mercado Livre)
+Fonte: InfoMoney -- https://www.infomoney.com.br/mercados/por-que-a-acao-do-magalu-caiu-mais-de-12-apos-o-anuncio-do-pacote-de-ajuste-fiscal/
+       NeoFeed -- https://neofeed.com.br/negocios/novo-pacote-fiscal-entrega-a-conta-aos-marketplaces/
+       CidadeMarketing (posicionamento do Mercado Livre) -- https://www.cidademarketing.com.br/marketing/2026/12/09/mercado-livre-alerta-que-cide-digital-pode-elevar-precos-reduzir-contratacoes-e-investimentos-no-brasil/
+       E-Commerce Brasil (urgencia aprovada) -- https://www.ecommercebrasil.com.br/noticias/camara-aprova-urgencia-para-pl-que-taxa-big-techs
+       InfoMoney (efeito por setor) -- https://www.infomoney.com.br/mercados/varejo-construcao-bancos-como-novo-pacote-fiscal-afeta-diversos-setores-da-bolsa/
+Score de Repercussao:
+- Frescor: 5/5 (07-08/12, e o merito pode ser votado ainda esta semana -- tema em pleno auge)
+- Relevancia do protagonista: 5/5 (Mercado Livre, Magalu, Shopee, Amazon -- marcas que todo mundo usa)
+- Gravidade: 4/5 (tributo novo de 5% sobre receita, queda de 12,6% de uma acao do Ibovespa, maior marketplace do pais ameacando rever contratacoes)
+- Polemica adjacente: 5/5 (pacote fiscal, "taxacao de big techs", ano pos-eleitoral polarizado)
+- Volume de cobertura: 5/5 (InfoMoney, NeoFeed, iMasters, E-Commerce Brasil, BlockTrends, MixVale, CidadeMarketing, Sul21/Folha PE/JB sobre o pacote)
+- Clareza do angulo: 4/5 (imposto sobre a plataforma -> plataforma repassa via comissao/tarifa -> margem do seller encolhe -> licao: dependencia de canal unico e precificacao com folga para mudanca de taxa. Cuidado: o repasse e PROJECAO, nao anuncio)
+- Identificacao com audiencia: 5/5 (grande parte das PMEs de varejo vende em marketplace; comissao e o custo que o dono sente todo mes)
+TOTAL: 33/35
+Status: VENCEDOR DO DIA
+GUARDRAIL POLITICO (fator "Polemica adjacente" pesou 5/5): o roteiro da Etapa 2 NAO comenta se o pacote fiscal e certo ou errado, nao cita governo/ministros/partidos de forma critica, nao toma lado no "taxar ou nao big techs". Angulo exclusivamente de gestao: como um custo novo da plataforma chega no lojista e como se proteger (margem, multicanal, venda propria). Usar "se aprovado" -- o merito ainda nao foi votado. Na Etapa 2, checar se houve votacao do merito entre 09 e 10/12 e se alguma plataforma ja anunciou reajuste de comissao.
+
+CANDIDATO 2 -- Pacote fiscal 2a etapa: trava de gastos, corte de 30% em emendas e aumento de imposto para bancos
+Fato: Anunciado em 07/12/2026 pelos ministros Dario Durigan (Fazenda) e Bruno Moretti (Planejamento). PEC limita o crescimento real das despesas a menos de 1,8% ao ano (hoje 2,5%), corta 30% de emendas, fundo partidario/eleitoral e custeio administrativo. Receita: CSLL dos bancos de 20% para 25% (R$ 5 bi em 2027), CIDE-Digital (R$ 7 bi), renda agricola de PF no IR minimo (R$ 6 bi), tributacao de titulos incentivados (R$ 4 bi). Economia de R$ 78,4 bi em despesas e R$ 22 bi de receita extra em 2027. Mercado reagiu mal: Ibovespa caiu pela 6a vez seguida em 08/12 (167.726 pts, -5,96% no mes) e dolar a R$ 5,724; Goldman estima corte de ate R$ 8,3 bi no lucro dos bancos em 2027.
+Data do fato: 07/12/2026
+Fonte: InvestNews -- https://investnews.com.br/economia/governo-anuncia-trava-para-gastos-e-aumento-de-impostos-em-novo-pacote-fiscal/
+       InfoMoney (mercado 08/12) -- https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026
+       Sul21 -- https://sul21.com.br/noticias/economia/2026/12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 5/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 2/5 (dezenas de medidas ao mesmo tempo, PEC + PL + decreto; muito tecnico pra 2 min)
+- Identificacao com audiencia: 3/5 (efeito indireto: CSLL de banco pode encarecer credito, mas ninguem confirmou repasse)
+TOTAL: 29/35
+Status: runner-up (o recorte com angulo claro e efeito direto na PME e o Candidato 1; o pacote inteiro esbarra tambem no tema "fiscal -> juro/cambio" de 27/11)
+
+CANDIDATO 3 -- Copom mantem Selic em 13,75% pela 2a vez seguida e nao sinaliza cortes
+Fato: Em 09/12/2026, na ultima reuniao do ano, o Copom manteve a Selic em 13,75% ao ano por unanimidade (2a manutencao seguida; taxa nesse nivel desde 16/09). Comunicado chama a taxa de "substancialmente contracionista", cita cenario externo adverso (guerra no Oriente Medio, juros altos nas economias avancadas), inflacao acima do teto da meta e mercado de trabalho com sinais de desaquecimento; nao da pista de quando volta a cortar.
+Data do fato: 09/12/2026
+Fonte: Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida
+       Money Times -- https://www.moneytimes.com.br/copom-comunicado-comparado-dezembro-26-lils/
+       O Tempo -- https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 3/5 (decisao esperada pelo mercado -- sem surpresa)
+- Polemica adjacente: 4/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5 (juro alto = credito caro pra PME)
+TOTAL: 30/35
+Status: runner-up -- score bruto acima do Candidato 2, mas abaixo do vencedor; alem disso a cadeia "juro alto -> credito caro -> empresa segura investimento" ja foi o eixo de Caged (01/12) e PIB (02/12). So vira pauta nova com angulo diferente (ex.: "planejar 2027 com Selic de 13,75% sem data pra cair").
+
+CANDIDATO 4 -- Simples "hibrido": prazo para desistir do IBS/CBS por fora do DAS termina domingo, 20/12
+Fato: Mais de 1 milhao de empresas do Simples (de ~6,2 mi) optaram pelo regime hibrido de IBS/CBS; o prazo para cancelar, estendido pela Resolucao CGSN 194, termina em 20/12/2026 (domingo, sem prorrogacao para segunda); a desistencia e irretratavel. Ate 25/11 havia 30.370 cancelamentos. A aliquota de referencia da CBS (TCU calculou 11,3% para 2027) depende do Senado, que tem ate 15/12.
+Data do fato: prazo 20/12/2026 (noticias de 23/11 a 10/12)
+Fonte: InvestNews -- https://investnews.com.br/economia/simples-hibrido-cancelamento-ate-20-de-dez/
+       Central do Varejo -- https://centraldovarejo.com.br/empresas-do-simples-nacional-podem-cancelar-opcao-por-ibs-e-cbs-fora-do-das-ate-20-de-dezembro/
+Score de Repercussao:
+- Frescor: 3/5 (prazo proximo, mas noticia vem circulando ha semanas)
+- Relevancia do protagonista: 2/5
+- Gravidade: 3/5
+- Polemica adjacente: 2/5
+- Volume de cobertura: 3/5 (mais portal contabil que portal de massa)
+- Clareza do angulo: 3/5 (decisao depende do perfil de cliente B2B/B2C -- muitas variaveis)
+- Identificacao com audiencia: 5/5
+TOTAL: 21/35
+Status: runner-up (tambem encosta na pauta de reforma tributaria de 04/12; serve melhor como Stories de "prazo" no Curador)
+
+CANDIDATO 5 -- Banco do Brasil dispara 7,45% com especulacao sobre novo CEO
+Fato: Em 08/12/2026, BBAS3 subiu 7,45% (maxima do dia), destoando do Ibovespa em queda, com comentarios de mercado sobre a possivel escolha de Rossano Maranhao como presidente do banco. A acao acumula queda de mais de 20% em 2026, apos resultado fraco no 3o tri e corte de guidance. NAO HA CONFIRMACAO OFICIAL da troca.
+Data do fato: 08/12/2026
+Fonte: InfoMoney -- https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 5/5
+- Gravidade: 2/5 (especulacao, sem fato consumado)
+- Polemica adjacente: 4/5 (indicacao politica em estatal)
+- Volume de cobertura: 2/5
+- Clareza do angulo: 1/5 (sem fato confirmado nao ha cadeia causa -> efeito)
+- Identificacao com audiencia: 1/5
+TOTAL: 20/35
+Status: runner-up (descartado: fato nao confirmado)
