@@ -53,6 +53,7 @@ ROTEIRO 9 -- Sair da linha que dá pouco retorno
 Duracao: 127 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
 Fonte: Lululemon, release do 3o trimestre -- https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350
 Data: publicacao 08/12/2026 | fato 08/12/2026
+
 ============================================================
 PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
 
@@ -60,9 +61,9 @@ nenhum
 
 ============================================================
 SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
-1. [Enquete, Roteiro 5] "Quem cuida das avaliações da sua empresa no Google?" Opções: "Eu mesmo" / "Alguém da equipe" / "Ninguém ainda"
-2. [Pergunta/Participacao, Roteiro 3] "Qual índice corrige o aluguel da sua loja ou escritório? Responde aqui que eu leio."
-3. [Virar Historia, Roteiro 7 -> Quadro Branco] Desenhar o caminho do pagamento da mensalidade: cliente quer pagar, esbarra no limite de um cartão, e o pagamento passa com dois cartões. Fechar com a pergunta do roteiro aos clientes atrasados.
+1. [Enquete, Roteiro 6] "Quem cuida das avaliações da sua empresa no Google?" Opções: "Eu mesmo" / "Alguém da equipe" / "Ninguém ainda"
+2. [Pergunta/Participacao, Roteiro 5] "Qual índice corrige o aluguel da sua loja ou escritório? Responde aqui que eu leio."
+3. [Virar Historia, Roteiro 8 -> Quadro Branco] Desenhar o caminho do pagamento da mensalidade: cliente quer pagar, esbarra no limite de um cartão, e o pagamento passa com dois cartões. Fechar com a pergunta do roteiro aos clientes atrasados.
 
 ============================================================
 OBSERVACOES DE APURACAO
