@@ -1,0 +1,91 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- O lucro de dezembro pode chegar menor
+"Se você pretende tirar o lucro da sua empresa em dezembro, pode receber menos do que espera. Desde janeiro de 2026, uma lei obriga a empresa a descontar imposto de renda quando paga lucro acima de um certo valor no mês a um mesmo sócio. Funciona assim: a empresa separa uma parte, paga à Receita Federal, e o sócio recebe o resto. A Receita ainda está recebendo sugestões, até 13 de dezembro, sobre o texto que detalha essa regra. Mas nem todo pagamento tem esse desconto: depende de quanto cada sócio recebe no mês e de quando o lucro foi apurado. 🟡`Antes de distribuir o lucro de dezembro, pergunte ao seu contador se vai haver desconto de imposto e de quanto`🟡."
+Duracao: 121 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Lei 15.270/2025 (art. 6o-A da Lei 9.250) -- https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm ; Receita Federal, aviso de prorrogacao da consulta publica -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos
+Data: publicacao 08/12/2026 (aviso da Receita); lei de 26/11/2025, efeitos desde 01/01/2026 | fato: consulta publica prorrogada ate 13/12/2026. Gravar e publicar ate 13/12 (depois disso a frase da consulta envelhece).
+
+ROTEIRO 2 -- A escala que começa pelo domingo
+"Se a sua loja ainda trabalha com seis dias de trabalho e um de folga, essa escala deixa de valer por lei em 16 de dezembro. A C&A já passou todas as lojas para dois dias de folga, depois de um teste. Segundo a empresa, nas lojas do teste 🟡`as faltas caíram 11,7%`🟡 em comparação com lojas que não mudaram, mas o custo subiu, porque sobram menos horas de trabalho. O dia mais difícil é o domingo, quando o movimento cresce e há menos gente na loja. A saída da C&A foi montar a escala conforme o movimento de cada dia. Nas lojas menores, segundo a empresa, o modelo ainda precisa de ajustes. Antes de 16 de dezembro, 🟡`monte a escala pelo movimento de cada dia, começando pelo domingo`🟡."
+Duracao: 129 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame -- https://exame.com/invest/mercados/ca-antecipa-fim-da-escala-6x1-e-adota-dois-dias-de-folga-em-todas-as-lojas/ ; Exame -- https://exame.com/invest/mercados/por-que-a-ca-antecipou-a-escala-5x2-antes-do-natal-apos-vender-r-24-bi-no-fim-de-2025/ ; eSocial (vigencia em 16/12) -- https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro
+Data: publicacao 07/12/2026 e 08/12/2026 | fato 07/12/2026 (5x2 em toda a rede); nova regra de jornada em 16/12/2026. Gravar ate 15/12.
+
+ROTEIRO 3 -- A troca que traz cliente novo
+"Quem entra na sua loja para trocar um presente depois do Natal pode estar entrando ali pela primeira vez. A VTEX, empresa de tecnologia para lojas virtuais, comprou a Troquecommerce, especializada em trocas e devoluções. Para a loja física, um artigo do site Mercado&Consumo propõe tratar a troca como uma venda. Funciona assim: um vendedor experiente fica no balcão de trocas, sugere uma peça que combina e pergunta se pode salvar o contato. Imagine uma cliente que veio trocar o tamanho de uma camisa: se ela autoriza, o vendedor anota o telefone e que ela veio por uma troca, e a loja pode chamá-la em janeiro. Como as trocas começam logo depois do Natal, 🟡`antes de 26 de dezembro, combine quem atende as trocas e como pedir o contato`🟡."
+Duracao: 129 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Mercado&Consumo (artigo de Stefano Willig) -- https://mercadoeconsumo.com.br/08/12/2026/artigos/a-troca-de-presente-e-a-primeira-visita-de-um-cliente-novo/ ; Startups (VTEX/Troquecommerce) -- https://startups.com.br/negocios/ma/vtex-retoma-aquisicoes-com-compra-da-troquecommerce-para-reforcar-o-pos-venda/
+Data: publicacao 08/12/2026 (artigo) e 09/12/2026 (aquisicao) | fato: aquisicao anunciada no periodo; trocas a partir de 26/12. Gravar ate 24/12.
+
+ROTEIRO 4 -- Quem guarda o dinheiro da sua conta digital
+"Se a sua empresa recebe vendas por uma conta digital, o dinheiro pode estar numa instituição que você nem conhece. No dia 4 de dezembro, o Banco Central decretou a liquidação, ou seja, o encerramento, de empresas do grupo BMP, que fornecia contas e Pix para outras empresas financeiras. Funciona assim: o aplicativo mostra a marca de uma fintech, mas a conta e os pagamentos rodam na estrutura de outra instituição. Quando essa instituição é fechada, a fintech pode ficar sem conta para oferecer. Segundo um advogado ouvido pelo site Finsiders Brasil, há valores retidos que 🟡`só devem ser liberados em meses`🟡. Pergunte à empresa onde você recebe: 🟡`qual instituição está por trás da minha conta?`🟡"
+Duracao: 116 palavras, ~50 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Finsiders Brasil -- https://finsidersbrasil.com.br/reportagem-exclusiva-fintechs/liquidacao-da-bmp-deixa-empresas-sem-provedor-retem-milhoes-e-expoe-riscos-do-baas/
+Data: publicacao 08/12/2026 | fato: liquidacao em 04/12/2026. Antes de gravar, conferir se o liquidante divulgou prazo de devolucao (muda a frase dos 'meses').
+
+ROTEIRO 5 -- O aluguel corrigido pelo índice errado
+"Se o aluguel da sua loja ou do seu escritório é corrigido pelo IGP-M, o próximo reajuste pode pesar mais do que a inflação do dia a dia. Pelos dados da Fundação Getulio Vargas divulgados pelo Banco Central, 🟡`o IGP-M subiu 6,26% nos 12 meses até novembro`🟡. A inflação ao consumidor, também medida pela FGV, subiu menos. Funciona assim: no mês de aniversário do contrato, o aluguel sobe pelo índice escrito nele. Imagine um contrato que faz aniversário em janeiro: se ninguém conversar antes, o reajuste vem pelo índice cheio. Trocar o índice ou combinar um teto só vale se as duas partes concordarem, por isso a conversa precisa acontecer antes da data. 🟡`Confira qual índice corrige seus contratos e quando cada um faz aniversário`🟡."
+Duracao: 125 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: FGV Ibre via Banco Central, serie SGS 189 (IGP-M mensal; acumulado calculado) -- https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados/ultimos/13?formato=json ; FGV Ibre, IPC-S 1a quadrissemana de dezembro -- https://portalibre.fgv.br/node/13822
+Data: publicacao: IGP-M de novembro (serie do BC consultada em 10/12/2026); IPC-S 08/12/2026 | fato: 12 meses ate novembro/2026. Gravar ate 28/12 (IGP-M de dezembro sai no fim do mes).
+
+ROTEIRO 6 -- O golpe da nota baixa no Google
+"Sua empresa pode receber, de uma hora para outra, várias avaliações de uma estrela no Google, seguidas de uma cobrança para apagá-las. A Exame, com informações da revista americana Inc., descreveu esse golpe: criminosos publicam comentários negativos, derrubam a nota e mandam uma mensagem oferecendo a remoção em troca de pagamento. O Google tem uma página própria para denunciar essa extorsão e orienta 🟡`não negociar nem pagar`🟡, porque pagar não garante que as avaliações saiam. Imagine uma pizzaria que recebe várias notas baixas numa noite e, no dia seguinte, uma mensagem pedindo dinheiro: o caminho é guardar a mensagem, com remetente e horário, e anexar à denúncia. 🟡`Defina quem na sua empresa acompanha as avaliações e sabe usar o formulário de denúncia do Google`🟡."
+Duracao: 124 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame (com informacoes da Inc.) -- https://exame.com/carreira/uma-estrela-por-us-100-o-golpe-das-avaliacoes-falsas-no-google-e-como-reagir-em-2-passos/ ; Google, Ajuda do Perfil da Empresa -- https://support.google.com/business/answer/16404809?hl=pt-BR
+Data: publicacao 07/12/2026 (Exame); pagina do Google sem data | fato: golpe em curso, sem data unica
+
+ROTEIRO 7 -- A ordem dos cortes
+"Se a sua empresa precisa cortar custos, a ordem dos cortes pode mudar quantas pessoas perdem o emprego. O Spotify anunciou a saída de 🟡`cerca de 5% dos funcionários`🟡. Na carta à equipe, os dois presidentes escreveram que, antes disso, a empresa reduziu terceirizados, fechou vagas que estavam abertas e economizou com imóveis, programas de computador e fornecedores. Segundo eles, por isso menos funcionários foram atingidos. Imagine uma agência que precisa economizar: antes de demitir, ela revê as vagas que ainda não preencheu, as assinaturas de sistemas que ninguém usa e os contratos com fornecedores. Para quem precisa cortar: 🟡`liste o que dá para reduzir antes de chegar às pessoas`🟡."
+Duracao: 110 palavras, ~48 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Spotify Newsroom, carta dos co-CEOs -- https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/
+Data: publicacao 09/12/2026 | fato 09/12/2026
+
+ROTEIRO 8 -- Dois cartões para pagar a mensalidade
+"Se a sua empresa recebe por mensalidade, parte do atraso pode estar no jeito de pagar. A Vitru, grupo de faculdades a distância, contou ao NeoFeed que 🟡`a inadimplência caiu de 10% da receita em 2025 para 7%`🟡 nos nove primeiros meses de 2026. Segundo a diretora financeira, a empresa passou a aceitar mais formas de pagamento digital e deixou o aluno pagar com dois cartões. Funciona assim: quem quer pagar, mas esbarra no limite do cartão ou na falta de uma opção, encontra outro caminho. Imagine uma escola de idiomas em que a parcela não cabe no limite de um cartão: com dois cartões, o pagamento passa. A Vitru fez outras mudanças ao mesmo tempo, então o resultado é do conjunto. 🟡`Pergunte aos clientes atrasados qual forma de pagamento eles gostariam de usar`🟡."
+Duracao: 134 palavras, ~58 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: NeoFeed (entrevista com a CFO da Vitru) -- https://neofeed.com.br/negocios/a-licao-da-vitru-educacao-para-nao-ficar-de-recuperacao-financeira/
+Data: publicacao 07/12/2026 | fato: resultados de jan-set/2026
+
+ROTEIRO 9 -- Sair da linha que dá pouco retorno
+"Uma linha de produtos que dá pouco retorno pode estar tomando dinheiro e atenção da sua empresa. A Lululemon, marca americana de roupas esportivas, anunciou que vai parar de vender calçados no primeiro semestre de 2027. A decisão veio junto com o resultado do trimestre, em que 🟡`a receita caiu 9%`🟡. Segundo a empresa, sair também tem custo: estoque que perde valor, investimentos que deixam de valer e indenizações a funcionários. Imagine uma loja de roupas que também vende acessórios: some o lucro que eles trazem e compare com o que custam em estoque, espaço e tempo da equipe. Sair só compensa se o que se ganha for maior que o custo de parar. 🟡`Escolha a linha que menos dá lucro e calcule quanto custaria sair dela`🟡."
+Duracao: 127 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Lululemon, release do 3o trimestre -- https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350
+Data: publicacao 08/12/2026 | fato 08/12/2026
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+nenhum
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 5] "Quem cuida das avaliações da sua empresa no Google?" Opções: "Eu mesmo" / "Alguém da equipe" / "Ninguém ainda"
+2. [Pergunta/Participacao, Roteiro 3] "Qual índice corrige o aluguel da sua loja ou escritório? Responde aqui que eu leio."
+3. [Virar Historia, Roteiro 7 -> Quadro Branco] Desenhar o caminho do pagamento da mensalidade: cliente quer pagar, esbarra no limite de um cartão, e o pagamento passa com dois cartões. Fechar com a pergunta do roteiro aos clientes atrasados.
+
+============================================================
+OBSERVACOES DE APURACAO
+- Periodo coberto: 07/12 a 10/12/2026.
+- Totais: encontrados triados 54 pela Etapa 1 (fora da conta) | avaliadas 16 = prontos 9 + pendentes 0 + reservas 5 + descartadas 2. Outras 46 candidatas foram descartadas na Etapa 1 e seguem no historico (D01 a D46), fora desta conta.
+- Roteiro 1 (lucro de dezembro, C01): PRONTO, ALERTA. Lei 15.270 lida (documento parcial, trechos literais via WebFetch) e aviso oficial da Receita em texto integral; sem valor-limite nem aliquota no texto; data de agir: antes de distribuir o lucro de dezembro. Gravar e publicar ate 13/12.
+- Roteiro 2 (C&A 5x2, C02): PRONTO, EXPLICACAO. Exame (apuracao propria, dados atribuidos a empresa); vigencia de 16/12 pela nota oficial do eSocial. Tema 6x1 ja usado em 17/11, 01/12 e 02/12: diferenca registrada (resultado medido de teste e prazo a seis dias).
+- Roteiro 3 (troca pos-Natal, C06): PRONTO, EXPLICACAO. Artigo do Mercado&Consumo (pratica, sem dado de resultado) e aquisicao pela Startups; vale-compra cortado (leitor r1).
+- Roteiro 4 (BMP, C04): PRONTO, EXPLICACAO. Finsiders Brasil (apuracao propria); prazo de 'meses' atribuido a advogado; sem desdobramento oficial encontrado ate 10/12.
+- Roteiro 5 (IGP-M, C03): PRONTO, EXPLICACAO. Serie oficial do BC (acumulado calculado = 6,26%); comparacao com o IPC-S da FGV dita sem numero.
+- Roteiro 6 (golpe das avaliacoes, C07 do rascunho): PRONTO, EXPLICACAO. Pagina oficial do Google em texto integral; descricao do golpe atribuida a Exame/Inc.
+- Roteiro 7 (Spotify, C14): PRONTO, EXPLICACAO. Carta original dos co-CEOs; corte nao atribuido a IA.
+- Roteiro 8 (Vitru, C05): PRONTO, EXPLICACAO. NeoFeed (entrevista); resultado dito como do conjunto de medidas.
+- Roteiro 9 (Lululemon, C11): PRONTO, EXPLICACAO. Release original; motivo da CEO (so CNBC via WebFetch) nao usado.
+- Reservas: Renner, custo do cliente novo na loja -- Mercado&Consumo 09-10/12 -- aprovada no leitor r2; fora do teto de 9 (terceira pauta de varejo de loja no lote).
+- Reservas: Nutrien sai do varejo agricola -- AgFeed 09/12 -- aprovada no leitor r1; fora do teto de 9 (segunda pauta de saida de negocio, com Lululemon).
+- Reservas: Volkswagen 'bonus sprint' -- releases VW -- evidencia conferida; sem roteiro (terceira pauta de pessoas no lote).
+- Reservas: Lubrax/Flamengo, quem recomenda a marca no balcao -- Mercado&Consumo (Estadao Conteudo) -- sem roteiro; numeros sao meta; texto integral a reconferir se usada.
+- Reservas: Accenture demite CEO das Americas por justa causa -- 8-K SEC -- sem roteiro (tema sensivel, terceira pauta de pessoas); texto integral a reconferir se usada.
+- Descartadas: Nomura transfere estoque entre 37 lojas -- Exame 07/12 -- repete a tese de estoque entre lojas e canais de 04/12 (Centauro) sem diferenca suficiente na decisao; numeros de premiacao com fornecedor.
+- Descartadas: Globo encerra Cartola FC e Extra -- Metropoles/Exame -- mesma moral do Roteiro 9 (cortar linha) no lote; fim do Extra so em manchete; cobertura politizada.
+- Leitor independente: rodada 1 com 11 textos -> 7 sem erro grave (C01, C02, C03, C04, C07, C14, C12); 4 reprovados por erro grave (d): C06 troca (vale-compra poderia levar a recusar reembolso), C05 Vitru (regra de captacao poderia levar a cortar descontos), C11 Lululemon ('linha que menos vende' poderia levar a cortar linha lucrativa), C09 Renner (CPF sem permissao). Cortado o trecho causador e reescritos da ficha; rodada 2 com novo subagente (junto com C02, que ganhou 'por lei'): sem erro grave. Nenhum pendente.
+- Quantidade: 9 prontos = meta 9. Busca complementar nao necessaria.
+- Historico: publicacao nao confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: planalto.gov.br bloqueado por curl (lei lida por WebFetch, documento parcial); minuta da IN nao lida (roteiro nao usa detalhe dela); EC 141/2026 nao aberta (vigencia pela nota do eSocial lida em 01/12; nova tentativa por curl falhou); release do IGP-M de novembro no portal da FGV nao localizado (serie do BC). Duracoes sao estimativas.
+- Registro completo: apuracao/2026-12-10-apuracao.txt

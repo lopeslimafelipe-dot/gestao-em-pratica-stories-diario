@@ -1,0 +1,212 @@
+APURACAO -- ETAPA 2 -- 2026-12-10 (quinta-feira) -- Manual v4.1
+Rascunho: rascunhos/2026-12-10-rascunho.txt (commit 2880feb "Rascunho do dia 2026-12-10")
+Periodo coberto: 07/12/2026 a 10/12/2026. Execucao v1 (nao e reexecucao).
+IDs: C01-C16 = candidatas do rascunho (mesma numeracao do historico). D01-D46 = descartadas na Etapa 1 (fora da conta desta etapa).
+Fontes baixadas nesta execucao por curl (texto integral), salvo indicacao: Exame via wp-json; Lei 15.270 via WebFetch (documento parcial: a ferramenta limita citacoes literais a trechos curtos).
+
+======================================================================
+PAUTAS APROVADAS (PRONTOS)
+======================================================================
+
+----------------------------------------------------------------------
+C01 -- Lucro distribuido em dezembro: retencao de IR acima de R$ 50 mil/mes por socio; consulta da IN ate 13/12
+Fonte principal: Lei 15.270/2025 + aviso da Receita Federal (08/12/2026) | Area: tributos (efeito em caixa do socio)
+Fato central: desde 01/01/2026, lucros pagos por uma mesma PJ a uma mesma PF acima de R$ 50 mil no mes sofrem retencao de 10% sobre o total; Receita prorrogou ate 13/12 a consulta publica da minuta de IN que regulamenta o tema.
+Datas: publicacao do aviso 08/12/2026 | fato 08/12/2026 | por que agora: distribuicao de lucro concentrada em dezembro; consulta fecha 13/12.
+Obrigacao: ato -- Lei 15.270 de 26/11/2025 (lida, documento parcial) | vigencia: efeitos desde 01/01/2026 | prazo para cumprir: cada pagamento mensal (retencao na fonte) | prazo para informar: EFD-Reinf/DCTFWeb no mes seguinte (Fenacon, 28/10/2026; nao usado no roteiro) | minuta da IN: nao lida (roteiro nao usa detalhe dela).
+ A1. Retencao acima de R$ 50 mil/mes, mesma PJ para mesma PF | Lei 15.270 (art. 6o-A da Lei 9.250) -- https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm | 'fica sujeito à retenção na fonte do Imposto sobre a Renda das Pessoas Físicas à alíquota de 10%' | Acesso: documento parcial (WebFetch) | Origem: original | sustentada
+ A2. Soma dos pagamentos do mes | mesma fonte, §2o | 'deve ser recalculado de modo a considerar o total dos valores pagos, creditados, empregados ou entregues no mês.' | documento parcial | original | sustentada
+ A3. Excecao para lucros apurados ate 2025 | mesma fonte, §3o (resumo da ferramenta: resultados ate 2025, distribuicao aprovada ate 31/12/2025, pagos nos termos do ato) | documento parcial | original | sustentada para 'depende de quando o lucro foi apurado' (condicao geral; detalhe nao vai ao roteiro)
+ A4. Consulta prorrogada ate 13/12 | Receita Federal -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos | 'O prazo, inicialmente previsto para encerrar-se em 9 de dezembro de 2026, foi prorrogado até 13 de dezembro de 2026 (domingo).' | texto integral (curl) | original | sustentada
+ A5. Retencao vigente (nao suspensa) | Fiscoplan 30/11/2026 (via WebFetch): 'A lei já produz efeitos desde 1º de janeiro de 2026'; liminar do STF (ADIs 7912/7914, 26/12/2025) so prorrogou para 31/01/2026 o prazo de aprovacao dos lucros de 2025 | Fenacon 28/10/2026: liminar do TRF-4 vale so para as partes | documento parcial | reproducao/analise | sustentada como contexto (divergencia do rascunho resolvida)
+Limitacoes: Simples Nacional -- aplicacao da retencao e questionada (Fenacon); por isso o roteiro manda perguntar ao contador. Fenacon: 'Trocar as datas, porém, não elimina o imposto' -> roteiro NAO sugere parcelar abaixo de R$ 50 mil (a aplicacao preliminar do rascunho foi rejeitada por poder induzir erro: o imposto minimo anual pode alcancar o socio).
+Divergencias: resolvida -- 'liminar do STF' do trecho de busca nao suspende a retencao.
+Avaliacao RELEVANCIA: passa (decisao recorrente de dezembro, afeta caixa do socio). EVIDENCIA: sustentada. APLICACAO: perguntar ao contador antes de distribuir se havera retencao e de quanto -- proporcional; nao generica (data e decisao concretas). REPETICAO: sem pauta de dividendos nos 30 dias.
+FICHA: (1) dono/socio que pretende tirar o lucro do ano em dezembro. (2) Ha uma lei, em vigor desde janeiro, que faz a empresa descontar IR do lucro pago acima de certo valor no mes a um socio; a Receita ainda recebe sugestoes sobre a regulamentacao ate 13/12. (3) A empresa separa parte do lucro, recolhe a Receita, o socio recebe o resto. (4) Perguntar ao contador, antes de distribuir, se havera desconto e de quanto. (5) Nem todo pagamento tem desconto: depende de quanto cada socio recebe no mes e de quando o lucro foi apurado. (6) ALERTA.
+MAPA: 'Desde janeiro de 2026, uma lei obriga...' -> A1 | 'a empresa separa uma parte, paga à Receita...' -> A1 (retencao na fonte) | 'A Receita ainda está recebendo sugestões, até 13 de dezembro...' -> A4 | 'depende de quanto cada sócio recebe no mês e de quando o lucro foi apurado' -> A1, A2, A3 | abertura 'pode receber menos do que espera' -> A1 (possibilidade).
+LEITOR r1: (1) entendeu lei, desconto e consulta ate 13/12; (2) empresa separa, paga a Receita, socio recebe o resto; nem todo pagamento; (3) perguntar ao contador antes de distribuir; (4a) quer saber o valor-limite e o que e 'apurado'. Classificacao: sem erro grave (formato ALERTA dispensa a regra; pedido de mais informacao).
+DESTINO: PRONTO (Roteiro 1). Gravar e publicar ate 13/12.
+
+----------------------------------------------------------------------
+C02 -- C&A adota 5x2 em todas as lojas apos teste com lojas de controle
+Fonte principal: Exame (07/12 e 08/12/2026) | Area: pessoas (com operacoes)
+Fato central: a C&A passou as 345 lojas para 5x2 em 07/12, apos teste em 62 lojas; faltas -11,7% contra lojas de controle; custo operacional maior; domingo critico; escala por demanda de cada dia.
+Datas: publicacao 07/12 e 08/12/2026 | fato 07/12/2026 | por que agora: novas regras de jornada em 16/12.
+Obrigacao relacionada: EC 141/2026 (nao aberta; curl sem resposta em 01/12) | vigencia 16/12/2026 pela nota oficial do eSocial lida em 01/12/2026 ('Em 16 de dezembro de 2026 entra em vigor a Emenda Constitucional no 141/2026, que acabou com a escala 6x1'); nova tentativa de curl nesta execucao falhou (arquivo vazio). O roteiro so afirma a data de vigencia e o fim da escala 6x1, sem limites de horas.
+ A1. 5x2 em toda a rede; teste em 62 lojas | Exame -- https://exame.com/invest/mercados/ca-antecipa-fim-da-escala-6x1-e-adota-dois-dias-de-folga-em-todas-as-lojas/ | 'A mudança alcança as 345 unidades da varejista' / 'após um período de testes em 62 lojas' | texto integral (wp-json) | apuracao propria (dados da empresa) | sustentada
+ A2. Faltas -11,7% contra lojas de controle | mesma fonte | 'resultou em uma queda de 11,7% no absenteísmo [...] na comparação com lojas de controle' | texto integral | apuracao propria | sustentada (atribuida a empresa)
+ A3. Custo maior; lojas menores precisam de adaptacoes | mesma fonte | 'A C&A identificou aumento do custo operacional em razão da redução das horas disponíveis e melhor desempenho do modelo nas lojas de maior porte. As unidades menores ainda precisarão de adaptações.' | texto integral | sustentada
+ A4. Domingo critico | mesma fonte (fala do CEO, out/2026) | '"Por conta da escala 5x2, o domingo é onde é mais impactado. Vem cada vez mais fluxo e você tem um número de pessoas menor' | texto integral | sustentada
+ A5. Escala pela demanda de cada dia | Exame 08/12 -- https://exame.com/invest/mercados/por-que-a-ca-antecipou-a-escala-5x2-antes-do-natal-apos-vender-r-24-bi-no-fim-de-2025/ | 'a C&A adotou uma ferramenta de planejamento que distribui as escalas dos funcionários conforme a demanda de cada dia da semana' | texto integral (wp-json) | sustentada
+ A6. Fim da 6x1 em 16/12 | eSocial (gov.br) -- nota lida em 01/12/2026 (ver apuracao de 01/12) | sustentada (registro de evidencia existente)
+Limitacoes: indicadores da propria empresa; desenho do controle nao divulgado; E-NPS cortado.
+Avaliacao: RELEVANCIA passa (prazo em 6 dias + dado medido). APLICACAO: montar a escala pelo movimento por dia, comecando pelo domingo -- especifica, ressalva das lojas menores dita. REPETICAO: Diferenca relevante em relacao a 17/11 'Faltam 29 dias' (mesma decisao de montar escala, mas sem dado): aqui ha resultado medido de teste com controle, o ponto critico (domingo) e prazo a 6 dias. 01/12 e 02/12 tratavam de obrigacao cadastral e calculo.
+FICHA: (1) varejista que ainda usa 6x1. (2) A C&A pos todas as lojas em 5x2 apos teste. (3) Com dois dias de folga sobram menos horas; faltas cairam, custo subiu; domingo tem mais movimento e menos gente; a C&A distribui a escala pelo movimento de cada dia. (4) Montar a escala pelo movimento de cada dia, comecando pelo domingo, antes de 16/12. (5) Em loja menor o modelo ainda precisa de ajuste. (6) EXPLICACAO.
+MAPA: '...deixa de valer por lei em 16 de dezembro' -> A6 | 'A C&A já passou todas as lojas...' -> A1 | 'as faltas caíram 11,7%...lojas que não mudaram' -> A2 | 'o custo subiu, porque sobram menos horas' -> A3 | 'domingo...' -> A4 | 'montar a escala conforme o movimento de cada dia' -> A5 | 'Nas lojas menores...ajustes' -> A3.
+LEITOR r1: entendeu fato, mecanismo e acao; (4a) nao sabia se a mudanca era lei ou escolha da C&A. Classificacao: sugestao (fato e acao corretos); ainda assim acrescentado 'por lei' e retestado. r2: entendeu; (4a) pedidos de como medir movimento -> sugestao. Sem erro grave.
+DESTINO: PRONTO (Roteiro 2). Gravar ate 15/12.
+
+----------------------------------------------------------------------
+C06 -- Troca de presente pos-Natal como primeira visita de cliente novo (VTEX compra a Troquecommerce)
+Fonte principal: Mercado&Consumo (artigo, 08/12) + Startups (09/12) | Area: clientes
+Fato central: VTEX comprou a Troquecommerce (trocas e devolucoes); artigo propoe tratar a troca na loja como venda e pedir contato com permissao.
+Datas: publicacao 08/12 e 09/12/2026 | fato: aquisicao anunciada no periodo | por que agora: trocas a partir de 26/12.
+ A1. Aquisicao | Startups -- https://startups.com.br/negocios/ma/vtex-retoma-aquisicoes-com-compra-da-troquecommerce-para-reforcar-o-pos-venda/ | 'A VTEX, plataforma de tecnologia para comércio digital, anunciou a aquisição da Troquecommerce, startup de Blumenau (SC) especializada na gestão de trocas e devoluções no e-commerce.' | texto integral | reproducao de comunicado com apuracao | sustentada
+ A2. Quem troca e cliente novo | Mercado&Consumo (Stefano Willig) -- https://mercadoeconsumo.com.br/08/12/2026/artigos/a-troca-de-presente-e-a-primeira-visita-de-um-cliente-novo/ | 'É um cliente novo que você não precisou atrair.' | texto integral | opiniao do autor | sustentada como proposta atribuida
+ A3. Pratica: vendedor sugere peca e pede contato; escala de experientes de 26/12 ao inicio de janeiro | mesma fonte | 'sugere que ela prove o G antes de levar, mostra uma calça' / 'Posso salvar seu contato?' / 'Escala reforçada: deixar os vendedores experientes no balcão de trocas entre os dias 26 de dezembro e o início de janeiro.' | sustentada
+ A4. Contato so com permissao; anotar origem | mesma fonte | 'Cadastro nunca pode ser condição para trocar: pergunte e aceite o não. Registre que a pessoa autorizou o contato. Anote também a origem da visita' | sustentada
+ A5. Mensagem em janeiro | mesma fonte | 'A primeira conversa depois da troca precisa ser pessoal e útil. Janeiro...' | sustentada
+Acessorias cortadas: vale-compra no lugar do reembolso (leitor r1: poderia levar a recusar reembolso); regra do CDC (Idec: 'a loja não é obrigada a realizar a troca') -- nao necessaria a decisao.
+Limitacoes: autor e CEO de software de varejo; pratica sem dado de resultado.
+Avaliacao: RELEVANCIA passa (data exata, area clientes). APLICACAO: combinar quem atende trocas e como pedir contato -- especifica. REPETICAO: Diferenca relevante em relacao a 12/11 'A garantia vende mais que o desconto' (politica de troca como argumento de conversao): aqui a troca pos-Natal e momento de captar cliente novo.
+FICHA: (1) lojista que vai receber trocas depois do Natal. (2) VTEX comprou empresa de trocas; artigo propoe tratar a troca como venda. (3) vendedor experiente no balcao sugere peca e pede, com permissao, o contato; anota que veio por troca; loja chama em janeiro. (4) antes de 26/12 combinar quem atende e como pedir contato. (5) contato so com permissao. (6) EXPLICACAO.
+MAPA (versao final): 'A VTEX...comprou a Troquecommerce...' -> A1 | 'propõe tratar a troca como uma venda' -> A2 | 'vendedor experiente...sugere uma peça...pergunta se pode salvar o contato' -> A3 | 'Imagine uma cliente...' -> exemplo didatico baseado em A3/A4/A5 | 'se ela autoriza...anota...que ela veio por uma troca...chamá-la em janeiro' -> A4, A5 | 'antes de 26 de dezembro' -> A3.
+LEITOR r1: entendeu; (4a) 'o vale-compra no lugar do reembolso: posso passar a oferecer só vale-compra e recusar reembolso'. Classificacao: ERRO GRAVE (d). Corte do vale-compra (nao essencial), reescrita da ficha. r2: entendeu fato, mecanismo e acao; (4a) pedidos de mais detalhe e da razao da data -> sugestoes ('Como as trocas começam logo depois do Natal' ja explica). Sem erro grave.
+DESTINO: PRONTO (Roteiro 3). Gravar ate 24/12.
+
+----------------------------------------------------------------------
+C04 -- Liquidacao da BMP: empresas que usam fintechs apoiadas nela podem ficar sem conta
+Fonte principal: Finsiders Brasil (08/12/2026) | Area: caixa
+Fato central: BC liquidou SCD e SCMEPP do grupo BMP em 04/12; quem contrata Banking as a Service pode perder a operacao; valores retidos por meses.
+Datas: publicacao 08/12/2026 | fato 04/12/2026 | desdobramento: busca de 10/12 nao encontrou comunicado do liquidante com prazo de devolucao.
+ A1. Liquidacao em 04/12 pelo BC | Finsiders -- https://finsidersbrasil.com.br/reportagem-exclusiva-fintechs/liquidacao-da-bmp-deixa-empresas-sem-provedor-retem-milhoes-e-expoe-riscos-do-baas/ | 'A liquidação da BMP pelo Banco Central ( BC ), na última sexta-feira (4)' | texto integral (curl) | apuracao propria | sustentada
+ A2. BMP fornecia infraestrutura de contas (BaaS) | mesma fonte | 'Ambas as fintechs de crédito tinham um papel central no oferecimento de infraestrutura de BaaS.' | sustentada; busca (trecho, so descoberta): 'fornecia contas e meios de pagamento para startups financeiras'
+ A3. Empresas com BaaS podem perder a operacao | mesma fonte | 'Empresas que contratam Banking as a Service ( BaaS ) podem perder a operação financeira de um dia para o outro' | sustentada
+ A4. Valores retidos por meses (advogado) | mesma fonte | '"São milhões de reais retidos, que só devem ser liberados em meses, ou mesmo em mais de um ano", diz Thomaz.' | sustentada (atribuida)
+ A5. Provedor visivel ao cliente final (nova norma) | mesma fonte | 'a norma exige que o provedor apareça de forma visível para o cliente final' | sustentada (base da verificacao)
+Limitacoes: retencao atinge fintechs que operavam com a BMP e seus clientes; nao toda PME. 'Pix' sustentado no mesmo texto (intertitulo 'Conta, cartão e Pix podem parar?').
+Divergencias: aberta e acessoria -- ~800 clientes (BMP) x 450 tomadores (BC); nenhum numero usado.
+Avaliacao: RELEVANCIA passa. APLICACAO: perguntar qual instituicao esta por tras da conta -- proporcional, apoiada na nova norma. REPETICAO: sem precedente.
+FICHA: (1) empresa que recebe por conta digital de fintech. (2) BC liquidou a BMP, que dava estrutura de contas a outras financeiras. (3) app com marca da fintech, conta rodando em outra instituicao; se esta fecha, a fintech fica sem conta; valores podem ficar retidos meses. (4) perguntar qual instituicao esta por tras da conta. (5) nenhuma. (6) EXPLICACAO.
+MAPA: 'No dia 4 de dezembro, o Banco Central decretou a liquidação...' -> A1 | 'que fornecia contas e Pix para outras empresas financeiras' -> A2 | 'o aplicativo mostra a marca...outra instituição' -> A2, A5 | 'a fintech pode ficar sem conta para oferecer' -> A3 | 'há valores retidos que só devem ser liberados em meses' -> A4 | pergunta final -> A5.
+LEITOR r1: entendeu fato e mecanismo; acao: perguntar qual instituicao esta por tras e se e do grupo BMP; (4a) nao sabe se o dinheiro dele esta retido. Classificacao: sugestao (pedido de mais informacao). Sem erro grave.
+DESTINO: PRONTO (Roteiro 4). Antes de gravar, conferir se o liquidante divulgou prazo.
+
+----------------------------------------------------------------------
+C03 -- IGP-M acumula 6,26% em 12 meses ate novembro; inflacao ao consumidor menor
+Fonte principal: serie oficial do BC (SGS 189, dado da FGV) + FGV Ibre | Area: caixa (contratos e aluguel)
+Datas: dado de novembro/2026 (consulta em 10/12) | por que agora: renovacoes de dezembro a fevereiro.
+ A1. IGP-M 12 meses ate nov = 6,26% | BC SGS 189 -- https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados/ultimos/13?formato=json | meses dez/25 a nov/26: -0.01, 0.41, -0.73, 0.52, 2.73, 0.84, -0.50, -1.16, -0.22, 1.57, 1.47, 1.24 -> produto = 6,2646% | texto integral (API) | original (serie oficial) + calculo proprio | sustentada
+ A2. Inflacao ao consumidor (FGV) menor | FGV Ibre -- https://portalibre.fgv.br/node/13822 | 'O IPC-S da primeira quadrissemana de dezembro de 2026 subiu 0,66% e acumula alta de 4,74% nos últimos 12 meses.' | texto integral | original | sustentada. Apoio: IPCA 12 meses ate out = 4,63 (BC SGS 13522, texto integral).
+ A3. Reajuste pelo indice do contrato no aniversario; troca de indice depende de acordo | conhecimento contratual geral; rascunho (limitacao: 'troca de indice depende de negociacao') | sem fonte especifica -> frase de funcionamento, nao fato noticioso; mantida como explicacao do mecanismo.
+Limitacoes: IGP oscila (ja teve deflacao em 2026); para locador o sinal e oposto; IPCA de novembro sai 11/12 (nao usado).
+Divergencias: resolvida -- comparacao de periodos diferentes evitada (roteiro nao da numero do IPCA; IPC-S cobre ate inicio de dezembro).
+Avaliacao: RELEVANCIA passa. APLICACAO: conferir indice e aniversario de cada contrato -- especifica. REPETICAO: IGP-M de outubro em 03/11 (fora de 30 dias); 13/11 'A regua errada do reajuste' tratava de IPCA e reajuste de preco. Sem repeticao.
+FICHA: (1) quem aluga loja/escritorio com contrato pelo IGP-M. (2) IGP-M subiu 6,26% em 12 meses, mais que a inflacao ao consumidor. (3) no aniversario o aluguel sobe pelo indice do contrato. (4) conferir indice e aniversario de cada contrato. (5) troca de indice so com acordo das duas partes, antes da data. (6) EXPLICACAO.
+MAPA: 'Pelos dados da FGV divulgados pelo BC, o IGP-M subiu 6,26%...' -> A1 | 'A inflação ao consumidor, também medida pela FGV, subiu menos' -> A2 | 'no mês de aniversário...índice escrito nele' -> A3 | 'Imagine um contrato...' -> exemplo didatico | 'só vale se as duas partes concordarem' -> A3.
+LEITOR r1: entendeu; (4a) queria o numero da inflacao e o prazo da conversa -> sugestao. Sem erro grave.
+DESTINO: PRONTO (Roteiro 5). Gravar ate 28/12.
+
+----------------------------------------------------------------------
+C07 -- Golpe das avaliacoes de 1 estrela no Google com cobranca para apagar
+Fonte principal: pagina de ajuda do Google + Exame (07/12/2026, com Inc.) | Area: clientes (reputacao)
+ A1. Mecanica do golpe | Exame -- https://exame.com/carreira/uma-estrela-por-us-100-o-golpe-das-avaliacoes-falsas-no-google-e-como-reagir-em-2-passos/ | 'Os criminosos publicam alguns comentários negativos, derrubam a nota da empresa e, em seguida, mandam uma mensagem privada oferecendo a remoção em troca de pagamento.' | texto integral (wp-json) | reproducao de Inc. | sustentada (atribuida)
+ A2. Google tem pagina de denuncia e orienta nao pagar | Google -- https://support.google.com/business/answer/16404809?hl=pt-BR | 'Não interaja com pessoas mal-intencionadas nem faça pagamentos a elas. Isso pode incentivar novas tentativas de golpe e não garante a remoção das avaliações.' | texto integral (curl) | original | sustentada
+ A3. Guardar a cobranca e anexar | Exame | 'A mensagem de cobrança, com remetente e horário, deve ser guardada e anexada ao pedido de remoção.' ; Google: 'Use o formulário para informar sobre todas as comunicações relevantes' | sustentada
+Limitacoes: casos e valores dos EUA (US$ 100 cortado); sem dado de frequencia no Brasil.
+Avaliacao: RELEVANCIA passa (fim de ano, busca local). APLICACAO: definir responsavel pelas avaliacoes que conhece o formulario. REPETICAO: sem precedente.
+FICHA: (1) negocio com perfil no Google. (2) golpe: notas de 1 estrela e cobranca para apagar. (3) criminoso publica, derruba nota, cobra; Google recebe denuncia por formulario; pagar nao garante remocao. (4) definir quem acompanha e sabe denunciar. (5) nenhuma. (6) EXPLICACAO.
+MAPA: 'A Exame, com informações da revista americana Inc....' -> A1 | 'O Google tem uma página própria...orienta não negociar nem pagar, porque pagar não garante...' -> A2 | 'Imagine uma pizzaria...' -> exemplo didatico; 'guardar a mensagem, com remetente e horário, e anexar' -> A3.
+LEITOR r1: entendeu; (4a) queria o caminho do formulario -> sugestao. Sem erro grave.
+DESTINO: PRONTO (Roteiro 6).
+
+----------------------------------------------------------------------
+C14 -- Spotify corta ~5% depois de cortar terceirizados, vagas, imoveis, software e fornecedores
+Fonte principal: carta dos co-CEOs (09/12/2026) | Area: pessoas (com custos)
+ A1. ~5%, ~400 pessoas | Spotify -- https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/ | 'saying goodbye to approximately 5% of our workforce, around 400 colleagues.' | texto integral (curl) | original | sustentada
+ A2. Ordem dos cortes e efeito | mesma fonte | 'Earlier this year, we reduced contractors, closed a number of open roles and found savings in real estate, software and vendors, all of which means fewer colleagues were impacted today.' | sustentada
+ A3. Dois co-CEOs | mesma fonte | 'starting with the two of us' | sustentada
+Limitacoes: imprensa associou o corte a IA; a carta nao fala em IA -- nao atribuido. Separacao LTeam/ETeam cortada (segunda ideia).
+Avaliacao: APLICACAO: listar o que reduzir antes de chegar as pessoas -- especifica. REPETICAO: Diferenca relevante em relacao a 25/11 'Lucro recorde, corte no mesmo mes' e 18/11 'Cortar com o caixa cheio': aqui a decisao e a ordem dos cortes, documentada pela fonte; a moral 'corta porque esta bem' nao foi usada.
+FICHA: (1) dono que precisa cortar custos. (2) Spotify demitiu cerca de 5% e diz que antes cortou outros custos. (3) primeiro terceirizados, vagas abertas, imoveis, software, fornecedores; depois pessoas. (4) listar o que reduzir antes de chegar as pessoas. (5) nenhuma. (6) EXPLICACAO.
+MAPA: 'O Spotify anunciou a saída de cerca de 5%...' -> A1 | 'os dois presidentes escreveram que, antes disso...' -> A2, A3 | 'por isso menos funcionários foram atingidos' -> A2 (atribuido: 'Segundo eles') | 'Imagine uma agência...' -> exemplo didatico.
+LEITOR r1: entendeu; (4a) 'nao diz se e para nunca demitir' -> sugestao. Sem erro grave.
+DESTINO: PRONTO (Roteiro 7).
+
+----------------------------------------------------------------------
+C05 -- Vitru reduz a inadimplencia de 10% para 7% da receita com mais formas de pagamento
+Fonte principal: NeoFeed (07/12/2026) | Area: caixa
+ A1. 10% em 2025 -> 7% nos 9M26 | NeoFeed -- https://neofeed.com.br/negocios/a-licao-da-vitru-educacao-para-nao-ficar-de-recuperacao-financeira/ | 'A inadimplência, que no ano passado chegou a 10% da receita líquida da companhia, baixou para 7% nos primeiros nove meses de 2026.' | texto integral (curl) | apuracao propria | sustentada
+ A2. Pagamento digital e dois cartoes (fala da CFO) | mesma fonte | '"Trouxemos alternativas mais ágeis de pagamento, com opções digitais, e passamos a dar mais flexibilidade, como permitir dois cartões.' | sustentada
+ A3. Outras medidas simultaneas (captacao mais rigorosa, acao de recuperacao no 3T) | mesma fonte | 'Outro ponto foi ser mais rigoroso no processo de captação' / 'com uma ação mais agressiva para recuperação deste crédito' | sustentada -> base de 'o resultado é do conjunto'
+ A4. Faculdades a distancia | mesma fonte | 'O raciocínio está no tamanho da base de alunos da Vitru, todos voltados a ensino à distância (EAD) e semipresencial.' | sustentada
+Limitacoes: nao se sabe quanto veio de cada medida; desconto tem custo.
+Avaliacao: APLICACAO: perguntar aos atrasados qual forma de pagamento gostariam de usar -- especifica. REPETICAO: Diferenca relevante em relacao a 23/11 'Quem financia o calote' (indice macro): caso com tatica de cobranca.
+FICHA: (1) empresa que recebe mensalidade. (2) Vitru reduziu inadimplencia. (3) quem quer pagar mas esbarra no limite do cartao ou na falta de opcao encontra outro caminho. (4) perguntar aos atrasados que forma de pagamento usariam. (5) resultado e do conjunto de medidas. (6) EXPLICACAO.
+MAPA (final): 'a inadimplência caiu de 10%...para 7%' -> A1 | 'aceitar mais formas de pagamento digital e deixou o aluno pagar com dois cartões' -> A2 | 'quem quer pagar, mas esbarra...' -> interpretacao do mecanismo (anunciada como possibilidade na abertura) | 'Imagine uma escola de idiomas...' -> exemplo didatico | 'fez outras mudanças ao mesmo tempo' -> A3.
+LEITOR r1: (4a) 'passou a contar como aluno só quem faz provas e paga a primeira mensalidade cheia' poderia levar a cortar descontos. Classificacao: ERRO GRAVE (c/d). Corte da regra de captacao (nao essencial), reescrita da ficha. r2: entendeu; (4a) 'o resultado é do conjunto' reduz a forca -> sugestao (e a ressalva da ficha). Sem erro grave.
+DESTINO: PRONTO (Roteiro 8).
+
+----------------------------------------------------------------------
+C11 -- Lululemon sai de calcados no 1o semestre de 2027
+Fonte principal: release do 3T (08/12/2026) | Area: estrategia (portfolio)
+ A1. Saida e prazo | Lululemon -- https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350 | 'The Company plans to exit the footwear category and intends to cease selling footwear products in the first half of 2027.' | texto integral (curl) | original | sustentada
+ A2. Custo da saida | mesma fonte | 'certain inventory provisions, asset impairments, and employee severance costs in the fourth quarter of 2026 totaling approximately $30 million to $35 million' | sustentada
+ A3. Receita -9% no trimestre | mesma fonte | 'Net revenue decreased 9% to $2.3 billion' | sustentada
+Cortado: fala da CEO ('assortment got too broad', so via CNBC/WebFetch).
+Avaliacao: APLICACAO: escolher a linha que menos da lucro e calcular o custo de sair -- especifica; nao presume que sair compensa. REPETICAO: Diferenca relevante em relacao a 23/11 'Fechar uma fabrica para crescer': decisao de portfolio de produto.
+FICHA: (1) dono com varias linhas de produto. (2) Lululemon vai parar de vender calcados. (3) sair tem custo: estoque que perde valor, investimento baixado, indenizacoes; compara-se lucro da linha com custo de manter e de sair. (4) escolher a linha de menor lucro e calcular o custo de sair. (5) sair so compensa se o ganho superar o custo de parar. (6) EXPLICACAO.
+MAPA (final): 'vai parar de vender calçados no primeiro semestre de 2027' -> A1 | 'a receita caiu 9%' -> A3 | 'sair também tem custo: estoque..., investimentos..., indenizações' -> A2 | 'Imagine uma loja de roupas...' -> exemplo didatico.
+LEITOR r1: (4a) 'Escolha a linha que menos vende' -- ambiguo, poderia cortar linha lucrativa. Classificacao: ERRO GRAVE (d). Reescrito da ficha ('menos dá lucro'). r2: entendeu e faria a conta; (4a) pedidos de detalhe da conta -> sugestao. Sem erro grave.
+DESTINO: PRONTO (Roteiro 9).
+
+======================================================================
+APROVADAS SEM ROTEIRO NO TETO (RESERVAS)
+======================================================================
+C09 -- Renner: primeira loja na cidade aumenta 10-20% o online; custo por cliente novo da loja (Mercado&Consumo 09-10/12). Evidencia: fala da VP reproduzida (texto integral, comunicado) e metodo do artigo (texto integral: 'Basta dividir o custo de ocupação da loja pelo número de clientes novos identificados no período'). Leitor r1: ERRO GRAVE (d) -- CPF sem permissao no exemplo; reescrito; r2 sem erro grave. Destino: reserva (fora do teto de 9; terceira pauta de loja no lote). Repeticao: diferenca registrada no rascunho (07/12 Google Ads; 04/12 Centauro).
+C12 -- Nutrien encerra varejo agricola no Brasil (AgFeed 09/12, texto integral: confirmacao, R$ 1,5 bi em 2022, fala do CEO no Investor Day). Leitor r1 sem erro grave. Destino: reserva (segunda pauta de saida de negocio no lote, com Lululemon).
+C15 -- Volkswagen 'bonus sprint' de saida voluntaria (releases VW, texto integral: 'up to an additional EUR 50,000 gross' ate 28/02/2027; portal confidencial; dupla voluntariedade). Sem roteiro: terceira pauta de pessoas. Destino: reserva.
+C08 -- Lubrax/Flamengo: quem escolhe a marca e o balconista/mecanico (Mercado&Consumo/Estadao Conteudo). Evidencia do rascunho nao reconferida nesta etapa (reconferir se usada); numeros sao meta. Destino: reserva.
+C16 -- Accenture demite CEO das Americas por justa causa (8-K SEC). Evidencia do rascunho (original) nao reconferida nesta etapa; tema sensivel; terceira pauta de pessoas. Destino: reserva.
+
+======================================================================
+DESCARTADAS NESTA ETAPA
+======================================================================
+C10 -- Nomura (37 lojas) transfere estoque entre lojas -- Exame 07/12 -- repete a tese de usar estoque de outra loja/canal para nao perder venda (04/12 Centauro) sem diferenca suficiente na decisao; numeros declarados em premiacao com fornecedor interessado.
+C13 -- Globo encerra Cartola FC e Extra -- Metropoles/Exame (nota reproduzida) -- mesma moral do Roteiro 9 (cortar linha/produto) no mesmo lote; fim do Extra so em manchete; cobertura politizada.
+
+======================================================================
+LEITOR INDEPENDENTE -- REGISTRO
+======================================================================
+Rodada 1 (subagente modelo menor, so titulos e textos, 11 roteiros): erro grave em C06, C05, C11, C09 (todos tipo d: segunda leitura que muda a acao); demais sem erro grave (respostas resumidas nas pautas acima).
+Rodada 2 (NOVO subagente, 5 textos: C02 ajustado, C06, C05, C11, C09 reescritos): todos entenderam fato, mecanismo e acao; apenas pedidos de mais detalhe. Sem erro grave.
+Textos da rodada 1 dos reescritos: ver anexo ao fim.
+
+======================================================================
+HISTORICO DE STATUS
+======================================================================
+C01 aprovada (R1) | C02 aprovada (R2) | C06 aprovada (R3) | C04 aprovada (R4) | C03 aprovada (R5) | C07 aprovada (R6) | C14 aprovada (R7) | C05 aprovada (R8) | C11 aprovada (R9)
+C09, C12, C15, C08, C16 candidata (reserva)
+C10, C13 descartada
+gravacao/publicacao: nao confirmada (confirmacoes.txt sem registros).
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao realizada: 9 prontos (>= 7). WebSearch desta etapa: 2 (desdobramentos BMP e IN de dividendos).
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Encontrados triados (Etapa 1, fora da conta): 54.
+Avaliadas nesta etapa: 16 = prontos 9 + pendentes 0 + reservas 5 + descartadas 2. (9+0+5+2=16) -- confere com o tsv (linhas 2026-12-10-C01..C16) e com o resumo.
+Descartadas na Etapa 1 (D01-D46): 46, mantidas no historico, fora desta conta.
+
+======================================================================
+ANEXO -- TEXTOS DA RODADA 1 (versoes substituidas)
+======================================================================
+
+C02 r1 -- A escala que começa pelo domingo
+"Se a sua loja ainda trabalha com seis dias de trabalho e um de folga, a regra muda em 16 de dezembro, quando começa a valer o fim dessa escala. A C&A passou todas as lojas para dois dias de folga depois de um teste. Segundo a empresa, nas lojas do teste 🟡`as faltas caíram 11,7%`🟡 em comparação com lojas que não mudaram, mas o custo subiu, porque sobram menos horas de trabalho. O dia mais difícil é o domingo, quando o movimento cresce e há menos gente na loja. A saída da C&A foi montar a escala conforme o movimento de cada dia. Nas lojas menores, segundo a empresa, o modelo ainda precisa de ajustes. Antes de 16 de dezembro, 🟡`monte a escala pelo movimento de cada dia, começando pelo domingo`🟡."
+
+C06 r1 -- A troca que traz cliente novo
+"Quem entra na sua loja para trocar um presente depois do Natal pode estar entrando ali pela primeira vez. A VTEX, empresa de tecnologia para lojas virtuais, comprou a Troquecommerce, especializada em trocas e devoluções, e destacou o vale-compra no lugar do reembolso como forma de manter o cliente. Para a loja física, um artigo do site Mercado&Consumo propõe tratar a troca como uma venda: alguém experiente no balcão, a sugestão de uma peça que combina e um pedido de contato. Imagine uma cliente que veio trocar o tamanho de uma camisa: se o vendedor pede o telefone e anota que ela veio por uma troca, dá para chamá-la em janeiro. O contato só pode ser salvo com a permissão dela. 🟡`Antes de 26 de dezembro, combine quem atende as trocas e como pedir o contato`🟡."
+
+C05 (Vitru) r1 -- Dois cartões para pagar a mensalidade
+"Se a sua empresa recebe por mensalidade, facilitar o pagamento pode reduzir o atraso. A Vitru, grupo de faculdades a distância, contou ao NeoFeed que 🟡`a inadimplência caiu de 10% da receita em 2025 para 7%`🟡 nos nove primeiros meses de 2026. Segundo a diretora financeira, a empresa passou a aceitar mais formas de pagamento digital e permitiu pagar com dois cartões. Também passou a contar como aluno só quem faz provas e paga a primeira mensalidade cheia, sem desconto. Imagine uma escola de idiomas em que o aluno quer pagar, mas o limite de um cartão não cobre a parcela: com dois cartões, o pagamento passa. As mudanças vieram juntas, então o resultado é do conjunto. 🟡`Confira quais formas de pagamento o seu cliente pede e você ainda não aceita`🟡."
+
+C11 r1 -- Sair da linha que não ganha
+"Uma linha de produtos que vende pouco pode estar tomando dinheiro e atenção da sua empresa. A Lululemon, marca americana de roupas esportivas, anunciou que vai parar de vender calçados no primeiro semestre de 2027. A decisão veio junto com o resultado do trimestre, em que 🟡`a receita caiu 9%`🟡. Segundo a empresa, sair também tem custo: estoque que perde valor, investimentos que deixam de valer e indenizações a funcionários. Imagine uma loja de roupas que também vende acessórios que encalham: a pergunta é quanto custa continuar com eles e quanto custa parar, incluindo o estoque que vai sair com desconto. 🟡`Escolha a linha que menos vende e calcule quanto custaria sair dela`🟡."
+
+C09 r1 -- Quanto custa o cliente que entra na loja
+"A sua loja física pode estar trazendo clientes que depois compram pelo seu site. A Renner, rede de moda, disse que 🟡`a primeira loja numa cidade aumenta entre 10% e 20% as vendas online ali`🟡. Um artigo do site Mercado&Consumo propõe uma conta para enxergar o valor da loja: divida o custo de ocupação, como aluguel e encargos, pelo número de clientes novos identificados no período. Depois compare com quanto você paga para conquistar um cliente pelo Instagram ou pelo Google. Imagine uma loja que pede o CPF de quem compra pela primeira vez: no fim do mês, ela sabe quantos clientes novos o aluguel trouxe. Para isso, a loja precisa registrar quem é cliente novo. 🟡`Antes de renovar o aluguel, calcule quanto custa cada cliente novo da sua loja`🟡."
