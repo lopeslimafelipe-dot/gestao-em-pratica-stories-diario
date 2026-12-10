@@ -68,3 +68,21 @@ Itens aqui passaram por apuracao, mas nao tinham gancho atual no dia. So voltam 
 - Achado: produtividade total dos fatores da industria acumulou queda de 10,2% entre 2000 e 2024; eficiencia e inovacao renderiam US$ 385,6 bi.
 - Limitacoes: entidade setorial defendendo agenda; original nao lido.
 - Possivel aplicacao: pauta de produtividade (area subrepresentada) quando houver gancho, por exemplo a jornada de 40h em 2027.
+
+## 2026-12-10 -- FDC/Dartz: gestores atribuem problemas da Geracao Z ao perfil; jovens apontam integracao e plano de carreira
+- Fonte: FDC / Seja Relevante, 08/12/2026 -- https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/ (texto integral via wp-json).
+- Achados: jovens atribuem dificuldades ao contexto organizacional; gestores, a disposicoes individuais. 47,1% dos jovens citam falta de clareza do plano de carreira; 33,3% nao receberam treinamento de integracao; 51% preferem feedback mensal estruturado; 5,9% exigem 100% remoto.
+- Limitacoes: duas amostras de 51 respondentes (recrutamento nao informado, provavelmente conveniencia); Dartz e recrutadora (interesse comercial); opiniao declarada; o proprio texto diz que nao permite relacao causal. Divergencia aberta no dado acessorio LCA/Caged (12 x 24 meses).
+- Possivel aplicacao: revisar a integracao dos primeiros 90 dias e escrever criterios de promocao antes de concluir que 'o jovem nao para'. Voltar so com gancho (contratacoes de inicio de ano) e evitar repetir 03/12 (Michael Page).
+
+## 2026-12-10 -- GV-executivo (Ranoya): 'Como calibrar as decisoes de automacao e preservar a qualidade da relacao com clientes'
+- Fonte: GV-executivo v.25 n.4, 2026 -- https://periodicos.fgv.br/gvexecutivo/article/view/97305 (PDF, texto integral via pypdf; noticia da FGV em 07/12/2026).
+- Achado: matriz diagnostica para decidir em que pontos da jornada automatizar e quando acionar atendimento humano como mecanismo de confianca e reparo; empresas medem custo, tempo e conversao, mas nao a erosao de confianca.
+- Limitacoes: artigo conceitual e propositivo, 'sem pretensão de constituir uma escala validada'; sem dados.
+- Possivel aplicacao: quando houver fato de atendimento automatizado (chatbot, WhatsApp com IA), definir onde manter humano (reclamacao, excecao, recuperacao de servico).
+
+## 2026-12-10 -- Robert Half: Guia Salarial 2027
+- Fonte: reproducao de release em viva.com.br, 04/11/2026 (texto integral).
+- Achados: 50% das empresas ja pagam acima do orcamento inicial para contratar; 51% dos gestores esperam ampliar o orcamento de remuneracao em 2027; 41% pagam mais por IA generativa. Amostra: 500 gestores e 1.000 profissionais.
+- Limitacoes: interesse comercial (recrutamento); cargos qualificados e grandes empresas; materia diverge entre 67% e 50%.
+- Possivel aplicacao: orcamento de 2027 para cargos criticos com aumento seletivo em vez de linear (cuidado com repeticao de Michael Page 03/12).
