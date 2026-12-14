@@ -1,0 +1,84 @@
+PAUTA -- 2026-12-14 (periodo coberto: 10/12 a 14/12)
+Assunto: Fim da escala 6x1: a jornada cai para 42h a partir de 16/12 -- a hora do seu funcionario ficou ~4,8% mais cara e a escala precisa ser redesenhada
+Data do fato: 16/12/2026 (vigencia da 1a etapa, 44h -> 42h) / 11/12/2026 (Portaria MTE 2.184) | Situacao em 2026-12-14: DESDOBRAMENTO -- o STF julga, em sessao virtual extraordinaria, o MERITO de quatro acoes (ADIs) sobre a regra de transicao, das 9h de 14/12 as 23h59 de 15/12 (sao necessarios 6 votos; antes da suspensao em novembro, o placar estava 4 x 0 pela manutencao da liminar do relator). Em 11/12 a Procuradoria-Geral da Republica se manifestou a favor de ADIAR a primeira etapa (nova data a ser fixada por decreto), mantendo as 40h para 16/12/2027. Ate a publicacao deste briefing NAO ha resultado: o prazo de 16/12 segue valido enquanto nao houver decisao em contrario. CONFERIR O RESULTADO DO STF ANTES DE GRAVAR.
+Score final: 33/35 (Frescor 5/5, Relevancia do protagonista 4/5, Gravidade 5/5, Polemica adjacente 5/5, Volume de cobertura 5/5, Clareza do angulo 4/5, Identificacao com audiencia 5/5) -- mantido do rascunho; o julgamento marcado para 14-15/12 reforca o Frescor.
+
+Fato central verificado:
+- A Emenda Constitucional 141/2026, promulgada em 16/10/2026, poe fim a escala 6x1. Calendario: ate 15/12/2026, 44h semanais; de 16/12/2026 a 15/12/2027, 42h; a partir de 16/12/2027, 40h. Dois dias de descanso semanal remunerado, sem reducao de salario (Agencia Brasil; IstoE Dinheiro; TV Sim Brasil).
+- E a primeira reducao do limite semanal desde a Constituicao de 1988, que baixou o teto de 48h para 44h (TV Sim Brasil).
+- Atinge cerca de 14,8 milhoes de trabalhadores que hoje cumprem 6x1, segundo o governo federal (TV Sim Brasil).
+- Regra transitoria (liminar do relator no STF, novembro/2026): se nao houver acordo ou convencao coletiva ate 15/12/2026, as 42h podem ser distribuidas em 5 dias de ate 8h24; os 24 minutos alem da 8a hora NAO contam como hora extra. Vale ate 15/12/2027. Sindicatos e empresas tem 90 dias a partir de 16/12 para renegociar instrumentos coletivos existentes (Central do Varejo; Mix Vale; SBT News).
+- Divisor do salario-hora: cai de 220 para 210 na jornada de 42h e para 200 na de 40h (Decreto 13.173/2026, de novembro -- Central do Varejo; InvestNews). Obs.: o rascunho atribuia o divisor a Portaria 2.184; as fontes o atribuem ao decreto de novembro. A Portaria MTE 2.184 (11/12/2026) revisa as Portarias 2.041 e 2.141 e trata de descanso e pagamento -- inclusive manutencao da remuneracao de quem recebe por hora, dia ou tarefa -- e de compensacao de descansos para categorias especificas (TV Sim Brasil; resumos de imprensa). O texto integral da portaria no DOU nao foi aberto neste fact-check.
+- Excecoes: servidores publicos (dependem de norma propria); empregados com diploma de nivel superior e salario >= 2,5x o teto do INSS (R$ 21.188,87); categorias com lei propria; empresas que prestam servico ao Estado tem 12 meses (Agencia Brasil; TV Sim Brasil).
+- Contestacao: a CNC pede adiar o inicio da transicao para 16/10/2027; a CNI pede que micro e pequenas empresas fiquem de fora ate regulamentacao especifica e alega custo de R$ 88 bi para a industria (valor da propria entidade, contestado) (Mix Vale; TV Sim Brasil).
+Fontes conferidas: TV Sim Brasil (12/12), Central do Varejo, Agencia Brasil (16/10), IstoE Dinheiro (04/12), Mix Vale (11/12), SBT News (14/12), InvestNews (28/10), Agencia Sebrae (21/10) -- URLs na secao Fonte(s).
+
+Cadeia causal (o que levou a isso):
+1. Emenda Constitucional promulgada em 16/10/2026 com transicao curta: 60 dias para a primeira etapa (44h -> 42h) e 14 meses para chegar as 40h.
+2. Salario mensal fica igual, mas o trabalhador entrega menos horas -> o divisor cai de 220 para 210 -> o valor de cada hora sobe ~4,76% (44/42) agora e ~10% (44/40) em dez/2027. Exemplo ilustrativo (calculo proprio sobre o salario de R$ 2.500 usado pela InvestNews): hora de R$ 11,36 -> R$ 11,90 -> R$ 12,50.
+3. A operacao nao encolhe junto: a loja continua abrindo as mesmas horas, o restaurante continua servindo o mesmo almoco de domingo -> aparecem "buracos" na escala.
+4. O dono tem quatro jeitos de cobrir o buraco: (a) redistribuir as 42h em 5 dias de ate 8h24 (regra transitoria, se nao houver convencao coletiva); (b) hora extra; (c) contratar ou usar freelancer; (d) ganhar produtividade/automacao. Cada uma tem custo diferente -- hora extra custa mais (adicional de 50% + encargos; simulacao da InvestNews: +17,7% no custo de um empregado de R$ 2.500 para cobrir 4h/semana fora do Simples).
+5. Os grandes ja escolheram: Carrefour Brasil implantou 5x2 em ~1 mil lojas e CDs sem contratacoes adicionais; Pague Menos fez 250 contratacoes e registra 20% menos faltas; o Grupo Savegnago adotou em janeiro e ainda nao viu queda de rotatividade ou absenteismo (TV Sim Brasil) -> nao existe uma resposta unica; depende da operacao.
+6. Por cima disso, incerteza juridica: STF julgando o merito em 14-15/12 e a PGR defendendo adiamento -> quem deixou para a ultima hora fica refem do calendario; quem ja desenhou a escala so ajusta.
+
+Por que esta repercutindo:
+- Gravidade e alcance: maior mudanca de jornada desde 1988, ~14,8 milhoes de trabalhadores, e toca TODO empregador com escala (comercio, restaurante, padaria, servicos).
+- Frescor maximo: portaria de 11/12, julgamento no STF em 14-15/12 e vigencia em 16/12 -- a semana inteira gira em torno do tema.
+- Volume de cobertura altissimo (Agencia Brasil, TV Sim, IstoE Dinheiro, Mix Vale, SBT News, portais juridicos e de RH) e marcas conhecidas no noticiario (Carrefour, Pague Menos).
+- Encosta num debate politico grande (bandeira politica, disputa no STF) -- isso aumenta o volume de cobertura, mas NAO entra no video (ver Ressalva).
+
+Angulo de gestao sugerido:
+"Sua folha nao subiu, mas sua hora ficou mais cara -- e quem nao refaz a conta da escala paga isso em hora extra." Licao pratica para o dono de PME (angulo diferente do de 03/12, que foi horario de domingo dos supermercados):
+(1) Refaca a conta da hora: salario / 210 (nao mais / 220). E esse numero que vai para hora extra, banco de horas e precificacao de servico. Em dez/2027 sera / 200.
+(2) Mapeie a demanda por horario antes de mexer na escala: onde estao os picos (almoco, fim de semana, fim do mes) e onde ha gente ociosa. Escala boa cobre o pico, nao o relogio.
+(3) Compare as quatro saidas com numero na mao: redistribuir (5 x 8h24, se nao houver convencao), hora extra, contratar/freelancer, produtividade. Hora extra como solucao permanente e a mais cara. O simulador gratuito "Escala Sebrae" (sebrae.com.br/subsites/jornada-trabalho) faz essa comparacao para ME e EPP.
+(4) Confira a convencao coletiva do seu setor com o contador ANTES de mudar a escala -- ela pode trazer regra diferente da transitoria, e ha 90 dias para renegociar.
+(5) Planeje ja a segunda etapa (40h em 16/12/2027): quem resolve so as 42h com remendo vai ter de refazer tudo em 12 meses.
+Ponto forte para a virada: a mudanca nao e de custo da folha, e de custo da HORA -- e o dono que gerencia hora (escala, pico, produtividade) sente muito menos do que o que gerencia so a folha.
+
+Dados de apoio:
+- Calendario 44h -> 42h (16/12/2026) -> 40h (16/12/2027) -- Agencia Brasil; IstoE Dinheiro.
+- ~14,8 milhoes de trabalhadores em 6x1 (governo federal) -- TV Sim Brasil.
+- Divisor 220 -> 210 -> 200 (Decreto 13.173/2026) -- Central do Varejo; InvestNews.
+- Reducao de 2h semanais = 4,55% das horas (numero citado pelo relator ao negar o adiamento) -- Central do Varejo. (Pelo lado do custo, a hora sobe 4,76%: 44/42.)
+- Regra transitoria 5 x 8h24 sem hora extra pelos 24 min, ate 15/12/2027, se nao houver acordo/convencao ate 15/12/2026; 90 dias para renegociar instrumentos coletivos -- Central do Varejo; Mix Vale.
+- STF: sessao virtual extraordinaria 14/12 (9h) a 15/12 (23h59), 4 ADIs, 6 votos para maioria; placar anterior 4 x 0 pela liminar -- SBT News; Mix Vale.
+- PGR (11/12): defende adiar a 1a etapa, mantendo 40h em 16/12/2027 -- SBT News.
+- Simulacao de hora extra: salario de R$ 2.500, cobrir 4h/semana = 17,3h extras/mes, ~R$ 719/mes a mais por empregado (+17,7% sobre custo total de R$ 4.055,14), empresa fora do Simples -- InvestNews (28/10/2026, simulacao de CSMV Advogados para o cenario de 40h).
+- Carrefour Brasil: 5x2 em ~1 mil lojas/CDs sem contratacoes; Pague Menos: 250 contratacoes e -20% de faltas; Savegnago: sem efeito em rotatividade/absenteismo ate agora -- TV Sim Brasil.
+- CNI: custo de R$ 88 bi para a industria (estimativa da entidade, contestada) -- TV Sim Brasil.
+- Abrasce/Tendencias (abril/2026): no 1o ano de 40h, vendas de shoppings cairiam R$ 14,7 bi (7%) e ~130 mil empregos (12% do setor) -- simulacao para 40h, NAO para a etapa de 42h; estudo de entidade setorial -- Central do Varejo.
+- Ferramenta: simulador gratuito "Escala Sebrae", lancado em 21/10/2026 -- Agencia Sebrae.
+
+Ressalva/limite:
+- GUARDRAIL POLITICO (Polemica adjacente pesou 5/5): o video NAO diz se o fim da 6x1 e bom ou ruim, NAO cita governo, ministros, parlamentares ou partidos, NAO toma lado na disputa entre entidades empresariais e governo no STF, NAO comenta a posicao da PGR como argumento. O STF entra so como "o calendario ainda pode mudar -- confira antes de agir". Angulo exclusivamente de gestao: conta da hora, escala, custo de cada alternativa.
+- STF julgando o merito em 14-15/12 e PGR a favor de adiar: o resultado pode mudar a data da 1a etapa. CONFERIR O RESULTADO ANTES DE GRAVAR e ajustar o roteiro (se o prazo for mantido: "ja esta valendo"; se for adiado: "ganhou tempo, use-o").
+- Nao dar orientacao juridica fechada: regra transitoria, convencao coletiva e excecoes variam por setor -- sempre mandar "confirmar com o contador/advogado e com a convencao do seu setor".
+- Divisor 210 vem do Decreto 13.173/2026 (nao da Portaria 2.184, como dizia o rascunho). Texto integral da Portaria 2.184 nao foi conferido no DOU; nao detalhar o conteudo dela no video alem de "o governo publicou regras de descanso e pagamento".
+- Data da liminar do relator diverge entre fontes (05/11 vs 12/11) -- dizer apenas "em novembro".
+- Estimativas de impacto (CNI R$ 88 bi, Abrasce, simulacoes de folha) vem de entidades interessadas ou de simulacoes hipoteticas; usar como ordem de grandeza, nunca como fato. O exemplo de R$ 2.500 e ilustrativo.
+- Nao usar a "simulacao viral de 4x3 mais barata que 5x2" citada na imprensa: dado nao verificado.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "Sua folha de pagamento nao mudou um centavo. Mas cada hora do seu funcionario ficou quase 5% mais cara -- e quem nao refizer a escala vai pagar essa diferenca em hora extra."
+- Contexto/causa raiz: em 20 segundos -- a 6x1 acabou por emenda constitucional; a jornada maxima caiu de 44h para 42h a partir de 16/12 e cai para 40h em dez/2027; dois dias de folga; salario igual. ~14,8 milhoes de trabalhadores. (Citar o STF so como "o calendario ainda estava em julgamento -- confira a situacao atual".)
+- Desenvolvimento da cadeia causal: menos horas, mesmo salario -> divisor cai de 220 para 210 -> hora sobe ~4,8% (exemplo dos R$ 2.500: R$ 11,36 -> R$ 11,90) -> a operacao nao encolhe, aparecem buracos na escala -> quatro saidas (redistribuir em 5 x 8h24, hora extra, contratar/freelancer, produtividade) -> o que os grandes fizeram: Carrefour sem contratar, Pague Menos contratando 250 e com 20% menos faltas -> nao ha resposta unica.
+- Licao de gestao (a virada): "Nao e custo de folha, e custo de hora." Mapear picos de demanda, comparar as saidas com numero (hora extra permanente e a mais cara), checar a convencao do setor com o contador, e ja planejar as 40h de 2027. Citar o simulador gratuito Escala Sebrae.
+- Fechamento + CTA: "Quem gerencia hora sofre menos do que quem gerencia so a folha. Comenta aqui qual saida voce escolheu na sua empresa" / "Salva este video pra refazer a conta com seu contador."
+(nao usar "hoje" nem "ontem" nas frases: o video pode ser gravado dias depois -- usar datas: "a partir de 16 de dezembro", "em dezembro de 2027")
+
+Fonte(s):
+- TV Sim Brasil (12/12/2026) -- https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/12/fim-escala-6x1-o-que-muda-para-trabalhadores
+- Central do Varejo (decisao do STF, regra transitoria, divisor) -- https://centraldovarejo.com.br/fim-da-escala-6x1-stf-mantem-16-de-dezembro-para-o-varejo/
+- Agencia Brasil (16/10/2026, cronograma e excecoes) -- https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/saiba-quando-comeca-valer-o-fim-da-escala-6-por-1
+- IstoE Dinheiro (04/12/2026, portarias e calendario) -- https://istoedinheiro.com.br/fim-escala-6x1-portaria-regras-transicao-jornada
+- Mix Vale (11/12/2026, julgamento no STF 14-15/12) -- https://www.mixvale.com.br/2026/12/11/stf-retoma-na-segunda-feira-julgamento-sobre-o-fim-da-escala-6x1/
+- SBT News (14/12/2026, julgamento e posicao da PGR) -- https://sbtnews.sbt.com.br/noticia/politica/stf-retoma-julgamento-sobre-fim-da-escala-6x1-nesta-segunda-14
+- InvestNews (28/10/2026, divisores e simulacao de hora extra) -- https://investnews.com.br/negocios/escala-6x1-custo-folha-pagamento/amp/
+- Agencia Sebrae (21/10/2026, simulador Escala Sebrae) -- https://agenciasebrae.com.br/cultura-empreendedora/sebrae-lanca-simulador-que-auxilia-empresario-a-reformular-escala-da-equipe-apos-o-fim-da-6x1/
+
+Runners-up (registro/transparencia):
+- Congresso conclui pacote fiscal: IR de 5% sobre LCI/LCA, CSLL dos bancos a 25% e CIDE-Digital vao a sancao -- 29/35
+- Salario minimo de 2027 confirmado em R$ 1.743 (+7,5%) -- 28/35
+- Fed sobe juros e sinaliza mais altas em 2027; Selic em 13,75%, dolar a R$ 5,78 e Ibovespa -3% na semana -- 26/35
+- IPCA de novembro sobe 0,36% e acumulado de 12 meses (4,82%) segue acima do teto da meta -- 25/35
