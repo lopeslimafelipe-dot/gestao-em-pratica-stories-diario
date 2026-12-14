@@ -1,0 +1,123 @@
+RADAR DE REPERCUSSAO -- ETAPA 1 (PESQUISA E PONTUACAO) -- 2026-12-14 (segunda-feira)
+PERIODO COBERTO: 10/12/2026 (quinta) a 14/12/2026 (segunda). Execucao anterior: 2026-12-10.
+Pesquisa feita por volta das 06h (horario de Brasilia). Checagem de repeticao: pautas-video-longo/saidas/ de 04/12 a 13/12
+(ja saiu: reforma tributaria/nota fiscal [04/12], cibercrime [07/12], CIDE-Digital [10/12]).
+Obs. de repeticao: o tema escala 6x1/5x2 saiu em 03/12 (fora da janela de 10 dias). O Candidato 1 traz fatos NOVOS do periodo
+(Portaria MTE 2.184 de 11/12, julgamento no STF de volta ao plenario virtual, inicio efetivo na quarta 16/12). Na Etapa 2,
+usar angulo diferente do de 03/12 (aquele foi "horario de domingo dos supermercados"): agora e "o que o dono de PME precisa
+ter resolvido ate terca, 15/12".
+
+CANDIDATO 1 -- Fim da escala 6x1 comeca quarta (16/12): jornada cai para 42h e o que a PME precisa ter fechado ate terca
+Fato: Pela Emenda Constitucional 141/2026 (promulgada em 16/10/2026), a partir de quarta, 16/12/2026, a jornada maxima no
+setor privado cai de 44h para 42h semanais, com dois dias de descanso remunerado e sem reducao salarial; 40h a partir de
+16/12/2027. Atinge ~14,8 milhoes de trabalhadores que hoje cumprem 6x1 (governo federal). Em 11/12/2026 o Ministerio do
+Trabalho publicou a Portaria 2.184 com regras de descanso e pagamento (divisor do salario-hora: 210 para 42h). Sem acordo ou
+convencao coletiva ate 15/12, as 42h podem ser distribuidas em 5 dias de ate 8h24 sem hora extra pelos 24 min (regra
+transitoria da liminar do ministro Flavio Dino, que em 05/11 negou o adiamento pedido pela CNC); sindicatos e empresas tem 90
+dias a partir de 16/12 para renegociar instrumentos coletivos. CNC e CNI ainda contestam no STF (julgamento voltou ao plenario
+virtual, sem data). CNI fala em custo de R$ 88 bi a industria (valor contestado). Grandes varejistas ja se moveram: Carrefour
+Brasil adotou 5x2 em ~1 mil lojas/CDs; Pague Menos fala em 250 contratacoes e 20% menos faltas. Automacao aparece como resposta
+(robos em padarias de SP; Sapore estuda robos para 1.400 restaurantes).
+Data do fato: 16/12/2026 (vigencia) / 11/12/2026 (Portaria MTE 2.184)
+Fonte: TV Sim Brasil -- https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/12/fim-escala-6x1-o-que-muda-para-trabalhadores
+       Central do Varejo (decisao do STF) -- https://centraldovarejo.com.br/fim-da-escala-6x1-stf-mantem-16-de-dezembro-para-o-varejo/
+       Agencia Brasil (cronograma) -- https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/saiba-quando-comeca-valer-o-fim-da-escala-6-por-1
+       Seu Credito Digital -- https://seucreditodigital.com.br/fim-escala-6x1-dezembro-reducao-jornada/
+       ICL Noticias (comercio) -- https://iclnoticias.com.br/fim-escala-6x1-comercio-folgas-domingos/
+Score de Repercussao:
+- Frescor: 5/5 (portaria de 11/12, vigencia em 2 dias -- auge absoluto da discussao)
+- Relevancia do protagonista: 4/5 (nao e uma marca, mas e regra que todo trabalhador e todo empregador conhece; Carrefour, Pague Menos, STF, CNI no noticiario)
+- Gravidade: 5/5 (maior mudanca de jornada desde a Constituicao de 1988; 14,8 mi de trabalhadores)
+- Polemica adjacente: 5/5 (bandeira politica forte, disputa no STF, debate custo x bem-estar)
+- Volume de cobertura: 5/5 (Agencia Brasil, ICL, TV Sim, Central do Varejo, MixVale, Bloomberg Linea, portais juridicos e de RH)
+- Clareza do angulo: 4/5 (menos horas -> mesmo salario -> custo/hora sobe ~4,8% (44/42) -> escala, contratacao ou produtividade -> licao: planejamento de escala e custo da hora. Cuidado com detalhes juridicos e com o STF ainda pendente)
+- Identificacao com audiencia: 5/5 (todo dono de comercio, restaurante, padaria e servico com escala sente isso na folha desta semana)
+TOTAL: 33/35
+Status: VENCEDOR DO DIA
+GUARDRAIL POLITICO (Polemica adjacente 5/5): o roteiro NAO diz se a PEC e boa ou ruim, nao cita governo, partidos ou
+parlamentares, nao toma lado na disputa CNC/CNI x governo no STF. Angulo exclusivamente pratico: o que muda na conta da hora,
+como redesenhar a escala, o que fazer se nao houver convencao coletiva (regra transitoria 5 x 8h24), e o julgamento no STF
+citado so como "ainda pode mudar". Na Etapa 2, conferir o texto da Portaria 2.184 e se o STF decidiu algo ate 15/12.
+
+CANDIDATO 2 -- Congresso conclui pacote fiscal: IR de 5% sobre LCI/LCA, CSLL dos bancos a 25% e CIDE-Digital vao a sancao
+Fato: O Senado aprovou o texto-base do PL 6.155/2026 em 10/12 (47 x 25) com mudancas; a Camara concluiu a votacao na
+madrugada de 11/12 e o texto vai a sancao. Cria a CIDE-Digital de 5% (grupos com receita global >= EUR 750 mi e receita
+digital no Brasil >= R$ 100 mi), eleva a CSLL dos bancos de 20% para 25%, e cria IR de 5% para pessoa fisica sobre
+rendimentos de LCI e LCA (hoje isentos), incluindo parte de FIIs e Fiagros; titulos emitidos ate 31/12/2026 seguem isentos.
+A Camara derrubou a reducao de ate 75% da CIDE para "servicos essenciais" proposta pelo Senado. CIDE e CSLL valem a partir de
+abril/2027. Exame avaliou o texto final como "desidratado".
+Data do fato: 10/12/2026 (Senado) e 11/12/2026 (Camara)
+Fonte: Correio da Manha -- https://www.correiodamanha.com.br/economia/2026/12/342836-camara-conclui-votacao-de-projeto-que-taxa-big-techs-e-eleva-imposto-sobre-bancos.html
+       Exame (mercado 11/12) -- https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/
+       ReformaTributaria.com -- https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/congresso-aprova-projeto-que-tributa-titulos-isentos-eleva-csll-de-bancos-e-cria-cide-digital-texto-vai-a-sancao/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 4/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 3/5 (varias medidas juntas; o angulo PME/caixa e indireto)
+- Identificacao com audiencia: 3/5 (LCI/LCA toca o investidor; a CIDE ja foi o tema de 10/12)
+TOTAL: 29/35
+Status: runner-up (REPETICAO: a CIDE-Digital foi o vencedor de 10/12, dentro da janela de 10 dias; so caberia o angulo LCI/LCA "onde o dono deixa o caixa da empresa/pessoal")
+
+CANDIDATO 3 -- Salario minimo de 2027 confirmado em R$ 1.743 (+7,5%)
+Fato: Com o INPC de novembro divulgado pelo IBGE, o Ministerio do Planejamento confirmou em 11/12/2026 o salario minimo de
+R$ 1.743 a partir de 01/01/2027: alta de R$ 122 (~7,5%) sobre os R$ 1.621 atuais (4,89% de inflacao + 2,5% de ganho real
+pela regra do arcabouco). O orcamento previa R$ 1.741. Reflete em pisos, beneficios do INSS e BPC.
+Data do fato: 11/12/2026
+Fonte: Money Times -- https://www.moneytimes.com.br/governo-confirma-novo-salario-minimo-de-2027-confira-valor-lils/
+       SpaceMoney -- https://www.spacemoney.com.br/economia/salario-minimo-2027-1743/
+       CNN Brasil (via agregador Dados de Mercado, 12/12)
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5 (reajuste anual previsto; nao e evento extraordinario)
+- Polemica adjacente: 3/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 5/5 (conta simples: piso sobe 7,5% -> folha e encargos -> precificacao para 2027)
+- Identificacao com audiencia: 5/5
+TOTAL: 28/35
+Status: runner-up (sugestao: pode entrar como complemento do vencedor -- jornada menor + piso maior = custo da hora em 2027)
+
+CANDIDATO 4 -- Fed sobe juros e sinaliza mais altas em 2027; Selic travada em 13,75%, dolar a R$ 5,78 e Ibovespa -3% na semana
+Fato: Em 09/12/2026 o Fed elevou os juros em 0,25 p.p., para 4%-4,25% (2a alta de 2026, unanime) e o dot plot passou a
+indicar 4,6% no fim de 2027 (mais duas altas), cortes so em 2028. No mesmo dia o Copom manteve a Selic em 13,75% (2a
+manutencao seguida). Em 10/12 Dow Jones caiu 3,13% e S&P 500 2,91%; Ibovespa -1,51% e dolar +1,69% (R$ 5,782); o Ibovespa
+fechou a semana em ~165 mil pts, queda de ~3%. Analistas: diferencial de juros menor limita corte da Selic em 2027.
+Data do fato: 09/12/2026 (decisoes) / 10-11/12/2026 (reacao do mercado)
+Fonte: InfoMoney -- https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/
+       Exame (10/12) -- https://exame.com/invest/mercados/ibovespa-hoje-10-12-2026/
+Score de Repercussao:
+- Frescor: 3/5 (decisao de 09/12; mercado ainda repercute e a ata do Copom sai nesta semana)
+- Relevancia do protagonista: 4/5
+- Gravidade: 4/5
+- Polemica adjacente: 3/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 3/5 (cadeia Fed -> dolar -> Selic -> credito da PME tem muitos elos)
+- Identificacao com audiencia: 4/5 (juro alto por mais tempo = credito caro em 2027)
+TOTAL: 26/35
+Status: runner-up (obs.: Copom ja foi runner-up em 10/12)
+
+CANDIDATO 5 -- IPCA de novembro sobe 0,36% e acumulado de 12 meses (4,82%) segue acima do teto da meta
+Fato: O IBGE divulgou em 11/12/2026 o IPCA de novembro: 0,36% (ante 0,14% em outubro), em linha com a expectativa (0,35%).
+Em 12 meses, 4,82%, acima do teto de 4,5%. Tomate disparou 43,36% no mes e liderou a pressao dos alimentos.
+Data do fato: 11/12/2026
+Fonte: InfoMoney -- https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/
+       Jornal do Comercio -- https://www.jornaldocomercio.com/economia/2026/12/1273720-ipca-de-novembro-sobe-036-ante-alta-de-014-em-outubro-revela-ibge.html
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 2/5
+- Gravidade: 3/5
+- Polemica adjacente: 3/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 4/5
+TOTAL: 25/35
+Status: runner-up
+
+Outros avaliados e descartados (score < 22): Nutrien confirma saida do varejo agricola no Brasil (09/12; ~20/35 --
+https://www.canalrural.com.br/economia/nutrien-confirma-encerramento-de-operacoes-de-varejo-no-brasil/); fechamentos de
+fabricas as vesperas do Natal -- Bimbo/PR, ABB/MG, Parker/SP, Medabil/SC (fatos espalhados, varios anteriores ao periodo;
+~21/35 -- https://agenciagbc.com/2026/12/12/multinacional-americana-encerra-atividades-de-fabrica-historica-no-brasil/);
+Hapvida cai 7% e 10% em dois pregoes com alta de despesas judiciais (protagonista pouco conhecido do grande publico; ~18/35).
