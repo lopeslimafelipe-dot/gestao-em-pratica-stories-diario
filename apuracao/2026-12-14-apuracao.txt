@@ -1,0 +1,173 @@
+APURACAO -- ETAPA 2 -- 2026-12-14 (segunda-feira) -- Manual v4.1
+Rascunho: rascunhos/2026-12-14-rascunho.txt | commit do rascunho: b601b2e98575a8456d5b34e6733a505b4775c764
+Periodo coberto: 10/12/2026 a 14/12/2026 (cabecalho do rascunho).
+Execucao: v1 (nao e reexecucao). Fontes reabertas nesta etapa por curl (texto integral, salvo indicacao) em 14/12/2026 ~07h40-08h30 UTC.
+Registros completos de cada candidata (afirmacoes A#, limitacoes, divergencias) estao no rascunho; abaixo, o que a Etapa 2 conferiu, decidiu e escreveu. IDs A# seguem o rascunho; A# novos marcados "(E2)".
+
+======================================================================
+C14 -- Volvo Cars: e-mail do CEO ('situacao critica'), corte de gastos nao essenciais, vazamento e queda da acao -> ROTEIRO 1 (PRONTO)
+======================================================================
+Fonte principal: TV4 Nyheterna (texto integral, curl) + Reuters via Jalopnik (texto integral, curl). Area: caixa / comunicacao interna. Data publicacao 11/12/2026 | fato 11/12/2026.
+Conferido na Etapa 2:
+ A1 'Jag vill vara tydlig: Situationen vi befinner oss i just nu är kritisk' (TV4) -- sustentada (apuracao propria TV4, que teve acesso ao e-mail).
+ A2 'De anställda uppmanas att hålla nere kostnaderna och undvika att anställa konsulter.' / 'Alla icke-nödvändiga utgifter måste upphöra.' (TV4) -- sustentada.
+ A4 'The news caused Volvo's Stockholm-traded stock to fall as much as 14% before a slight rebound.' / porta-voz: 'Measures communicated to staff internally emphasises our plan to continually prioritise business-critical activities and investments that contribute to operational cost reductions' (Jalopnik citando Reuters) -- sustentada (uma origem: Reuters).
+ Desdobramento: WebSearch 14/12 -- eletric-vehicles.com (trecho de busca): porta-voz ao Dagens industri: 'It is not an extra meeting but a regular monthly meeting'; nenhuma cobertura da reuniao de 14/12 no horario. Sweden Herald (trecho) fala em 2.000 vagas na Suecia em outubro x 2.500 (Reuters/Jalopnik): divergencia nao usada no roteiro.
+Avaliacoes: relevancia ok (marca conhecida, instrucao de gestao explicita); aplicacao: escrever o aviso de corte com o que para e quem aprova excecoes, sabendo que pode sair da empresa -- especifica, proporcional (nao presume dano comercial, so que a mensagem pode chegar a fora). Repeticao: 10/12 Spotify (ordem dos cortes) -- decisao diferente (comunicacao). Passa.
+FICHA: (1) dono/gestor que vai pedir corte de gastos a equipe; (2) o CEO da Volvo mandou e-mail dizendo que a situacao era critica e mandando cortar gastos; o e-mail vazou e a acao caiu; (3) CEO escreve a equipe -> funcionario repassa -> imprensa/mercado le; empresa tem de explicar; (4) antes de mandar aviso de corte: o que para, quem aprova excecoes, reler como se fosse publico; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'presidente ... mandou um e-mail ... situação era crítica' -> A1 | 'Segundo a TV4 ... parar todo gasto não necessário e evitar contratar consultores' -> A2 | 'chegou à imprensa ... ação chegou a cair 14% naquele dia' -> A4 (Reuters) | 'a empresa disse que as medidas fazem parte do plano de cortes já anunciado' -> A4 (porta-voz) | 'Imagine uma distribuidora...' -> exemplo didatico | fecho -> recomendacao.
+Leitor r1: (1)(2)(3) corretos; 4a: causalidade e-mail->queda sugerida (sustentada pela Reuters); exemplo poderia soar como fato (anunciado com 'Imagine'). Classificacao: sem erro grave.
+Destino: PRONTO. Gravar ate 16/12; reconferir reuniao de 14/12.
+
+======================================================================
+C16 -- Raizen: aumento de capital; Aguassanta (Ometto) nao aporta e perde a cadeira condicionada -> ROTEIRO 2 (PRONTO)
+======================================================================
+Fonte principal: AgFeed (texto integral) + Seu Dinheiro (texto integral). Area: estrategia (sociedade). Publicacao 10/12/2026 | fato 10/12/2026.
+Conferido:
+ A2 'A Aguassanta, veículo do empresário Rubens Ometto, não participou. Poderia ter aportado até R$ 500 milhões, e não aportou.' / 'A cadeira da Aguassanta, porém, estava condicionada ao aporte de R$ 500 milhões que não veio — conforme o fato relevante de 30 de outubro' -- sustentada (apuracao propria AgFeed sobre fatos relevantes; RI inacessivel).
+ A6 (E2) negocio: 'uma de produção — etanol, açúcar e bioenergia ... e outra de distribuição de combustíveis e lubrificantes da marca Shell' (AgFeed) -- sustentada.
+ A7 (E2) 'recuperação extrajudicial' e 'resultado preliminar ... homologação pelo conselho ... 16 de dezembro' (AgFeed) -- sustentada.
+Nao usados: percentuais (preliminares), R$ 28,72 bi, saida da Cosan.
+Avaliacoes: relevancia ok; aplicacao: o contrato social/acordo de socios deve prever o que acontece se um socio nao acompanha um aporte -- especifica; nao generaliza o caso (diluicao da Cosan veio principalmente da conversao de dividas, por isso nao citada). Repeticao: 24/11 'O credor virou socio' e 25/11 -- decisao diferente (regra de aporte entre socios). Passa.
+FICHA: (1) dono com socios; (2) na Raizen, o socio Ometto podia colocar ate R$ 500 mi no aumento de capital e nao colocou; a cadeira no conselho dependia disso; (3) empresa pede dinheiro novo aos donos -> quem coloca ganha participacao; quem nao coloca fica com fatia menor (e aqui perdeu a cadeira condicionada); (4) verificar se o contrato da sociedade diz o que acontece quando um socio nao pode aportar; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'Raízen, empresa de etanol e dos combustíveis da marca Shell' -> A6 | 'reorganizando as dívidas e pediu dinheiro novo aos donos, o chamado aumento de capital' -> A7/A1 | 'Aguassanta ... podia colocar até R$ 500 milhões e não colocou' -> A2 | 'cadeira que ele teria no conselho dependia desse dinheiro' -> A2 | 'quem coloca dinheiro novo recebe mais participação...' -> explicacao geral do mecanismo (didatica) | 'Imagine três sócios...' -> exemplo didatico.
+Leitor r1: entendeu fato, mecanismo e acao; 4a: 'teria' deixa duvida se perdeu a cadeira (nao muda a acao); regra geral nao confirmada no caso. Sem erro grave.
+Destino: PRONTO. Gravar ate 17/12; reconferir homologacao de 16/12.
+
+======================================================================
+C11 -- IPCA de novembro: comida para casa 8,08% em 12 meses; refeicao fora 5,53% -> ROTEIRO 3 (PRONTO)
+======================================================================
+Fonte: IBGE SIDRA 7060 via API (texto integral, original), consulta refeita em 14/12. Area: caixa/precificacao. Publicacao 11/12/2026 | fato: nov/2026.
+Conferido (API, periodo 202611): Alimentação no domicílio 12m 8.08 | Refeição 12m 5.53 | Alimentação fora do domicílio 12m 6.15 | Tomate 12m 161.30 | Cebola 12m 138.85 | Carnes 12m 14.86 | Índice geral 12m 4.82 -- sustentadas.
+Avaliacoes: relevancia ok (dado oficial do periodo, food service); aplicacao: refazer custo dos pratos mais vendidos com notas de dezembro -- especifica; recomendacao testada: o indice ao consumidor nao e o custo do restaurante -> ressalva (5). Repeticao: 13/11 (reajuste pelo acumulado) e 27/11 (custo de vida da equipe) -- decisao nova (custo por prato no food service). Passa.
+FICHA: (1) dono de restaurante, lanchonete, marmitaria; (2) pelo IBGE, comida comprada para casa subiu 8,08% em 12 meses, refeicao fora subiu menos; (3) ingrediente encarece -> prato custa mais para fazer -> se o preco fica parado, sobra menos por prato; (4) refazer o custo dos pratos mais vendidos com as notas de dezembro; (5) o indice mede preco ao consumidor; seu custo depende do que e de quem voce compra; (6) EXPLICACAO.
+MAPA: '8,08% em 12 meses, até novembro' -> Alimentação no domicílio | 'Tomate, cebola e carne subiram ainda mais' -> 161,30 / 138,85 / 14,86 | 'refeição em restaurante subiu menos' -> Refeição 5,53 | 'Na minha leitura...' -> interpretacao anunciada | 'Funciona assim...' -> mecanismo didatico | ressalva -> (5).
+Leitor r1: correto; 4a: opiniao marcada como 'na minha leitura'; sem numeros de tomate etc. Sem erro grave.
+Destino: PRONTO. Gravar ate 22/12.
+
+======================================================================
+C17 -- Eurochem/Heringer: retencao de metade do preco na venda, arbitragem e pedido de protecao -> ROTEIRO 4 (PRONTO)
+======================================================================
+Fonte: AgFeed (texto integral). Area: estrategia (venda da empresa). Publicacao 11/12/2026 | fato 10/12/2026.
+Conferido:
+ A1 'pediu à Justiça de São Paulo a suspensão por 60 dias da cobrança dos créditos que começou a negociar com credores' -- sustentada.
+ A2 'Metade foi paga no fechamento, em março de 2022. Outros 15% ficaram retidos para eventuais ajustes de preço e 35% como garantia para indenizações previstas em contrato.' -- sustentada.
+ A3 'A Eurochem deixou de repassar o restante alegando perdas não previstas' / 'O tribunal arbitral não aceitou a retenção e determinou o pagamento do ajuste' -- sustentada.
+ A4 'O comunicado não informa quais créditos estão no perímetro' -- sustentada (por isso o roteiro nao liga o pedido ao credito da familia).
+ A5 (E2) 'Os procedimentos ainda não terminaram: falta a perícia e a sentença final' -- sustentada.
+Correcao apos o leitor r1 (precisao, sem fato novo): a ordem do arbitral refere-se ao ajuste de preco, e a materia nao diz quem abriu a arbitragem. Texto r1 ('A compradora não pagou esse restante, alegando perdas, e a família foi à arbitragem. O tribunal arbitral mandou pagar') trocado por 'A compradora não liberou esse restante, alegando perdas. Numa arbitragem, o tribunal mandou pagar a parte do ajuste de preço'. Retestado com novo subagente (r2).
+Avaliacoes: relevancia ok; aplicacao: antes de assinar a venda, negociar quanto fica retido, por quanto tempo e onde fica guardado -- especifica; interpretacao anunciada. Repeticao: nenhuma pauta anterior sobre estrutura de pagamento na venda. Passa.
+FICHA: (1) dono que pensa em vender a empresa; (2) na venda da Heringer, metade do preco ficou retida e a compradora nao pagou; (3) comprador paga parte no fechamento -> o resto fica com ele como ajuste/garantia -> se ele contesta, o vendedor depende de arbitragem/Justica; (4) negociar retencao: quanto, prazo, onde fica; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'vendeu o controle ... para a Eurochem' -> A2 | 'metade do preço foi paga no fechamento, e o resto ficou retido para ajustes e como garantia' -> A2 | 'não liberou esse restante, alegando perdas' -> A3 ('deixou de repassar o restante') | 'Numa arbitragem, o tribunal mandou pagar a parte do ajuste de preço, mas o processo ainda não terminou' -> A3/A5 | 'pediu à Justiça proteção temporária contra cobranças enquanto negocia com credores' -> A1 | 'Imagine vender sua loja...' -> exemplo didatico | fecho -> interpretacao anunciada.
+Leitor r1: correto; 4a: 'anos' nao esta no texto (exemplo), duvida se a ordem ja vale. Sem erro grave.
+Leitor r2 (novo subagente, texto corrigido): (1) venda, metade paga, resto retido, compradora nao liberou, arbitragem mandou pagar parte do ajuste, processo em curso, pedido de protecao; (2) compradora paga parte, retem o resto; disputa na arbitragem; (3) antes de assinar: quanto fica retido, prazo, onde fica guardado; 4a: pedidos de mais informacao (quem guarda o dinheiro, se a familia ja recebeu, se a familia esta no pedido) e 'anos' hipotetico. Sem erro grave.
+Destino: PRONTO. Reconferir se houve decisao judicial antes de gravar.
+
+======================================================================
+C3 -- Gupy leva a selecao ao WhatsApp; Panvel 18 -> 10 dias -> ROTEIRO 5 (PRONTO)
+======================================================================
+Fonte: Exame (texto integral, wp-json; publicada 2026-12-10T05:01). Area: pessoas.
+Conferido: A1 fluxo ('o candidato faz a inscrição, responde a uma pré-entrevista conduzida por inteligência artificial (IA), recebe testes e escolhe um horário para conversar com o recrutador') -- sustentada; A2 '57% são de cargos classificados como operacionais ou auxiliares' -- sustentada (roteiro diz 'principalmente', sem numero); A3 'Segundo a empresa de tecnologia, o intervalo entre a triagem e a entrevista caiu de 18 para dez dias' -- sustentada, atribuida a Gupy.
+Avaliacoes: relevancia ok; aplicacao: medir quantos dias o candidato espera ate ser chamado -- especifica, nao depende de comprar a ferramenta; repeticao: 01/12 e 24/11 tratam de outra decisao. Passa.
+FICHA: (1) dono de loja/servico que contrata vaga operacional; (2) a Gupy levou a selecao inteira ao WhatsApp; na Panvel, a espera ate a entrevista caiu; (3) candidato se inscreve e responde pelo celular -> empresa marca a conversa sem ele esperar e-mail/portal; (4) contar os dias entre inscricao e chamada; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'seleção inteira pelo WhatsApp: ... inscreve, ... primeira entrevista por texto ou áudio ... escolhe o horário' -> A1 | 'principalmente em cargos operacionais, de quem não passa o dia no computador' -> A2 + citacao de Guilherme Dias ('muitas vezes de quem não tem computador no dia a dia') | 'Panvel ... 18 para 10 dias' -> A3 | 'Imagine uma padaria...' -> didatico.
+Leitor r1: correto; 4a: a medida pedida (inscricao->chamada) e diferente da etapa da Panvel (triagem->entrevista) -- sugestao, nao muda a acao. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C9 -- Venda sem decisao: 78% esperam retomar (6sense) e a 'terceira coluna' (coluna Exame) -> ROTEIRO 6 (PRONTO)
+======================================================================
+Fontes: 6sense, 2026 Buyer Experience Report (WebFetch, documento parcial; trechos literais: 'Within 12 months, 77.9% of buyers expect to revisit the purchase; only 4.3% have firmly decided to walk away.' / resumo: '78% of buyers expect to revisit the purchase'; metodo: 'our 2026 study assesses 3,596 completed-purchase journeys and 1,011 no-decision journeys') -- origem: original. Exame, coluna de Jean Carlo Klaumann (texto integral, publicada 2026-12-12T14:13): '1. Criar a terceira coluna. Registrar, ao lado de ganhos e perdas, os negócios que terminaram sem decisão' / 'um responsável por retomar os que foram adiados' -- original (autor).
+Pesquisa: quem fez/financiou: 6sense (vende software de vendas; interesse comercial, atribuido); amostra: compradores B2B, compras de US$ 25 mil ou mais (regioes: America do Norte, APAC, Europa, Reino Unido -- so por trecho de busca, nao usado); periodo 2026; medido: intencao declarada; nao permite causa. Nao generalizado para o Brasil no roteiro.
+Avaliacoes: relevancia ok (pesquisa nov/2026 + coluna 12/12; fechamento do ano); aplicacao: separar orcamentos sem resposta e nomear quem volta a eles -- especifica; Dixon/McKenna nao usado (segunda mao). Repeticao: 02/12 ARCOS (rotina de visitas) -- outra pratica. Passa.
+FICHA: (1) quem vende para empresas e manda orcamentos; (2) pesquisa da 6sense: 78% dos compradores que pararam uma compra esperam retomar em 12 meses; colunista propoe tratar esses negocios a parte; (3) negocio parado vai para um grupo proprio -> alguem fica responsavel por procurar o cliente depois; (4) separar os orcamentos sem resposta e definir quem procura cada cliente; (5) nenhuma; (6) EXPLICACAO.
+MAPA: '6sense, empresa de software de vendas, fez uma pesquisa com compradores de empresas' -> 6sense metodo | '78% esperavam retomar em até 12 meses' -> 6sense resumo | 'coluna na Exame ... separar ... ao lado dos ganhos e dos perdidos, e pôr alguém para voltar a eles' -> coluna, decisoes 1 e 3 | 'Imagine uma gráfica...' -> didatico.
+Leitor r1: correto; 4a: 'orcamento sem resposta' pode ser diferente de 'compra parada'; 'esperavam' nao e 'vao'. Sugestoes; sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C7 -- Condor vende o mesmo tipo de produto a empresas de limpeza profissional -> ROTEIRO 7 (PRONTO)
+======================================================================
+Fonte: Exame (texto integral, wp-json; publicada 2026-12-13T08:01). Area: vendas.
+Conferido: A1 'desde 2023, cresceu cerca de 82%, chegando a movimentar R$ 100 milhões por ano' -- sustentada (dado da empresa); A2 'A aquisição começou como um teste para conhecer melhor o mercado de limpeza profissional. ... a Condor passou a disputar contratos com empresas responsáveis pela limpeza de hospitais, shopping centers' -- sustentada; Perfect Pro 'importadora e distribuidora ... de mops giratórios' -- sustentada.
+Avaliacoes: relevancia ok; aplicacao: listar empresas que usam o que voce vende e testar com uma -- especifica; ressalva (5) e conhecimento geral sobre compra B2B, dita sem atribuir. Repeticao: 01-02/12 (diversificar) -- decisao de canal/cliente, diferente. Passa.
+FICHA: (1) fabricante/distribuidor que vende ao consumidor; (2) a Condor entrou na limpeza profissional e a operacao movimenta R$ 100 mi/ano, segundo a empresa; (3) em vez de vender peca a peca na prateleira, fecha com prestadora que compra em volume; (4) listar empresas que usam o produto e testar com uma; (5) esse cliente exige preco, prazo e regularidade diferentes; (6) EXPLICACAO.
+MAPA: 'Condor, fabricante catarinense de escovas e vassouras' -> materia | 'comprou uma importadora de esfregões como um teste' -> A2 | 'disputar contratos com empresas que limpam hospitais e shoppings' -> A2 | 'R$ 100 milhões por ano' -> A1 | 'Funciona assim...' / 'Imagine...' -> didatico | ressalva -> (5).
+Leitor r1: correto; 4a: 'essa operação' ambigua (importadora x limpeza profissional, que sao a mesma operacao); ressalva sem fonte. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C1 -- Algar: agente que confirma a visita reduz 30% das visitas improdutivas -> ROTEIRO 8 (PRONTO)
+======================================================================
+Fonte: Mobile Time 10/12/2026 (texto integral, curl). Area: operacoes.
+Conferido: A3 'Nos casos em que o Taos não consegue resolver, ele chama a Lina, uma agente de IA que faz a abertura da ordem de serviço para envio de um técnico ao campo. A Lina faz o contato com o cliente final, por meio de canais digitais, para confirmar a visita, evitando deslocamentos desnecessários. A agente reduziu em 30% a quantidade de visitas técnicas improdutivas.' -- sustentada (dado da empresa); A4 'identificar casos de uso específicos' -- sustentada.
+Avaliacoes: relevancia ok; aplicacao: medir visitas sem servico feito (base para decidir confirmar antes) -- especifica, sem exigir IA; repeticao: 27/11 e 30/11 (IA) -- decisao diferente. Passa.
+FICHA: (1) empresa de servico com tecnico em campo; (2) a Algar usa um agente que confirma a visita antes de o tecnico sair; segundo a empresa, as visitas improdutivas cairam 30%; (3) ordem de servico aberta -> mensagem ao cliente -> confirmou: tecnico sai; nao confirmou: remarca; (4) contar as visitas do ultimo mes sem servico feito; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'Algar ... contou ao site Mobile Time ... agentes ... em tarefas específicas' -> A1/A4 | 'entra quando o problema não se resolve à distância: abre a ordem de serviço e fala com o cliente por mensagem para confirmar a visita' -> A3 | 'visitas técnicas sem serviço feito caíram 30%' -> A3 ('visitas técnicas improdutivas') | 'Funciona assim...' / 'Imagine...' -> didatico.
+Leitor r1: correto; 4a: sem base/periodo do 30%. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C6 -- Elgin passa a fabricar o proprio motor e recebe concorrentes como possiveis clientes -> ROTEIRO 9 (PRONTO)
+======================================================================
+Fonte: Exame (texto integral, wp-json; publicada 2026-12-10T07:49). Area: operacoes/estrategia.
+Conferido: A1 '"Só tinha uma empresa no Brasil que fazia e todo mundo precisava comprar dela"' / 'A Elgin decidiu, então, fabricar seus próprios motores' -- sustentada; A2 'Na véspera da visita da EXAME, a Elgin recebeu representantes de fabricantes de ar-condicionado ... passaram a ser também potenciais clientes.' -- sustentada; A5 (E2) 'Em abril deste ano, começou a produzir motores de diferentes potências' -- sustentada.
+Avaliacoes: relevancia ok; aplicacao: verificar se a capacidade interna ociosa pode ser vendida a outras empresas -- especifica. Repeticao: 17/11 (fornecedor critico) e 30/11 (Amazon, depender menos de fornecedor dominante) tem moral proxima; diferenca registrada: a decisao aqui e vender a capacidade propria, nao reduzir dependencia. Passa.
+FICHA: (1) dono que montou capacidade interna (maquina, equipe, processo); (2) a Elgin passou a fazer o proprio motor e recebeu concorrentes como possiveis clientes; (3) estrutura montada para uso proprio -> sobra capacidade -> atende outras empresas; (4) ver se o que faz internamente tem horas paradas que outros comprariam; (5) e preciso cumprir preco e prazo como fornecedor; (6) EXPLICACAO.
+MAPA: 'dependia de uma única empresa no Brasil para comprar o motor do ventilador' -> A1 | 'Decidiu fabricar o próprio motor' -> A1 | 'Segundo a Exame, a fábrica cresceu, passou a produzir motores de vários tamanhos' -> A5 | 'recebeu fabricantes concorrentes como possíveis clientes' -> A2 | 'Imagine uma confecção...' -> didatico | ressalva -> (5).
+Leitor r1: correto; 4a: nao diz se houve venda (correto, nao houve). Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C4 -- Cxpress: 45,5% dos contatos de compra sao sobre disponibilidade -> PENDENTE 1
+======================================================================
+Fonte: Mercado&Consumo 13/12 (texto integral, curl): 'Entre os contatos de compra, 25% são pedidos de informações gerais, 45,5% tratam de disponibilidade e 20,4% são consultas sobre preços.' -- Origem: reproducao de release da Cxpress (sem apuracao propria). Original: WebSearch 14/12 ('Cxpress levantamento 878,5 mil tickets 106 empresas') sem resultado.
+Pesquisa: Cxpress (fornecedora de atendimento), clientes da plataforma (106 empresas, setores nao informados), jan-out/2026, ~878,5 mil tickets, comportamento observado, descritiva; criterio de classificacao nao publicado; divergencia aberta sobre os 9,1% (assunto x conversao).
+Avaliacoes: relevancia ok; aplicacao ok (primeira resposta com disponibilidade e prazo); evidencia insuficiente pela regra 2.2 (pesquisa so em reproducao de release). FICHA: (1) lojista que vende pelo WhatsApp; (2) levantamento: quase metade das conversas de compra pergunta se tem o produto; (3) cliente pergunta -> espera -> sem resposta clara compra em outro lugar; (4) a primeira resposta ja diz se tem e quando chega; (5) depende de estoque certo no sistema; (6) EXPLICACAO.
+Destino: PENDENTE (falta evidencia). Texto nao testado no leitor.
+
+======================================================================
+C12 -- 6x1: Portaria MTE 2.184 (janela de 180 dias para compensacao por acordo coletivo) e STF ate 15/12 -> PENDENTE 2
+======================================================================
+Fonte: comunicado do MTE (texto integral, curl): 'A Portaria também estabelece um período de 180 dias, contado da entrada em vigor da Emenda Constitucional nº 141, para que empresas e sindicatos possam estabelecer, por meio de acordos ou convenções coletivas de trabalho, a adoção desse regime por outras categorias profissionais.' / condicao: '"quando as condições técnicas ou operacionais da atividade inviabilizarem, transitoriamente, a concessão de dois dias de repouso na mesma semana"'.
+Ato: link do PDF no gov.br (PORTARIAMTEN2184DE10DEDEZEMBRODE20261.pdf) -> curl devolve HTML; WebFetch: 'Conteúdo Restrito ... É necessário autenticar'. WebSearch por DOU: sem pagina do ato. Ato NAO lido.
+Obrigacao/prazo: publicacao do ato 10/12 (DOU extra, segundo imprensa) ou 11/12 (MTE) -- divergencia aberta; vigencia: nao lida; prazo para cumprir: janela de 180 dias a partir da vigencia da EC 141 (marco 16/10 ou 16/12 -- aberto); prazo para informar ao sistema: nao se aplica ao roteiro.
+STF: julgamento da transicao ate 23h55 de 15/12 -- resultado posterior a esta execucao.
+Avaliacoes: relevancia ok (prazo, regra nova); aplicacao ok (ALERTA: perguntar ao contador/advogado se a atividade pode usar e ate quando); evidencia insuficiente para a data. Repeticao: tema 6x1 saturado; diferenca: ato novo com janela de negociacao. FICHA: (1) empresa com operacao que nao consegue dar duas folgas na mesma semana; (2) portaria permite compensar folgas por acordo coletivo em outras categorias, por um periodo; (3) empresa e sindicato negociam -> acordo/convencao autoriza compensacao -> dentro do prazo; (4) perguntar ao contador/advogado se a atividade pode usar e ate quando; (5) nem toda empresa se enquadra: depende da atividade e da negociacao; (6) ALERTA.
+Destino: PENDENTE. Texto com data em branco; nao testado no leitor.
+
+======================================================================
+DESCARTADAS NESTA ETAPA
+======================================================================
+C2 Porto de Santos (APS) -- relevancia ok, mas a decisao (contingencia manual dos processos criticos, 2FA) repete a aplicacao de 07/12 LG Energy ('plano de resposta a incidente: autoridade, contingencia manual, backup fora da rede'); sem diferenca na decisao. Descartada (repeticao).
+C5 Casa Santa Luzia -- fatos sustentados (Exame, texto integral: '+40%', quiosques), mas a decisao (ponto temporario de Natal) nao e acionavel com gravacao entre 14 e 20/12; enviada ao banco para o Natal de 2027. Descartada (aplicacao fora de tempo).
+C8 Selbetti -- decisao (o que se ganha antes de comprar uma empresa) repete 04/12 Hershey; aquisicoes em serie pouco aplicaveis a PME. Descartada (repeticao/aplicacao).
+C10 Heineken -- orientacao de fornecedor com interesse direto, sem resultado medido; recomendacao nao testavel. Descartada (aplicacao/evidencia de efeito).
+C13 Honda -- fatos sustentados (release Honda e Bloomberg Linea, texto integral), mas sucessao saturada em 30 dias (19/11, 25/11, 26/11, 02/12, 10/12) e a decisao proposta (definir o papel do antecessor que fica) repete 02/12 Buffett. Descartada (repeticao).
+C15 LiveWire/Harley -- fatos sustentados (SEC), mas a licao depende de mecanismos de falencia americana (credit bid, DIP) e de regras brasileiras diferentes (credito de socio pode ser subordinado); so caberia omitindo condicao essencial. Descartada (nao cabe em video curto).
+D1 iFood Envios -- mantida descartada (anuncio de 08/12, fora do periodo; ja triada em 10/12).
+
+======================================================================
+LEITOR INDEPENDENTE
+======================================================================
+Rodada 1: um subagente (modelo menor), sem ferramentas, recebeu SOMENTE titulos e textos falados dos 9 roteiros (sem marcacoes). Respostas resumidas por roteiro registradas acima (itens 'Leitor r1'). Classificacao: 9 sem erro grave (nenhum caso de (a) fato errado, (b) funcionamento errado, (c) acao errada ou (d) segunda leitura que muda fato/condicao/data/acao).
+Correcao de precisao apos r1 (Roteiro 4, Heringer): o autor notou que 'O tribunal arbitral mandou pagar' poderia ser lido como todo o restante e que a materia nao diz quem abriu a arbitragem; frase trocada sem fato novo.
+Rodada 2: novo subagente (modelo menor) com titulo e texto do Roteiro 4 corrigido -> sem erro grave.
+Pendentes nao testados.
+
+======================================================================
+HISTORICO DE STATUS
+======================================================================
+C1 aprovada (R8) | C2 descartada | C3 aprovada (R5) | C4 pendente | C5 descartada | C6 aprovada (R9) | C7 aprovada (R7) | C8 descartada | C9 aprovada (R6) | C10 descartada | C11 aprovada (R3) | C12 pendente | C13 descartada | C14 aprovada (R1) | C15 descartada | C16 aprovada (R2) | C17 aprovada (R4)
+Gravacao e publicacao: nao confirmadas (historico/confirmacoes.txt sem registros).
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao realizada: 9 prontos (>= 7).
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Encontrados triados pela Etapa 1: 108 (fora da conta). Descartadas pela Etapa 1: 56 (D1-D56, fora da conta desta etapa).
+Avaliadas nesta etapa: 17 = prontos 9 + pendentes 2 + reservas 0 + descartadas 6. Conferido no tsv (C1-C17), nesta apuracao e no resumo da saida.

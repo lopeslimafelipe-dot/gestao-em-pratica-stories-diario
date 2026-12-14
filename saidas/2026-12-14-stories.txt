@@ -1,0 +1,106 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- O aviso de corte que sai da empresa
+"Um aviso interno sobre corte de gastos pode chegar a quem está fora da sua empresa. O presidente da Volvo Cars, montadora sueca, mandou um e-mail aos funcionários dizendo que a situação era crítica. Segundo a TV sueca TV4, que teve acesso ao texto, ele mandou parar todo gasto não necessário e evitar contratar consultores. O e-mail chegou à imprensa e, segundo a agência Reuters, 🟡`a ação da Volvo chegou a cair 14%`🟡 naquele dia. Depois, a empresa disse que as medidas fazem parte do plano de cortes já anunciado. Imagine uma distribuidora que congela despesas: um funcionário encaminha a mensagem e ela chega a um fornecedor. 🟡`Antes de mandar um aviso de corte, diga o que para, quem aprova exceções e releia como se fosse público`🟡."
+Duracao: 127 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: TV4 Nyheterna (acesso ao e-mail) -- https://www.tv4.se/artikel/7e3dgUPgOt7A00dem1OQBP/volvo-vd-ns-krismejl-hoppas-att-ni-alla-inser-allvaret ; Jalopnik (citando Reuters: queda da acao e resposta da empresa) -- https://www.jalopnik.com/2343761/volvo-faces-critical-situation-cutting-cost-turnaround-plan/
+Data: publicacao 11/12/2026 | fato 11/12/2026 (e-mail e queda da acao). Gravar ate 16/12; antes de gravar, conferir se a reuniao com funcionarios de 14/12 trouxe anuncio novo (muda o roteiro se houver).
+
+ROTEIRO 2 -- Quando o sócio não coloca dinheiro
+"Quando a empresa precisa de dinheiro novo, o sócio que não coloca a parte dele pode perder espaço nas decisões. A Raízen, empresa de etanol e dos combustíveis da marca Shell, está reorganizando as dívidas e pediu dinheiro novo aos donos, o chamado aumento de capital. A Aguassanta, empresa de Rubens Ometto, 🟡`podia colocar até R$ 500 milhões e não colocou`🟡. Segundo o site AgFeed, a cadeira que ele teria no conselho dependia desse dinheiro. Funciona assim: quem coloca dinheiro novo recebe mais participação, e quem não coloca fica com uma fatia menor. Imagine três sócios de uma clínica que precisa trocar equipamentos, e um deles não tem como entrar com a parte dele. 🟡`O contrato da sua sociedade diz o que acontece se um sócio não puder colocar dinheiro?`🟡"
+Duracao: 130 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: AgFeed -- https://agfeed.com.br/negocios/raizen-converte-r-287-bilhoes-de-divida-em-acoes-com-cosan-e-ometto-fora-do-comando ; Seu Dinheiro -- https://seudinheiro.com/2026/economia/raizen-muda-de-maos-shell-perde-espaco-e-cosan-csan3-fica-com-fatia-de-apenas-32-com-aumento-de-capital-bdap
+Data: publicacao 10/12/2026 | fato 10/12/2026 (resultado preliminar do aumento de capital). Gravar ate 17/12; homologacao prevista para 16/12 -- se o conselho mudar o resultado sobre a Aguassanta, nao gravar.
+
+ROTEIRO 3 -- O ingrediente que sobe mais que o prato
+"Se você vende refeição, o custo dos ingredientes pode estar subindo mais rápido do que o preço do seu prato. Pelo IBGE, 🟡`a comida comprada para casa subiu 8,08% em 12 meses`🟡, até novembro. Tomate, cebola e carne subiram ainda mais. Já a refeição em restaurante subiu menos no mesmo período. Na minha leitura, muitos negócios de comida estão segurando o preço enquanto o ingrediente encarece. Funciona assim: se o prato custa mais para fazer e o preço fica parado, sobra menos em cada prato vendido. O índice mede o preço que o consumidor paga; o seu custo depende do que você compra e de quem. Por isso, 🟡`refaça o custo dos seus pratos mais vendidos com as notas de compra de dezembro`🟡."
+Duracao: 123 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: IBGE, SIDRA tabela 7060 (IPCA novembro/2026) -- https://servicodados.ibge.gov.br/api/v3/agregados/7060/periodos/202611/variaveis/63|2265?localidades=N1[all]&classificacao=315[all]
+Data: publicacao 11/12/2026 | fato: IPCA de novembro/2026 (12 meses). Gravar ate 22/12 (IPCA-15 de dezembro sai por volta de 23/12).
+
+ROTEIRO 4 -- Metade do preço fica para depois
+"Se você pensa em vender sua empresa, parte do preço pode ficar para depois, nas mãos do comprador. A família Heringer vendeu o controle da Fertilizantes Heringer para a Eurochem. Segundo o site AgFeed, 🟡`metade do preço foi paga no fechamento`🟡, e o resto ficou retido para ajustes e como garantia. A compradora não liberou esse restante, alegando perdas. Numa arbitragem, o tribunal mandou pagar a parte do ajuste de preço, mas o processo ainda não terminou. Agora, a Eurochem pediu à Justiça proteção temporária contra cobranças enquanto negocia com credores. Imagine vender sua loja e esperar anos pela segunda parte do pagamento. Na minha leitura, a conversa precisa acontecer antes de assinar: 🟡`quanto do preço fica retido, por quanto tempo e onde esse dinheiro fica guardado?`🟡"
+Duracao: 126 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: AgFeed -- https://agfeed.com.br/negocios/eurochem-dona-da-fertilizantes-heringer-pede-a-justica-60-dias-de-protecao-contra-cobrancas
+Data: publicacao 11/12/2026 | fato 10/12/2026 (pedido judicial); venda em 2021-2022; decisao arbitral em ago/2026. Antes de gravar, conferir se ja houve decisao judicial sobre o pedido.
+
+ROTEIRO 5 -- O candidato que espera demais
+"O candidato para a vaga da sua loja pode desistir enquanto espera ser chamado. A Gupy, empresa de sistemas de recrutamento, passou a oferecer a seleção inteira pelo WhatsApp: o candidato se inscreve, responde a uma primeira entrevista por texto ou áudio e escolhe o horário com o recrutador. Segundo a Gupy, o formato é usado principalmente em cargos operacionais, de quem não passa o dia no computador. Na rede de farmácias Panvel, ainda segundo a Gupy, 🟡`o tempo entre a triagem e a entrevista caiu de 18 para 10 dias`🟡. Imagine uma padaria que recebe pedidos para a vaga de balconista: se responde e agenda pelo celular no mesmo dia, o candidato não fica esperando. 🟡`Conte quantos dias o candidato espera entre se inscrever e ser chamado`🟡."
+Duracao: 128 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame -- https://exame.com/inteligencia-artificial/gupy-contratacao-whatsapp-ia/
+Data: publicacao 10/12/2026 | fato: dados de jan-set/2026 divulgados em 10/12/2026
+
+ROTEIRO 6 -- O cliente que só adiou
+"O orçamento que o cliente não respondeu pode não ser uma venda perdida, e sim uma venda adiada. A 6sense, empresa de software de vendas, fez uma pesquisa com compradores de empresas. Entre os que pararam uma compra no meio do caminho, 🟡`78% esperavam retomar em até 12 meses`🟡. Numa coluna na Exame, o conselheiro Jean Carlo Klaumann propõe separar esses negócios num grupo próprio, ao lado dos ganhos e dos perdidos, e pôr alguém para voltar a eles. Imagine uma gráfica que mandou dez orçamentos em novembro e não teve resposta de quatro: em vez de apagar, alguém liga em janeiro para saber o que travou. 🟡`Separe os orçamentos sem resposta e defina quem vai procurar cada cliente`🟡."
+Duracao: 119 palavras, ~52 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: 6sense, 2026 Buyer Experience Report -- https://6sense.com/buyer-experience-report-2026 ; Exame, coluna de Jean Carlo Klaumann -- https://exame.com/negocios/o-maior-concorrente-da-sua-empresa-e-a-indecisao-do-cliente/
+Data: publicacao 12/12/2026 (coluna); pesquisa de nov/2026 | fato: pesquisa 2026
+
+ROTEIRO 7 -- O mesmo produto para outro comprador
+"O produto que você vende ao consumidor pode ter um comprador maior em outra empresa. A Condor, fabricante catarinense de escovas e vassouras, comprou uma importadora de esfregões como um teste para entrar na limpeza profissional. Com isso, passou a disputar contratos com empresas que limpam hospitais e shoppings. Segundo a empresa, essa operação 🟡`já movimenta R$ 100 milhões por ano`🟡. Funciona assim: em vez de vender peça por peça na prateleira do mercado, a fábrica fecha com uma prestadora de serviço que compra em volume. Imagine uma fábrica de uniformes que vende em loja: uma empresa de segurança pode precisar de centenas de peças por ano. Esse cliente costuma exigir preço, prazo de entrega e regularidade diferentes. 🟡`Liste quais empresas usam o que você vende e faça um teste com uma delas`🟡."
+Duracao: 133 palavras, ~58 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame -- https://exame.com/negocios/a-fabrica-de-escovas-de-97-anos-que-mira-r-1-bilhao-e-enfrenta-tres-desafios-em-2027/
+Data: publicacao 13/12/2026 | fato: operacao de limpeza profissional em 2026 (dados da empresa)
+
+ROTEIRO 8 -- Confirmar antes de mandar o técnico
+"Sua equipe pode estar indo até o cliente e voltando sem fazer o serviço. A Algar, operadora de telefonia e internet, contou ao site Mobile Time como usa agentes de inteligência artificial em tarefas específicas. Um deles entra quando o problema não se resolve à distância: abre a ordem de serviço e fala com o cliente por mensagem para confirmar a visita antes de o técnico sair. Segundo a empresa, 🟡`as visitas técnicas sem serviço feito caíram 30%`🟡. Funciona assim: se o cliente não confirma, a visita pode ser remarcada antes, e o técnico não perde a viagem. Imagine uma empresa de ar-condicionado com três técnicos na rua: uma mensagem na véspera já mostra quem vai estar no local. 🟡`Confira quantas visitas do último mês terminaram sem serviço feito`🟡."
+Duracao: 129 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Mobile Time -- https://mobiletime.com.br/noticias/10/12/2026/algar-142-agentes-de-ia
+Data: publicacao 10/12/2026 | fato: resultados informados pela empresa em 10/12/2026
+
+ROTEIRO 9 -- A peça que virou produto
+"Uma peça que você passou a fazer para resolver um problema seu pode virar um produto para vender. A Elgin, fabricante de ar-condicionado, dependia de uma única empresa no Brasil para comprar o motor do ventilador do aparelho. Decidiu fabricar o próprio motor. Segundo a Exame, a fábrica cresceu, passou a produzir motores de vários tamanhos, e a Elgin 🟡`recebeu fabricantes concorrentes como possíveis clientes`🟡. Funciona assim: o que foi montado para uso próprio passa a atender também outras empresas, inclusive concorrentes. Imagine uma confecção que comprou uma máquina de bordado para as próprias peças: a máquina fica parada parte do mês e pode bordar para outras marcas. Para isso, é preciso cumprir preço e prazo como fornecedor. 🟡`Veja se o que você faz internamente tem horas paradas que outras empresas comprariam`🟡."
+Duracao: 132 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame -- https://exame.com/negocios/aos-74-anos-fabricante-paulista-faz-um-ar-condicionado-a-cada-6-segundos-e-fatura-r-3-bilhoes/
+Data: publicacao 10/12/2026 | fato: motores de varias potencias desde abr/2026; visita de concorrentes em nov/2026
+
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+PENDENTE 1 -- Tem esse produto?
+"Quase metade das perguntas de compra que chegam pelo WhatsApp da sua loja pode ser uma só: tem esse produto? A Cxpress, empresa de sistemas de atendimento, analisou conversas iniciadas por clientes das empresas que usam o sistema dela. Segundo o levantamento, 🟡`45,5% dos contatos de compra eram sobre disponibilidade`🟡. Funciona assim: o cliente pergunta se tem, espera a resposta e, se ela demora ou não é clara, pode comprar em outro lugar. Imagine uma loja de material de construção no fim do ano: se o atendente ou o robô já responde com o estoque e o prazo de entrega, a conversa pode virar pedido. Isso depende de o estoque no sistema estar certo. 🟡`Veja se a primeira resposta do seu WhatsApp já diz se tem e quando chega`🟡."
+Duracao: 129 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Mercado&Consumo (reproducao de levantamento da Cxpress) -- https://mercadoeconsumo.com.br/13/12/2026/noticias-varejo/so-91-dos-contatos-de-compra-nos-canais-digitais-viram-vendas/
+Data: publicacao 13/12/2026 | fato: tickets de jan-out/2026
+Falta conferir: o levantamento original da Cxpress (metodologia, criterio de 'contato de compra', setores das 106 empresas). A materia reproduz o release sem apuracao propria e o original nao foi localizado (WebSearch sem resultado). Se o original nao aparecer, nao gravar; se aparecer com outro numero ou outro criterio, refazer o roteiro. Texto nao passou pelo leitor independente.
+
+PENDENTE 2 -- Folgas: a saída pelo sindicato
+"Se a sua operação não consegue dar duas folgas na mesma semana, pode existir uma saída negociada com o sindicato. O Ministério do Trabalho publicou uma portaria que permite a outras categorias compensar as folgas por acordo ou convenção coletiva, quando a atividade não permite, por um período, dar os dois descansos na mesma semana. Nem toda empresa se enquadra: depende da atividade, de negociação com o sindicato e de regras que a portaria detalha. Há um prazo para fechar esse acordo, que termina em [DATA A CONFIRMAR NO TEXTO DA PORTARIA]. Imagine uma empresa de manutenção com equipe trabalhando em outra cidade: ela precisa saber se pode usar essa compensação antes de montar a escala. 🟡`Pergunte ao seu contador ou advogado trabalhista se a sua atividade pode usar essa compensação e até quando`🟡."
+Duracao: 134 palavras, ~58 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: MTE, comunicado da Portaria MTE no 2.184 -- https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas
+Data: publicacao 11/12/2026 (comunicado do MTE; DOU extra de 10/12 segundo a imprensa, nao conferido) | fato: portaria de 10/12/2026; jornada nova desde 16/12/2026
+Falta conferir: (1) o texto integral da Portaria 2.184 (PDF no gov.br exige login; DOU nao localizado): marco inicial e data final da janela de 180 dias (16/10/2026 ou 16/12/2026 -> por volta de abril ou junho de 2027) e requisitos do art. 6o da Portaria 2.141; (2) o resultado do julgamento do STF sobre a transicao (plenario virtual ate 23h55 de 15/12). Sem a data, o roteiro nao pode ser gravado; se o STF mudar a regra de transicao, reescrever. Texto nao passou pelo leitor independente.
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 2] "O contrato da sua sociedade diz o que acontece se um sócio não puder colocar dinheiro?" Opções: "Diz, sim" / "Não diz" / "Nunca li"
+2. [Pergunta/Participacao, Roteiro 6] "Quantos orçamentos seus ficaram sem resposta neste ano? Responde aqui que eu leio."
+3. [Virar Historia, Roteiro 8 -> Quadro Branco] Desenhar o caminho da visita: ordem de serviço aberta, mensagem ao cliente, confirmou -> técnico sai; não confirmou -> remarca antes. Fechar com a pergunta do roteiro sobre visitas sem serviço feito.
+
+============================================================
+OBSERVACOES DE APURACAO
+- Periodo coberto: 10/12 a 14/12/2026.
+- Totais: encontrados triados 108 pela Etapa 1 (fora da conta) | avaliadas 17 = prontos 9 + pendentes 2 + reservas 0 + descartadas 6. Outras 56 candidatas foram descartadas na Etapa 1 e seguem no historico (D1 a D56), fora desta conta.
+- Roteiro 1 (Volvo, C14): PRONTO, EXPLICACAO. Citacoes do e-mail pela TV4 (texto integral; apuracao propria); queda de ate 14% e resposta da empresa pela Reuters (via Jalopnik, texto integral). Recomendacao anunciada pela estrutura do exemplo; reuniao de 14/12 a reconferir.
+- Roteiro 2 (Raizen, C16): PRONTO, EXPLICACAO. AgFeed (apuracao propria sobre fato relevante) e Seu Dinheiro em texto integral; roteiro usa so o nao aporte da Aguassanta e a condicao da cadeira, sem os percentuais preliminares. Diferenca registrada em relacao a 24/11 'O credor virou socio': a decisao e a regra de aporte entre socios.
+- Roteiro 3 (IPCA, C11): PRONTO, EXPLICACAO. IBGE (SIDRA, original): alimentacao no domicilio 8,08% e refeicao 5,53% em 12 meses; tomate, cebola e carnes acima. Comparacao com o custo do restaurante dita como interpretacao.
+- Roteiro 4 (Heringer/Eurochem, C17): PRONTO, EXPLICACAO. AgFeed (texto integral; base em fatos relevantes). Nao se afirma que o credito da familia esta no pedido de protecao (o comunicado nao informa).
+- Roteiro 5 (Gupy/Panvel, C3): PRONTO, EXPLICACAO. Exame (texto integral); dados atribuidos a Gupy.
+- Roteiro 6 (venda adiada, C9): PRONTO, EXPLICACAO. 6sense lida no original (documento parcial via WebFetch: '77.9% of buyers expect to revisit the purchase' em 12 meses); pratica atribuida ao colunista. Numeros de Dixon/McKenna nao usados (segunda mao).
+- Roteiro 7 (Condor, C7): PRONTO, EXPLICACAO. Exame (texto integral); R$ 100 mi atribuido a empresa.
+- Roteiro 8 (Algar, C1): PRONTO, EXPLICACAO. Mobile Time (texto integral; dado da empresa).
+- Roteiro 9 (Elgin, C6): PRONTO, EXPLICACAO. Exame (texto integral); concorrentes ditos como possiveis clientes, sem venda fechada. Diferenca registrada em relacao a 17/11 e 30/11 (dependencia de fornecedor): a decisao aqui e vender a capacidade propria.
+- Pendente 1 (Cxpress, C4): falta o levantamento original; materia reproduz release sem apuracao propria.
+- Pendente 2 (6x1 / Portaria MTE 2.184, C12): falta o texto integral da portaria (marco dos 180 dias) e o resultado do STF de 15/12; formato ALERTA.
+- Descartadas: Porto de Santos restabelece sistemas apos ataque -- APS -- repete a aplicacao de 07/12 (LG Energy: contingencia manual e plano de resposta) sem decisao nova.
+- Descartadas: Casa Santa Luzia, quiosques de Natal -- Exame -- aplicacao (ponto temporario de Natal) nao acionavel a dez dias do Natal; licao enviada ao banco para 2027.
+- Descartadas: Selbetti, 45+ aquisicoes -- InfoMoney -- mesma decisao de 04/12 (Hershey: o que se ganha antes de comprar uma empresa); pouco aplicavel a PME.
+- Descartadas: Heineken reorganiza gondolas -- Mercado&Consumo -- orientacao com interesse comercial direto, sem resultado medido.
+- Descartadas: Honda troca o CEO global -- Honda/Bloomberg Linea -- sucessao saturada; decisao proxima de 02/12 (Buffett: separar as sucessoes com o antecessor presente).
+- Descartadas: LiveWire pede Chapter 11 e Harley faz lance com a divida -- SEC -- mecanismo de falencia americano nao cabe em video curto sem omitir condicao essencial; mesmo subtema (eletricos) da Honda.
+- iFood Envios (D1 da Etapa 1): mantida descartada (anuncio de 08/12, fora do periodo, ja triado em 10/12).
+- Leitor independente: rodada 1 com 9 textos (subagente de modelo menor) -> 9 sem erro grave; observacoes foram pedidos de mais informacao e sugestoes de estilo (ex.: R5 Gupy mede etapa diferente da acao pedida; R6 'orcamento sem resposta' x 'compra parada'). Roteiro 4 (Heringer) teve uma frase corrigida por precisao apos a rodada 1 (a arbitragem mandou pagar o ajuste de preco, nao todo o restante) e passou na rodada 2 com novo subagente. Pendentes nao foram testados (bloqueio de evidencia).
+- Quantidade: 9 prontos = meta. Busca complementar nao necessaria.
+- Historico: publicacao nao confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: PDF da Portaria 2.184 no gov.br exige login e o DOU nao foi localizado; pagina do IBGE com Cloudflare (numeros pela API SIDRA); 6sense lida por WebFetch (documento parcial); fato relevante da Raizen e da Heringer nao abertos (RI so com JavaScript/token), numeros pelo AgFeed; reuniao da Volvo em 14/12 ainda sem cobertura no horario da execucao. Duracoes sao estimativas.
+- Registro completo: apuracao/2026-12-14-apuracao.txt
