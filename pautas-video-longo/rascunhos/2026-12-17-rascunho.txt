@@ -1,0 +1,107 @@
+RASCUNHO -- RADAR DE REPERCUSSAO -- 2026-12-17
+Periodo coberto: 14/12/2026 (segunda, data do rascunho anterior) a 17/12/2026 (quinta)
+Checagem de repeticao (saidas/ deste pipeline, ultimos 10 dias: 07/12 cibercrime, 10/12 CIDE-Digital, 14/12 fim da 6x1):
+- EXCLUIDOS por repeticao: (a) STF rejeita adiar o fim da 6x1 (15/12) e jornada de 42h comeca em 16/12 -- mesmo assunto do vencedor de 14/12; (b) sancao da Lei 15.588/2026 (16/12), que traz a CIDE-Digital -- mesmo pacote do vencedor de 10/12 (listado abaixo so como referencia, NAO elegivel).
+
+======================================================================
+
+CANDIDATO 1 -- Raizen: credores convertem R$ 28,7 bi de divida em acoes e a Cosan cai de 58% para 3,2% da empresa
+Fato: A Raizen (joint venture Shell/Cosan, dona da rede de postos Shell no Brasil e maior produtora de etanol de cana) homologou em 16/12/2026 o aumento de capital de ~R$ 32,3 bi previsto no seu plano de recuperacao extrajudicial (homologado pela Justica de SP em 30/07/2026, que renegociou ~R$ 61,4 bi em dividas). Do total, R$ 28,72 bi sao DIVIDA CONVERTIDA EM ACOES (cerca de 89%) e so R$ 3,5 bi sao dinheiro novo da Shell (+ ~R$ 157 mi de outros acionistas). Resultado: credores passam a ter ~83,2% do capital, Shell ~13,3% e a Cosan cai de ~58% (participacao indireta/economica, segundo TV Sim) para 3,2%. A Aguassanta, de Rubens Ometto, nao aportou e deve perder o assento no conselho. Conselho de 7: 4 indicados pelos credores, 2 pela Shell. Antes: divida liquida de R$ 55,7 bi, alavancagem 4,3x EBITDA e patrimonio liquido negativo. Novo CEO: Lorival Nogueira Luz Jr. (substitui Nelson Gomes). Units RAIZ44 estreiam na B3 em 18/12. Plano: dividir em duas empresas (Raizen Energia e Raizen Combustiveis) ate 31/12/2027.
+Data do fato: 16/12/2026 (homologacao) -- resultado preliminar divulgado em 10/12/2026
+Fonte: AgFeed -- https://agfeed.com.br/negocios/raizen-converte-r-287-bilhoes-de-divida-em-acoes-com-cosan-e-ometto-fora-do-comando/
+       Younik (homologacao em 16/12 e novo CEO) -- https://younik.com.br/raizen-troca-de-comando-e-aprova-aumento-de-capital-de-r-32-26-bilhoes-o-que-muda/
+       TV Sim Brasil (Cosan 58% -> 3,2%) -- https://tvsimbrasil.com.br/sp/piracicaba/negocios/noticia/2026/12/13/fatia-cosan-raizen-cai-58-para-3-2-crise
+       Exame (contexto do plano de R$ 61,4 bi) -- https://exame.com/invest/mercados/raizen-dispara-mais-de-20-ao-detalhar-plano-para-reestruturar-divida-de-r-614-bi/
+       ATENCAO Etapa 2: confirmar a homologacao e o nome do novo CEO no FATO RELEVANTE da Raizen na CVM/RI (a confirmacao do dia 16 veio de veiculo menor; Valor/InfoMoney nao foram abertos). Os totais variam entre fontes (R$ 32,26 / 32,3 / 32,38 bi) -- no video, dizer "cerca de R$ 32 bilhoes".
+Score de Repercussao:
+- Frescor: 5/5 (homologacao em 16/12; estreia das novas units em 18/12 mantem o assunto no ar)
+- Relevancia do protagonista: 4/5 (o nome "Raizen" nao e popular, mas e "a dona dos postos Shell"; Cosan/Rubens Ometto sao conhecidos no mundo de negocios)
+- Gravidade: 5/5 (mudanca de controle de uma das maiores empresas do pais; dono historico praticamente sai; credores viram donos)
+- Polemica adjacente: 3/5 (juro alto -- Selic em 13,75% -- e onda de recuperacoes judiciais/extrajudiciais em 2026)
+- Volume de cobertura: 4/5 (AgFeed, Exame, Brazil Journal, InfoMoney, NeoFeed, Rio Times, Nasdaq/Reuters, portais regionais)
+- Clareza do angulo: 4/5 (divida cara + alavancagem alta -> nao paga -> credor converte divida em acao -> dono perde a empresa; exige explicar "conversao de divida em acao" de forma simples)
+- Identificacao com audiencia: 4/5 (licao direta para o dono de PME: divida sem controle custa o CONTROLE da empresa -- quando o credor vira socio; aval pessoal, alavancagem, crescer com divida cara)
+TOTAL: 29/35
+Status: VENCEDOR DO DIA (empate em 29 com a Americanas; desempate por GRAVIDADE 5 x 3)
+Guardrail: o fator "Polemica adjacente" pesa pouco aqui (3/5) e e so economico (juro alto). Etapa 2 nao deve comentar politica monetaria/governo -- citar a Selic apenas como dado de custo do dinheiro.
+
+----------------------------------------------------------------------
+
+CANDIDATO 2 -- Americanas fecha acordo de R$ 7,5 bi com a Receita e paga so R$ 1,2 bi em dinheiro
+Fato: A Americanas (em recuperacao judicial) assinou Termo de Transacao Tributaria Individual com a Receita Federal, cobrindo ~R$ 7,5 bi em debitos federais (~75% do seu passivo tributario federal). Descontos de ~R$ 3,5 bi em multas e juros; ~R$ 2,8 bi quitados com creditos de prejuizo fiscal e base negativa de CSLL; saldo em dinheiro de ~R$ 1,2 bi, parcelado em ate 120 meses (parcelas de R$ 2,6 mi/mes subindo para R$ 18,7 mi/mes apos 2033; quitacao ate 2036). Inclui subsidiarias BIT Services, BWU e ST Importacoes.
+Data do fato: 15/12/2026 (fato relevante; repercussao em 15-16/12)
+Fonte: Suno -- https://www.suno.com.br/noticias/amer3-americanas-transacao-tributaria-receita-federal/
+       Terra -- https://www.terra.com.br/economia/americanas-amer3-fecha-transacao-tributaria-de-r-75-bi,6696fb18ee0dad3d04ac6d9f486456fbpd17yi1s.html
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 5/5
+- Gravidade: 3/5 (acordo relevante, mas e desdobramento de uma reestruturacao ja conhecida)
+- Polemica adjacente: 2/5 (desconto bilionario a grande empresa x arrecadacao/ajuste fiscal)
+- Volume de cobertura: 4/5 (Suno, Terra, Status Invest, ADVFN, SpaceMoney, Rio Times, Brazil Journal)
+- Clareza do angulo: 5/5
+- Identificacao com audiencia: 5/5 (transacao tributaria tambem existe para PME -- editais da PGFN/Receita com desconto em multa/juros e prazo longo)
+TOTAL: 29/35
+Status: runner-up (forte candidato para a proxima execucao se ainda repercutir; angulo "a PME tambem pode negociar divida com o Fisco")
+
+----------------------------------------------------------------------
+
+CANDIDATO 3 -- JBS: Wesley Batista assume o conselho e o filho vira CEO global em janeiro
+Fato: Assembleia da JBS N.V. em Amsterda (15/12/2026) elegeu Wesley Batista presidente do conselho; Wesley Batista Filho assume como CEO global em 01/01/2027, no lugar de Gilberto Tomazoni (que vira vice-presidente do conselho). Acionistas aprovaram com 98,09% mudanca no estatuto que deixa o proprio conselho escolher/trocar o presidente sem nova assembleia; a consultoria ISS ve risco a independencia do conselho.
+Data do fato: 15/12/2026
+Fonte: Times Brasil (CNBC) -- https://timesbrasil.com.br/empresas-e-negocios/jbs-elege-wesley-batista-para-presidir-conselho-e-confirma-filho-como-ceo/
+       Seu Dinheiro -- https://www.seudinheiro.com/2026/empresas/tudo-em-familia-jbs-jbss32-tera-pai-na-presidencia-do-conselho-e-filho-como-ceo-global-apos-aval-dos-acionistas-pads/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 5/5
+- Gravidade: 3/5 (sucessao ja anunciada em agosto; agora formalizada)
+- Polemica adjacente: 3/5 (historia dos irmaos Batista; governanca) -- Etapa 2 nao deve tocar no passado judicial/politico
+- Volume de cobertura: 3/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 4/5 (sucessao familiar e "filho do dono no comando")
+TOTAL: 27/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+CANDIDATO 4 -- Onda de demissoes na TV: SBT corta ~217 no dia em que a 5x2 comecou; Globo e Record tambem cortam
+Fato: Em 16/12/2026 o SBT fez demissao em massa na sede de Osasco (SP) -- 217 profissionais (53 jornalistas e 164 radialistas), segundo o Sindicato dos Jornalistas de SP; a empresa fala em reestruturacao por receita abaixo da meta desde agosto. Os cortes estavam previstos para 14/12, mas foram suspensos temporariamente pela Justica do Trabalho apos acao do sindicato dos radialistas. Globo iniciou cortes em 01/12; Record preve ~110 desligamentos ate marco/2027. Numeros variam entre fontes (164 / "mais de 200" / 217).
+Data do fato: 16/12/2026
+Fonte: GP1 -- https://www.gp1.com.br/brasil/noticia/2026/12/16/sbt-demite-mais-de-200-funcionarios-em-meio-a-crise-financeira-638543.html
+       OitoMeia -- https://www.oitomeia.com.br/noticias/2026/12/16/primeiro-dia-da-escala-5x2-e-sbt-anuncia-demissao-em-massa/
+       (nao confirmado em G1/Folha/InfoMoney nesta pesquisa)
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 5/5
+- Gravidade: 3/5
+- Polemica adjacente: 2/5 (coincidencia com o inicio da 5x2 -- risco de leitura politica; evitar associar causa)
+- Volume de cobertura: 3/5 (portais menores e regionais; grandes veiculos nao confirmados)
+- Clareza do angulo: 3/5 (queda de receita publicitaria + custo fixo alto; varias causas concorrentes)
+- Identificacao com audiencia: 3/5
+TOTAL: 24/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+CANDIDATO 5 -- WEG redefine grupo de controle e familiares fundadores saem do bloco
+Fato: Fato relevante de 15/12/2026: o grupo de controle da WEG (antes WPA com 50,1% + familias fundadoras com 14,1% = 64,2%) passa a ser so a WPA, com 50,1%; familiares que nao atendem aos criterios legais de controle (Lei das S.A.) deixam o grupo.
+Data do fato: 15/12/2026
+Fonte: Visno Invest -- https://visnoinvest.com.br/news/17157/weg-wege3-redefine-grupo-de-controle-que-passa-a-deter-501-das-acoes
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 2/5 (ajuste formal; controle efetivo segue na WPA)
+- Polemica adjacente: 1/5
+- Volume de cobertura: 2/5
+- Clareza do angulo: 3/5
+- Identificacao com audiencia: 4/5 (empresa familiar, acordo de socios)
+TOTAL: 20/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+REFERENCIA (NAO ELEGIVEL -- repeticao do vencedor de 10/12):
+Lei 15.588/2026 sancionada sem vetos e publicada no DOU em 16/12/2026: CIDE-Digital de 5% (a partir de 01/04/2027), CSLL dos bancos de 20% para 25%, IR de 5% sobre LCI/LCA/FII/Fiagro, taxa retida sobre recursos do Sistema S de 3,5% para 7%.
+Fonte: Teletime -- https://teletime.com.br/16/12/2026/governo-sanciona-cide-digital/
+Score estimado: 30/35 (Frescor 5, Relevancia 4, Gravidade 4, Polemica 5, Volume 5, Clareza 3, Identificacao 4). Se a janela de 10 dias permitir em execucao futura, o angulo novo seria "CSLL dos bancos a 25%: o credito da PME pode ficar mais caro?" -- nunca o debate politico do pacote.
+
+Observacao: outros fatos do periodo checados e descartados por baixo potencial ou falta de novidade: Casas Bahia (balanco do 3T26 so em 18/12; plano de RJ ate 24/12 -- forte candidato para a proxima execucao), Senado aprova lei de mercados digitais (16/12), ata do Copom (15/12; ja foi runner-up), Conab revisa safra.
