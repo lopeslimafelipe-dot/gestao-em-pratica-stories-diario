@@ -1,0 +1,84 @@
+PAUTA -- 2026-12-17 (periodo coberto: 14/12 a 17/12)
+Assunto: Raizen: credores trocam R$ 28,7 bilhoes de divida por acoes e viram donos da empresa -- a Cosan, socia historica, cai para cerca de 3%
+Data do fato: 16/12/2026 (homologacao do aumento de capital pelo conselho e posse da nova gestao) | Situacao em 2026-12-17: desdobramentos ja confirmados -- (1) estreia das units RAIZ44 na B3 adiada de 17/12 para 18/12 (fato relevante de 16/12); (2) toda a diretoria e o conselho antigos sairam; Lorival Nogueira Luz Jr. assumiu como CEO no lugar de Nelson Gomes; (3) a homologacao foi PARCIAL (ficou acima do minimo e abaixo do maximo aprovado em 06/11; as acoes nao subscritas foram canceladas). Nenhum desmentido.
+Score final: 29/35 (Frescor 5, Relevancia do protagonista 4, Gravidade 5, Polemica adjacente 3, Volume de cobertura 4, Clareza do angulo 4, Identificacao com audiencia 4) -- venceu o empate com a Americanas (29) pelo criterio Gravidade (5 x 3)
+
+Fato central verificado:
+Em 16/12/2026, o conselho da Raizen (joint venture Shell/Cosan, dona da rede de postos Shell no Brasil e grande produtora de etanol e acucar) homologou um aumento de capital de R$ 32.263.331.242,00, com 129,05 bilhoes de acoes novas emitidas a R$ 0,25 cada. A maior parte NAO e dinheiro novo:
+- R$ 28,72 bilhoes (cerca de 89%) sao dividas que os credores converteram em acoes (Opcao A do plano);
+- R$ 3,5 bilhoes em dinheiro foram aportados pela Shell;
+- R$ 39,4 milhoes em dinheiro vieram dos demais acionistas (direito de preferencia).
+A Aguassanta, de Rubens Ometto, nao entrou no aumento. Pelas estimativas divulgadas com o resultado preliminar (10/12), os credores passam a ter mais de 80% do capital (cerca de 83%), a Shell fica com 13,3% (confirmado no fato relevante final) e a Cosan cai para cerca de 3,2%.
+Nova gestao: conselho de 7 membros (5 indicados pelos credores, 2 pela Shell), presidido por Samuel Aguirre; Lorival Nogueira Luz Jr. assume como CEO no lugar de Nelson Gomes e acumula interinamente as areas financeira e de RI. Rubens Ometto deixa o conselho depois de 15 anos na presidencia.
+Fontes confirmadas no fact-check: fato relevante resumido pelo Atlas Publico (valores exatos), Times Brasil, Seu Dinheiro (conselho 5+2 e novo CEO), AgFeed e InvestNews (participacoes) -- URLs no final.
+
+Cadeia causal (o que levou a isso):
+1. A Raizen cresceu e se manteve com muita divida: em marco de 2026 a divida liquida tinha chegado a R$ 55,3 bilhoes (alta de 43,4% em um unico trimestre), o prejuizo de 9 meses somava R$ 19,8 bilhoes e o patrimonio liquido estava negativo (R$ -1,1 bi). A propria empresa apontou "incerteza significativa quanto a continuidade operacional". (Metropoles)
+2. O custo da divida pesou mais do que o caixa que a operacao gerava: a estrutura de capital ficou "pressionada pelo nivel de endividamento e pelos respectivos encargos financeiros". O negocio de etanol/acucar/bioenergia ainda teve queda de moagem e de precos (EBITDA ajustado do segmento caiu 58,3% no trimestre jul-set, para R$ 754 mi). (Metropoles; Brazil Stock Guide)
+3. Sem conseguir pagar nas condicoes originais, a empresa pediu recuperacao extrajudicial em 10-11/03/2026 para renegociar cerca de R$ 65 bilhoes -- a maior recuperacao extrajudicial da historia do Brasil (Obre). As agencias de risco rebaixaram a nota de credito. (Forbes; B3 Bora Investir)
+4. Um dos socios controladores, a Cosan, nao colocou dinheiro novo (estava reorganizando a propria estrutura de capital). So a Shell aportou: R$ 3,5 bilhoes.
+5. A Justica de SP homologou o plano em 30/07/2026, com apoio de 81,6% dos credores financeiros, renegociando cerca de R$ 61,4 bilhoes. A regra do plano: para cada R$ 1 de credito, R$ 0,45 vira acao e R$ 0,55 vira divida nova, mais longa (vencimentos de 2032 a 2035). (CNN Brasil; Seu Dinheiro)
+6. Resultado: quem emprestou o dinheiro virou dono. A divida virou participacao, o socio que nao pos dinheiro foi diluido quase a zero, e a gestao inteira foi trocada pelos novos donos.
+7. O que vem agora: a divida remanescente segue cara (ex.: CDI + 2,75% ao ano nas debentures da distribuicao, IPCA + 9% em parte da Raizen Energia), dividendos ficam travados no minimo e a empresa deve ser dividida em duas (Raizen S.A./combustiveis e Raizen Energia) ate 31/12/2027. (InvestNews)
+
+Por que esta repercutindo:
+- Gravidade (5/5): mudanca de controle de uma das maiores empresas do pais -- o socio historico praticamente sai e os credores assumem.
+- Frescor (5/5): homologacao em 16/12 e estreia das novas units em 18/12 mantem o assunto em pauta nos proximos dias.
+- Volume de cobertura (4/5): AgFeed, Exame, InvestNews, Seu Dinheiro, Times Brasil (CNBC), Folha, Brazil Journal, Money Times, NeoFeed.
+- Identificacao (4/5): o mecanismo "credor vira socio e o dono perde a empresa" e facil de transportar para a realidade de qualquer empresario que depende de credito.
+
+Angulo de gestao sugerido:
+"Divida mal administrada pode custar o controle da sua empresa." A licao pro dono de PME:
+- Alavancagem tem limite: quando o caixa da operacao nao cobre os juros, a divida passa a mandar na empresa -- e quem empresta passa a ditar as regras (ou vira socio).
+- Socio que nao consegue aportar na hora da crise e diluido: vale ter acordo de socios que preveja o que acontece se alguem nao puder colocar dinheiro.
+- Acompanhar indicadores simples todo mes: divida liquida / geracao de caixa (EBITDA), caixa queimado por trimestre, prazo medio da divida. A Raizen saiu de 5,1x para 4,3x de alavancagem so depois de vender ativos e trocar divida por acao.
+- Renegociar cedo, antes de o patrimonio ficar negativo, da mais poder de barganha do que renegociar no limite.
+- Paralelo pratico: na PME, a "conversao de divida em acao" costuma aparecer como entrada de investidor/credor no quadro societario, garantia do imovel do dono ou aval pessoal executado -- o efeito e o mesmo: o dono perde parte do que construiu.
+
+Dados de apoio:
+- Aumento de capital final: R$ 32.263.331.242,00; 129.053.324.968 acoes novas a R$ 0,25; credito convertido R$ 28.723.946.471,00; Shell R$ 3,5 bi; outros acionistas R$ 39.384.771,00; R$ 118,15 mi devolvidos a subscricoes condicionadas (fato relevante via Atlas Publico -- https://atlaspublico.com.br/cvm/noticias/raizen-homologa-parcialmente-aumento-de-capital-de-rs-32-26-111952)
+- Numero de acoes: de 10,35 bilhoes para cerca de 139,9 bilhoes -- mais de 12 acoes novas para cada antiga; acionistas que nao acompanharam ficaram com cerca de 7% da fatia que tinham (InvestNews -- https://investnews.com.br/investimentos/nova-raizen-estreia-na-bolsa-o-que-muda-para-quem-tem-acoes-debentures-e-cras/)
+- Divida liquida de R$ 55,68 bi no fim do 2o tri da safra 26/27 (setembro); alavancagem 4,3x (5,1x um ano antes) (AgFeed -- https://agfeed.com.br/negocios/raizen-converte-r-287-bilhoes-de-divida-em-acoes-com-cosan-e-ometto-fora-do-comando/)
+- Em marco/2026: divida liquida R$ 55,3 bi (+43,4% no trimestre), prejuizo de R$ 15,65 bi no trimestre e de R$ 19,8 bi em 9 meses, patrimonio liquido negativo em R$ 1,1 bi (Metropoles -- https://www.metropoles.com/negocios/crise-na-raizen-divida-bilionaria-cresceu-43-em-apenas-1-trimestre)
+- Queima de caixa operacional de R$ 948 mi no trimestre jul-set; venda de ativos de R$ 5,75 bi (incluindo Argentina); sem essas vendas o deficit do trimestre seria de R$ 4,24 bi; novas dividas somam R$ 13,7 bi + US$ 4,7 bi, vencendo entre 2032 e 2035 (Brazil Stock Guide -- https://brazilstockguide.com/industry-infrastructure/raizen-troca-divida-por-acoes-mas-geracao-de-caixa-segue-sob-pressao/)
+- Maior recuperacao extrajudicial do Brasil: R$ 98,63 bi no total (R$ 65,1 bi de dividas + R$ 33,49 bi intercompany), contra R$ 21,91 bi da segunda colocada (Intercement); recuperacoes extrajudiciais no pais passaram de 17 casos em 2021 para 78 em 2025 (Obre, via B3 Bora Investir -- https://borainvestir.b3.com.br/noticias/recuperacao-extrajudicial-da-raizen-bate-recorde-veja-as-maiores-reestruturacoes-do-brasil/)
+- Plano homologado pela Justica de SP em 30/07/2026, com 81,6% dos credores, cobrindo cerca de R$ 61,4 bi; obrigacoes com clientes, fornecedores e revendedores ficaram fora (CNN Brasil -- https://www.cnnbrasil.com.br/agro/raizen-tem-plano-de-recuperacao-extrajudicial-homologado-pela-justica-de-sp/)
+
+Ressalva/limite:
+- PARTICIPACOES: os 13,3% da Shell estao confirmados no fato relevante final; os ~3,2% da Cosan e os ~83% dos credores sao estimativas do resultado preliminar (10/12). No video, usar "cerca de 3%" e "mais de 80%".
+- "58% -> 3,2%": a participacao ANTERIOR da Cosan varia conforme a base usada (Seu Dinheiro/InvestNews falam em 58% x 42% com a Shell; Metropoles, em marco, falava em 44% para cada). Evitar cravar o numero anterior; dizer "a Cosan, que dividia o controle com a Shell".
+- Valor total: as fontes trazem R$ 32,26 / 32,3 / 32,38 bi (preliminar x final). Usar "cerca de R$ 32 bilhoes".
+- Composicao do conselho: o rascunho falava em 4 indicados pelos credores; o desenho final noticiado pelo Seu Dinheiro e 5 credores + 2 Shell (houve versoes divergentes antes da posse). Se citar, usar "a maioria indicada pelos credores".
+- Estreia das units: 18/12 (nao 17/12) -- datas ainda podem mudar, segundo a propria empresa.
+- Nada de recomendacao de investimento: nao comentar se a acao RAIZ44/RAIZ55 ou CSAN3 esta "barata" ou "vale comprar".
+- GUARDRAIL POLITICO (Polemica adjacente pesou 3/5): o contexto de juros altos entra SO como custo do dinheiro para a empresa. NAO comentar politica monetaria, Banco Central, governo, partidos ou o debate economico maior. O angulo e exclusivamente gestao de divida e controle societario.
+- Nao entrar em julgamento pessoal de Rubens Ometto, Cosan ou Shell -- falar de decisoes de negocio e seus efeitos.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "A dona dos postos Shell no Brasil acabou de mudar de dono. Quem manda agora? Os bancos e investidores que emprestaram dinheiro pra ela."
+- Contexto/causa raiz: Raizen = Shell + Cosan; cresceu com divida; divida liquida passou de R$ 55 bilhoes, prejuizo bilionario, patrimonio negativo; juros da divida maiores que o caixa gerado.
+- Desenvolvimento da cadeia causal: pedido de recuperacao extrajudicial (a maior do Brasil) -> socio nao aporta -> plano: de cada R$ 1 devido, 45 centavos viram acao -> R$ 28,7 bi de divida viram participacao -> credores com mais de 80%, Cosan com cerca de 3% -> diretoria e conselho inteiros trocados.
+- Licao de gestao (a virada): "Divida nao e so juro: quando ela fica maior do que o seu caixa aguenta, ela pode custar o controle da empresa." Tres checagens pro dono de PME: divida / geracao de caixa, acordo de socios pra crise, renegociar cedo.
+- Fechamento + CTA: pergunta pro publico ("Voce sabe quantos meses de caixa sua divida consome?") + convite pra seguir o canal.
+(Lembrete: o video pode ser gravado dias depois -- usar "em 16 de dezembro" / "em dezembro", nunca "hoje" ou "ontem".)
+
+Fonte(s):
+- Atlas Publico (resumo do fato relevante de 16/12) -- https://atlaspublico.com.br/cvm/noticias/raizen-homologa-parcialmente-aumento-de-capital-de-rs-32-26-111952
+- Times Brasil / CNBC -- https://timesbrasil.com.br/empresas-e-negocios/raizen-homologa-aumento-de-capital-de-r-323-bilhoes-e-conclui-etapa-central-da-recuperacao-extrajudicial/
+- Seu Dinheiro (novo CEO e conselho) -- https://www.seudinheiro.com/2026/empresas/a-cara-nova-no-comando-da-raizen-raiz55-que-tera-a-missao-de-reestruturar-a-companhia/
+- Seu Dinheiro (participacoes preliminares) -- https://seudinheiro.com/2026/economia/raizen-muda-de-maos-shell-perde-espaco-e-cosan-csan3-fica-com-fatia-de-apenas-32-com-aumento-de-capital-bdap
+- AgFeed -- https://agfeed.com.br/negocios/raizen-converte-r-287-bilhoes-de-divida-em-acoes-com-cosan-e-ometto-fora-do-comando/
+- InvestNews -- https://investnews.com.br/investimentos/nova-raizen-estreia-na-bolsa-o-que-muda-para-quem-tem-acoes-debentures-e-cras/
+- Agencia iNFRA (adiamento para 18/12) -- https://agenciainfra.com/blog/raizen-adia-para-18-de-dezembro-inicio-da-negociacao-de-units-na-b3/
+- Brazil Stock Guide -- https://brazilstockguide.com/industry-infrastructure/raizen-troca-divida-por-acoes-mas-geracao-de-caixa-segue-sob-pressao/
+- Metropoles -- https://www.metropoles.com/negocios/crise-na-raizen-divida-bilionaria-cresceu-43-em-apenas-1-trimestre
+- B3 Bora Investir -- https://borainvestir.b3.com.br/noticias/recuperacao-extrajudicial-da-raizen-bate-recorde-veja-as-maiores-reestruturacoes-do-brasil/
+- CNN Brasil -- https://www.cnnbrasil.com.br/agro/raizen-tem-plano-de-recuperacao-extrajudicial-homologado-pela-justica-de-sp/
+- Exame -- https://exame.com/invest/mercados/raizen-dispara-mais-de-20-ao-detalhar-plano-para-reestruturar-divida-de-r-614-bi/
+
+Runners-up (registro/transparencia):
+- Americanas fecha acordo de R$ 7,5 bi com a Receita e paga so R$ 1,2 bi em dinheiro -- 29/35 (perdeu no desempate por Gravidade)
+- JBS: Wesley Batista assume o conselho e o filho vira CEO global em janeiro -- 27/35
+- Onda de demissoes na TV (SBT, Globo, Record) -- 24/35
+- WEG redefine grupo de controle -- 20/35
+(Fora da disputa por repeticao: fim da 6x1/STF e Lei 15.588/2026 -- CIDE-Digital.)
