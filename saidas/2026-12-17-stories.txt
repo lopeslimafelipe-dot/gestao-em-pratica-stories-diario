@@ -1,0 +1,88 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- O novo imposto sai antes do que parece
+"Se você leu que o prazo para pagar o novo imposto sobre vendas ficou maior em 2027, pode estar contando com um dinheiro que vai sair antes. A Receita Federal e o comitê gestor dos estados e municípios publicaram uma regra de transição para a CBS e o IBS, os impostos que começam em 2027. A data final do pagamento ficou mais longe. Mas a mesma regra exige pagar uma estimativa do imposto já no mês seguinte. Nem toda empresa entra nessa conta: depende do regime de impostos em que ela está. Para o imposto de janeiro, 🟡`a estimativa vence em 26 de fevereiro de 2027`🟡. 🟡`Pergunte ao seu contador se a sua empresa paga essa estimativa e quanto vai sair em fevereiro`🟡."
+Duracao: 123 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Ato Conjunto RFB/CGIBS nº 15/2026 (texto integral) -- https://www.cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf
+Data: publicacao 14/12/2026 (ato; divulgado pelo CGIBS em 16/12) | fato 14/12/2026; primeira estimativa vence 26/02/2027
+
+ROTEIRO 2 -- O reajuste que o fornecedor prepara
+"Seu fornecedor pode estar planejando subir o preço logo no começo de 2027. O Banco Central perguntou a um grupo de empresas o que elas esperam da mudança na jornada semanal de trabalho, aprovada por emenda à Constituição. 🟡`Seis em cada dez disseram que esperam aumentar o preço médio dos seus produtos e serviços`🟡. Funciona assim: com a jornada nova, a folha de pagamento fica mais cara, e parte dessa conta pode chegar ao preço de quem compra delas. É o que as empresas esperam fazer, não um aumento já decidido. Imagine uma lanchonete que compra embalagem, produto de limpeza e manutenção de outras empresas: um reajuste em janeiro muda o custo de cada lanche. 🟡`Pergunte aos seus principais fornecedores se vão reajustar em janeiro, e quanto`🟡."
+Duracao: 127 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Banco Central, Relatorio Firmus 4T2026 e anexo estatistico (Tab6) -- https://www.bcb.gov.br/content/publicacoes/firmus/RelatorioFirmus-2026T4.pdf
+Data: publicacao 14/12/2026 | fato: coleta de 09 a 27/11/2026. Gravar ate 31/12 (o roteiro fala em reajuste de janeiro).
+
+ROTEIRO 3 -- Produzir enquanto a venda cai
+"Sua produção pode continuar no mesmo ritmo enquanto as vendas já estão caindo. A Stellantis, dona da Fiat e da Jeep, anunciou que vai reduzir a produção em todas as suas fábricas da América do Norte no começo de 2027, para baixar o estoque de carros parados. Segundo a agência Reuters, 🟡`as vendas da empresa nos Estados Unidos caíram 19% em novembro`🟡, depois de já terem caído em outubro. Funciona assim: a fábrica segue produzindo, o carro não vende, fica parado e o dinheiro fica preso nele. Aí a saída é parar a fábrica. Imagine uma confecção que mantém o corte de sempre enquanto os pedidos das lojas diminuem: o tecido vira peça encalhada. 🟡`Compare todo mês o que você produziu com o que vendeu nos últimos três meses`🟡."
+Duracao: 129 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Reuters, via TimesLIVE -- https://www.timeslive.co.za/motoring/2026-12-15-high-inventory-forces-stellantis-to-cut-car-production-in-north-america/
+Data: publicacao 15/12/2026 | fato 14/12/2026 (anuncio); vendas de nov/2026 (Motor Intelligence). Antes de gravar, conferir se houve novo anuncio da Stellantis sobre producao.
+
+ROTEIRO 4 -- O sindicato antes do corte
+"Se você precisa demitir um grupo de pessoas de uma vez, a forma de negociar pode travar a decisão. A Justiça do Trabalho suspendeu por alguns dias as demissões de 164 radialistas do SBT. Segundo a imprensa, a juíza entendeu que a última proposta da emissora ao sindicato chegou tarde demais para ser analisada: numa sexta à tarde, para demitir na segunda. Funciona assim: por uma decisão do Supremo Tribunal Federal, a demissão em massa exige que o sindicato participe antes. Não precisa da autorização dele, mas precisa ter a chance de negociar. Se o seu corte conta como demissão em massa, é algo para confirmar com o advogado. 🟡`Antes de um corte em grupo, procure o sindicato com proposta por escrito e tempo para resposta`🟡."
+Duracao: 126 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Observatorio da TV -- https://observatoriodatv.com.br/noticias/justica-adia-demissoes-de-164-funcionarios-do-sbt-e-da-prazo-para-sindicato-avaliar-proposta ; Jornal de Brasilia -- https://jornaldebrasilia.com.br/entretenimento/katia-flavia/sbt-e-impedido-de-demitir-164-radialistas-e-tera-de-negociar-cortes-entenda/ ; tese do Tema 638 do STF (TRT3) -- https://portal.trt3.jus.br/internet/jurisprudencia/acoes-coletivas-1/stf-e-acoes-coletivas
+Data: publicacao 14/12/2026 | fato 13/12/2026 (liminar, valida ate 16/12). Antes de gravar, conferir se houve nova decisao judicial no caso.
+
+ROTEIRO 5 -- A pergunta simples que não é simples
+"Uma pergunta que parece simples, feita pelo seu cliente, pode precisar de alguém que entenda do assunto. A Alice, operadora de plano de saúde, contou à revista Exame que tirou do call center as dúvidas de rotina, como onde fazer um exame ou como pedir reembolso, e passou para profissionais de enfermagem. Segundo a empresa, 🟡`a nota de satisfação desse atendimento subiu de 4,27 para 4,74, numa escala até 5`🟡. Funciona assim: quem pergunta onde fazer um exame também está falando da própria saúde, e a enfermeira percebe quando a dúvida é outra. Imagine uma loja de autopeças: o cliente pergunta se tem uma peça, e um mecânico no balcão percebe que o problema do carro é outro. 🟡`Liste as perguntas que mais chegam ao seu atendimento e veja quais pedem quem conhece o produto`🟡."
+Duracao: 135 palavras, ~59 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame -- https://exame.com/negocios/o-plano-de-saude-que-trocou-o-call-center-por-enfermeiras-e-vai-faturar-r-115-bilhao/
+Data: publicacao 16/12/2026 | fato: mudanca feita ha cerca de um ano; notas de out/2025 a out/2026 (dados da empresa)
+
+ROTEIRO 6 -- A fila do caminhão na sua porta
+"Os caminhões que chegam à sua empresa podem estar perdendo horas numa fila que um agendamento resolveria. O Rio Terminal de Containers, no Rio de Janeiro, trocou planilhas e papel por um sistema em que transportadoras e caminhoneiros marcam pela internet a hora de entregar e de retirar a carga. Segundo o terminal e a empresa que fez o sistema, 🟡`a espera dos caminhões caiu para cerca de dez minutos`🟡. Funciona assim: em vez de chegar e entrar na fila, cada caminhão vem no horário marcado, e a equipe já sabe o que vai receber. Imagine um atacado que recebe cinco fornecedores no mesmo dia: com horários marcados, a doca não fica parada nem lotada. 🟡`Meça quanto tempo o caminhão espera na sua porta e teste horários marcados com os fornecedores`🟡."
+Duracao: 131 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: TI Inside (texto de divulgacao do terminal e da eProfessionalTI) -- https://tiinside.com.br/15/12/2026/sistema-de-gestao-portuaria-reduz-em-96-o-tempo-de-espera-de-caminhoes-no-rtc-rio/
+Data: publicacao 15/12/2026 | fato: resultados apos cerca de um ano de uso do sistema
+
+ROTEIRO 7 -- O comentário embaixo do anúncio
+"Comentários de golpe e ofensa embaixo do seu anúncio podem estar atrapalhando a venda. Pesquisadores da Escola de Negócios de Harvard testaram anúncios no Facebook e no Instagram, em parceria com uma empresa que vende uma ferramenta de moderação. Com a mesma verba, a versão em que os comentários nocivos eram escondidos automaticamente teve 🟡`22 compras, contra 15 da versão sem moderação`🟡. Funciona assim: quem vê spam e xingamento perto do anúncio confia menos na marca. Esconda o golpe e a ofensa, não a reclamação sobre você: nos testes dos pesquisadores, quando a plataforma mostrava que a marca tinha escondido críticas a ela, o efeito se invertia. 🟡`Defina quem olha os comentários dos seus anúncios ativos toda semana`🟡."
+Duracao: 118 palavras, ~51 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Park e De Freitas, Harvard Business School Working Paper 27-011 (texto integral) -- https://arxiv.org/pdf/2609.16005 ; HBR (artigo dos autores, documento parcial) -- https://hbr.org/2026/12/the-comments-on-your-social-media-ads-are-costing-you-money
+Data: publicacao 16/12/2026 (HBR) | fato: teste de campo de 04/04 a 02/05/2023; working paper de jul/2026
+
+ROTEIRO 8 -- A máquina que avisa antes de parar
+"A máquina que mais para na sua fábrica pode dar sinais antes de quebrar. A sueca SKF, fabricante de rolamentos, assinou acordo para comprar a Dynamox, empresa de Florianópolis, por 🟡`110 milhões de dólares`🟡. A Dynamox vende sensores sem fio que acompanham as máquinas e mandam os dados para um sistema com inteligência artificial que tenta prever falhas. Funciona assim: o sensor mede o funcionamento da máquina o tempo todo, e o sistema avisa quando algo foge do normal, antes da parada. Imagine uma fábrica de embalagens com uma única máquina de corte: se ela para, a entrega atrasa. Antes de pensar em comprar qualquer sistema, vale saber quanto custa uma hora dessa máquina parada. 🟡`Descubra qual máquina, se parar, trava a sua produção inteira`🟡."
+Duracao: 125 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: SKF, comunicado (Cision) -- https://news.cision.com/skf/r/skf-to-acquire-dynamox--accelerating-growth-in-services-and-ai-driven-predictive-maintenance,c4437632
+Data: publicacao 16/12/2026 | fato 16/12/2026 (acordo assinado; fechamento previsto no 1o semestre de 2027)
+
+ROTEIRO 9 -- Quando falta algo entre uma entrega e outra
+"Seu cliente pequeno pode estar comprando de outro quando precisa de algo com urgência. A Sysco, grande distribuidora americana de alimentos para restaurantes, concluiu a compra da Restaurant Depot, rede de atacado em que o dono do restaurante vai até o galpão, compra e leva. São 🟡`172 galpões nos Estados Unidos`🟡. Segundo a Sysco, o restaurante independente passa a ter mais escolha na forma de se abastecer. Na minha leitura, o mesmo cliente pode receber o pedido grande e buscar no balcão o que faltou no meio da semana. Imagine uma distribuidora de bebidas que só entrega com pedido mínimo: o bar que fica sem gelo no sábado compra no atacarejo. 🟡`Pergunte aos seus clientes pequenos onde eles compram quando falta algo entre uma entrega e outra`🟡."
+Duracao: 127 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Sysco, comunicado (Exhibit 99.1 do 8-K na SEC) -- https://www.sec.gov/Archives/edgar/data/0000096021/000110465926137621/tm2631345d29_ex99-1.htm
+Data: publicacao 16/12/2026 | fato 16/12/2026 (conclusao da compra)
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+nenhum
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 7] "Alguém da sua empresa olha os comentários dos seus anúncios?" Opções: "Toda semana" / "Às vezes" / "Ninguém olha"
+2. [Pergunta/Participacao, Roteiro 2] "Algum fornecedor já avisou que vai reajustar em janeiro? Responde aqui que eu leio."
+3. [Virar Historia, Roteiro 6 -> Quadro Branco] Desenhar duas portas de recebimento: na primeira, cinco caminhões chegando juntos e fazendo fila; na segunda, os mesmos cinco em horários marcados. Fechar com a pergunta do roteiro: quanto tempo o caminhão espera na sua porta?
+
+============================================================
+OBSERVACOES DE APURACAO
+- Periodo coberto: 14/12 a 17/12/2026.
+- Totais: encontrados triados 201 pela Etapa 1 (fora da conta) | avaliadas 13 = prontos 9 + pendentes 0 + reservas 0 + descartadas 4. Outras 48 candidatas foram descartadas na Etapa 1 e seguem no historico (D1 a D48), fora desta conta.
+- Roteiro 1 (Ato Conjunto RFB/CGIBS 15, C11): PRONTO, ALERTA. Ato lido em texto integral (PDF do CGIBS): art. 3o (saldo no 2o mes seguinte), art. 4o (estimativa ate o ultimo dia util do mes seguinte), par. 8o (dispensa para quem paga tudo no mes seguinte), art. 7o (so jan-out/2027; fora importacao de bens). 26/02/2027 = ultimo dia util de fevereiro (calculo pelo art. 6o). Diferenca registrada em relacao a 23/11 (Ato Conjunto 7, notas fiscais): outro ato e a decisao e a data de saida de caixa da primeira CBS.
+- Roteiro 2 (Firmus/BC, C12): PRONTO, EXPLICACAO. Relatorio e planilha do BC em texto integral: preco medio 'Aumento' 0,6224; 339 respostas, coleta 09-27/11. Ressalva dita: e expectativa, nao aumento decidido. Diferenca em relacao as pautas de jornada (14/12, 10/12, 02/12, 01/12): decisao de compras/preco, nao de escala ou folha.
+- Roteiro 3 (Stellantis, C8): PRONTO, EXPLICACAO. Reuters via TimesLIVE em texto integral (corte de producao nas 9 fabricas; vendas -19% em novembro, Motor Intelligence). O adiamento de pagamentos a fornecedores (Bloomberg/Reuters, fontes anonimas) ficou fora: uma ideia por roteiro, e a tese de fornecedor de cliente grande repetiria 03/12 (Dolly) e 02/12.
+- Roteiro 4 (SBT/Tema 638, C13): PRONTO, EXPLICACAO. Liminar e motivo em duas reportagens em texto integral; tese do Tema 638 lida na pagina oficial do TRT3. Sankhya ficou fora do texto (corte). Area pessoas esta cheia; diferenca: procedimento sindical previo, nunca tratado.
+- Roteiro 5 (Alice, C1): PRONTO, EXPLICACAO. Exame lida por WebFetch (texto completo; pagina sem bloqueio); nota 4,27 -> 4,74 atribuida a empresa.
+- Roteiro 6 (RTC, C7): PRONTO, EXPLICACAO. TI Inside em texto integral (texto de divulgacao, atribuido ao terminal e ao fornecedor). O 'antes' (ate quatro horas) tem base ambigua (proprio terminal ou outros depositos) e nao entrou; so o 'cerca de dez minutos' atual, que as duas passagens confirmam.
+- Roteiro 7 (Harvard/comentarios, C2): PRONTO, EXPLICACAO. Working paper lido em texto integral (arXiv): 22 x 15 compras, campanhas identicas em verba, BrandBastion como parceira, inversao quando a plataforma revela que a marca escondeu ataques a ela. HBR so em documento parcial.
+- Roteiro 8 (SKF/Dynamox, C9): PRONTO, EXPLICACAO. Comunicado original em texto integral. Aplicacao escolhida: identificar a maquina critica (nao a leitura de receita recorrente, que repetiria 04/12).
+- Roteiro 9 (Sysco/Restaurant Depot, C4): PRONTO, EXPLICACAO. Comunicado (8-K) lido por WebFetch; curl na SEC bloqueado (exige identificacao do cliente). Ligacao com o leitor anunciada como interpretacao.
+- Descartadas: Latam, 'fidelidade nao vem da milhagem' -- Panrotas -- declaracao de CEO a investidores, sem base para o efeito; aplicacao menos direta e mesma area/moral do Roteiro 5 no lote.
+- Descartadas: C&A Pay 27,8% das vendas e Credito da Beleza do Boticario -- Mercado&Consumo (release) -- divergencia aberta na base do numero; '150% mais' e comparacao com vies de selecao; repete em parte 10/12 (Vitru) e 07/12 (crediario).
+- Descartadas: Cide-Digital (Lei 15.588) -- Agencia Senado/Planalto -- a PME nao e contribuinte; o efeito no vendedor depende de repasse que so aparece em trecho de busca anterior a sancao; a decisao (refazer conta do canal digital) repete 07/12 (Google Ads com CBS/IBS).
+- Descartadas: Pernambucanas adia pagamentos / plano da Casas Bahia -- Brazil Journal/Valor -- repeticao alta com 03/12 (Dolly) e 02/12; adiamento so por fontes anonimas, negado em parte pela empresa.
+- Leitor independente: rodada 1 com 9 textos (subagente de modelo menor) -> 9 sem erro grave. Observacoes foram pedidos de mais informacao (amostra, base dos 19%, definicao de demissao em massa, tempo de espera anterior) e sugestoes de estilo; nenhuma troca de fato, funcionamento, data ou acao.
+- Quantidade: 9 prontos = meta. Busca complementar nao necessaria.
+- Historico: publicacao nao confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: hbr.org e a materia do Valor so em documento parcial; noticias do STF e pagina do TRT12 bloquearam (tese lida no TRT3); SEC sem curl (WebFetch); desfecho do SBT apos 16/12 nao localizado; Exame lida por WebFetch (resumidor), sem copia local. Duracoes sao estimativas.
+- Registro completo: apuracao/2026-12-17-apuracao.txt

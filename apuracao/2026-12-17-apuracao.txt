@@ -1,0 +1,161 @@
+APURACAO -- ETAPA 2 -- 2026-12-17 (quinta-feira) -- Manual v4.1
+Rascunho: rascunhos/2026-12-17-rascunho.txt | commit do rascunho: 5f48129a565d145f5cacd46a9a058510f8dc4f63
+Periodo coberto: 14/12/2026 a 17/12/2026 (cabecalho do rascunho).
+Execucao: v1 (nao e reexecucao). Fontes reabertas nesta etapa em 17/12/2026 ~07h40-08h30 UTC por curl (texto integral, salvo indicacao) ou WebFetch.
+Registros completos de cada candidata (A#, limitacoes, divergencias) estao no rascunho; abaixo, o que a Etapa 2 conferiu, decidiu e escreveu. IDs A# seguem o rascunho; novos marcados "(E2)".
+Acessos bloqueados nesta etapa: consulta a API wp-json da Exame e lote de curl que incluia hbr.org foram recusados pelo controle de permissao do ambiente (nao repetidos); SEC recusa curl sem identificacao (usado WebFetch); noticias.stf.jus.br devolveu pagina vazia; portal.stf.jus.br e portal.trt12.jus.br HTTP 403 via WebFetch.
+
+======================================================================
+C11 -- Ato Conjunto RFB/CGIBS 15: prazo maior para o saldo, mas estimativa no mes seguinte -> ROTEIRO 1 (PRONTO, ALERTA)
+======================================================================
+Fonte principal: Ato Conjunto RFB/CGIBS no 15, de 14/12/2026 -- PDF do CGIBS (curl + pdftotext, texto integral, ato lido). Area: caixa / tributos. Publicacao do ato 14/12/2026 (assinatura digital 15/12; postado no CGIBS 16/12) | vigencia: na publicacao | periodos: jan-out/2027.
+Conferido:
+ A1 art. 3o, I: 'para os periodos de apuracao de janeiro a maio de 2027, para fins de CBS, e de abril e maio de 2027, para fins de IBS, o ultimo dia util do segundo mes subsequente' -- sustentada. Art. 2o: IBS jan-mar ate o ultimo dia util de abril/2027.
+ A2 art. 4o: 'o sujeito passivo devera recolher, ate o ultimo dia util do mes subsequente ao do periodo de apuracao, a CBS e o IBS em valor correspondente ao saldo estimado' -- sustentada.
+ A3 art. 4o, par. 8o, II: dispensa de estimativa para quem paga o saldo integral ate o ultimo dia util do mes seguinte -- sustentada.
+ A4 art. 7o: so os periodos do art. 1o; nao se aplica a importacao de bens materiais -- sustentada.
+ A5 (E2) art. 6o: data nao util -> dia util imediatamente anterior. 28/02/2027 = domingo, 27 = sabado -> 26/02/2027 (calculo; feriados locais nao verificados).
+Alcance: vale para quem apura CBS/IBS no regime regular; quem recolhe pelo DAS do Simples nao segue este calendario (Res. CGIBS 6 / LC 214 nao relidos nesta etapa -> por isso o roteiro diz so 'depende do regime de impostos', formato ALERTA).
+Avaliacoes: relevancia -- quem planeja o caixa de fevereiro contando com 'prazo ampliado' (titulos de imprensa) erra a data de saida; aplicacao -- perguntar ao contador se paga estimativa e quanto sai em fevereiro; especifica e proporcional. Repeticao: 23/11 (Ato Conjunto 7, notas: 'mais prazo pra nota, nao pro imposto') -- outro ato, nova data e decisao de caixa; diferenca registrada. Passa.
+FICHA: (1) dono de empresa que paga a nova CBS e esta planejando o caixa do comeco de 2027; (2) a Receita e o comite do IBS publicaram regra que alonga a data final de pagamento, mas exige estimativa no mes seguinte; (3) a empresa apura o imposto do mes -> paga uma estimativa ate o fim do mes seguinte -> acerta o restante no segundo mes (ou paga tudo no mes seguinte); (4) perguntar ao contador se a empresa paga a estimativa e quanto sai em fevereiro; (5) nem toda empresa: depende do regime; (6) ALERTA.
+MAPA: 'prazo ... ficou maior em 2027' -> titulos de imprensa (trecho de busca, so contexto do gancho) + A1 | 'Receita Federal e o comite gestor ... regra de transicao para a CBS e o IBS' -> preambulo/art. 1o | 'impostos que comecam em 2027' -> art. 1o (periodos de 2027) | 'A data final do pagamento ficou mais longe' -> A1 | 'exige pagar uma estimativa ... no mes seguinte' -> A2 | 'Nem toda empresa ... regime de impostos' -> alcance (formato alerta) | '26 de fevereiro de 2027' -> A2 + A5 | fecho -> verificacao.
+Leitor r1: entendeu prazo final mais longo, estimativa no mes seguinte, que depende do regime e a data 26/02/2027; acao: perguntar ao contador. 4a: nao explica o que e estimativa nem quais regimes (esperado no formato alerta). Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C12 -- Firmus/BC: 62% das empresas esperam subir preco em 2027 pela nova jornada -> ROTEIRO 2 (PRONTO)
+======================================================================
+Fonte: BCB, Relatorio Firmus 4T2026 (PDF, curl, texto integral) + anexo estatistico xlsx (Tab6 - Qualitativas Especiais, lido com openpyxl). Area: compras / precificacao. Publicacao 14/12/2026 | coleta 09-27/11/2026.
+Conferido:
+ A1 'realizada entre 09 e 27 de novembro. Nesta rodada, foram obtidas 339 respostas completas' / 'tres questoes especiais, referentes aos impactos da Emenda Constitucional 141, que alterou carga e jornada semanal de trabalho' -- sustentada.
+ A2 'cerca de 60% esperam elevacao do preco medio de produtos e servicos' -- sustentada.
+ A3 Tab6: 'Preco medio de produtos e servicos | 0,0029 | 0,2271 | 0,6224 | 0,1475' (Reducao | Sem mudanca | Aumento | Ainda nao e possivel avaliar) -- sustentada ('seis em cada dez').
+ Pergunta: 'Para 2027, voce espera que o Impacto da Emenda Constitucional 141 no preco medio ... (Considere a situacao apos eventuais medidas de ajuste...)' -- expectativa declarada.
+Limitacoes: amostra de empresas convidadas pelo BC, criterio nao descrito; intencao, nao comportamento; coleta antes da vigencia. Por isso o roteiro diz 'um grupo de empresas' e 'e o que esperam fazer'.
+Avaliacoes: relevancia ok (dado oficial do periodo); aplicacao: perguntar aos principais fornecedores se e quanto reajustam em janeiro -- especifica; nao presume o reajuste. Repeticao: jornada saturada, mas nenhuma pauta tratou de preco dos fornecedores; Firmus nunca usado. Passa.
+FICHA: (1) dono que compra insumos e servicos de outras empresas e fecha custos de janeiro; (2) o BC perguntou a empresas e seis em dez esperam subir preco por causa da nova jornada; (3) jornada nova -> folha mais cara -> parte vai ao preco -> chega a quem compra delas; (4) perguntar aos principais fornecedores se vao reajustar em janeiro e quanto; (5) e expectativa, nao aumento decidido; (6) EXPLICACAO.
+MAPA: 'Banco Central perguntou a um grupo de empresas ... mudanca na jornada semanal ... emenda a Constituicao' -> A1 | 'Seis em cada dez ... preco medio' -> A3 | 'Funciona assim ... folha mais cara ... preco' -> pergunta condicionada ('dado o impacto na folha salarial') + interpretacao didatica | 'expectativa, nao aumento decidido' -> desenho da pesquisa | 'Imagine uma lanchonete' -> exemplo didatico.
+Leitor r1: entendeu fato, mecanismo e acao; 4a: sem tamanho de amostra, sem data de vigencia (pedido de informacao). Sem erro grave.
+Destino: PRONTO. Gravar ate 31/12.
+
+======================================================================
+C8 -- Stellantis corta producao na America do Norte para baixar estoque -> ROTEIRO 3 (PRONTO)
+======================================================================
+Fonte: Reuters via TimesLIVE (curl, texto integral); Reuters via Global Banking & Finance Review (curl, texto integral) para o adiamento a fornecedores (nao usado no roteiro). Area: operacoes (estoque). Publicacao 15/12/2026 | fato 14/12/2026.
+Conferido:
+ A1 'Stellantis said on Monday it plans to cut production across all its North American factories in the first three months of 2027 to reduce high vehicle inventories' -- sustentada.
+ A2 'reduce first-quarter output at its nine plants in the region' -- sustentada.
+ A3 'a 19% drop in November, after declining 9% in October, according to research firm Motor Intelligence' -- sustentada (atribuida a Reuters no roteiro).
+ A7 (E2) marcas: '70% of brand and product investments going to Jeep, Ram, Peugeot and Fiat' -- sustenta 'dona da Fiat e da Jeep'.
+ A5/A6 (adiamento a fornecedores, fontes anonimas; porta-voz: 'production adjustments' e 'open, transparent communication') -- conferidas, nao usadas.
+Desdobramento: WebSearch 17/12 sem desmentido ou novo anuncio.
+Avaliacoes: relevancia ok (marca conhecida, fato do periodo); aplicacao: comparar todo mes producao com venda dos ultimos tres meses -- especifica; o roteiro nao afirma resultado. Repeticao: estoque usado com outra tese (04/12 omnicanal); prazo a fornecedor deixado de fora por repetir 02-03/12. Passa.
+FICHA: (1) dono de industria ou confeccao que produz para estoque; (2) a Stellantis vai cortar a producao na America do Norte porque o estoque cresceu enquanto as vendas caiam; (3) fabrica produz -> carro nao vende -> fica parado com dinheiro preso -> fabrica para; (4) comparar todo mes o produzido com o vendido nos ultimos tres meses; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'Stellantis, dona da Fiat e da Jeep' -> A7 | 'reduzir a producao em todas as suas fabricas da America do Norte no comeco de 2027, para baixar o estoque' -> A1/A2 | 'Segundo a agencia Reuters ... caíram 19% em novembro, depois de ja terem caido em outubro' -> A3 | 'Funciona assim ... dinheiro fica preso ... parar a fabrica' -> mecanismo didatico (estoque alto -> corte, A1) | 'Imagine uma confeccao' -> exemplo didatico.
+Leitor r1: entendeu; 4a: base dos 19% nao dita; 'Ai a saida e parar a fabrica' poderia soar regra geral (a acao pedida e comparar, nao parar). Sem erro grave.
+Destino: PRONTO. Reconferir novo anuncio antes de gravar.
+
+======================================================================
+C13 -- SBT: demissoes suspensas por proposta tardia ao sindicato; Tema 638 do STF -> ROTEIRO 4 (PRONTO)
+======================================================================
+Fontes: Observatorio da TV e Jornal de Brasilia (curl, texto integral); tese do Tema 638 na pagina oficial do TRT3 (curl, texto integral); Startups (Sankhya, texto integral, nao usado no texto final). Area: pessoas (procedimento de demissao). Publicacao 14/12/2026 | fato 13/12/2026.
+Conferido:
+ A1 'A decisao foi concedida na noite de domingo (13), pela juiza Cristiane Serpa Panzan, da 5a Vara do Trabalho de Osasco' / 'demissoes de 164 radialistas do SBT' -- sustentada.
+ A2 'entendeu que a ultima proposta da empresa foi formalizada tarde demais para que os trabalhadores pudessem analisa-la' (JB) / 'A ultima proposta foi formalizada na sexta-feira (11), no final da tarde. Entretanto, como os desligamentos estavam previstos para segunda-feira (14)' (Observatorio) -- sustentada.
+ A3 'A liminar nao cancela as demissoes: apenas suspende os atos ate quarta-feira' -- sustentada ('por alguns dias').
+ A5 (E2, original) TRT3: 'Tese firmada: "A intervencao sindical previa e exigencia procedimental imprescindivel para a dispensa em massa de trabalhadores, que nao se confunde com autorizacao previa por parte da entidade sindical ou celebracao de convencao ou acordo coletivo"' -- sustentada.
+Desdobramento: WebSearch 17/12 -- sem acordo noticiado; trecho de busca indica que a juiza negou suspensao por prazo indeterminado (para nao dar veto ao sindicato) e registrou que houve reunioes e propostas crescentes. Coerente com o texto (o problema foi o prazo da ultima proposta, nao ausencia de negociacao).
+Avaliacoes: relevancia ok; aplicacao: antes de corte em grupo, procurar o sindicato com proposta escrita e prazo para resposta, e confirmar com advogado se e 'em massa' -- especifica, proporcional. Repeticao: midia/SBT descartado em 10/12 e 14/12 sem decisao; agora ha decisao judicial; nenhuma pauta tratou do Tema 638. Passa.
+FICHA: (1) dono de empresa media que planeja desligar um grupo de uma vez; (2) a Justica suspendeu por dias as demissoes no SBT porque a ultima proposta chegou tarde ao sindicato; (3) empresa planeja corte -> chama o sindicato -> apresenta proposta com tempo de analise -> so depois demite; sem isso, a Justica pode suspender; (4) procurar o sindicato antes, com proposta escrita e prazo; (5) confirmar com advogado se o corte conta como demissao em massa; (6) EXPLICACAO.
+MAPA: 'suspendeu por alguns dias as demissoes de 164 radialistas do SBT' -> A1/A3 | 'a juiza entendeu que a ultima proposta ... chegou tarde demais ... sexta a tarde, para demitir na segunda' -> A2 | 'por uma decisao do STF, a demissao em massa exige que o sindicato participe antes. Nao precisa da autorizacao dele' -> A5 | 'mas precisa ter a chance de negociar' -> leitura de 'intervencao sindical previa' (A5) | ressalva -> (5).
+Leitor r1: entendeu; 4a: falta definicao de demissao em massa; o fecho poderia ser lido como obrigacao para qualquer corte (recomendacao prudente, nao muda a acao). Sem erro grave.
+Destino: PRONTO. Reconferir nova decisao antes de gravar.
+
+======================================================================
+C1 -- Alice troca call center por enfermeiras nas duvidas de rotina -> ROTEIRO 5 (PRONTO)
+======================================================================
+Fonte: Exame, 16/12/2026 06h03 (Leo Branco). Acesso: WebFetch da pagina publica (resumidor relatou texto completo, sem bloqueio); curl devolveu so o inicio; consulta a API do site recusada pelo controle de permissao e nao repetida. Area: clientes.
+Conferido (WebFetch, trechos literais): A1 'esse tipo de pedido chegaria as maos de um atendente de call center' / 'Colocou profissionais de enfermagem para responde-las.' | A2 '43% dos atendimentos feitos pelo aplicativo' (nao usado) | A3 'a nota de satisfacao dos clientes com esse tipo de atendimento passou de 4,27 para 4,74' | A4 'nao e puramente administrativo' -- sustentadas (dado da empresa, apuracao propria da Exame). Lead (curl): 'profissionais de enfermagem passaram a orientar clientes sobre exames, consultas e reembolsos'.
+Avaliacoes: relevancia ok; aplicacao: listar as perguntas mais frequentes e ver quais pedem quem conhece o produto -- especifica, nao presume ganho. Repeticao: 07/12 Growth e 14/12 Cxpress -- outra decisao (perfil de quem atende). Passa.
+FICHA: (1) dono cujo atendimento recebe perguntas repetidas; (2) a Alice passou as duvidas de rotina do call center para enfermeiras e diz que a nota subiu; (3) cliente pergunta algo simples -> quem conhece o assunto percebe a necessidade real -> resolve na primeira resposta; (4) listar as perguntas mais frequentes e ver quais pedem quem conhece o produto; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'tirou do call center as duvidas de rotina, como onde fazer um exame ou como pedir reembolso, e passou para profissionais de enfermagem' -> A1 + lead | 'Segundo a empresa, a nota ... 4,27 para 4,74, numa escala ate 5' -> A3 ('escala de ate cinco', rascunho/Exame) | 'quem pergunta onde fazer um exame tambem esta falando da propria saude' -> A4 | 'a enfermeira percebe quando a duvida e outra' -> A4 (exemplo do oncologista/urologista, rascunho) | 'Imagine uma loja de autopecas' -> didatico.
+Leitor r1: entendeu; 4a: nao explica como a enfermeira percebe; 'duvida de rotina' vaga. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C7 -- RTC: agendamento online e espera de caminhoes de cerca de dez minutos -> ROTEIRO 6 (PRONTO)
+======================================================================
+Fonte: TI Inside, 15/12/2026, 'Por Redacao' (curl, texto integral; texto de divulgacao do terminal/eProfessionalTI). Area: operacoes.
+Conferido: A1 'reduziu o tempo medio de espera dos caminhoes de ate quatro horas para aproximadamente dez minutos' e 'Em operacoes que podem levar ate quatro horas em outros depositos, o RTC passou a realizar o mesmo processo em cerca de dez minutos' -- o 'depois' (~10 min) e sustentado nas duas passagens; o 'antes' tem base ambigua (divergencia aberta) e foi retirado. A2 'transportadoras e caminhoneiros autonomos agendem pela internet a entrega e a retirada de conteineres' / 'Antes realizadas com planilhas eletronicas e controles em papel' -- sustentada.
+Avaliacoes: relevancia ok; aplicacao: medir a espera na porta e testar horarios marcados -- especifica, barata. Repeticao: nenhuma pauta de agendamento de doca. Passa.
+FICHA: (1) dono que recebe ou expede carga; (2) o terminal trocou planilha e papel por agendamento online e diz que a espera caiu para cerca de dez minutos; (3) transportadora marca horario -> chega na hora -> equipe ja sabe o que recebe -> sem fila; (4) medir a espera e testar horarios marcados com fornecedores; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'trocou planilhas e papel por um sistema em que transportadoras e caminhoneiros marcam pela internet' -> A2 | 'Segundo o terminal e a empresa que fez o sistema, a espera ... cerca de dez minutos' -> A1 (atribuido; origem divulgacao) | 'Funciona assim' -> mecanismo didatico (agendamento) | 'Imagine um atacado' -> didatico.
+Leitor r1: entendeu; 4a: falta o tempo anterior (retirado de proposito, base ambigua). Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C2 -- Harvard: esconder comentarios nocivos em anuncios aumentou compras -> ROTEIRO 7 (PRONTO)
+======================================================================
+Fonte: Park & De Freitas, HBS Working Paper 27-011 (arXiv 2609.16005, curl + pdftotext, texto integral, original). HBR 16/12 so em documento parcial (WebFetch: abertura). Area: vendas (anuncio pago).
+Conferido:
+ A1 'Across six empirical studies--including two large-scale field experiments and four online studies--we demonstrate that automated moderation of harmful comments causally improves ad performance' -- sustentada.
+ A3 'The treatment group generated more purchases (22 vs. 15) at a lower cost per purchase ($454.34 vs. $666.56)' / ROAS 'descriptively higher' -- sustentada.
+ A6 (E2) 'The campaigns were identical in targeting, creative, setup, budget, and ad expenditure, and ran concurrently from April 4, 2023 to May 2, 2023' -- sustenta 'com a mesma verba'.
+ A4 BrandBastion como parceira ('in partnership with BrandBastion') -- sustentada (atribuida no roteiro: 'em parceria com uma empresa que vende uma ferramenta de moderacao').
+ A5 (paper, conclusao) 'This benefit reverses when the platform transparently discloses the brand's moderation practices, but only when the hidden harmful comments are directed at the brand' -- sustentada.
+ Nota: no teste de campo a ferramenta tambem respondia comentarios e escondia 'brand attacks and critiques'; o roteiro nao afirma que so esconder causou o resultado do campo; a ressalva vem dos experimentos online.
+Avaliacoes: relevancia ok; aplicacao: definir quem olha os comentarios dos anuncios ativos toda semana -- especifica; ressalva necessaria (nao esconder critica a marca). Evidencia: campo com contagem pequena (22 x 15) e parceiro comercial -- dito como resultado de uma campanha, com atribuicao. Repeticao: nada sobre comentarios de anuncio; 10/12 (avaliacoes falsas) e outro canal. Passa.
+FICHA: (1) dono que anuncia no Instagram/Facebook; (2) pesquisadores de Harvard viram mais compras quando comentarios nocivos eram escondidos; (3) anuncio recebe spam/xingamento -> quem ve confia menos -> ferramenta ou pessoa esconde -> confianca volta; (4) definir quem olha os comentarios dos anuncios ativos; (5) esconder golpe e ofensa, nao reclamacao sobre a marca; (6) EXPLICACAO.
+MAPA: 'Pesquisadores da Escola de Negocios de Harvard testaram anuncios no Facebook e no Instagram, em parceria com uma empresa que vende uma ferramenta de moderacao' -> A1/A4/A6 | 'Com a mesma verba ... 22 compras, contra 15' -> A3/A6 | 'quem ve spam e xingamento ... confia menos na marca' -> mecanismo (brand trust, paper) | ressalva -> A5.
+Leitor r1: entendeu; 4a: 'o efeito se invertia' sem direcao; poderia definir nocivo x reclamacao. Acao entendida corretamente. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C9 -- SKF compra a Dynamox (sensores e IA para prever falhas) -> ROTEIRO 8 (PRONTO)
+======================================================================
+Fonte: SKF, comunicado na Cision (curl, texto integral, original). Area: operacoes (manutencao).
+Conferido: A1 'The purchase price is MUSD 110 and the acquisition is expected to be closed during the first half of 2027' | A2 'predictive maintenance software platform combining wireless sensors, cloud-based analytics and extensive AI capabilities to help customers monitor equipment health, predict potential failures' | A3 (E2) 'Founded in 2015 and headquartered in Florianopolis, Brazil' -- sustentadas.
+Avaliacoes: relevancia ok (empresa brasileira, fato do periodo); aplicacao: descobrir a maquina que trava a producao e quanto custa uma hora parada antes de comprar sistema -- especifica, nao recomenda compra. Repeticao: 04/12 (PIM, servico no lugar de equipamento) -- evitada a leitura de receita recorrente; decisao nova. Passa.
+FICHA: (1) dono de pequena industria; (2) a SKF vai comprar a Dynamox, que vende sensores e IA para prever falhas de maquinas; (3) sensor mede a maquina -> sistema compara com o normal -> avisa antes da parada; (4) descobrir qual maquina trava a producao; (5) nenhuma (a ressalva de custo esta dita como passo previo); (6) EXPLICACAO.
+MAPA: 'SKF, fabricante de rolamentos, assinou acordo para comprar a Dynamox, empresa de Florianopolis, por 110 milhoes de dolares' -> A1/A3 | 'sensores sem fio ... sistema com inteligencia artificial que tenta prever falhas' -> A2 | 'Funciona assim' -> mecanismo de 'monitor equipment health, predict potential failures' (A2) | 'Imagine uma fabrica de embalagens' -> didatico.
+Leitor r1: entendeu; 4a: fase do negocio ('acordo'), previsao pode nao ser infalivel ('tenta prever' ja dito). Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C4 -- Sysco conclui compra da Restaurant Depot (atacado de retirada) -> ROTEIRO 9 (PRONTO)
+======================================================================
+Fonte: Sysco, Exhibit 99.1 do 8-K (WebFetch, trechos literais; curl recusado pela SEC sem identificacao do cliente). Area: vendas (canal).
+Conferido: A1 'today announced that it has completed its acquisition of Jetro Restaurant Depot' / 'which closed on December 16, 2026' | A2 'network of 172 large-format warehouse stores across 36 states' / 'which serve more than 725,000 independent restaurants and foodservice operators' | A3 'Independent restaurant owners will have more choice' / 'flexible fulfillment options' | A4 'one place to buy quality products at low prices, seven days a week' -- sustentadas. 'Cash & Carry' = o cliente compra no galpao e leva (definicao do canal, rascunho/comunicado).
+Avaliacoes: relevancia -- marca pouco conhecida no Brasil, apresentada pelo mecanismo; aplicacao: perguntar aos clientes pequenos onde compram o que falta entre entregas -- especifica. Ligacao com o leitor dita como interpretacao. Repeticao: tema canal usado em 10/12 e 14/12 com outras teses (dono do canal, loja como aquisicao, outro comprador); aqui e entrega x retirada para o mesmo cliente. Passa.
+FICHA: (1) distribuidor/atacadista que so entrega ao pequeno comercio; (2) a Sysco, que distribui para restaurantes, comprou uma rede de atacado de retirada com 172 galpoes; (3) cliente recebe o pedido grande -> falta algo no meio da semana -> busca no galpao/balcao; (4) perguntar aos clientes pequenos onde compram quando falta algo; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'Sysco ... concluiu a compra da Restaurant Depot, rede de atacado em que o dono do restaurante vai ate o galpao, compra e leva' -> A1 + definicao de cash & carry | '172 galpoes nos Estados Unidos' -> A2 | 'Segundo a Sysco ... mais escolha na forma de se abastecer' -> A3 | 'Na minha leitura ...' -> interpretacao anunciada | 'Imagine uma distribuidora de bebidas' -> didatico.
+Leitor r1: entendeu; 4a: a interpretacao poderia ser lida como plano da Sysco (esta marcada 'na minha leitura'). Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+DESCARTADAS
+======================================================================
+C3 -- Latam: 'fidelidade nao vem da milhagem' (Panrotas) -- declaracao a investidores, metrica de reclamacao sem base; aplicacao menos direta; mesma area e moral do Roteiro 5 (Alice) no lote. Nao escrita.
+C5 -- C&A Pay 27,8% das vendas; Boticario credito sem cartao (Mercado&Consumo, reproducao de release) -- divergencia aberta (cartao x todos os meios proprios); '150% mais' com vies de selecao; repete em parte 10/12 (Vitru) e 07/12. Nao escrita.
+C6 -- Cide-Digital, Lei 15.588 (Agencia Senado, texto integral: 'sancionou sem vetos na terca-feira (15)', 'publicado no DOU desta quarta-feira (16)', 'A aliquota de 5% sera cobrada a partir de abril de 2027') -- a norma esta sustentada, mas a PME nao e contribuinte e o efeito no vendedor depende de repasse so em trecho de busca anterior a sancao (risco, nao fato); a decisao repete 07/12 (Google Ads com CBS/IBS: refazer orcamento do canal). Nao escrita.
+C10 -- Pernambucanas/Casas Bahia (Brazil Journal/Valor) -- repeticao alta com 03/12 (Dolly) e 02/12; adiamento por fontes anonimas, contestado em parte pela empresa. Nao escrita.
+
+======================================================================
+LEITOR INDEPENDENTE
+======================================================================
+Rodada 1: um subagente (modelo menor), so titulos e textos falados, instrucao do manual. Resultado: 9 de 9 sem erro grave (fato, funcionamento e acao entendidos em todos). Respostas resumidas por roteiro registradas acima. Nenhuma reescrita.
+
+======================================================================
+HISTORICO DE STATUS
+======================================================================
+C1 aprovada (R5) | C2 aprovada (R7) | C3 descartada | C4 aprovada (R9) | C5 descartada | C6 descartada | C7 aprovada (R6) | C8 aprovada (R3) | C9 aprovada (R8) | C10 descartada | C11 aprovada (R1) | C12 aprovada (R2) | C13 aprovada (R4). Gravacao e publicacao: nao confirmadas (confirmacoes.txt sem registros). D1-D48: descartadas pela Etapa 1, sem alteracao.
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao realizada: 9 prontos (>= 7).
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Encontrados triados (Etapa 1, fora da conta): 201. Avaliadas pela Etapa 2: 13 = prontos 9 + pendentes 0 + reservas 0 + descartadas 4. tsv: 13 linhas C1-C13 de 2026-12-17 com estado final (9 aprovada, 4 descartada); D1-D48 seguem descartadas pela Etapa 1.
