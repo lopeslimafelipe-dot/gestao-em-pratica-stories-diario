@@ -1,0 +1,61 @@
+PAUTA -- 2026-12-21 (periodo coberto: 17/12 a 21/12)
+Assunto: Casas Bahia perde R$ 4,5 bi em um trimestre, vende 37,7% menos e fecha 299 lojas -- a espiral de caixa a poucos dias do prazo do plano de recuperacao judicial
+Data do fato: 20/12/2026 (balanco do 3T26 comunicado a CVM) | Situacao em 2026-12-21: plano de recuperacao judicial ainda nao protocolado (prazo legal: 24/12/2026; ate a manha de 21/12 nao foi encontrada noticia de protocolo). Desdobramento no periodo: em 18/12 a empresa trocou o diretor financeiro (Frederico Oldani substitui Elcio Ito) e elegeu um novo conselheiro. CONFERIR ANTES DE GRAVAR se o plano foi entregue e o que ele preve (a empresa admite estudar conversao de divida em acoes, sem estrutura definida).
+Score final: 31/35 (Frescor 5, Relevancia do protagonista 5, Gravidade 5, Polemica adjacente 4, Volume de cobertura 4, Clareza do angulo 4, Identificacao com audiencia 4) -- empate com o Candidato 2 (BC/PIB 2027) em 31, desempate por Gravidade (5 x 4)
+
+Fato central verificado: O Grupo Casas Bahia reportou no 3T26 (comunicado a CVM de 20/12/2026, apos dois adiamentos do balanco: 11/11 -> 10/12 -> 18/12) prejuizo liquido de R$ 4.477 milhoes (ante R$ 496 mi no 3T25), receita liquida de R$ 4.281 milhoes (-37,7% a/a; era R$ 6,87 bi), EBITDA ajustado negativo de R$ 1.888 milhoes, lucro bruto de R$ 445 mi (-78,4%), margem bruta de 10,4% (30,0% um ano antes) e GMV de R$ 6,5 bi (-37,9%). Fechou 299 lojas no trimestre, ficando com 735 em operacao em 30/09. Caixa e equivalentes de R$ 1.689 mi, mas so R$ 429 mi em caixa e aplicacoes (o resto sao cartoes e recebiveis). Passivo sujeito a recuperacao judicial: R$ 15,5 bi. Numeros conferidos no resumo do comunicado (Atlas Publico) e de forma independente no TradeMap (prejuizo de R$ 4,48 bi, receita -37,67%, de R$ 6,87 bi para R$ 4,28 bi).
+Obs. de numero: o TradeMap mostra EBITDA de -R$ 2,42 bi (contabil); o -R$ 1,888 bi e o EBITDA AJUSTADO da propria empresa. Se citar, diga "EBITDA ajustado".
+
+Cadeia causal (o que levou a isso):
+1. Modelo apoiado em crediario: a Casas Bahia financia o cliente (carne em ate 24 meses, prazo medio de recebimento de ~14 meses; carteira de R$ 6,17 bi em jun/26). Ela precisa de dinheiro emprestado para bancar esse prazo (custo de captacao via CDCI de 17,98% a.a.).
+2. Juro alto por muito tempo encarece tudo ao mesmo tempo: o custo de carregar o crediario e o custo da propria divida da empresa (Itau BBA estima que cada 1 ponto a mais na Selic tira ~R$ 200 mi por ano do fluxo de caixa livre). Ao mesmo tempo, a inadimplencia da carteira sobe (perda estimada de 13% em jun/26, ante 12,2% em dez/25) e o consumo de bens duraveis esfria.
+3. O plano de reforco de caixa nao veio: a captacao internacional prevista para 2026 nao saiu (investidor ancora desistiu), emprestimos-ponte atrasaram e nao deu para transformar em dinheiro os R$ 6,3 bi de creditos fiscais.
+4. Fornecedor fecha a torneira: seguradoras reduziram os limites de credito que davam aos fornecedores para vender a prazo a Casas Bahia. Sem caixa e sem prazo, a empresa comprou menos -- estoques caem de R$ 5,4 bi (mar/26) para R$ 4,2 bi (jun/26).
+5. Sem produto na prateleira, a venda despenca (receita -37,7% no 3T26) e a margem desaba (30% -> 10,4%), porque a estrutura de lojas, pessoal e logistica continua custando.
+6. A empresa corta para sobreviver: 298 lojas fechadas e ~1.900 demissoes em agosto, mais 299 lojas no 3T26; pede recuperacao judicial em 16/08/2026 (R$ 17,3 bi em dividas declaradas) e agora corre para apresentar o plano ate 24/12.
+-> Espinha dorsal do video: falta de caixa -> perda de credito com fornecedor -> menos estoque -> menos venda -> mais prejuizo -> menos credito ainda. E uma espiral: cada volta piora a seguinte.
+
+Por que esta repercutindo: Gravidade maxima (prejuizo de R$ 4,5 bi em tres meses e quase 40% menos receita numa marca que todo brasileiro conhece -- Relevancia do protagonista 5/5), Frescor alto (balanco de 20/12 com o prazo do plano em 24/12 mantendo o assunto no auge) e Identificacao com a audiencia (capital de giro, prazo com fornecedor e divida cara sao a rotina do dono de PME). O pano de fundo de juro alto e recorde de recuperacoes judiciais no pais amplia o interesse (Polemica adjacente 4/5) -- usar so como contexto, ver Ressalva.
+
+Angulo de gestao sugerido: "Empresa nao quebra por prejuizo, quebra por falta de caixa." A licao pro dono de empresa: (1) vender a prazo e financiar o cliente e emprestar dinheiro -- precisa caber no seu caixa e no seu custo de capital; (2) seu credito com fornecedor e um ativo: quando o mercado percebe aperto, o prazo encolhe justamente quando voce mais precisa dele; (3) nao conte com o dinheiro que ainda nao entrou (captacao, emprestimo, credito tributario) para tapar buraco de capital de giro; (4) acompanhe semanalmente o ciclo de caixa (prazo medio de recebimento x prazo medio de pagamento x giro de estoque) e tenha um plano B antes de precisar. Pergunta pro publico: "Se seu principal fornecedor cortasse o prazo pela metade amanha, quantas semanas sua empresa aguenta?"
+
+Dados de apoio:
+- 3T25 x 3T26: prejuizo de R$ 496 mi -> R$ 4.477 mi; receita R$ 6,87 bi -> R$ 4,28 bi; patrimonio liquido de R$ 2,63 bi -> -R$ 12,74 bi; liquidez corrente 0,71 -> 0,38 (TradeMap -- https://trademap.com.br/noticias/news-8732599)
+- 2T26: prejuizo de R$ 10,1 bi, sendo R$ 9,1 bi de itens nao recorrentes (provisoes de processos trabalhistas, civeis e tributarios), resultado financeiro liquido de -R$ 1,278 bi; 298 lojas fechadas (Folha de Pernambuco -- https://www.folhape.com.br/economia/o-que-explica-prejuizo-de-r-101-bi-da-casas-bahia-e-pedido-de/506921/)
+- Pedido de RJ em 16/08/2026 com R$ 17,3 bi em dividas; passivo circulante superava o ativo circulante em R$ 7,8 bi; ~1.900 demissoes (Bloomberg Linea -- https://www.bloomberglinea.com.br/negocios/casas-bahia-protocola-recuperacao-judicial-apos-quatro-anos-de-alerta-do-mercado/)
+- Processamento da RJ deferido pela 2a Vara de Falencias e Recuperacoes Judiciais de SP em 21/08/2026 (TJSP -- https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115802)
+- Crediario: carteira de R$ 6,17 bi; juro medio do carne de 177% a.a.; custo de captacao CDCI de 17,98% a.a.; perda estimada de 13% da carteira (~R$ 805 mi); estoques de R$ 5,4 bi (mar/26) para R$ 4,2 bi (jun/26); captacao internacional frustrada (SBT News -- https://sbtnews.sbt.com.br/noticia/economia/casas-bahia-entenda-como-o-credito-virou-peca-de-uma-crise)
+- Seguradoras reduziram limites de credito aos fornecedores e a empresa teve de reduzir o volume de compras (Itatiaia -- https://www.itatiaia.com.br/economia/casas-bahia-registra-prejuizo-de-r-101-bilhoes-e-avalia-nova-recuperacao-judicial/)
+- Resposta a CVM de 14/12/2026: plano pode prever conversao de divida em capital, mas sem estrutura, termos ou percentuais definidos; prazo de entrega em 24/12 (Suno -- https://www.suno.com.br/noticias/bhia3-casas-bahia-esclarece-cvm-plano-recuperacao/)
+- Troca do diretor financeiro em 18/12/2026 (Visno Invest -- https://visnoinvest.com.br/news/17263/casas-bahia-bhia3-nomeia-frederico-oldani-como-vice-presidente-financeiro)
+- Contexto macro (so como dado, sem juizo): Selic em 13,75%; BC projeta PIB de 0,7% em 2027 e endividamento recorde das familias (50,1% da renda) (Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027)
+
+Ressalva/limite:
+- GUARDRAIL POLITICO: o fator 'Polemica adjacente' pesou (4/5) por causa do debate sobre juros e economia do pais. O video NAO comenta politica monetaria, governo, Banco Central como alvo de critica, partidos ou figuras politicas, e nao toma lado no debate. Juros e PIB entram apenas como dado de contexto do efeito sobre a empresa. O foco e gestao de caixa, credito e alavancagem.
+- Prazo do plano: 24/12/2026. Como o video pode ser gravado depois, confirmar se o plano foi protocolado e o que preve; se houver conversao de divida em acoes, citar apenas como fato, sem especular.
+- Sem recomendacao de investimento: nao falar de comprar/vender a acao BHIA3 nem de perdas de acionistas como dica.
+- Divergencia de data do novo CFO: uma fonte diz que assume em 18/12, outra que a troca vale a partir de 18/01/2027 -- se citar, diga apenas "trocou o diretor financeiro em dezembro".
+- Nao usar o numero de "prejuizo acumulado" de outras fontes (ha valores diferentes conforme o recorte -- R$ 13,7 bi jan-ago segundo o administrador judicial); prefira os numeros do trimestre acima.
+- O caso ja apareceu no canal (video Casas Bahia/juros); posicionar como desdobramento com dado novo, nao repeticao.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "A Casas Bahia perdeu R$ 4,5 bilhoes em tres meses. Mas o problema nao comecou no prejuizo: comecou quando o fornecedor parou de vender a prazo."
+- Contexto/causa raiz: a empresa que cresceu no carne -- financiar o cliente exige caixa; com juro alto por muito tempo, carregar o crediario e a divida ficou caro, a inadimplencia subiu e a captacao planejada nao saiu.
+- Desenvolvimento da cadeia causal (o espaco extra do formato longo): seguradoras cortam o limite dos fornecedores -> empresa compra menos (estoque de R$ 5,4 bi para R$ 4,2 bi) -> prateleira vazia -> venda cai 37,7% -> margem de 30% para 10,4% -> 299 lojas fechadas no trimestre -> recuperacao judicial e corrida para entregar o plano ate 24/12. Mostrar que cada etapa realimenta a anterior (espiral).
+- Licao de gestao (a virada): "Empresa nao quebra por prejuizo, quebra por falta de caixa." Ciclo de caixa, credito com fornecedor como ativo, nao contar com dinheiro que ainda nao entrou, plano B antes da crise.
+- Fechamento + CTA: "Se seu principal fornecedor cortasse o prazo pela metade, quantas semanas sua empresa aguentaria? Comenta aqui e segue o Entre Gestores pra entender o que os grandes casos ensinam pra sua empresa."
+
+Fonte(s):
+- Atlas Publico (resumo do comunicado a CVM, 20/12/2026) -- https://atlaspublico.com.br/cvm/noticias/casas-bahia-tem-ebitda-ajustado-negativo-de-rs-1-888-113038
+- TradeMap (20/12/2026) -- https://trademap.com.br/noticias/news-8732599
+- Suno -- https://www.suno.com.br/noticias/bhia3-casas-bahia-esclarece-cvm-plano-recuperacao/
+- SBT News -- https://sbtnews.sbt.com.br/noticia/economia/casas-bahia-entenda-como-o-credito-virou-peca-de-uma-crise
+- Bloomberg Linea -- https://www.bloomberglinea.com.br/negocios/casas-bahia-protocola-recuperacao-judicial-apos-quatro-anos-de-alerta-do-mercado/
+- Itatiaia -- https://www.itatiaia.com.br/economia/casas-bahia-registra-prejuizo-de-r-101-bilhoes-e-avalia-nova-recuperacao-judicial/
+- (citadas pela Etapa 1, nao abertas no fact-check por bloqueio 403: SpaceMoney -- https://www.spacemoney.com.br/investimentos/acoes/grupo-casas-bahia-prejuizo-3t26/ ; Visno Invest -- https://visnoinvest.com.br/news/17281/casas-bahia-bhia3-tem-prejuizo-de-r-45-bi-no-3t26-em-meio-a-rj)
+
+Runners-up (registro/transparencia):
+- Banco Central corta PIB de 2027 de 1,4% para 0,7% -- 31/35
+- Recorde de empresas em RJ/falencia em 2026 (15,3 mil, R$ 250 bi em dividas) -- 29/35
+- BC limita valores recebidos a noite/fim de semana (R$ 7 mil PF/MEI, R$ 30 mil PJ) a partir de 01/03/2027 -- 29/35
+- Teto do Simples a R$ 7 mi: votacao adiada na Camara -- 28/35
