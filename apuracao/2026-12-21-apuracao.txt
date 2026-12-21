@@ -1,0 +1,183 @@
+APURACAO -- ETAPA 2 -- 2026-12-21 (segunda-feira) -- Manual v4.1
+Rascunho: rascunhos/2026-12-21-rascunho.txt | commit do rascunho: b4155a55a8c8dd9b52f69afc28b3c0c5ce647151
+Periodo coberto: 17/12/2026 a 21/12/2026 (cabecalho do rascunho).
+Execucao: v1 (nao e reexecucao). Fontes reabertas nesta etapa em 21/12/2026 ~07h40-08h20 UTC por curl (texto integral, salvo indicacao) ou WebFetch.
+Registros completos de cada candidata (A#, limitacoes, divergencias, dados de pesquisa) estao no rascunho; abaixo, o que a Etapa 2 conferiu, decidiu e escreveu. IDs A# seguem o rascunho; novos marcados "(E2)".
+Acessos: Retail Gazette bloqueou curl (1 KB) -> lido por WebFetch; Exame veio comprimida no 1o curl -> refeito com --compressed (texto integral). Duas WebSearch de checagem: (1) homologacao do acordo da reforma no STF; (2) nota da Lepper/Fiacao Sao Bento.
+
+ALERTA DA ETAPA 1 (reforma tributaria): reconferido. Agencia Brasil 19/12 (curl, texto integral): 'havendo a homologacao do acordo, os testes permanecerao nos meses de janeiro e fevereiro, e PIS, Cofins, IPI e IOF-Seguros seguirao em vigor ate 28 de fevereiro de 2027' e 'Ate que o acordo seja eventualmente aprovado pelo Supremo Tribunal Federal...' WebSearch em 21/12 nao encontrou homologacao (so o julgamento de 18/12, 7 x 3, mantendo 01/01). Situacao: acordo pendente de homologacao. Nao e pauta (nao ha ato nem data certa); afeta C16 (pendente). Nao contado entre as avaliadas.
+
+======================================================================
+C14 -- Resolucao BCB 639: limite para usar dinheiro recebido a noite, fim de semana e feriado -> ROTEIRO 1 (PRONTO, EXPLICACAO)
+======================================================================
+Fonte principal: Resolucao BCB no 639, de 18/12/2026 -- API de normativos do BC (curl, texto integral, ATO LIDO). Area: caixa (pagamentos). Publicacao do ato 18/12/2026 | vigencia art. 2o 01/01/2027; demais 01/03/2027 | prazo para cumprir: obrigatorio a partir de 01/03/2027 | prazo para informar: nao ha obrigacao da empresa; os bancos informam os limites entre 01/01 e 28/02/2027.
+Conferido:
+ A1 art. 2o-C caput: 'os recursos recebidos por seus clientes, no periodo noturno, nos fins de semana e nos feriados, nao poderao ser utilizados ate o dia util seguinte para transacoes de pagamento cujo valor acumulado ultrapasse ... II - R$30.000,00 (trinta mil reais), quando realizadas por pessoas juridicas nao autorizadas a funcionar pelo Banco Central do Brasil' -- sustentada.
+ A2 par. 11: 'periodo noturno: o intervalo compreendido entre as vinte horas de um dia e as seis horas do dia seguinte'; fins de semana 0h sabado a 24h domingo; feriados dia inteiro -- sustentada.
+ A3 par. 8/9 (saldo anterior nao conta) -- sustentada no rascunho; nao entrou no texto final (corte apos o leitor).
+ A4 par. 1o: 'Admite-se o estabelecimento de limite superior ... mediante solicitacao do cliente, seguida de diligencias e de avaliacao dos riscos' -- sustentada.
+ A6 art. 2o: bancos devem 'informar a seus clientes os limites' e 'facultar ... a adocao antecipada' entre 01/01 e 28/02/2027; par. unico: 'obrigatoria a partir de 1o de marco de 2027' -- sustentada.
+Alcance: empresas (PJ nao autorizada pelo BC) R$ 30 mil; pessoa fisica e empresario individual R$ 7 mil (o roteiro diz 'para empresas'; empresario individual/MEI fica na apuracao). Agendamentos executados no periodo contam (par. 2o).
+Avaliacoes: relevancia -- obrigacao nova com data, afeta caixa de quem paga fornecedor/entregador no fim de semana com o que recebeu nele; aplicacao -- medir os pagamentos nesses horarios feitos com dinheiro recebido neles e, se passar, pedir limite maior ao banco antes de marco; proporcional (concessao nao automatica; o roteiro diz 'peca', nao 'consiga'). Repeticao: sem precedente. Passa.
+FICHA: (1) dono de restaurante, evento, loja ou e-commerce que recebe a noite/fim de semana e paga alguem com esse dinheiro no mesmo periodo; (2) o BC limitou o uso do dinheiro que entra nesses horarios; (3) cliente paga a empresa a noite/fim de semana -> o dinheiro entra -> pagamentos feitos com ele no mesmo periodo acima de R$ 30 mil so no dia util seguinte; receber continua livre; (4) se os pagamentos nesses horarios passam do limite, pedir limite maior ao banco antes de marco; (5) receber continua livre: o limite e sobre pagar; (6) EXPLICACAO (uma regra com data; sem regra de calculo para a empresa aplicar).
+MAPA: 'regra nova pode travar o pagamento' -> A1 | 'O Banco Central decidiu ... entre oito da noite e seis da manha, nos fins de semana e nos feriados, tem limite de uso ate o dia util seguinte' -> A1, A2 | 'o limite e de 30 mil reais em pagamentos' -> A1 inc. II | 'receber continua livre. O que trava e pagar mais do que isso com o dinheiro que acabou de entrar' -> A1 (limite sobre transacoes de pagamento com recursos recebidos no periodo) | 'Imagine um restaurante' -> exemplo didatico | 'vale a partir de 1o de marco de 2027' -> A6 | 'peca um limite maior ao banco antes de marco' -> A4 + verificacao.
+Leitor r1 (versao 1): (3) 'veria quanto a empresa RECEBE nesses horarios e, se passar de 30 mil, falaria com o banco' -> ERRO GRAVE (b/c): entendeu limite sobre recebimento. Corte: retirada a frase sobre saldo anterior e a de 'liberar valor maior a pedido'; texto reescrito a partir da ficha, explicitando 'receber continua livre; o que trava e pagar'. Leitor r2 (novo subagente): entendeu que receber e livre, que trava pagar mais de 30 mil com o dinheiro recem-entrado, data 01/03/2027, acao pedir limite maior. 4a: pediu detalhe (30 mil por noite ou por fim de semana; o que e 'acabou de entrar'; se o banco aceita) -> pedidos de informacao, nao reprovam. Sem erro grave.
+Destino: PRONTO (1 reescrita).
+
+======================================================================
+C4 -- Reembolso parcial sem devolucao (experimento INFORMS/Marketing Science) -> ROTEIRO 2 (PRONTO, EXPLICACAO)
+======================================================================
+Fonte: INFORMS News Release 08/12/2026 (curl, texto integral). Area: clientes (devolucao). Publicacao do artigo 23/09/2026; release 08/12/2026. Por que agora: temporada de trocas e devolucoes pos-Natal; release recente; artigo fora do periodo, mas ligacao atual clara (devolucoes de fim de ano).
+Conferido:
+ A1 'Eligible customers who initiated a return were randomly assigned to either a treatment group that could receive a returnless partial refund offer, or a control group limited to the traditional return process' -- sustentada.
+ A2 'a randomized field experiment involving more than 850,000 customers on a leading global cross-border e-commerce platform' -- sustentada; 'Kaifu Zhang of the partner company' (coautor da plataforma).
+ A3 'net transaction value gains of $1.44 per customer over 30 days and $4.41 over 90 days' -- sustentada ('no geral, a loja ganhou').
+ A3b (E2) 'over the following 30 days, customers in the treatment group spent 2.2% ($1.92 per customer) more' -- sustentada ('compraram mais depois').
+ A4 'subsequent return requests increased by 15.5% ... most pronounced for claims ... involving subjective reasons, high-priced items, and rapid repeat requests' -- sustentada.
+ A5 '-3.2% ... rose by 1.3% in the low-refund phase' -- sustentada (nao entrou no texto: um numero so).
+ A6 (E2) CDC art. 49 (direito de arrependimento de 7 dias em compra fora do estabelecimento) -- conhecimento juridico consolidado; o roteiro so diz que o cliente 'pode desistir e devolver', sem prazo.
+Avaliacoes: relevancia ok; evidencia: release original da editora do periodico, experimento randomizado (causalidade para aquela plataforma); aplicacao: testar a oferta opcional em produtos de menor valor -- proporcional (o proprio estudo mostra oportunismo maior em itens caros). Teste da recomendacao: alguem erraria se impusesse o reembolso parcial no lugar da devolucao -> ressalva do CDC no texto. Repeticao: 10/12 (troca pos-Natal como captacao de cliente novo) -- decisao diferente (quanto devolver sem receber o produto); diferenca registrada. Passa.
+FICHA: (1) quem vende pela internet e paga o frete de volta nas devolucoes; (2) pesquisadores testaram com mais de 850 mil clientes oferecer reembolso parcial para o cliente ficar com o produto; (3) cliente pede devolucao -> loja oferece parte do dinheiro e o produto fica com ele -> loja economiza frete; mais pedidos de devolucao, sobretudo itens caros; (4) testar a oferta nos produtos de menor valor; (5) no Brasil e opcao que o cliente aceita, nao substitui o direito de devolver; (6) EXPLICACAO.
+MAPA: 'Pesquisadores testaram ... mais de 850 mil clientes de uma grande loja virtual internacional, junto com a propria empresa' -> A2 | 'Parte de quem pediu devolucao recebeu uma oferta' -> A1 | 'a loja economiza o frete de volta' -> release ('reduced the platform's processing costs') | 'No geral, a loja ganhou, e esses clientes compraram mais depois' -> A3, A3b | 'os pedidos de devolucao tambem subiram, sobretudo de produtos caros' -> A4 | 'No Brasil ... pode desistir e devolver' -> A6 | fecho -> verificacao.
+Leitor r1: entendeu fato, mecanismo, acao (testar nos produtos baratos, sem obrigar). 4a: ligacao com a lei poderia confundir; motivo do 'menor valor' so deduzido; sem valor do ganho -> o proprio leitor entendeu a acao correta; sugestoes. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C1 -- OpenAI mede a supervisao humana de agentes de IA -> ROTEIRO 3 (PRONTO, EXPLICACAO)
+======================================================================
+Fonte: OpenAI, 'Staying in the loop' (curl, texto integral) + InfoMoney/Reuters 18/12 (curl, texto integral). Area: tecnologia. Publicacao 18/12/2026.
+Conferido:
+ A2 'Researchers later objected to about 6 percent of all decisions ... Codex disclosed just under half of the decisions it made in its final answer' -- sustentada.
+ A3 'For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct)' -- sustentada.
+ A4 'an agent decided to drop all multimodal data from a pretraining dataset ... In neither instance did the agent tell the user' -- sustentada.
+ A5 InfoMoney: 'Pesquisadores da OpenAI acertam so 51% das decisoes importantes tomadas por IA' -- reproducao de Reuters (mesma origem).
+Limitacoes: pesquisa interna, pesquisadores de IA, tarefa de programacao; descritiva. O roteiro nao generaliza o numero para PME; usa a mecanica (o agente escolhe e nao conta) e atribui 'testou isso com os proprios pesquisadores'.
+Avaliacoes: relevancia ok (PMEs adotando agentes que executam); aplicacao: exigir que o sistema mostre o que decidiu por conta propria -- especifica e proporcional. Repeticao: IA aparece muito, mas nao supervisao das decisoes do agente. Passa.
+FICHA: (1) dono que passou ou vai passar tarefas a um sistema de IA que executa sozinho; (2) a OpenAI testou com os proprios pesquisadores e eles acertaram so metade do que o assistente decidiu nas decisoes mais importantes; (3) pessoa pede tarefa -> sistema escolhe caminhos no meio -> nem sempre conta no final; (4) exigir que o sistema mostre no fim de cada tarefa o que decidiu sozinho; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'A OpenAI, dona do ChatGPT, testou isso com os proprios pesquisadores, que usam um assistente que executa tarefas sozinho' -> estudo (Codex, pesquisadores internos) | '51% das decisoes que achavam mais importantes' -> A3 | 'nao conta essas escolhas no final' -> A2 | 'tirou um tipo inteiro de dado de uma base sem avisar' -> A4 | 'Imagine um sistema que prepara os pagamentos' -> exemplo didatico | fecho -> verificacao.
+Leitor r1: entendeu fato, mecanismo e acao. 4a: 'acertar' pouco claro; 'tipo inteiro de dado' vago -> entendimento geral correto; sugestoes. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C5 -- Olive Garden/Uber Eats: dois precos e margem igual -> ROTEIRO 4 (PRONTO, EXPLICACAO)
+======================================================================
+Fonte: comunicado Uber/Darden (Business Wire via Finviz, curl, texto integral) + Restaurant Dive (curl, texto integral, teleconferencia). Area: vendas (preco por canal). Publicacao 18/12/2026.
+Conferido:
+ A1 'Uber Eats will also become the exclusive on-demand delivery marketplace for participating Darden brands. Olive Garden ... will begin a phased rollout in early 2027' -- sustentada.
+ A3 'Consumers ordering from Uber Eats will see two prices for Olive Garden orders: The delivery price and the in-store price ... The markups are necessary to keep delivery margin neutral for Darden, Cardenas said' -- sustentada.
+ A4 demais prioridades (gorjetas, dados, exclusividade) -- sustentada; fora do texto (uma ideia).
+Avaliacoes: relevancia ok; aplicacao: calcular quanto sobra de cada prato vendido no app depois da comissao -- verificacao sem presumir que a PME pode impor condicoes. Nao recomenda mudar preco no app (limites contratuais das plataformas brasileiras nao checados). Repeticao: 01/12 (cupom no delivery, pendente), 17/12 Sysco -- outra decisao. Passa.
+FICHA: (1) dono de restaurante que vende no app pelo mesmo preco do salao; (2) a Olive Garden fechou exclusividade com o Uber Eats exigindo dois precos visiveis para manter a mesma margem; (3) cliente pede no app -> plataforma fica com parte -> se o preco e igual ao do salao, sobra menos; a rede embute a diferenca no preco do delivery; (4) calcular quanto sobra de cada prato no app depois da comissao; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'Olive Garden ... Uber Eats seja seu unico aplicativo de entrega a partir de 2027' -> A1 | 'mostrar dois precos: o do delivery, mais alto, e o do restaurante' -> A3 | 'ganhar no aplicativo o mesmo que no salao, diz a rede' -> A3 ('margin neutral') | 'a plataforma fica com uma parte de cada pedido' -> A3 ('markup resulting from third-party delivery') + explicacao didatica | 'Imagine uma pizza' -> exemplo didatico | fecho -> verificacao.
+Leitor r1: entendeu fato, mecanismo e acao. 4a: quem paga a parte da plataforma; quem impos a condicao -> pedidos de informacao. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C3 -- Savegnago: marcas lideres locais e cadastro de clientes -> ROTEIRO 5 (PRONTO, EXPLICACAO)
+======================================================================
+Fonte: Exame 20/12/2026 (curl --compressed, texto integral). Area: clientes (sortimento).
+Conferido:
+ A1 'Ao entrar numa cidade nova, a rede mapeia as marcas lideres daquela regiao e as coloca na prateleira, em vez de empurrar um rotulo proprio' -- sustentada.
+ A2 'Segundo a empresa, 85% das vendas sao identificadas por CRM, sistema que registra o historico de compras de cada cliente e orienta o sortimento de cada loja' -- sustentada.
+ A3 'O cafe lider em Ribeirao Preto nao e o mesmo de Campinas, e a rede evita levar a marca de uma praca para outra onde ela nao e conhecida' -- sustentada.
+ A4 '7,9 bilhoes ... maior grupo supermercadista do interior paulista' -- sustentada (fora do texto, salvo 'maior rede do interior').
+Avaliacoes: relevancia ok; aplicacao: antes de montar o estoque de loja nova, descobrir o que o cliente da regiao ja compra -- especifica; o roteiro nao diz que marca propria e pior. Repeticao: Savegnago em 02/12 e 14/12 (descartadas, outros assuntos). Passa.
+FICHA: (1) dono de loja que vai abrir filial ou mudar mix; (2) o Savegnago nao usa marca propria e poe as marcas lideres de cada cidade, guiado pelo cadastro de clientes; (3) cliente compra identificado -> rede ve o que cada regiao compra -> cada loja recebe o que o cliente dali conhece; (4) descobrir o que o cliente da regiao ja compra antes de montar o estoque; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'maior rede de supermercados do interior de Sao Paulo' -> A4 | 'contou a revista Exame que nao aposta em marca propria' -> A1 | 'coloca na prateleira as marcas lideres daquela regiao' -> A1 | '85% das vendas ... cadastro de clientes ... ajustam o sortimento' -> A2 | 'o cafe lider em Ribeirao Preto' -> A3 | 'Imagine uma farmacia' -> exemplo didatico | fecho -> verificacao.
+Leitor r1: entendeu. 4a: 'identificadas' e 'sortimento' pouco claros; como descobrir -> sugestoes. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C8 -- Engemon: mes de graca depois da obra vira contrato de manutencao -> ROTEIRO 6 (PRONTO, EXPLICACAO)
+======================================================================
+Fonte: InfoMoney 19/12/2026 (curl, texto integral; entrevista ao Do Zero ao Topo). Area: vendas (servico recorrente B2B).
+Conferido:
+ A1 'Dependendo da negociacao, oferecia um mes de graca. "Nesse mes de graca, a gente mostrava tudo o que sabia fazer" ... "Ele soltava a licitacao de manutencao e operacao, a gente acabava ganhando"' -- sustentada (relato do fundador).
+ A2 'Engemon Operation Services, com cerca de 280 funcionarios e faturamento em torno de R$ 200 milhoes, segundo Silva' -- sustentada.
+Limitacoes: relato retrospectivo sem taxa de conversao; atribuido ('segundo ele', 'segundo o fundador'). Parte do 'saldo preso por pendencias de terceiros' ficou fora (uma ideia).
+Avaliacoes: relevancia ok; aplicacao: definir acompanhamento curto, com data para acabar, e levar a proposta de manutencao -- especifica; a 'data para acabar' cobre o custo do periodo gratis. Repeticao: nenhuma. Passa.
+FICHA: (1) prestador de servico B2B que entrega projetos e perde o contrato seguinte; (2) a Engemon oferecia um mes gratis de operacao depois da obra e acabava ganhando a manutencao; (3) obra entregue -> equipe fica um mes cuidando -> cliente abre disputa -> quem conhece a instalacao chega com vantagem; (4) definir acompanhamento curto com fim e levar a proposta de manutencao; (5) nenhuma (o 'com data para acabar' ja esta na acao); (6) EXPLICACAO.
+MAPA: 'contou ao InfoMoney' -> fonte | 'um mes de graca cuidando das instalacoes, para mostrar o que a equipe sabia fazer' -> A1 | 'Quando o cliente abria a concorrencia ... acabava ganhando' -> A1 | 'essa area fatura cerca de 200 milhoes de reais' -> A2 | 'quem ja conhece a instalacao chega com vantagem' -> fonte ('a Engemon tinha uma vantagem em relacao a potenciais candidatos') | 'Imagine quem instala ar-condicionado' -> exemplo didatico | fecho -> verificacao.
+Leitor r1: entendeu. 4a: 'concorrencia' pode ser licitacao ou concorrentes (entendeu corretamente); se 200 mi e da area ou da empresa -> o texto diz 'essa area'; sugestoes. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C6 -- Nike reduz oferta para vender mais a preco cheio -> ROTEIRO 7 (PRONTO, EXPLICACAO)
+======================================================================
+Fonte: Nike Exhibit 99.1 (SEC, conferido no rascunho, texto integral) + TradingKey (transcricao, curl, texto integral). Area: vendas (compra e preco). Publicacao 17-18/12/2026.
+Conferido:
+ A1 'Second quarter revenues were $11.0 billion, down 11 percent' -- sustentada (rascunho; release original).
+ A3 'NIKE is reducing excess supply and clearing inventory in Sportswear and Jordan. Actions include fewer launches, lower units per launch, order cancellations and product returns where appropriate.' -- sustentada (resumo da pagina; coerente com as falas da transcricao).
+ A4 Denton: 'We're working very tightly with our wholesale partners ... we are creating joint plans together' -- sustentada.
+ A5 '... in support of a healthier marketplace environment and stronger full price realization. And we continue to expect those actions will create pressure on a reported revenue basis for the remainder of fiscal '27 and into '28' -- sustentada.
+Cuidado: a queda de 11% tem varias causas (China etc.); o texto nao a atribui aos cortes; diz so que a empresa avisou que os cortes vao continuar pesando. 'Com menos pecas, mais saiam pelo preco cheio' e apresentado como 'a aposta da Nike' (A5).
+Avaliacoes: relevancia ok; aplicacao: antes de comprar a proxima colecao, ver quanto da ultima saiu a preco cheio -- especifica. Repeticao: 23/11 'Remarcar nao e lucrar' (subir preco x custo), 10/12 Lululemon (sair de linha) -- decisao diferente (quantidade de compra); diferenca registrada. Passa.
+FICHA: (1) lojista ou fabricante que compra colecao e liquida sobras; (2) a Nike corta lancamentos e unidades para vender mais a preco cheio, aceitando receita menor; (3) compra demais -> sobra -> remarca; com menos pecas, mais saem a preco cheio; (4) ver quanto da ultima colecao saiu a preco cheio antes de comprar a proxima; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'reduzir de proposito ... menos lancamentos, menos unidades em cada um e ate pedidos cancelados' -> A3 | 'receita ... caiu 11%' -> A1 | 'esses cortes vao continuar pesando nas vendas' -> A5 | 'A aposta da Nike ... preco cheio' -> A5 | 'plano combinado com as lojas que revendem a marca' -> A4 | 'Imagine uma loja de roupas' -> exemplo didatico | fecho -> verificacao.
+Leitor r1: entendeu. 4a: qual e o plano com as lojas; se os 11% vem dos cortes (o leitor nao concluiu causalidade) -> sugestoes. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C7 -- Ingka/IKEA: testou mais de 30 lojas pequenas antes de anunciar centenas -> ROTEIRO 8 (PRONTO, EXPLICACAO)
+======================================================================
+Fonte: Reuters via Cyprus Mail 18/12 (curl, texto integral) + Retail Gazette 18/12 (WebFetch, reproducao do comunicado da Ingka). Area: vendas (formato de loja).
+Conferido:
+ A1 Retail Gazette: 'more than 30 smaller store openings across Europe and North America since last summer'; 'Ingka Group aims to open another 200 to 300 Ikea Shops over the coming two years'; 'up to EUR1.2 billion by FY29' -- sustentada (WebFetch; texto devolvido como citacao literal).
+ A1b (E2) Reuters: 'IKEA will open between 200 and 300 small city-centre stores over the next two years ... Ingka Group, which operates most IKEA stores globally as a franchisee' -- sustentada.
+ A3 lojas grandes com inquilinos supermercados -- sustentada; fora do texto (uma ideia).
+Limitacao: resultado das 30 lojas-teste nao divulgado -- o texto nao diz que deram certo; diz 'diz que o plano se apoia no que aprendeu com elas' ('Building on experience and learnings').
+Avaliacoes: relevancia ok; aplicacao: definir o que a unidade de teste precisa provar antes de investir num formato novo -- especifica. Repeticao: Centauro 04/12, Havan 03/12 -- outra decisao. Passa.
+FICHA: (1) dono que pensa em abrir unidades num formato novo; (2) a Ingka vai abrir centenas de lojas pequenas depois de abrir mais de 30 para aprender; (3) abre poucas -> observa o que vende -> so depois multiplica; (4) definir o que a unidade de teste precisa provar; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'A Ingka, que opera a maior parte das lojas da IKEA no mundo' -> A1b | 'centenas de lojas pequenas, mais perto do centro das cidades' -> A1, A1b | 'mais de 30 lojas pequenas na Europa e na America do Norte' -> A1 | 'o plano se apoia no que aprendeu com elas' -> A1 ('Building on experience and learnings') | 'Funciona assim ... so depois multiplica' -> interpretacao didatica do teste | 'Imagine uma padaria' -> exemplo didatico | fecho -> verificacao.
+Leitor r1: entendeu. 4a: o texto nao diz o que foi aprendido -> pedido de informacao. Sem erro grave.
+Destino: PRONTO.
+
+======================================================================
+C16 -- IN RFB 2.356: retencao na fonte sobre servicos muda em 01/01/2027 -> PENDENTE 1 (ALERTA)
+======================================================================
+Fonte: IN RFB 2.356/2026 (DOU 16/12, ato lido pela Etapa 1); blog Contmatic (conta 4,65% -> 1%).
+Situacao: A1-A4 sustentadas pelo ato (vigencia 01/01/2027; CSLL 1%; IR 1%/1,5%; revoga IN SRF 459). A5 (fim da retencao de PIS/Cofins) depende da LC 214/2025 (nao lida) e do acordo no STF: se homologado, PIS e Cofins seguem ate 28/02/2027 e nao se sabe se a retencao continua em jan-fev. Divergencia aberta -> bloqueada.
+Texto escrito em formato ALERTA (nao testado pelo leitor, por ser pendente).
+Falta conferir: (1) LC 214/2025 (arts. sobre retencao de PIS/Cofins da Lei 10.833) em texto integral no Planalto; (2) se o STF homologou o acordo antes da gravacao. Se o acordo for homologado ou a retencao de PIS/Cofins seguir em jan-fev, a pauta perde a data e sai.
+Repeticao: reforma saturada, mas retencao em contas a pagar nunca tratada.
+Destino: PENDENTE.
+
+======================================================================
+C11 -- Lepper fecha a fabrica e passa a importar tecido -> PENDENTE 2 (EXPLICACAO)
+======================================================================
+Fonte: NSC Total 17/12 (texto integral, Etapa 1). A1 (producao encerrada, vendas mantidas) sustentada. A2 (motivo: 'mais viavel importar o tecido, confeccionar e vender') so pela voz do presidente do sindicato, relatando a direcao; a empresa nao respondeu. WebSearch em 21/12 nao achou nota da Lepper ou da Fiacao Sao Bento.
+Falta conferir: nota ou entrevista da Lepper/Fiacao Sao Bento confirmando o motivo (NSC Total, A Noticia, site da empresa). Se nao houver, a tese de 'fazer ou comprar' fica sem base e a pauta sai. Observacao: o encerramento e de meados de novembro; so a revelacao e do periodo.
+Texto escrito, nao testado pelo leitor.
+Destino: PENDENTE.
+
+======================================================================
+DESCARTADAS (6)
+======================================================================
+C2 Solides FolhAI -- Exame 18/12 -- lancamento de fornecedor com fonte unica e economia so estimada pela vendedora; mesma moral do Roteiro 3 (IA que executa e precisa de supervisao) no lote.
+C9 Volvo Cars vende fabricas a Geely -- CnEVPost/electrive (reproducoes do mesmo comunicado) -- venda para a propria controladora, nao e teste de mercado; aplicacao a PME distante; comunicado original nao aberto.
+C10 GM compra a PACE no Ceara -- Bloomberg Linea -- tese de trazer a producao para dentro encosta na da Elgin (14/12); preco e dono anterior desconhecidos; aplicacao fraca.
+C12 Neoenergia desmonta o Corredor Verde -- CNN Brasil (blog) -- justificativa oficial so em trecho de busca e aplicacao distante (setor regulado, P&D da Aneel).
+C13 Frigorifico 3 Irmaos encerra atividades -- Ligado no Sul (nota reproduzida) -- a decisao de encerrar exigiria dados que nao temos (passivo, forma de encerramento); risco alto de virar debate sobre 5x2 e reforma; recomendacao ficaria generica.
+C15 RPM do BC (PIB 2027 0,7%, credito livre PJ) -- BC -- repeticao: credito e orcamento ja tratados em 20/11 ('A torneira do credito apertou'), 30/11 e 03/12, sem diferenca relevante na decisao.
+
+======================================================================
+HISTORICO DE STATUS
+======================================================================
+C14 aprovada (R1, 1 reescrita) | C4 aprovada (R2) | C1 aprovada (R3) | C5 aprovada (R4) | C3 aprovada (R5) | C8 aprovada (R6) | C6 aprovada (R7) | C7 aprovada (R8) | C16 pendente | C11 pendente | C2, C9, C10, C12, C13, C15 descartadas.
+
+======================================================================
+LEITOR INDEPENDENTE
+======================================================================
+Rodada 1: 1 subagente (modelo menor), so titulos e textos dos 8 roteiros. 7 sem erro grave; R1 com erro grave (entendeu limite sobre recebimento).
+Rodada 2: novo subagente, so o R1 reescrito: sem erro grave.
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao feita: 8 prontos (minimo para disparar: menos de 7). Meta de 9 nao atingida; nao houve afrouxamento para completar.
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Encontrados triados pela Etapa 1: 213 (fora da conta). Avaliadas pela Etapa 2: 16 = prontos 8 + pendentes 2 + reservas 0 + descartadas 6. Outras 123 descartadas na Etapa 1 seguem no historico (D1 a D123), fora desta conta.
+tsv: 16 linhas C1-C16 de 2026-12-21 atualizadas (8 aprovada, 2 pendente, 6 descartada).
