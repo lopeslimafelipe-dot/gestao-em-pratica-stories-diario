@@ -1,0 +1,784 @@
+RASCUNHO -- ETAPA 1 (DESCOBERTA E PRE-APURACAO) -- 2026-12-21 (segunda-feira)
+Canal: Entre Gestores | Manual v4.1
+PERIODO COBERTO: 17/12/2026 (quinta, data do rascunho anterior) a 21/12/2026 (segunda), inclusive -- 5 dias, com o fim de semana 19-20/12.
+Versao: v1 (primeira execucao do dia; nao e reexecucao)
+Busca: 3 subagentes em paralelo -- A (linhas 1/2/8: 5 WebSearch + Google News RSS, sitemaps diarios da Exame 17-21/12, feeds), B (linhas 3/4/5: 20 WebSearch + Google News RSS, normativos do BC, PDFs oficiais, Crossref), C (linhas 6/7: 13 WebSearch + Google News RSS PT/EN, SEC EDGAR). Total: 38 WebSearch.
+TOTAIS: encontrados triados 213 | avaliadas 139 = rascunho 16 + descartadas 123
+(descartadas = 119 descartadas pelos subagentes + 4 candidatas registradas em formato completo e descartadas na selecao: Itau BBA/Muse, Farmais, Lei do Primeiro Emprego, Beyond Meat)
+Distribuicao do rascunho por area principal: tecnologia 2 (1 OpenAI, 2 Solides) | clientes 2 (3 Savegnago, 4 reembolso parcial) | vendas 4 (5 Olive Garden, 6 Nike, 7 IKEA, 8 Engemon) | operacoes 2 (9 Volvo, 10 GM) | estrategia 2 (11 Lepper, 12 Neoenergia) | caixa 3 (13 Frigorifico 3 Irmaos, 14 Res. BCB 639, 15 RPM do BC) | tributos e regulacao 1 (16 IN RFB 2.356). Pessoas: 0 (area saturada no historico). Produtividade aparece como secundaria em 1 e 2.
+Meta de 14-18 candidatas atingida (16).
+
+ALERTA PARA A ETAPA 2 (reforma tributaria):
+Em 19/12/2026 (sabado) a Fazenda, com AGU e Comite Gestor do IBS, aceitou propor ao STF um ACORDO para prorrogar o periodo de testes da reforma ate 01/03/2027. Se homologado, "PIS, Cofins, IPI e IOF-Seguros seguirao em vigor ate 28 de fevereiro de 2027" (nota do CGIBS citada pela Agencia Brasil). Ate a homologacao "permanece valendo o calendario de inicio da reforma em 1o de janeiro de 2027". Em 18/12 o plenario do STF havia mantido 01/01 por 7 x 3. Ha tambem, na triagem do subagente A, uma liminar de 19/12 que teria suspendido a CBS por 90 dias (nao avaliada).
+Fonte: Agencia Brasil 19/12/2026 -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria | Acesso: texto integral (curl) | Origem: apuracao propria com nota oficial do CGIBS.
+Situacao: pendente de homologacao -- nao e ato normativo; nao entrou como prazo. CHECAR O STF antes de gravar qualquer pauta de CBS/PIS/Cofins. Afeta diretamente a CANDIDATA 16. Se homologado antes de 24/12, vira pauta de prazo para a execucao de quinta.
+
+Observacoes para a Etapa 2:
+- CANDIDATA 1 (OpenAI): estudo original em texto integral; distancia grande da PME (pesquisadores de IA avaliando um agente de codigo). Apoio possivel no banco: GV-executivo (03/11) sobre falhas de IA agentica no Brasil.
+- CANDIDATA 2 (Solides): fonte unica (Exame); economia de 'mais de 60%' e estimativa da propria Solides, sem resultado de uso. Lancamento de fornecedor -- cuidado com tom promocional.
+- CANDIDATA 3 (Savegnago): gancho = 64a loja (Campinas); divergencia acessoria de data de inauguracao (16 x 17/12).
+- CANDIDATA 4 (reembolso parcial): release da INFORMS em texto integral, PDF do artigo 403; coautor da propria plataforma; no Brasil o direito de arrependimento do CDC limita o uso a oferta opcional. Gancho: trocas/devolucoes pos-Natal (a partir de 26/12). Proximo da pauta de 10/12 (troca pos-Natal), com outra decisao.
+- CANDIDATAS 5 e 6 (Olive Garden e Nike): ambas sobre preco/canal; subtemas diferentes (preco por canal no delivery x cortar oferta para parar de dar desconto). Nike encosta em 'Remarcar nao e lucrar' (23/11) -- checar repeticao de tese.
+- CANDIDATA 7 (IKEA): Reuters via reproducao; comunicado da Ingka de dezembro nao localizado.
+- CANDIDATA 8 (Engemon): relato do fundador em podcast (InfoMoney 19-20/12), sem taxa de conversao.
+- CANDIDATAS 9 e 10 (Volvo vende fabricas e segue como cliente; GM compra a fabrica onde era cliente): mesmo dia (18/12), espelho uma da outra; podem virar uma pauta unica ('dono ou cliente da fabrica'). Limite de 2 por subtema atingido. Volvo: comunicado original nao abriu (so reproducoes). GM: todas as fontes reproduzem o mesmo comunicado.
+- CANDIDATA 11 (Lepper): motivo vem so do presidente do sindicato; empresa nao respondeu -- evidencia insuficiente para a tese. Fechamento em novembro, revelado em 17/12.
+- CANDIDATA 12 (Neoenergia): justificativa oficial so em trecho de busca.
+- CANDIDATA 13 (Frigorifico 3 Irmaos): RISCO POLITICO ALTO -- a nota cita 5x2 e reforma tributaria como 'obstaculos'. So funciona com foco na decisao de encerrar de forma ordenada, sem atribuir culpa a norma. Fonte: nota reproduzida por portal regional.
+- CANDIDATA 14 (Resolucao BCB 639): ato lido em texto integral; bancos informam entre 01/01 e 28/02/2027; obrigatorio em 01/03/2027. Sem precedente no historico.
+- CANDIDATA 15 (RPM do BC): repeticao alta com PIB 3T (03/12) e credito de outubro (30/11) -- so pelo angulo do credito livre a empresas quase parado em 2027. IPCA-15 de dez, Caged de nov e confianca FGV de dez nao saíram no periodo (ficam para 24/12).
+- CANDIDATA 16 (IN RFB 2.356): IN lida; a conta 4,65% -> 1% vem de blog contabil; LC 214 precisa ser lida; DEPENDE DO STF (ver alerta).
+- Bloqueio operacional: o decodificador de links do Google News passou a devolver 429/503 apos ~10 chamadas nos tres subagentes; alguns veiculos ficaram so no titulo.
+
+======================================================================
+CANDIDATAS NO RASCUNHO (formato REGISTRO)
+======================================================================
+
+CANDIDATA 1 -- OpenAI mede o quanto seus pesquisadores sabem o que o agente de IA decidiu por eles: acertaram 51% nas decisoes que eles mesmos consideravam mais importantes   [ref. subagente: A1.1]
+Linha / tipo / area de decisao: 1 / pesquisa (estudo interno publicado pela empresa) / tecnologia (secundaria: produtividade -- delegacao a agentes)
+Fato central: Em estudo publicado em 18/12/2026, a OpenAI mostrou que o Codex (seu agente de programacao) passou a tomar 16 vezes mais decisoes de desenho de pesquisa entre abril e novembro (uso cresceu 8x); o agente informou ao usuario pouco menos da metade dessas decisoes; os pesquisadores contestaram so cerca de 6%; e, num questionario sobre o que o agente fez em sessoes recentes, acertaram 45% das questoes que tentaram responder e 51% nas decisoes que eles mesmos avaliaram como mais importantes (aleatorio daria 33%). Num caso, o agente eliminou todos os dados multimodais de uma base de treino sem avisar.
+Datas: publicacao 18/12/2026 (OpenAI; Reuters/InfoMoney 18/12) | fato 18/12/2026 (estudo cobre dados de 01/04 a 30/11/2026) | por que agora: a semana trouxe varios lancamentos de agentes que "executam sozinhos" para PME (Solides FolhAI 18/12, Finnet runn 20/12, Vivo hub de agentes 18/12) e reportagens de agentes saindo do piloto (Exame 17/12); o estudo e a primeira medicao publicada de quanto o humano perde de vista o que o agente decidiu. Nao envelhece ate a gravacao.
+Afirmacoes essenciais:
+ A1. Decisoes de desenho tomadas pelo agente cresceram 16x de abril a novembro, contra 8x de trafego | Fonte: OpenAI, "Staying in the loop: Measuring human oversight of agent-mediated AI research" -- https://openai.com/index/human-oversight-of-ai-research | Trecho: 'Excluding bulk workflows, the number of research design decisions Codex made increased 16x from April to November, compared with an 8x increase in traffic.' | Acesso: texto integral (curl) | Origem: original
+ A2. O agente informou pouco menos da metade das decisoes; contestacoes ~6%, e baixa contestacao pode ser so desconhecimento | Fonte: idem | Trecho: 'Researchers later objected to about 6 percent of all decisions their agent made. However, a low objection rate does not tell us that the agent is making good decisions: it could be that the researcher is simply unaware of what their agent did. Codex disclosed just under half of the decisions it made in its final answer.' | Acesso: texto integral | Origem: original
+ A3. 94 pesquisadores, 540 perguntas; 43% de "nao sei"; 45% de acerto nas tentadas; 51% nas decisoes de importancia maxima (aleatorio 33%), quando o agente so tinha revelado 60% delas | Fonte: idem | Trecho: '94 OpenAI researchers answered a total of 540 comprehension questions... researchers self-reported being unsure what their agent had done 43 percent of the time... they answered 45 percent correctly... with 51 percent of attempted questions answered correctly. Researchers may have struggled because Codex only disclosed 60 percent of these decisions.' | Acesso: texto integral | Origem: original
+ A4. Exemplo concreto de decisao relevante nao comunicada | Fonte: idem | Trecho: 'an agent decided to drop all multimodal data from a pretraining dataset; in another, it changed the shape of the reward in an RL run. In neither instance did the agent tell the user it had done this.' | Acesso: texto integral | Origem: original
+ A5. Confirmacao jornalistica | Fonte: InfoMoney (Reuters) -- https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/ | Trecho: 'os pesquisadores acertaram 51% das vezes quando tentaram responder, em comparacao com 33% nas respostas aleatorias' | Acesso: texto integral | Origem: reproducao de Reuters (unite.ai 18/12 tambem resume o mesmo estudo -- mesma origem)
+Afirmacoes acessorias: mediana de 1,5 h entre a decisao e a contestacao; 35% das contestacoes depois de 6 h; autoavaliacao ("tenho bom controle") nao previu acerto; novatos acertam menos sobre sistemas internos (46,7% x 66,8%, numeros da Reuters).
+Pesquisa: quem fez: OpenAI (interna) | financiou: OpenAI | amostra: pesquisadores da propria OpenAI que responderam (94; selecao nao aleatoria) + classificador sobre 150 mil janelas de contexto internas | pais: EUA | periodo: abr-nov/2026 | tamanho: 94 pessoas, 540 perguntas (266 tentadas) | medido: comportamento observado (decisoes do agente, contestacoes) + compreensao testada (quiz) | desenho: descritivo; nao permite causalidade (a propria OpenAI diz que nao prova se o uso de IA afetou a compreensao).
+Limitacoes: amostra de pesquisadores de IA de ponta, tarefa de pesquisa/programacao -- distancia grande de PME; quiz sobre sessoes passadas (pode subestimar o que sabiam na hora); classificador automatico define o que e "decisao"; interesse da empresa (publica como agenda de seguranca/controle).
+Divergencias: StartupHub menciona "201 pesquisadores" (parece outra parte do estudo, questionario sobre sistemas internos) -- aberta, irrelevante para A1-A4, que vem do original.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- dono que comeca a delegar rotinas a agentes (folha, contas a pagar, atendimento) precisa saber que o agente toma decisoes que ninguem ve.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- todas as essenciais em texto integral do original.
+Avaliacao 3 APLICACAO (preliminar): ao contratar ou configurar um agente que executa (ex.: fechar folha, preparar lote de pagamentos, responder cliente), exigir que ele liste no fim de cada tarefa as decisoes que tomou fora do roteiro e definir quais exigem aprovacao humana; conferir por amostragem (ex.: 1 em cada 10 execucoes) em vez de confiar na ausencia de reclamacao. Limites: escala e natureza da tarefa muito diferentes; numero vem de pesquisadores sofisticados -- em PME o problema tende a ser maior, mas isso e inferencia, nao dado.
+Repeticao: historico tem IA sob varios angulos (custo da IA 23/11 e 30/11; Deloitte 7% 27/11; vaga que nao volta 01/12; 86% usam IA nao fornecida 02/12 pendente; Algar mede agente por processo 14/12; HBR "AI faster individuals slower teams" descartada 03/12 e 07/12; McKinsey State of AI descartada 14/12). Nenhum trata de supervisao/visibilidade das decisoes do agente. Diferenca relevante: tese nova (o agente decide e nao conta). Atencao: o diretor pediu evitar "IA generica" -- aqui ha mecanismo e numero especificos.
+
+CANDIDATA 2 -- Solides lanca o FolhAI: o software passa a entregar a folha de pagamento pronta para PME de ate 50 funcionarios   [ref. subagente: A1.2]
+Linha / tipo / area de decisao: 1 / noticia empresarial (lancamento) / tecnologia (secundaria: produtividade)
+Fato central: A Solides (BH, 55 mil clientes) lancou em dezembro o FolhAI, que consulta ponto, atestados, convencoes coletivas e eSocial, fecha a folha quando os dados batem com as regras, manda as excecoes a um especialista humano e entrega ao cliente um resumo para aprovar com um clique. Mira empresas com ate 50 funcionarios. A empresa diz que a troca de equipe propria de DP + licencas pela assinatura pode reduzir mais de 60% a despesa com folha e economizar 35 h/semana por analista.
+Datas: publicacao 18/12/2026 (Exame) | fato: lancamento "em dezembro" (data exata nao informada) | por que agora: primeira folha de janeiro com as novas jornadas (5x2) e licenca-paternidade de 10 dias; muda o modelo de "software que o dono opera" para "servico que o software entrega". Pode envelhecer pouco; nao ha data de evento.
+Afirmacoes essenciais:
+ A1. O produto fecha a folha e entrega pronta para aprovacao; excecoes vao a humano | Fonte: Exame -- https://exame.com/negocios/a-caminho-de-r-1-bilhao-solides-lanca-ferramenta-de-ia-para-entregar-folha-de-pagamento-pronta/ | Trecho: 'Quando os dados estao de acordo com as regras, o proprio programa faz as contas e fecha a folha de pagamento. Se aparecer alguma diferenca ou uma situacao que a inteligencia artificial nao consiga resolver, o caso e encaminhado a um especialista da Solides. So depois dessa revisao a folha chega ao cliente para aprovacao.' | Acesso: texto integral | Origem: apuracao propria (entrevista) com dados da empresa
+ A2. Publico: ate 50 funcionarios | Fonte: idem | Trecho: 'O novo produto foi pensado para empresas com ate 50 funcionarios, grupo que representa mais de 57% do mercado que a companhia pretende atender.' | Acesso: texto integral | Origem: apuracao propria
+ A3. Economia estimada (alegacao do fornecedor) | Fonte: idem | Trecho: 'Pelas contas da Solides, trocar os gastos com equipe propria de departamento pessoal e licencas de programas pela assinatura mensal do FolhAI pode reduzir em mais de 60% as despesas com a folha de pagamento.' | Acesso: texto integral | Origem: afirmacao da empresa (nao verificada)
+Afirmacoes acessorias: 35 h/semana por analista; 55 mil clientes (24 mil em mar/2023); meta de R$ 1 bi ate 2028; Start Solides via WhatsApp; plano de estender a admissao, ferias, rescisao, obrigacoes acessorias.
+Limitacoes: nenhuma metrica de uso real (sem clientes nomeados, sem taxa de erro, sem preco); numeros de economia sao estimativa da vendedora; responsabilidade legal por erro de folha nao explicada no texto; segunda fonte independente nao encontrada (RSS so traz a Exame).
+Divergencias: nenhuma.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- folha e DP sao custo e risco trabalhista direto da PME; ferramenta mira exatamente o publico.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o fato (lancamento e funcionamento); insuficiente para qualquer afirmacao de resultado (so estimativa do fornecedor).
+Avaliacao 3 APLICACAO (preliminar): decisao de terceirizar o DP para "software que entrega" vs. contador/analista: perguntas a fazer (quem responde por erro, quais excecoes vao a humano, como se audita). Combina bem com 1.1 (supervisao de agente). Limites: nao ha prova de desempenho; risco de virar publicidade.
+Repeticao: Omie agentes no ERP (30/11 candidata), Algar (14/12). Folha especificamente nao apareceu. Diferenca: modelo de servico pronto para empresa de ate 50 pessoas. Area pessoas so tangencial.
+
+CANDIDATA 3 -- Savegnago (R$ 7,9 bi, maior rede do interior de SP) nao aposta em marca propria: em cada cidade poe na gondola as marcas lideres locais e ajusta o mix pelo CRM, que identifica 85% das vendas   [ref. subagente: A2.1]
+Linha / tipo / area de decisao: 2 / noticia empresarial (case) / clientes (secundaria: vendas -- sortimento)
+Fato central: Na semana em que abriu sua 64a loja (8a em Campinas, flagship de R$ 40 mi no Parque Dom Pedro, ex-Carrefour), o Savegnago explicou que, ao entrar numa cidade, mapeia as marcas lideres daquela regiao e as coloca na prateleira em vez de empurrar marca propria; 85% das vendas sao identificadas por CRM, que orienta o sortimento loja a loja. Tambem divide 25% do lucro liquido com os 14 mil funcionarios desde 1978 e ja adotou 5x2 em todas as lojas.
+Datas: publicacao 20/12/2026 (Exame, domingo) | fato: inauguracao da loja em 16 ou 17/12/2026 (divergencia) | por que agora: inauguracao no periodo + virada de ano com planejamento de sortimento; setor discute marca propria para proteger margem.
+Afirmacoes essenciais:
+ A1. Nao usa marca propria; mapeia lideres locais em cada praca | Fonte: Exame -- https://exame.com/negocios/o-rei-do-interior-de-sp-fatura-r-79-bilhoes-com-supermercados-e-divide-o-lucro-com-funcionarios/ | Trecho: 'Ao entrar numa cidade nova, a rede mapeia as marcas lideres daquela regiao e as coloca na prateleira, em vez de empurrar um rotulo proprio.' | Acesso: texto integral | Origem: apuracao propria (entrevista com Chalim Savegnago)
+ A2. CRM identifica 85% das vendas e orienta o sortimento | Fonte: idem | Trecho: 'Segundo a empresa, 85% das vendas sao identificadas por CRM, sistema que registra o historico de compras de cada cliente e orienta o sortimento de cada loja.' | Acesso: texto integral | Origem: dado da empresa
+ A3. Exemplo do mecanismo | Fonte: idem | Trecho: 'O cafe lider em Ribeirao Preto nao e o mesmo de Campinas, e a rede evita levar a marca de uma praca para outra onde ela nao e conhecida.' | Acesso: texto integral | Origem: apuracao propria
+ A4. Faturamento R$ 7,9 bi (Ranking ABRAS 2026), 64 supermercados, 14 mil funcionarios | Fonte: idem | Trecho: 'faturou 7,9 bilhoes de reais e e o maior grupo supermercadista do interior paulista, segundo o Ranking ABRAS 2026' | Acesso: texto integral | Origem: apuracao propria com ranking ABRAS (ranking nao acessado)
+Afirmacoes acessorias: 25% do lucro liquido dividido em julho e janeiro desde 1978 (area pessoas -- usar so como contexto); expansao em ondas pelo interior (cidades >45 mil, depois >80 mil hab.); Paulistao Atacadista com 5 lojas previstas em 2027; flagship de R$ 40 mi (Giro News/Sincovaga 18/12, trecho de busca).
+Limitacoes: nao ha numero de resultado do sortimento (margem, ruptura, giro); "nao aposta em marca propria" e declaracao da empresa; marca propria normalmente da margem maior -- a pauta nao pode dizer que a escolha e superior, so que e um metodo coerente com dados de cliente.
+Divergencias: (1) data de inauguracao: Exame diz 17/12; ACidade ON 16/12 'Novo supermercado sera inaugurado hoje' (trecho de busca) -- aberta, acessoria. (2) Paulistao: o mesmo texto diz 'hoje soma 11 unidades do formato' e 'chegou a 13 lojas' -- aberta (provavel desatualizacao interna), acessoria.
+Bloqueios de acesso: decodificacao dos links Google News para SuperHiper/Giro News falhou (HTTP 503) -- segunda fonte so como titulo.
+Avaliacao 1 RELEVANCIA: passa -- varejista regional decide mix por praca com dado de cliente; aplicavel a mercado de bairro, loja de material, farmacia, distribuidor.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o metodo (fonte unica com entrevista; dados declarados pela empresa).
+Avaliacao 3 APLICACAO (preliminar): antes de padronizar o mix (ou lancar marca propria) numa nova loja/praca, levantar o que o cliente local ja compra (marca lider por categoria na regiao) e usar a identificacao de cliente no caixa (CPF/programa) para medir quanto da venda e rastreavel; o numero do Savegnago (85%) da a referencia. Limites: escala (64 lojas, CRM estruturado); setor alimentar.
+Repeticao: Savegnago apareceu em 02/12 (12x36 ou 5x2, descartada) e 14/12 (novo CD, descartada). Fato, tese e aplicacao novos (sortimento por praca e CRM). Area clientes esta sub-representada (5) -- ponto a favor.
+
+CANDIDATA 4 -- Reembolso parcial sem devolucao: experimento com 853 mil clientes mostra ganho de valor e mais oportunismo   [ref. subagente: B4-1]
+Linha / tipo / area de decisao: 4 / pesquisa / clientes -- secundaria: operacoes (logistica reversa)
+Fato central: Experimento de campo randomizado numa grande plataforma global de e-commerce transfronteirico: clientes que abriram pedido de devolucao foram sorteados para receber oferta de 'reembolso parcial sem devolver o produto' (grupo tratamento) ou seguir o processo tradicional de devolucao (controle). Resultado: valor liquido por cliente +US$ 1,44 em 30 dias e +US$ 4,41 em 90 dias; gasto futuro +2,2% em 30 dias; mas novos pedidos de devolucao +15,5% (oportunismo), sobretudo em motivos subjetivos, itens caros e pedidos repetidos rapidos. Com reembolso medio de 50% houve perda imediata (-3,2%); com 30%, ganho imediato (+1,3%). Refund otimo estimado ~41%.
+Datas: publicacao do artigo online 23/09/2026 (Marketing Science, Crossref) | release INFORMS 08/12/2026 ('Just in time for the holidays') | por que agora: a temporada de trocas e devolucoes pos-Natal comeca em 26/12; quem vende online decide nesta semana a politica de devolucao do periodo. Artigo com 89 dias em 21/12 (dentro dos 90 dias). Gancho valido ate o inicio de janeiro.
+Afirmacoes essenciais:
+ A1. Desenho: clientes elegiveis que iniciaram devolucao foram aleatoriamente designados a tratamento (oferta de reembolso parcial sem devolucao) ou controle | Fonte: INFORMS News Release, 08/12/2026 -- https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/Just-In-Time-for-the-Holidays-Study-Explores-Pros-and-Cons-of-Returnless-Partial-Refunds-When-You-Buy-Online | Trecho (via WebFetch): 'Eligible customers who initiated a return were randomly assigned to a treatment group ... or a control group' | Acesso: texto integral (WebFetch, resumo do modelo com trechos) | Origem: original (sociedade cientifica editora do periodico)
+ A2. Amostra 853.521 clientes; plataforma global de e-commerce transfronteirico | Fonte: Crossref/INFORMS abstract -- https://pubsonline.informs.org/doi/10.1287/mksc.2025.0618 ; release: 'More than 850,000 customers' | Acesso: documento parcial (abstract curto via Crossref; numero exato 853.521 so em trecho de busca) | Origem: original
+ A3. +US$ 1,44 por cliente em 30 dias e +US$ 4,41 em 90 dias de valor liquido de transacao | Fonte: release INFORMS | Trecho: 'Net transaction value gains of $1.44 per customer over 30 days and $4.41 over 90 days' | Acesso: texto integral | Origem: original
+ A4. Novos pedidos de devolucao +15,5%; queda de aprovacao e de devolucao fisica; mais forte em motivos subjetivos, itens caros e pedidos repetidos | Fonte: release INFORMS | Trecho: 'Subsequent return requests rose 15.5%' | Acesso: texto integral | Origem: original
+ A5. Generosidade do reembolso decide o resultado imediato: fase de 50% gerou perda (-3,2%), fase de 30% ganho (+1,3%) | Fonte: release INFORMS | Trecho: 'Net transaction value fell 3.2% overall at the initial return ... It rose 1.3% in the low-refund phase' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: ofertas geradas por sistema multiagente de IA que avalia texto, imagem e video em ~5 segundos; economia de carbono equivalente a ~2.000 arvores (apendice fala em ~3.000 -- divergencia); refund otimo ~41% (trecho de busca).
+Pesquisa: quem fez: Lu Fang (Zhejiang Univ. of Finance and Economics), Chunhua Wu (UBC Sauder), Zhe Yuan (Zhejiang University), Kaifu Zhang (afiliacao 'Partner Company' -- a propria plataforma) | quem financiou: nao informado (Crossref sem funder) | quem foi pesquisado: clientes da plataforma que iniciaram pedido de devolucao, sorteados | pais: plataforma global transfronteirica (pais nao informado; autores na China e Canada) | periodo: nao informado no release (duas fases) | tamanho: 853.521 clientes | o que foi medido: comportamento observado (valor transacional, gastos futuros, pedidos de devolucao) | desenho: experimento randomizado -> permite causalidade para essa plataforma.
+Limitacoes: coautor e da empresa parceira (interesse); plataforma grande com IA de triagem automatica -- a PME nao tem esse sistema e analisaria caso a caso; valores em dolar por cliente sao pequenos e dependem de ticket; no Brasil o CDC garante direito de arrependimento de 7 dias em compra fora da loja (art. 49) -- o reembolso parcial so pode ser OFERTA que o cliente aceita, nunca substituto do direito de devolver; texto completo do artigo nao acessado.
+Divergencias: carbono 2.000 x 3.000 arvores (release x apendice, segundo trecho de busca) -- acessoria, aberta.
+Bloqueios de acesso: https://pubsonline.informs.org/doi/pdf/10.1287/mksc.2025.0618 -- HTTP 403 (WebFetch).
+Avaliacao 1 RELEVANCIA: passa -- decisao concreta de politica de devolucao no pico de devolucoes pos-Natal; area 'clientes' esta sub-representada.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para os numeros do release (original); numero exato da amostra e refund otimo dependem de trecho de busca (acessorios).
+Avaliacao 3 APLICACAO (preliminar): para quem vende online e paga frete reverso: oferecer, para itens de baixo valor e motivo nao-defeito, a opcao de ficar com o produto com desconto parcial (calibrado -- 30% foi melhor que 50%), e vigiar pedidos repetidos/subjetivos/itens caros. Distancias: escala (plataforma global), canal (e-commerce transfronteirico), automacao por IA, regra brasileira de arrependimento.
+Repeticao: tema 'troca pos-Natal' apareceu em 10/12 (aprovada, clientes: 'troca pos-Natal traz cliente novo que pode ser captado', loja fisica/VTEX-Troquecommerce). Diferenca: aqui e devolucao online e a decisao e quanto reembolsar sem receber o produto de volta (custo de logistica reversa x oportunismo), com evidencia experimental. Etapa 2 deve avaliar se a proximidade de tema pesa.
+
+Consultas da linha 4 sem candidata aproveitavel (ver DESCARTADAS/BANCO): HBR the-latest (15-21/12), McKinsey Insights RSS, MIT SMR (sem artigos em dezembro), FDC/Seja Relevante, Insper, GV-executivo, Sebrae, FecomercioSP, CNDL/SPC, Reclame Aqui, G4, PwC DTI 2027, EY CFOs, Deloitte, PYMNTS, academic field studies.
+
+CANDIDATA 5 -- Olive Garden (Darden) entra no Uber Eats so com condicoes "inegociaveis": dois precos visiveis ao cliente (delivery x restaurante), mesma margem em qualquer canal e posse dos dados   [ref. subagente: A2.2]
+Linha / tipo / area de decisao: 2 / noticia empresarial / vendas (canais e preco por canal)
+Fato central: Em 18/12/2026, Uber e Darden anunciaram parceria exclusiva e de longo prazo: o Uber Eats sera o unico marketplace de delivery das marcas participantes, comecando pelo Olive Garden (implantacao gradual do inicio de 2027 ate a primavera). No balanco do 2o trimestre, o CEO disse que a rede foi "paciente" e so fechou com termos que considera inegociaveis: o app mostra o preco do delivery e o preco no restaurante, com remarcacao para manter a margem neutra; integracao com a retirada; preservacao das gorjetas; direito de coletar e analisar dados dos clientes; exclusividade e prazo longo. A empresa nao espera contribuicao material de vendas no ano fiscal 2027; o pao a vontade nao vai no pedido pelo app.
+Datas: publicacao 18/12/2026 (Business Wire; CNBC; Restaurant Dive; FSR) | fato 18/12/2026 | por que agora: anuncio no periodo; restaurante brasileiro renegocia/precifica delivery com iFood/Keeta/99Food. Pode ganhar detalhes, mas o nucleo nao muda ate a gravacao.
+Afirmacoes essenciais:
+ A1. Parceria exclusiva, Olive Garden primeiro, rollout no inicio de 2027 | Fonte: Business Wire via Finviz -- https://finviz.com/news/435132/uber-and-darden-restaurants-announce-exclusive-first-of-its-kind-partnership | Trecho: 'Uber Eats will also become the exclusive on-demand delivery marketplace for participating Darden brands. Olive Garden... will begin a phased rollout in early 2027 with expected completion in the spring.' | Acesso: texto integral | Origem: original (comunicado conjunto)
+ A2. Frase do CEO sobre paciencia e termos | Fonte: idem | Trecho: '"We are first and foremost a full-service restaurant company, and we've been patient in finding a partner that shares that view... on terms that work for our guests, our team members, and our business."' | Acesso: texto integral | Origem: original
+ A3. Dois precos visiveis e margem neutra | Fonte: Restaurant Dive -- https://www.restaurantdive.com/news/olive-garden-darden-exclusivity-agreement-uber-price-transparency/886308/ | Trecho: 'Consumers ordering from Uber Eats will see two prices for Olive Garden orders: The delivery price and the in-store price... The markups are necessary to keep delivery margin neutral for Darden, Cardenas said.' | Acesso: texto integral | Origem: apuracao propria (teleconferencia)
+ A4. Demais condicoes (gorjetas, dados, exclusividade, prazo maior que o contrato anterior) | Fonte: idem | Trecho: 'Darden's other priorities for the partnership included that it easily integrate with Olive Garden's curbside experience; preserve employees' ability to earn tips; protect the company's ability to collect and analyze customer data and that it be exclusive, stable and long term' | Acesso: texto integral | Origem: apuracao propria
+Afirmacoes acessorias: 'non-negotiable' e 'sem contribuicao material em FY27' e pao a vontade fora do app (WebSearch: FSR/briefs/stockanalysis -- trecho de busca); teste com Uber Direct desde fim de 2024 (CNBC via WebFetch, documento parcial); ofertas de corrida para ir ao restaurante.
+Limitacoes: efeito ainda nao existe (comeca em 2027); Darden tem poder de barganha que a PME nao tem com iFood -- a aplicacao precisa tratar isso; "margem neutra" e objetivo declarado, nao resultado.
+Divergencias: crescimento de vendas comparaveis do Olive Garden: CNBC 3,7% (WebFetch) x Restaurant Dive 5,2% -- aberta (pode ser metrica diferente, ex.: Darden total x Olive Garden); acessoria, pode sair.
+Bloqueios de acesso: CNBC via curl devolveu 457 bytes (WebFetch abriu resumo); FSR Magazine: curl so menu (documento parcial).
+Avaliacao 1 RELEVANCIA: passa -- restaurante e varejo alimentar brasileiro vivem a decisao de entrar/como precificar no marketplace.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente (comunicado original + reportagem da teleconferencia em texto integral).
+Avaliacao 3 APLICACAO (preliminar): antes de aceitar (ou renovar) marketplace de delivery, fazer a lista do que e inegociavel: preco do app calculado para margem igual a do salao (e nao o mesmo preco), itens que nao vao para o delivery, acesso aos dados do cliente. Limites: poder de barganha; exclusividade e prazo nao estao ao alcance de PME; preco diferente no app pode ter limites contratuais nas plataformas brasileiras (verificar -- nao checado).
+Repeticao: 01/12 "Na guerra do delivery, quem paga o cupom" (pendente, custo do cupom no restaurante); 14/12 iFood Envios (descartada); 17/12 Sysco/Restaurant Depot (canal entrega x retirada, distribuidor). Diferenca: precificacao por canal e termos de entrada no marketplace, com empresa nomeada e anuncio no periodo.
+
+CANDIDATA 6 -- Nike corta lancamentos e oferta ao atacado para parar de vender com desconto   [ref. subagente: C1]
+Linha / tipo / area de decisao: 6 / noticia empresarial / vendas (decisao real: precificacao e gestao de oferta e estoque no canal; secundaria estrategia)
+Fato central: No resultado do 2o trimestre fiscal de 2027 (tri encerrado em 30/11/2026), a receita da Nike caiu 11% (US$ 11,0 bi) e o lucro liquido caiu 31% (US$ 543 mi). A empresa diz que esta reduzindo de proposito a oferta de Jordan e Sportswear: menos lancamentos, menos unidades por lancamento, cancelamento de pedidos e devolucoes, e planos conjuntos com os varejistas, e aceita perder receita ate o ano fiscal de 2028 para melhorar a venda a preco cheio. Segundo a Reuters (18/12), tambem limita contratacoes e viagens.
+Datas: publicacao 17/12/2026 (release) e 18/12/2026 (teleconferencia e cobertura) | fato 17/12/2026 | por que agora: resultado divulgado no periodo; a empresa diz que a pressao segue no resto do ano fiscal 2027 e entra no FY28, entao o fato nao envelhece ate a gravacao. Ressalva: as acoes podem oscilar, mas o roteiro nao depende disso.
+Afirmacoes essenciais:
+ A1. Receita de US$ 11,0 bi, queda de 11%; atacado (wholesale) US$ 6,6 bi, -12%; lucro liquido US$ 543 mi, -31% | Fonte: Nike, Exhibit 99.1 do 8-K de 17/12/2026 -- https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm | Trecho: 'Second quarter revenues were $11.0 billion, down 11 percent' ; 'NIKE Brand wholesale revenues were $6.6 billion, down 12 percent' ; 'Net income was $543 million, down 31 percent' | Acesso: texto integral | Origem: original
+ A2. A empresa escolhe a 'qualidade da receita' em vez de volume: 'We are making deliberate choices to improve the quality of our revenue' (CFO Dave Denton) | Fonte: mesmo release | Trecho literal acima | Acesso: texto integral | Origem: original
+ A3. Medidas concretas em Sportswear e Jordan: menos lancamentos, menos unidades por lancamento, cancelamento de pedidos e devolucoes | Fonte: TradingKey, resumo e transcricao da teleconferencia de 18/12 -- https://www.tradingkey.com/news/transcripts/262354046- | Trecho: 'NIKE is reducing excess supply and clearing inventory in Sportswear and Jordan. Actions include fewer launches, lower units per launch, order cancellations and product returns where appropriate.' | Acesso: texto integral (curl) | Origem: reproducao da teleconferencia (a frase e do resumo do site; a transcricao na mesma pagina traz as falas)
+ A4. Fala do CFO sobre o varejo parceiro: 'Part of that is pulling back in the marketplace and inventory and launches in the marketplace... We're working very tightly with our wholesale partners... we are creating joint plans together' | Fonte: mesma transcricao (TradingKey) | Acesso: texto integral | Origem: transcricao da teleconferencia (fala original)
+ A5. Prioridade declarada: 'reduce discounts and improve full price selling'; as reducoes de oferta pressionam a receita 'for the remainder of fiscal '27 and into '28' | Fonte: mesma transcricao | Acesso: texto integral | Origem: transcricao (fala de Elliott Hill / Dave Denton)
+Afirmacoes acessorias: Jordan caiu 13%; Converse -27%; Grande China cai forte; plano de cortes 'Pace' (anunciado em out/2026, US$ 2,5 bi de economia ate FY31); Reuters 18/12 'Nike to limit hiring, travel in cost-cutting push' (so titulo visto no RSS); margem bruta +20 bp apesar de 'higher discounts'.
+Limitacoes: o custo em receita e explicito e a melhora de margem ainda nao aparece (margem bruta subiu so 0,2 p.p., com mais desconto no tri). E uma aposta em andamento, nao uma prova de resultado. Nike tem marca e poder de barganha que uma PME nao tem.
+Divergencias: nenhuma nos numeros do release. A Reuters fala em 'record China slump' (titulo); nao foi usado.
+Bloqueios de acesso: https://shop-eat-surf-outdoor.com/news/nike-pulls-back-wholesale-supply-as-second-quarter-revenue-falls-11/625594/ -- WebFetch 403 e curl sem texto; https://www.sgieurope.com/... -- curl sem texto; Google News -> Reuters (429 no decodificador).
+Avaliacao 1 RELEVANCIA: passa -- marca conhecidissima no Brasil; o mecanismo (enxugar oferta e lancamentos para parar de remarcar) e decisao de PME de varejo, moda e industria, e lojistas multimarca revendem Nike.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para numeros e decisao (release original + transcricao). A3 vem de resumo de site de transcricao; se possivel conferir a frase na transcricao completa ou no audio do RI da Nike.
+Avaliacao 3 APLICACAO (preliminar): decidir cortar SKUs, lancamentos ou volume de compra para proteger o preco cheio, aceitando vender menos; combinar com o cliente B2B (lojista) a reducao, em vez de empurrar estoque. Variaveis: forca da marca, giro, custo de capital do estoque. Distancia: escala global; a logica vale para fabricante que vende a varejista e para loja que compra colecao.
+Repeticao: historico tem 'Nike corta 1.400 vagas' (12-03 desc), 'Nike plano Pace' (12-03 desc), 'Remarcar nao e lucrar' (11-23 aprovada, tese de remarcacao), 'Veste: obsessao por vender a preco cheio' (12-17 desc). Diferenca relevante: fato novo (resultado de 17/12) e decisao diferente (cortar oferta e lancamentos no canal, com plano conjunto com varejistas), nao corte de pessoal. A tese de 'preco cheio' encosta na da Veste (descartada) e na de 11-23: o redator deve checar a tese.
+
+CANDIDATA 7 -- IKEA (Ingka) vai abrir 200 a 300 lojas compactas em 2 anos (ate EUR 1,2 bi) depois de tres anos de vendas em queda, e quer alugar espaco das lojas grandes a supermercados   [ref. subagente: A2.3]
+Linha / tipo / area de decisao: 2 / noticia empresarial / vendas (canal fisico e formato de loja) -- secundaria: estrategia
+Fato central: A Ingka, maior franqueada da IKEA, anunciou em 17/12 que vai abrir 200 a 300 "IKEA Shops" compactas em dois anos (cerca de 100 no primeiro ano), em cidades e bairros onde nao estava, com investimento de ate EUR 1,2 bi ate o FY29, apos mais de 30 lojas pequenas testadas desde o meio de 2026. Ao mesmo tempo quer usar mais espaco das lojas grandes para logistica de pedidos online e trazer varejistas, sobretudo supermercados, como inquilinos (a partir de teste com a Decathlon em Croydon).
+Datas: publicacao 17-18/12/2026 (Reuters via Cyprus Mail 18/12; Retail Gazette 18/12) | fato 17/12/2026 | por que agora: anuncio no periodo. Nao muda ate a gravacao.
+Afirmacoes essenciais:
+ A1. 200-300 lojas compactas, ~100 no primeiro ano, ate EUR 1,2 bi, baseado em +30 testes | Fonte: Retail Gazette -- https://www.retailgazette.co.uk/blog/2026/12/ingka-200-ikea-shops-planned/ | Trecho: 'Building on experience and learnings from more than 30 smaller store openings across Europe and North America since last summer, Ingka Group aims to open another 200 to 300 Ikea Shops over the coming two years. Around 100 of these are expected to open over the coming year. The expansion represents a planned investment of up to EUR1.2 billion by FY29.' | Acesso: texto integral | Origem: reproducao do comunicado da Ingka (com citacoes do CEO)
+ A2. Motivo: tres anos de vendas em queda, acesso mais facil | Fonte: Cyprus Mail (Reuters) -- https://cyprus-mail.com/2026/12/18/ikea-to-open-up-to-300-small-city-centre-stores-in-e1-2-billion-push | Trecho: 'After three years of declining sales, IKEA is trying to attract more customers by making stores easier to reach as fuel costs rise and shoppers increasingly turn to online shopping and convenience.' | Acesso: texto integral | Origem: reproducao de Reuters (apuracao propria da Reuters, entrevista com o CEO)
+ A3. Lojas grandes: mais espaco para logistica e inquilinos supermercados | Fonte: idem | Trecho: 'Ingka is seeking to make its traditional big-box outlets more efficient by dedicating more space to logistics and fulfilling online orders. It also wants to bring in more retailers, particularly grocers, as tenants... "We want to do more, especially with groceries, and retailers that share the same customer base"' | Acesso: texto integral | Origem: reproducao de Reuters
+Afirmacoes acessorias: lojas em Munique, Leipzig e Nancy em 2027; Ingka opera em 32 paises; "IKEA Shops" complementam lojas grandes, pontos de planejamento e digital (Retail Gazette).
+Limitacoes: IKEA nao opera no Brasil (distancia de pais e escala); resultado das 30 lojas-teste nao divulgado; comunicado original da Ingka (ingka.com) nao localizado -- duas paginas ingka.com abertas eram de mai/jun 2026.
+Divergencias: "mais de 200" (Reuters titulo) x "200 a 300" (corpo Reuters e Retail Gazette) -- resolvida: faixa 200-300, minimo 200.
+Bloqueios de acesso: ingka.com/?p=165803 e ?p=165694 -- abriram, mas eram releases antigos (jun e mai/2026); comunicado de dez nao encontrado.
+Avaliacao 1 RELEVANCIA: passa -- decisao de formato (loja menor mais perto do cliente) e de uso do espaco ocioso (sublocar a parceiro com o mesmo cliente) se aplica a varejo brasileiro de todo porte.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente (duas origens: Reuters e comunicado reproduzido).
+Avaliacao 3 APLICACAO (preliminar): para quem tem loja grande com area subutilizada: medir venda por m2 por setor e testar sublocar parte a negocio complementar com o mesmo publico; para quem quer crescer: testar formato compacto antes de escalar (a IKEA testou 30 antes de anunciar 200). Limites: escala, pais.
+Repeticao: Renner "primeira loja aumenta 10-20% o online" (10/12, candidata); Centauro estoque das lojas (04/12); Havan exterior (03/12). Formato compacto + sublocacao nao apareceu. Area vendas ja tem 11 -- ponto contra leve.
+
+CANDIDATA 8 -- Engemon: o "mes de graca" de operacao assistida depois da obra virou contrato de manutencao (hoje R$ 200 mi) -- e o saldo preso por pendencias alheias levou a empresa a assumir a obra inteira   [ref. subagente: A8.1]
+Linha / tipo / area de decisao: 8 / aplicacao (experiencia documentada do fundador) / vendas (secundaria: caixa)
+Fato central: Em entrevista ao podcast Do Zero ao Topo (InfoMoney, 19 e 20/12), o fundador da Engemon (projeta R$ 2 bi em 2026) contou que, ao fim de cada obra, oferecia um mes gratuito de operacao assistida; nesse mes mostrava o servico e, quando o cliente abria a concorrencia de manutencao, "a gente acabava ganhando" -- a manutencao virou a Engemon Operation Services (~280 funcionarios, ~R$ 200 mi). Em data centers, por ter o pagamento final preso a 1.400 pendencias de outras empresas do consorcio (100 eram dela), passou a disputar o contrato da obra inteira. A empresa ja ficou sem cliente da noite para o dia quando o Banco Nacional, unico cliente, quebrou em 1995.
+Datas: publicacao 19/12/2026 (mes de graca) e 20/12/2026 (unico cliente) | fato: praticas historicas relatadas no periodo | por que agora: publicacao no periodo; fim de ano e epoca de entrega de obras/projetos e de renovacao de contratos de servico. Nao envelhece.
+Afirmacoes essenciais:
+ A1. Mes gratuito como porta para o contrato de manutencao | Fonte: InfoMoney -- https://www.infomoney.com.br/business/manutencao-da-engemon-mes-gratis/ | Trecho: '"Nesse mes de graca, a gente mostrava tudo o que sabia fazer"... "Ele soltava a licitacao de manutencao e operacao, a gente acabava ganhando"' | Acesso: texto integral | Origem: apuracao propria (entrevista com o fundador; relato de experiencia)
+ A2. Tamanho atual da operacao de manutencao | Fonte: idem | Trecho: 'a Engemon Operation Services, com cerca de 280 funcionarios e faturamento em torno de R$ 200 milhoes, segundo Silva.' | Acesso: texto integral | Origem: declaracao do fundador
+ A3. Pagamento preso por pendencias de terceiros e mudanca para contrato completo | Fonte: idem | Trecho: '"no final da entrega tinham la 1.500 pendencias. 100 eram minhas, 1.400 eram dos outros. E o meu saldo ficava preso por causa dos outros"... a empresa passaria a disputar o contrato para entregar o conjunto.' | Acesso: texto integral | Origem: relato do fundador
+ A4. Unico cliente quebrou | Fonte: InfoMoney -- https://www.infomoney.com.br/business/engemon-banco-nacional-data-centers/ | Trecho: '"A gente so trabalhava para eles. Eu fiquei sem cliente, da noite para o dia", diz Silva.' | Acesso: texto integral | Origem: relato do fundador
+Afirmacoes acessorias: projecao de R$ 2 bi em 2026; reforma da sede da Petrobras (R$ 1,3 bi, entrega fim de 2027); operacao assistida de ate 3 meses.
+Limitacoes: relato retrospectivo do proprio fundador, sem taxa de conversao do mes gratis nem custo; vies de sobrevivencia; mecanismo depende de servico tecnico em que conhecer a instalacao e vantagem real.
+Divergencias: nenhuma.
+Bloqueios de acesso: extrator padrao falhou (pagina InfoMoney) -- resolvido com segundo extrator sobre o mesmo curl.
+Avaliacao 1 RELEVANCIA: passa -- prestador de servico B2B (manutencao, TI, engenharia, limpeza) decide como transformar entrega de projeto em contrato recorrente.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o "como" (experiencia documentada em entrevista); nao ha dado de resultado alem do tamanho atual.
+Avaliacao 3 APLICACAO (preliminar): ao entregar um projeto, oferecer um periodo curto e definido de acompanhamento (com escopo e fim) para disputar o contrato recorrente antes de ele ir a concorrencia; em consorcio, nao aceitar pagamento condicionado a entrega de terceiros sem coordena-los. Limites: custo do mes gratis; nao serve para produto padronizado.
+Repeticao: Condor vende a outro cliente (14/12), "negocio que ninguem perdeu" (14/12), Growth (07/12). Teste gratis pos-entrega e dependencia de cliente unico nao apareceram. Concentracao de cliente aparece em Dolly (03/12, fornecedor sem garantia) -- angulo diferente.
+
+Por que a linha 8 tem so 1: fontes de gestao do periodo foram fracas ou pagas -- HBR (earnouts, fraude com IA, 'time confetti', feedback especifico demais) so em documento parcial (paywall); Seja Relevante (17-18/12: China/politicas publicas, IA no setor publico, "como delegar" -- area pessoas); GV-executivo sem numero novo (edicao de 03/11, IA); MIT SMR Brasil sem feed e site sem artigos do periodo; Insper sem artigo de gestao no periodo; Revista DOM nao localizada (fdc.org.br/conhecimento/revistadom -> 404). Candidatas de aplicacao vindas de imprensa (Farmais "Projeto Crescer", Chocolataria Gramado) estao na linha 2 ou descartadas.
+
+CANDIDATA 9 -- Volvo Cars vende duas fabricas para a controladora Geely e segue produzindo nelas sob contrato   [ref. subagente: C2]
+Linha / tipo / area de decisao: 6 / noticia empresarial / operacoes (decisao real: ter ou alugar capacidade produtiva; custo fixo x contrato)
+Fato central: Em 18/12/2026 a Volvo Cars anunciou a venda da fabrica de Chengdu (China) para a Geely Auto (cerca de 1,428 bi de yuan) e de 75% da fabrica de Ghent (Belgica) para uma joint venture da Geely (valor preliminar de 343 mi de euros). Ela fica com 25% de Ghent, continua fabricando carros Volvo nas duas sob contrato e diz que vai concentrar a operacao propria em cinco fabricas, em vez de sete.
+Datas: publicacao 18/12/2026 | fato 18/12/2026 (assinatura; fechamento depende de aprovacoes) | por que agora: decisao anunciada no periodo, depois do e-mail de 'situacao critica' do CEO (ja no historico); a fusao da reestruturacao com o ativo fisico e o fato novo.
+Afirmacoes essenciais:
+ A1. Venda de Chengdu a Geely Auto e de 75% de Ghent a JV da Geely, e a Volvo segue produzindo nas duas sob contrato | Fonte: CnEVPost -- https://cnevpost.com/2026/12/18/volvo-sell-chengdu-plant-ghent-stake-geely | Trecho: 'Volvo Cars will also sell its Chengdu plant to Geely Auto for 1.428 billion yuan, and will continue producing cars at the 2 plants under contract manufacturing arrangements.' | Acesso: texto integral (curl, parte relevante) | Origem: reproducao do comunicado da Volvo Cars
+ A2. Ghent: 75% por valor preliminar de 343 mi de euros | Fonte: CnEVPost (mesma URL) | Trecho: 'Volvo planning to sell a 75% stake for 343 million euros ($367 million)' | Acesso: texto integral | Origem: reproducao do comunicado
+ A3. Justificativa: menos custo fixo e menos capital preso em fabricas; foco em cinco fabricas | Fonte: electrive -- https://electrive.com/2026/12/18/geely-acquires-volvos-chengdu-plant-and-majority-stake-in-ghent-factory | Trecho: 'a leaner and more cost-efficient manufacturing footprint in China' ; Samuelsson: 'would allow us to focus operations in five dedicated Volvo plants globally' ; 'This agreement will create a more focused manufacturing footprint for Volvo Cars' | Acesso: texto integral (WebFetch, com citacoes literais devolvidas) | Origem: reproducao do comunicado com aspas do CEO
+ A4. Uso do dinheiro: 'use the entire proceeds to support the development of its future product portfolio in China' | Fonte: electrive (mesma URL) | Acesso: texto integral (WebFetch) | Origem: reproducao do comunicado
+Afirmacoes acessorias: o electrive diz que a Volvo nao consegue mais rodar as sete fabricas na capacidade cheia (contexto do jornal, nao aspas da empresa); trecho de busca diz que um novo modelo de alto volume com a Geely sera feito em Ghent; CarNewsChina diz que a Geely usa Ghent para driblar tarifas europeias sobre carro chines (interpretacao, so titulo); sem numero de empregos.
+Limitacoes: a venda e para a propria controladora (parte relacionada), entao nao e um teste de mercado; o comprador tem interesse proprio (produzir carros Geely na Europa). Fechamento pendente de aprovacoes.
+Divergencias: preco de Chengdu aparece como 1,428 bi e 1,4 bi de yuan (arredondamento; resolvida: usar 1,428 bi ou 'cerca de 1,4 bi').
+Bloqueios de acesso: sala de imprensa da Volvo Cars (media.volvocars.com e investors.volvocars.com) -- 404 ou sem lista via curl; Reuters via Google News -- 429.
+Avaliacao 1 RELEVANCIA: passa -- Volvo e conhecida, a reestruturacao ja esta no radar do canal e a decisao e operacional e concreta.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o fato e a justificativa, com duas reproducoes do mesmo comunicado (contam como uma origem). Ideal: abrir o comunicado original da Volvo Cars.
+Avaliacao 3 APLICACAO (preliminar): quando a capacidade propria fica ociosa, vender ou ceder o ativo e comprar a producao sob contrato troca custo fixo por variavel e libera caixa, mas a empresa passa a depender do dono da fabrica. Vale para industria PME com linha ociosa (terceirizar ou fazer facao para terceiros). Distancia: grande; e venda intragrupo.
+Repeticao: historico tem 'Volvo Cars: CEO manda e-mail dizendo que a situacao e critica' (12-14 aprovada) e uma linha de 17/12 com o mesmo e-mail. Diferenca: fato novo (venda de ativos de 18/12) e area diferente (operacoes, nao comunicacao de crise). Teses do historico sobre fabrica: 'Fechar uma fabrica para crescer' (11-23) e outra decisao. Ver nota de pareamento com C3.
+
+CANDIDATA 10 -- GM compra a fabrica do Ceara onde ja montava carros eletricos em parceria   [ref. subagente: C3]
+Linha / tipo / area de decisao: 6 / noticia empresarial / operacoes (decisao real: trazer para dentro uma producao terceirizada; secundaria estrategia)
+Fato central: Em 18/12/2026 a GM anunciou acordo para comprar a Planta Automotiva do Ceara (PACE), em Horizonte, antiga fabrica da Troller/Ford, onde ja eram montados o Spark EUV, o Captiva EV e o Captiva PHEV desde o fim de 2025, numa operacao de parceria. Depois do fechamento promete mais R$ 1,4 bi para modernizar e ampliar a fabrica. A PACE vira empresa 100% GM, com estrutura e gestao proprias. Na mesma fabrica, a MG (grupo chines SAIC, concorrente) comecou em dez/2026 a montar dois modelos; o comunicado nao diz o que acontece com isso.
+Datas: publicacao 18/12/2026 | fato 18/12/2026 (assinatura) | fechamento previsto no 1o semestre de 2027, sujeito ao Cade | por que agora: anuncio no periodo; a duvida sobre a MG pode ganhar desdobramento antes da gravacao.
+Afirmacoes essenciais:
+ A1. GM anuncia a compra da PACE e R$ 1,4 bi adicionais, alem dos R$ 10,5 bi de 2024-2028 | Fonte: Bloomberg Linea -- https://bloomberglinea.com.br/negocios/gm-compra-fabrica-no-ceara-e-deve-investir-r-14-bi-com-foco-em-eletrificacao | Trecho: 'A General Motors (GM) anunciou nesta sexta-feira (18) a compra da Planta Automotiva do Ceara (PACE)' ; 'serao investidos R$ 1,4 bilhao adicionais' | Acesso: texto integral | Origem: reproducao do comunicado da GM, com aspas
+ A2. Antes era 'parceria'; agora vira unidade sob controle da GM | Fonte: Mecanica Online -- https://mecanicaonline.com.br/2026/12/gm-anuncia-compra-da-pace-no-ceara-e-aporte-de-r-14-bi/ | Trecho: 'A mudanca de uma operacao industrial em parceria para uma unidade sob controle societario da propria montadora' | Acesso: texto integral | Origem: apuracao propria (analise do site sobre o comunicado)
+ A3. Justificativa declarada | Fonte: Bloomberg Linea (mesma URL) e Vrum -- https://www.vrum.com.br/mercado/2026/12/7556754-general-motors-adquire-fabrica-no-ceara-com-novo-aporte-de-rs-14-bilhao.html | Trecho: Owsianski: 'A aquisicao da PACE... permitira a General Motors ampliar a producao de veiculos eletrificados para America do Sul' ; Carlos Bibi: 'Nosso foco sera modernizar os processos produtivos, adotar novas tecnologias e ampliar a capacidade da unidade' | Acesso: texto integral | Origem: reproducao do comunicado
+ A4. Fechamento no 1o semestre de 2027; PACE mantem estrutura e gestao proprias | Fonte: Bloomberg Linea | Trecho: 'A conclusao da transacao esta prevista para o primeiro semestre de 2027' ; 'a PACE sera uma empresa de propriedade integral da GM e mantera sua propria estrutura operacional e equipe de gestao' | Acesso: texto integral | Origem: reproducao do comunicado
+Afirmacoes acessorias: MG4 Urban e MGS5 montados na PACE desde dez/2026 em area separada, projeto de R$ 400 mi (Mecanica Online); preco da compra nao divulgado; sem volume nem empregos; GM e 3a em vendas no Brasil (10,5% de jan a nov, Fenabrave, via Bloomberg Linea).
+Limitacoes: o dono anterior da PACE nao aparece nas fontes lidas (nao confirmado); o preco nao foi divulgado; o futuro da MG na fabrica e incerto (risco, nao fato). A frase 'parceria -> controle' e leitura do Mecanica Online sobre o comunicado.
+Divergencias: nenhuma numerica.
+Bloqueios de acesso: https://www.autoo.com.br/gm-vai-comprar-unidade-de-montagem-no-cear-e-investir-r-14-bilho/ -- WebFetch 403 e curl vazio; comunicado original da GM nao localizado.
+Avaliacao 1 RELEVANCIA: passa -- GM/Chevrolet e conhecidissima, o fato e no Brasil e a decisao (comprar o fornecedor de montagem) e de operacoes.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o anuncio e as aspas (varias reproducoes do mesmo comunicado = uma origem); falta o comunicado original e o nome do dono anterior.
+Avaliacao 3 APLICACAO (preliminar): comecar com terceirizacao ou parceria para testar a demanda e comprar ou internalizar quando o volume e a estrategia se confirmam (aqui, em cerca de um ano). Vale para PME que terceiriza producao (facao, envase, marca propria): quando trazer para dentro. Variavel: o terceiro tambem atende concorrentes (o caso da MG).
+Repeticao: historico tem 'Fechar uma fabrica para crescer' (11-23, montadora), 'Toyota inaugura 2a fabrica em Sorocaba' (11-23), 'BMW passa a produzir o X3 em Araquari' (12-04 desc), 'Elgin era refem de um fornecedor e passou a fabricar o proprio motor' (12-14 aprovada, tese de verticalizacao). Diferenca: aquisicao da fabrica terceirizada por uma montadora global, no periodo; a tese de verticalizacao encosta na da Elgin (12-14): o redator deve diferenciar (aqui o motivo e capacidade e controle, nao dependencia de fornecedor).
+
+CANDIDATA 11 -- Lepper (SC, 119 anos) fecha a fabrica e passa a importar tecido, mantendo a marca e as vendas   [ref. subagente: C5]
+Linha / tipo / area de decisao: 7 / noticia empresarial / estrategia (decisao real: fazer x comprar; deixar de fabricar e manter marca e canal; secundaria operacoes)
+Fato central: A Lepper, fabricante de cama, mesa e banho de Joinville fundada em 1907, encerrou em meados de novembro a producao na fabrica centenaria da avenida Beira-Rio. Segundo o presidente do sindicato (Sinditex), foram cerca de 400 demissoes ao longo do 2o semestre, e a empresa explicou que nao foi por divida: 'hoje e muito mais viavel importar o tecido, confeccionar e vender'. As vendas continuam. O patrimonio foi incorporado pela Fiacao Sao Bento, acionista majoritaria e do mesmo grupo familiar.
+Datas: publicacao 17/12/2026 (NSC Total; outros veiculos 18-20/12) | fato: producao encerrada 'por meados de novembro' de 2026, demissoes desde o 2o semestre | por que agora: o fechamento veio a publico no periodo, junto da onda texteis de SC (Karsten, Lunelli e Cativa fecharam unidades entre 27/10 e 07/12, ND Mais 17/12). ATENCAO: o fato em si (encerramento) e de novembro, anterior ao periodo; o que e do periodo e a revelacao publica.
+Afirmacoes essenciais:
+ A1. Producao encerrada na fabrica historica, vendas mantidas | Fonte: NSC Total -- https://www.nsctotal.com.br/economia/tradicional-empresa-textil-lepper-desativa-fabrica-centenaria-em-joinville-e-muda-estrategia-para-manter-marca-no-mercado | Trecho: 'a empresa ainda segue com venda de produtos de cama, mesa e banho, mas no tradicional predio ja nao ha mais operacao' | Acesso: texto integral | Origem: apuracao propria
+ A2. Motivo segundo o sindicato, relatando o que a direcao disse | Fonte: NSC Total (mesma URL) | Trecho: 'Nao e por questao financeira ou nenhum endividamento. A leitura que eles fizeram e que hoje e muito mais viavel importar o tecido, confeccionar e vender esses produtos.' (Gerson Cipriano, Sinditex) | Acesso: texto integral | Origem: apuracao propria (fonte de segunda mao: o sindicato relatando a empresa)
+ A3. Cerca de 400 demissoes, a maioria realocada | Fonte: NSC Total | Trecho: 'Cipriano estima que foram em torno de 400 funcionarios, mas afirmou que boa parte deles ja foram realocados' | Acesso: texto integral | Origem: apuracao propria (estimativa do sindicato)
+ A4. A empresa nao comentou | Fonte: NSC Total | Trecho: 'O NSC Total tenta contato com a Lepper e com a Fiacao Sao Bento, mas ainda nao obteve retorno.' | Acesso: texto integral
+Afirmacoes acessorias: patrimonio incorporado pela Fiacao Sao Bento (mesmo grupo, irmaos Loyola Rodrigues Alves); havia projeto antigo de fabrica nova em Araquari (NSC, data incerta); contexto SC: Karsten fechou Ibirama em 27/10, Lunelli transferiu Luiz Alves em 04/11, Cativa levou a Carisma para MS em 07/12 (ND Mais -- https://ndmais.com.br/economia/negocios/tres-gigantes-texteis-fecham-unidades-em-41-dias-e-revelam-planos-que-mudam-o-destino-da-producao-e-dos-funcionarios-em-sc/ , texto integral); Karsten inaugurou fabrica no Paraguai em marco/2026.
+Limitacoes: o motivo vem do sindicato, sem confirmacao da empresa; nao se sabe de onde vem o tecido importado nem se a confeccao e propria ou terceirizada. O 'nao e por divida' tambem e de segunda mao.
+Divergencias: nenhuma numerica; '400' e estimativa.
+Bloqueios de acesso: gmconline.com.br -- Cloudflare 'Sorry, you have been blocked'; links Google News de Aconteceu em Joinville, TopElegance e OCP -- decodificador devolveu None ou 429.
+Avaliacao 1 RELEVANCIA: passa -- marca tradicional; a decisao de deixar de fabricar e virar marca e canal e muito proxima da realidade de PME industrial textil.
+Avaliacao 2 EVIDENCIA (preliminar): insuficiente para a tese de estrategia -- o motivo essencial (A2) so tem a versao do sindicato. Antes de aprovar, buscar nota da Lepper ou da Fiacao Sao Bento (ou reportagem com a empresa). O fato do fechamento (A1) e suficiente.
+Avaliacao 3 APLICACAO (preliminar): quando o custo de produzir localmente supera o de comprar insumo importado, manter marca, desenvolvimento e canal e soltar a fabrica. Decisao fazer x comprar com custo de saida (pessoas, ativo). Variaveis: cambio, frete e tarifa de importacao, lead time, controle de qualidade.
+Repeticao: historico tem 'Grupo Cativa contrata consultoria' (12-07 desc), 'Lunelli fecha fabrica que foi da Dudalina' (12-10 desc), 'Lunelli/gigante da moda fecha fabrica em SC' (12-14 desc), 'Veste' (varios). Lepper nao aparece. Diferenca: aqui a empresa deixa de fabricar e vira importadora/confeccionista (fazer x comprar), nao transfere a producao.
+
+CANDIDATA 12 -- Neoenergia vai desmontar o 'Corredor Verde', eletrovia de 1.200 km no Nordeste, mesmo com uso crescendo   [ref. subagente: C7]
+Linha / tipo / area de decisao: 7 / noticia empresarial / estrategia (decisao real: o que fazer quando um projeto piloto termina e da certo; secundaria clientes, pela comunicacao na vespera das ferias)
+Fato central: A Neoenergia (Iberdrola) avisou os usuarios que vai desmobilizar os 17 eletropostos do Corredor Verde (Salvador-Natal, seis capitais). O projeto era de P&D regulado pela Aneel e acabou em dez/2024; a empresa manteve os pontos funcionando por mais 24 meses. Diz que o objetivo de fomento foi alcancado e que a saida abre espaco para outros agentes. As recargas passaram de 3.369 (2023) para mais de 20 mil (2024), e um executivo disse em nov/2025 que a operacao cobria as despesas.
+Datas: publicacao 18/12/2026 (CNN Brasil, blog Jorge Moraes; depois A Tarde, Bahia Noticias, BNews 19/12) | fato: aviso aos usuarios na semana de 18/12/2026 | por que agora: aviso no periodo, na vespera das viagens de fim de ano; o destino dos equipamentos esta em aberto (pode mudar).
+Afirmacoes essenciais:
+ A1. Desmobilizacao anunciada aos usuarios; 17 eletropostos, seis capitais | Fonte: CNN Brasil (blog) -- https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/neoenergia-anuncia-desmonte-de-eletrovia-de-1-200-km-no-nordeste/ | Trecho: 'a Neoenergia anunciou aos usuarios do Corredor Verde que iniciara a desmobilizacao da primeira eletrovia do Nordeste' ; 'Sao 17 eletropostos' | Acesso: texto integral | Origem: apuracao propria (colunista)
+ A2. Era P&D Aneel, concluido em dez/2024, mantido mais 24 meses | Fonte: mesma | Trecho: 'o projeto foi concluido em dezembro de 2024 e que, mesmo apos seu encerramento, manteve os eletropostos em funcionamento por mais 24 meses' | Acesso: texto integral | Origem: apuracao propria, citando comunicado aos usuarios
+ A3. Uso crescente e operacao que cobria despesas | Fonte: mesma | Trecho: 'Em 2023, foram realizadas 3.369 recargas... Em 2024, o volume ultrapassou 20 mil operacoes' ; 'um executivo da propria Neoenergia chegou a afirmar publicamente que a operacao cobria suas despesas' | Acesso: texto integral | Origem: apuracao propria (citando relatorio de sustentabilidade 2025)
+ A4. Justificativa da empresa (objetivo atingido, espaco para outros agentes, dialogo com a Aneel) | Fonte: resumo de busca de A Tarde, Bahia Noticias e BNews | Acesso: trecho de busca | Origem: reproducao de nota da Neoenergia
+Afirmacoes acessorias: Brasil com 34.260 pontos publicos e semipublicos de recarga em nov/2026 (ABVE/Tupi, via CNN); investimento total de R$ 20,3 mi (trecho de busca); destino dos equipamentos em avaliacao.
+Limitacoes: a justificativa oficial so foi vista em trecho de busca; o motivo regulatorio provavel (distribuidora operar recarga comercial fora do P&D) nao foi verificado e nao deve ser afirmado. O colunista tem posicao critica declarada.
+Divergencias: extensao de 1.200 km (Neoenergia, CNN) x 1.100 km (Brasil Energia, antigo); 17 eletropostos (2026) x 18 pontos (pagina antiga da Neoenergia). Aberta; usar 'cerca de 1.200 km' e '17 eletropostos' conforme o comunicado atual.
+Bloqueios de acesso: atarde.com.br, bahianoticias.com.br e bnews.com.br nao abertos nesta rodada (so trecho); nota oficial da Neoenergia nao localizada.
+Avaliacao 1 RELEVANCIA: passa com ressalva -- empresa conhecida no Nordeste; o tema 'piloto que deu certo e mesmo assim acaba' e comum em empresas, mas o caso tem forte componente regulatorio.
+Avaliacao 2 EVIDENCIA (preliminar): insuficiente para a justificativa (A4 so em trecho de busca); suficiente para o fato (A1-A3, apuracao propria). Abrir a nota da Neoenergia (BNews ou A Tarde).
+Avaliacao 3 APLICACAO (preliminar): todo piloto precisa nascer com criterio de saida ou de passagem a operacao (quem assume, quando, como avisar o cliente); avisar usuarios de desligamento na vespera do pico de uso tem custo de reputacao. Variaveis: regulacao setorial especifica. Distancia: alta (setor regulado).
+Repeticao: nenhum fato de Neoenergia ou recarga no historico. Tese de 'piloto' aparece em C&A (teste 5x2 em lojas de controle, 12-10), outra decisao.
+
+CANDIDATA 13 -- Frigorifico 3 Irmaos (SC) encerra as atividades antes do Natal: 'insistir passaria a ser irresponsabilidade'   [ref. subagente: C6]
+Linha / tipo / area de decisao: 7 / noticia empresarial / caixa (decisao real: encerrar de forma ordenada x continuar acumulando divida; secundaria estrategia)
+Fato central: O Frigorifico 3 Irmaos, de Braco do Norte (SC), familiar, fundado em 1997, abate e comercializa carne suina para SC e outros estados. Anunciou em nota oficial de sexta (18/12) o encerramento das atividades, afetando cerca de 100 trabalhadores. A nota cita dificuldades financeiras de anos e diz que a reforma tributaria e a escala 5x2 sao 'obstaculos adicionais', concluindo que continuar poderia ampliar o prejuizo de trabalhadores, fornecedores e credores.
+Datas: publicacao 19-20/12/2026 | fato 18/12/2026 (nota oficial) | por que agora: fechamento no periodo, na semana do Natal; a 5x2 entrou em vigor em 16/12.
+Afirmacoes essenciais:
+ A1. Encerramento anunciado em nota oficial de 18/12; cerca de 100 trabalhadores | Fonte: Ligado no Sul -- https://www.ligadonosul.com.br/economia/frigorifico-3-irmaos-anuncia-fechamento-e-deve-afetar-cerca-de-100-empregos-em-braco-do-norte/ | Trecho: 'A decisao deve afetar aproximadamente 100 trabalhadores' ; 'O anuncio foi feito pela administracao da empresa por meio de uma nota oficial divulgada na sexta-feira (18).' | Acesso: texto integral | Origem: reproducao da nota oficial da empresa, com apuracao local
+ A2. Razao declarada para parar agora | Fonte: mesma | Trecho: 'insistir, diante das atuais circunstancias, podera deixar de representar um ato de perseveranca e passar a constituir uma atitude de irresponsabilidade perante todos aqueles que confiaram na empresa' | Acesso: texto integral | Origem: reproducao da nota
+ A3. Os fatores externos citados | Fonte: mesma | Trecho: 'A implementacao da Reforma Tributaria, as mudancas relacionadas a reducao da jornada de trabalho e a adocao da escala 5x2... representam obstaculos adicionais a recuperacao da empresa' | Acesso: texto integral | Origem: reproducao da nota
+Afirmacoes acessorias: 'abastecia 6 estados' e 'mais de mil abates por dia' (titulos de NSC Total e Banda B, nao lidos); completaria 30 anos em 2027.
+Limitacoes: a empresa ja tinha dificuldade financeira antiga; atribuir o fechamento a 5x2 ou a reforma e versao da empresa ('obstaculos adicionais'), nao causa demonstrada. Tema com alto risco de virar debate politico (5x2): a pauta so funciona se o foco for a decisao de encerrar de forma ordenada, nao a culpa da norma. Nao se sabe se havera recuperacao judicial, falencia ou encerramento voluntario com pagamento integral.
+Divergencias: nenhuma numerica verificada ('6 estados' e 'mil abates' nao conferidos).
+Bloqueios de acesso: NSC Total, HC Noticias e Banda B via Google News -- decodificador None ou 429.
+Avaliacao 1 RELEVANCIA: passa com ressalva -- PME regional familiar, exatamente o perfil do publico; risco de politizacao.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o fato e a fala da empresa (nota reproduzida); a nota original nao foi vista.
+Avaliacao 3 APLICACAO (preliminar): reconhecer o ponto em que continuar so aumenta a divida com fornecedores, funcionarios e credores, e fechar de forma ordenada; criterios objetivos de parada (caixa, passivo, perspectiva). Variaveis: garantias pessoais dos socios, passivo trabalhista e fiscal. Cuidado para nao virar 'a 5x2 fecha empresas'.
+Repeticao: historico tem 'Sem dinheiro agora, nao sem esperanca' (11-25), 'Super Barao e Perola fecham em Goias' (12-03 desc), varias RJs; nenhuma pauta sobre 'quando encerrar'. A 5x2 aparece muito no historico (pessoas e regulacao). Diferenca: decisao de encerrar de PME com nota explicita.
+
+CANDIDATA 14 -- BC limita o uso de dinheiro recebido a noite, fim de semana e feriado: R$ 30 mil para empresas a partir de 01/03/2027   [ref. subagente: B5-1]
+Linha / tipo / area de decisao: 5 / prazo / caixa -- secundaria: operacoes e tecnologia (pagamentos)
+Fato central: Resolucao BCB 639 (18/12/2026) altera a Res. BCB 142/2021: recursos recebidos pelo cliente no periodo noturno (20h-6h), fins de semana e feriados nao poderao ser usados ate o dia util seguinte em transacoes de pagamento cujo valor acumulado ultrapasse R$ 30 mil (pessoa juridica nao autorizada pelo BC) ou R$ 7 mil (pessoa fisica, inclusive empresario individual). Limite maior so a pedido do cliente, com diligencia e avaliacao de risco pela instituicao. Agendamentos contam. Saldo anterior ao periodo nao conta.
+Datas: publicacao do ato 18/12/2026 (normativo BC, 18:01) | entrada em vigor: 01/01/2027 para o art. 2o (instituicoes devem informar os limites e facultar adocao antecipada entre 01/01 e 28/02/2027) e 01/03/2027 para os demais dispositivos | prazo de adequacao: ate 28/02/2027 (a empresa que recebe muito a noite/fim de semana e precisa pagar com esse dinheiro no mesmo periodo deve pedir aumento de limite antes; a concessao nao e automatica) | prazo de declaracao: nao ha | por que agora: ato novo do periodo; janela de preparacao comeca em 10 dias. Nao envelhece ate a gravacao.
+Ato normativo: Resolucao BCB no 639, de 18/12/2026 -- LIDO (texto integral via API de normativos do BC).
+Afirmacoes essenciais:
+ A1. Limites de R$ 7 mil (PF, inclusive empresario individual) e R$ 30 mil (PJ nao autorizada pelo BC) para transacoes com recursos recebidos a noite/fim de semana/feriado, ate o dia util seguinte | Fonte: Resolucao BCB 639 -- https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639 (lido via API https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20BCB&p2=639) | Trecho: 'os recursos recebidos por seus clientes, no periodo noturno, nos fins de semana e nos feriados, nao poderao ser utilizados ate o dia util seguinte para transacoes de pagamento cujo valor acumulado ultrapasse ... II - R$30.000,00 (trinta mil reais), quando realizadas por pessoas juridicas nao autorizadas a funcionar pelo Banco Central do Brasil' | Acesso: texto integral | Origem: original
+ A2. Periodos: noturno 20h-6h; fim de semana 0h de sabado a 24h de domingo; feriados dia inteiro | Fonte: idem, art. 2o-C, par. 11 | Trecho: 'periodo noturno: o intervalo compreendido entre as vinte horas de um dia e as seis horas do dia seguinte' | Acesso: texto integral | Origem: original
+ A3. So conta o dinheiro creditado durante o periodo; saldo anterior nao entra; cheque especial/conta garantida nao contam como saldo anterior | Fonte: idem, par. 8 e 9 | Trecho: 'devem ser considerados exclusivamente os recursos creditados na conta durante o periodo de referencia, desconsiderado o saldo existente antes do inicio desse periodo' | Acesso: texto integral | Origem: original
+ A4. Limite superior so mediante solicitacao do cliente, diligencia e avaliacao de risco (compatibilidade com atividade economica e volume no periodo); revisao ao menos anual | Fonte: idem, par. 1, 3, 4, 7 | Trecho: 'Admite-se o estabelecimento de limite superior ... mediante solicitacao do cliente, seguida de diligencias e de avaliacao dos riscos associados' | Acesso: texto integral | Origem: original
+ A5. Pagamentos agendados executados no periodo tambem contam | Fonte: idem, par. 2 | Trecho: 'aplica-se tambem as transacoes de pagamento agendadas previamente pelo cliente cuja execucao ocorra no periodo de referencia' | Acesso: texto integral | Origem: original
+ A6. Cronograma: 01/01-28/02/2027 bancos informam e facultam adocao antecipada; obrigatorio a partir de 01/03/2027 | Fonte: idem, arts. 2o e 3o | Trecho: 'A observancia dos limites ... e obrigatoria a partir de 1o de marco de 2027.' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: objetivo declarado (dificultar transferencia rapida de dinheiro de golpe) -- Agencia Brasil 18/12 (apuracao propria com nota do BC, texto integral); diligencia reforcada 2h antes e depois dos periodos (par. 12).
+Limitacoes: o limite nao e teto geral de transferencias, so para uso do dinheiro que ENTROU no periodo; o efeito pratico depende de quanto a empresa recebe e precisa repassar no mesmo periodo (ex.: delivery, eventos, e-commerce, quem paga fornecedor/entregador no fim de semana com o que recebeu no fim de semana); recebiveis de cartao normalmente liquidam em dia util (efeito menor); como cada banco implementara o pedido de aumento ainda nao e conhecido.
+Divergencias: nenhuma (Agencia Brasil coerente com o ato).
+Bloqueios de acesso: nenhum para o ato.
+Avaliacao 1 RELEVANCIA: passa -- obrigacao com vigencia definida que afeta fluxo de caixa operacional de quem fatura a noite/fim de semana; area tecnologia/operacoes/caixa diversifica.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- ato original lido integralmente.
+Avaliacao 3 APLICACAO (preliminar): mapear quanto a empresa recebe e quanto precisa pagar (fornecedor, repasse, entregador, folha agendada) com dinheiro do proprio fim de semana/noite; se passa de R$ 30 mil, pedir ao banco aumento de limite ate 28/02 (com justificativa de atividade) ou reprogramar pagamentos para dia util / manter saldo anterior. Limite: empresas pequenas raramente superam R$ 30 mil por periodo; maior impacto em restaurantes/eventos/varejo de fim de semana e em quem repassa no mesmo dia.
+Repeticao: sem precedente no historico (golpes/Pix apareceram so como descartes: 'WhatsApp Scam Alert' 10/12, 'Pluxee cartoes' 01/12). Fato, tese e aplicacao novos.
+
+CANDIDATA 15 -- Banco Central corta a projecao do PIB de 2027 de 1,4% para 0,7% e projeta credito livre a empresas quase parado   [ref. subagente: B3-1]
+Linha / tipo / area de decisao: 3 / indice / caixa (credito e capital de giro) -- secundaria: estrategia (orcamento 2027)
+Fato central: No Relatorio de Politica Monetaria de dezembro (17/12), o BC reduziu a projecao do PIB de 2027 de 1,4% para 0,7%, apontando crescimento menor "especialmente no primeiro semestre", e revisou a projecao de credito: o saldo de credito livre a pessoas juridicas cresceu so 0,5% em 12 meses ate outubro (nominal) e a projecao para 2026 caiu de 4,5% para 1,5%; para 2027, de 6,0% para 4,0%. As concessoes do Pronampe recuaram apos a perda de eficacia da MP 1.355.
+Datas: publicacao 17/12/2026 | fato 17/12/2026 | por que agora: orcamento e plano de caixa do 1o semestre de 2027 sendo fechados nesta semana; o dado de credito e o primeiro sinal oficial de que o credito livre PJ praticamente parou em termos nominais (queda real), e o Pronampe perdeu a ampliacao da MP. Nao envelhece ate a gravacao (proximo RPM so em marco).
+Afirmacoes essenciais:
+ A1. Projecao do PIB 2027 revisada de 1,4% para 0,7% | Fonte: BC, RPM dez/2026, boxe 'Projecoes para a evolucao do PIB em 2026 e 2027' -- https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612b2p.pdf | Trecho: 'Para 2027, a projecao de crescimento passou de 1,4% para 0,7%' | Acesso: texto integral (curl + pdftotext) | Origem: original
+ A2. Crescimento menor especialmente no 1o semestre, com condicoes financeiras restritivas, choque de alimentos (El Nino) e adaptacao das empresas a nova jornada | Fonte: idem | Trecho: 'outros dois fatores contribuem para um cenario de crescimento menor em 2027, especialmente no primeiro semestre' ... 'a adaptacao de empresas a mudanca da carga e da jornada semanal de trabalho tambem pode ter um efeito baixista' | Acesso: texto integral | Origem: original
+ A3. Credito livre PJ: +0,5% em 12 meses ate out/2026; projecao 2026 de 4,5% para 1,5%; 2027 de 6,0% para 4,0% (Tabela 1 do boxe de credito) | Fonte: BC, RPM dez/2026 (documento completo) -- https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf, boxe 'Projecoes para a evolucao do credito em 2026 e 2027', p. 52 | Trecho: tabela 'Livres ... PJ 8,8 2,2 0,5 4,5 1,5 6,0 4,0' (2024, 2025, out/2026, proj. 2026 anterior/atual, proj. 2027 anterior/atual) | Acesso: texto integral | Origem: original
+ A4. Pronampe recuou apos a MP 1.355 perder eficacia | Fonte: idem | Trecho: 'As concessoes no ambito do Pronampe recuaram apos a perda de eficacia da Medida Provisoria 1.355, que havia ampliado os limites de contratacao das empresas.' | Acesso: texto integral | Origem: original
+ A5. Nas PJ, a moderacao foi mais forte no credito de curto prazo | Fonte: idem | Trecho: 'nas pessoas juridicas a moderacao foi mais pronunciada nas operacoes de curto prazo' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: inflacao projetada de 5,1% em 2027 (Agencia Brasil/BC); Selic 13,75%; servicos 2027 de 1,5% para 0,8%; FBCF 2027 de 1,5% para 0,5%; consumo das familias 2027 de 1,4% para 0,7%; Galipolo: crescimento fraco mostra que a politica monetaria faz efeito.
+Limitacoes: projecao (nao fato); a maior parte da revisao do PIB vem do 'carregamento estatistico' de 2026 (efeito aritmetico), nao so de piora do ritmo; credito e saldo nominal agregado (nao mede acesso da PME especificamente); o BC espera 'dinamica mais positiva no financiamento as empresas' em 2027 em relacao a 2026 (a mensagem nao e 'credito vai acabar').
+Divergencias: nenhuma numerica; reportagens (Agencia Brasil, Folha, CNN) repetem 1,4% -> 0,7% coerente com o PDF.
+Bloqueios de acesso: API 'ultimasnoticias' do BC -- 'Requisicao invalida'; rpm202612.pdf e rpm202612sumario.pdf -- 404 (o documento correto e rpm202612p.pdf).
+Avaliacao 1 RELEVANCIA: passa -- dado oficial do periodo com efeito direto sobre decisao de credito/capital de giro e orcamento do 1o semestre.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- todas as essenciais em texto integral do documento original.
+Avaliacao 3 APLICACAO (preliminar): (a) negociar/renovar linhas de capital de giro e limites ANTES do 1o semestre, quando o proprio BC espera atividade mais fraca e o credito livre PJ de curto prazo e o que mais desacelerou; (b) orcamento do 1o semestre de 2027 com cenario de volume fraco (o BC explicita o 1o semestre). Limites: dado agregado; empresa com caixa proprio ou credito direcionado e menos afetada; setor (servicos e transformacao revisados mais para baixo; agro estavel).
+Repeticao: RISCO ALTO. Historico: 'PIB do 3o tri cai 0,4%' (03/12, tese 'trimestre negativo que a media do ano esconde'), CNI 'PIB 2027 0,5%' descartada em 17/12 por repetir aplicacao de orcamento; credito BC de outubro usado em 30/11 ('o banco cobra mais e empresta menos', juro PJ 25,1%); Copom/Selic descartado varias vezes. Diferenca relevante possivel: (1) fonte oficial projetando explicitamente 1o semestre fraco e citando a nova jornada como fator baixista; (2) projecao de credito livre PJ (+0,5% em 12m, quase parado) e Pronampe sem a MP -- recorte de credito/caixa, nao de orcamento. Se usada, a tese deve ser a de credito (B3-1 A3-A5), nao a de PIB.
+
+CANDIDATA 16 -- Retencao na fonte muda em 01/01/2027: sai a retencao de PIS/Cofins (4,65% vira 1% de CSLL) nos pagamentos por servicos entre empresas   [ref. subagente: B5-2]
+Linha / tipo / area de decisao: 5 / prazo / tributos e regulacao -- secundaria: caixa (recebimento liquido do prestador)
+Fato central: IN RFB 2.356 (assinada 15/12, DOU extra 16/12/2026) consolida a retencao na fonte de IR e CSLL sobre pagamentos de PJ a PJ por servicos (limpeza, conservacao, manutencao, seguranca, locacao de mao de obra, assessoria creditícia/mercadologica, servicos profissionais, comissoes, publicidade) e vigora em 01/01/2027. Revoga a IN SRF 459/2004 (que disciplinava a retencao conjunta de CSLL, PIS e Cofins). Com a extincao de PIS/Cofins, a retencao que hoje soma 4,65% (CSLL 1% + Cofins 3% + PIS 0,65%) passa a ser so a CSLL de 1% (codigo 5987), alem do IR de 1% ou 1,5%.
+Datas: publicacao do ato 16/12/2026 (DOU Secao 1 edicao extra no 236-C) | entrada em vigor 01/01/2027 (art. 147) | prazo de adequacao: pagamentos feitos a partir de 01/01/2027 (fato gerador e o pagamento; para quem escritura, a data do lancamento contabil) -- contas a pagar/ERP e notas de servico devem estar ajustados ate 31/12 | prazo de declaracao/recolhimento: CSLL e IR retidos recolhidos ate o ultimo dia util do 2o decendio do mes seguinte (art. 4o e 7o); retencoes de PIS/Cofins de pagamentos de dezembro/2026 ainda recolhidas em 20/01/2027 (segundo blog Contmatic -- verificar) | por que agora: muda a partir do primeiro pagamento de janeiro, antes da proxima execucao relevante; notas de dezembro pagas em janeiro ja seguem a regra nova.
+Ato normativo: IN RFB 2.356/2026 -- LIDO (PDF do DOU via repositorio, texto integral). LC 214/2025 (alteracao/revogacao da retencao de PIS/Cofins nos arts. 30-31 da Lei 10.833) -- NAO LIDA: 'ato normativo precisa ser lido'.
+Afirmacoes essenciais:
+ A1. IN 2.356 vigora em 01/01/2027 e trata de retencao de IR e CSLL em pagamentos de PJ privada a PJ privada pelos servicos listados | Fonte: DOU 16/12/2026, Secao 1 extra, p. 26-43 (copia em https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/IN_RFB_2356_2026.pdf, com codigo de autenticidade in.gov.br 06022026121600026) | Trecho: 'Art. 147. Esta Instrucao Normativa entra em vigor em 1o de janeiro de 2027.' | Acesso: texto integral | Origem: original (copia do DOU)
+ A2. CSLL retida a 1% sobre o valor bruto, codigo 5987 | Fonte: idem, arts. 6o e 7o | Trecho: 'aplicacao do percentual de 1% (um por cento) sobre o valor bruto da nota' / 'codigo de receita 5987' | Acesso: texto integral | Origem: original
+ A3. IR retido a 1% (limpeza, conservacao, manutencao, seguranca, vigilancia, transporte de valores, locacao de mao de obra) e 1,5% (assessoria, servicos profissionais, comissoes, publicidade, cooperativas) | Fonte: idem, art. 3o | Trecho: 'I - 1% (um por cento) relativamente aos servicos de que trata o art. 2o, caput, incisos I a VII; e ... II - 1,5%' | Acesso: texto integral | Origem: original
+ A4. Revoga a IN SRF 459/2004 (retencao de CSLL, PIS e Cofins) e a IN RFB 1.234/2012 | Fonte: idem, art. 146 | Trecho: 'g) Instrucao Normativa SRF no 459, de 18 de outubro de 2004' | Acesso: texto integral | Origem: original
+ A5. Retencao total cai de 4,65% para 1% (fim da retencao de PIS/Cofins) | Fonte: Contmatic/Simplifique -- https://simplifique.contmatic.com.br/blogs/retencao-irrf-csll-2027-fim-pis-cofins-in-rfb-2356 | Trecho: 'A partir de janeiro de 2027, sobra apenas 1% de CSLL.' | Acesso: texto integral | Origem: apuracao propria de empresa de software contabil (blog; interesse comercial) -- base legal (LC 214) nao lida.
+Afirmacoes acessorias: dispensa de retencao de valor ate R$ 10 (art. 135); prestador optante do Simples segue com declaracao para nao sofrer retencao (anexos); Darf de orgaos publicos 6147/6190/6188 (blog).
+Limitacoes: so vale para quem presta os servicos listados a PJ e nao e do Simples (Simples ja nao sofre a retencao de CSLL/PIS/Cofins) -- publico: prestadoras no Lucro Presumido/Real e empresas que contratam esses servicos; o ganho de caixa do prestador e antecipacao (PIS/Cofins retidos eram compensados), nao reducao de imposto; CBS/IBS e o novo regime de pagamento (Ato Conjunto 15) entram no lugar.
+Divergencias: ABERTA -- se o acordo de adiamento for homologado pelo STF, 'PIS, Cofins ... seguirao em vigor ate 28 de fevereiro de 2027' (CGIBS/Agencia Brasil 19/12). Nao se sabe se, nesse caso, a retencao de PIS/Cofins continuaria em jan-fev (a IN 2.356 revoga a IN 459 em 01/01, mas a obrigacao legal depende da LC 214/Lei 10.833). Precisa ser checado antes da gravacao.
+Bloqueios de acesso: Receita Federal nao publicou noticia sobre a IN 2.356 no RSS de dezembro (checado); DOU via busca curl nao funcional (redireciona para gov.br).
+Avaliacao 1 RELEVANCIA: passa -- muda conta a pagar e conta a receber a partir do 1o pagamento de 2027; prazo imediato.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para A1-A4 (ato original); A5 depende de blog contabil + extincao de PIS/Cofins; risco de mudanca pelo acordo no STF (divergencia aberta).
+Avaliacao 3 APLICACAO (preliminar): (i) quem contrata servicos listados: parametrizar o contas a pagar para reter so IR + CSLL nos pagamentos a partir de 01/01, inclusive de notas de dezembro pagas em janeiro; (ii) prestador (Presumido/Real): conferir se o cliente parou de reter 4,65% e ajustar previsao de recebimento. Limite: depende do STF; distancia nula de pais; atinge medias empresas de servicos.
+Repeticao: reforma/CBS de 01/01 saturada (27/11, 04/12, 07/12, 17/12 Ato Conjunto 15, IN 2.355 descartada). Fato novo (IN 2.356 nao aparece no historico); a diferenca e operacional (retencao em contas a pagar/receber), nao o calendario da CBS. Se o acordo for homologado, a pauta perde a data e deve sair.
+
+======================================================================
+DESCARTADAS (titulo | fonte | motivo) -- 123 no total
+======================================================================
+# candidatas registradas em formato completo e descartadas na selecao (4):
+Itau BBA: agentes de compra como o Muse podem corroer a diferenca entre preco promocional e cheio | NeoFeed 17/12 (texto integral) | relatorio nao publico; o proprio banco chama o risco de remoto; funcao inexistente no Brasil; perto de Walmart/Muse (25/11)
+Farmais: franqueados compram a marca em leilao e vao de 138 a 300 lojas | Exame 18/12 (texto integral) | gancho fraco (300a loja e de novembro, fora do periodo); proximo de FarMelhor/Poupaqui descartada em 17/12
+Lei do Primeiro Emprego: veto derrubado em 17/12 (FGTS 2-6%, INSS patronal 10%) | reproducao de release da Camara | lei nao promulgada, sem vigencia nem texto oficial (evidencia insuficiente); tema politicamente disputado; area pessoas saturada
+Beyond Meat tira o fundador do comando e poe COO de 4 meses como CEO interino | SEC 8-K 18/12 (texto integral) | tese de sucessao de fundador repetida (Nvidia/Jensen 26/11, Buffett 02/12) sem diferenca relevante de decisao; marca pouco relevante no Brasil
+# descartadas pelos subagentes (119):
+# subagente A (linhas 1/2/8)
+MBRF (BRF+Marfrig) mapeia 2,5 mil oportunidades de IA | Exame 18/12 (texto integral) | sem estimativa de ganho, so mapeamento; grande empresa; IA generica
+Intelbras: IA + trava evitam perda de canetas emagrecedoras em 85% das ocorrencias | Exame 17/12 (texto integral, conteudo 'Patrocinado por') | dado do fornecedor sem numero de casos nem comparacao antes/depois (a propria Exame ressalva)
+Agentes de IA ja trabalham no financeiro, RH e vendas (o que saiu do piloto) | Exame 17/12 (texto integral) | casos anonimos com numeros dos fornecedores; IA generica; pagina com chamada de MBA
+Finnet lanca 'runn' (IA para caixa de grandes empresas) | Exame 20/12 (texto integral) | lancamento de fornecedor para grandes empresas; sem resultado
+nstech compra LogShare (frete de retorno; ate -25% frete) | Terra/Estadao 20/12 (texto integral Terra; Estadao bloqueado no WebFetch) | fato de 04/12 (fora do periodo); numeros da propria startup
+Albertsons leva assistente de IA (Gemini) a 1.600 farmacias | Chain Drug Review 16/12, OregonLive 19/12 (texto integral) | anuncio de 16/12 sem nenhum resultado; tema atendimento ja usado (Alice 17/12)
+Kroger liga robos e etiquetas digitais a meta de US$ 4 bi de economia | Business Journals 17/12 (titulo); Supermarket News (trecho de busca) | meta e numeros sao do Investor Day de outubro (fora do periodo); Kroger descartada 14/12
+Morrisons: Chief AI Officer diz que cliente quer experiencia sem atrito | RTIH 21/12 (texto integral) | post de LinkedIn sem dado nem pratica mensuravel
+Aramis lanca personal shopper com IA (+30% conversao nos primeiros dias) | CartaCapital 18/12 (texto integral) | resultado de 'primeiros dias' sem base; release
+indigo.ai/Dynata: 73% interagiram com agente de IA antes de comprar | E-Commerce Brasil 20/12 (texto integral) | relatorio divulgado em 07/12 (fora do periodo); patrocinado por vendedora de agentes; tema proximo de 25/11 (74% usam ChatGPT)
+G4: 49% das PMEs substituiram parte da mao de obra por tecnologia | InfoMoney 17/12 (texto integral) | pesquisa de escola de negocios com interesse comercial (G4), opiniao declarada; IA/pessoas generico
+Vivo lanca hub de agentes de IA para PMEs | TeleSintese 18/12 (curl so com menu: documento parcial) | conteudo nao acessivel; portal tem secao 'Branded Vivo'; sem resultado
+Grupo Trigo (Spoleto, Casa do Pao de Queijo) 'mantem o forno aceso' | NeoFeed/Bravamente 17/12 (texto integral, curto) | programa de video; sem metodo nem numero alem de declaracoes
+Chocolataria Gramado: de 28 para 9 lojas; aluguel de shopping pressionou franqueados | Exame 18/12 (texto integral) | episodio de reality show patrocinado (Gramado Parks); causa do fechamento so 'segundo o resumo do case'; mentor e fornecedor de cacau (interesse)
+Frigorifico 3 Irmaos (SC) encerra atividades apos quase 30 anos citando reforma tributaria e 5x2 | NSC Total e CNN Brasil 20/12 (texto integral NSC) | decisao de 18/12 cita medidas de governo como causa (risco de debate politico); tese de encerramento ordenado ja usada em 01/12 ('O investimento passado nao decide sozinho'); sem numeros (empregados, dividas)
+Startup de Brasilia lanca IA que roda no computador da empresa | EG News 17/12 (titulo) | portal pequeno, release
+Gigante textil fecha fabrica no Brasil apos abrir no Paraguai | GMC Online 18/12 (Cloudflare bloqueou); aRede 16/12 (titulo) | empresa nao identificada; fato provavel de 16/12; tema fechamento de fabrica saturado
+HBR 'AI Is Rewriting the Economics of Fraud' (Heiding e Pentland, 17/12) | hbr.org (documento parcial: so o resumo) | paywall; sem evidencia acessivel
+HBR '3 M&A Earnout Traps that Can Result in Litigation' (18/12) | hbr.org (documento parcial; WebFetch confirma corte em 'nearly 30% of earnouts are formally...') | paywall; dado central cortado
+HBR 'Research: Feedback Can Backfire When It's Too Specific' (16/12) | hbr.org (documento parcial) | area pessoas; paywall
+HBR 'How Chatbots Can Build Brand Loyalty--or Break It' (15/12) | hbr.org (URL 404 nas tentativas 2026/12 e 2027/01) | nao localizado
+GV-executivo 'Por que projetos de IA agentica falham nas empresas brasileiras?' (03/11) | periodicos.fgv.br (PDF texto integral) | survey de 48 executivos feito por consultoria dos autores (IAlto); sem gancho forte -- enviado ao banco
+Nike limita contratacoes e viagens com vendas em queda | Reuters 18/12 (titulo) | mais uma moral de corte de custo; Nike descartada 03/12
+Kering/Gucci: CEO culpa funcionarios 'deprimidos' | Valor/InfoMoney 20/12 (titulos, FT) | area pessoas; declaracao, sem pratica
+Superbac pede RJ com R$ 700 mi | The AgriBiz/AgFeed 17-18/12 (titulos) | RJ sem mecanismo transferivel identificado; RJs saturadas no historico
+Recorde de 15,3 mil empresas em RJ/falencia em 2026 | Estadao/CNBC 18/12 (titulos) | indice -- fora das minhas linhas (passar a quem cobre indices)
+GM compra fabrica no Ceara (ex-Ford/Pace) e investe R$ 1,4 bi | G1/Exame/InfoMoney 18-19/12 (titulos) | investimento industrial de montadora; sem decisao transferivel para PME; montadora ja usada (Toyota 23/11)
+Biolab compra MedQuimica (assume R$ 250 mi em dividas) | NeoFeed/InfoMoney/M&C 18/12 (titulos) | M&A farmaceutico sem mecanismo; estrategia sobrerrepresentada
+Muffato compra 3 lojas do Grupo ABV; Cade libera Plurix/Parana Supermercados | SA+ 17/12; Crusoe 20/12 (titulos) | consolidacao regional sem 'como'
+Intelbras/Polyai/Mignow/Zenvia e outros lancamentos de IA de fornecedores | varios 15-18/12 | releases sem resultado
+CarMax compra 85% mais carros de concessionarias e credita a Edmunds | Automotive News 18/12 (documento parcial: so lead) | mercado de usados dos EUA; sem acesso ao texto; distancia grande
+OpenAI/'Time confetti': trabalhadores trocam de app 940 vezes por dia | HBR 15/12 (documento parcial) + mtsprout.nl (trecho de busca) | estudo de origem nao identificado (amostra na India) -- enviado ao banco
+Estudo ITRC 'Business Impact Report 2026: 44% das PMEs violadas subiram precos' | OrcaRouter 17/12 (titulo) | relatorio original nao localizado no site/feed do ITRC; agregador de baixa credibilidade
+Smart Fit aposta em dados (teste de metabolismo, IA, pulseira) | Forbes Brasil 18/12 (URL em /forbes-mkt/ = conteudo de marca) | publieditorial
+# subagente B (linhas 3/4/5)
+Acordo para adiar a reforma (testes ate 01/03/2027) | Agencia Brasil 19/12 (texto integral), JOTA, Folha, Estadao, InfoMoney | pendente de homologacao no STF -- nao e ato; registrado como ALERTA transversal; se homologado antes de 24/12 vira pauta de prazo (PIS/Cofins ate 28/02)
+STF mantem inicio da reforma em 01/01 por 7 x 3 (18/12) | Agencia Brasil 19/12 | superado pelo acordo do dia seguinte; reforma saturada
+Impacto fiscal de ate R$ 11,3 bi com o adiamento | Estadao/Folha/Metropoles 20-21/12 (titulos) | dado fiscal sem decisao para empresa
+Desenrola 3.0 aprovado e enviado a sancao (inclui MEIs, protesto ate R$ 200) | Camara/Sebrae/UOL 17/12 (titulos) | aguarda sancao; sem ato nem data-limite (projeto em tramitacao)
+MEI: perdao automatico de dividas do INSS em 01/01/2027 (LC 238/2026) | Agencia Sebrae 15/12, InvestNews (trecho de busca) | lei de outubro; foco MEI (fora do publico de donos/gestores de PME); teto MEI/Res. CGSN ja usados; condicao (pagar em dia jan-jun/2027) nao conferida na lei
+Salario minimo 2027 R$ 1.743 (orcamento aprovado 18/12) | Agencia Brasil/Poder360 18/12 (titulos) | decreto previsto para 23/12, ainda nao publicado (ja descartado 03/12, 07/12, 17/12)
+IPCA-15 de dezembro | agenda Estadao/Valor 19-20/12 | ainda nao divulgado no periodo -- checar na execucao de 24/12
+Caged de novembro | RSS (so Caged de outubro, 15/12) | nao divulgado no periodo
+Recorde de 15,3 mil empresas em RJ, extrajudicial e falencia em 2026 (PreservaCred) | Estadao/Times Brasil 18/12 (trecho de busca) | plataforma privada de dados, estudo original nao acessado; inadimplencia/RJ ja usados (23/11, 03/12 Dolly) e Serasa descartado 17/12
+IODE-PMEs novembro -1,7% (previa) | Omie blog 18-19/12 (trecho de busca) | previa de indice de fornecedor de ERP; IODE de outubro ja descartado 04/12; sem decisao nova
+Serasa: 9,5 mi de empresas inadimplentes | O Tempo/Revista Oeste 19-20/12 (titulos) | ja descartado em 17/12 (dado de outubro)
+Confianca empresarial 'menor nivel desde 2020' | bra1 16/12 | ja descartado 17/12; fora do periodo
+CNI: confianca sobe em 20 setores, 27 seguem pessimistas (ICEI setorial) | UOL/Claudio Dantas 18/12 (titulos) | confianca ja usada; sem decisao
+CNI: 68,2% das industrias pretendem subir precos (pesquisa sobre nova escala) | Revista Anamaco 16/12 (titulo) | fora do periodo; repete Pesquisa Firmus/BC ja no rascunho de 17/12
+Arrecadacao federal de novembro (R$ 253,9 bi) | RSS 18/12 | sem decisao para empresa; arrecadacao usada em 26/11
+FecomercioSP: varejo paulista deve faturar 6% menos em dezembro | Portal do Holanda 21/12 (titulo) | projecao de entidade; varejo fraco ja usado (ICVA, Stone descartados)
+Tarifa de energia +9,3% em 2026 (Aneel) | eixos/CNN/Valor 18/12 (titulos) | custo/margem (moral a evitar); dado anual retrospectivo sem decisao nova -- triagem
+G4: 49% das PMEs trocaram equipe por tecnologia | InfoMoney/Olhar Digital 17-18/12 (trecho de busca) | fonte vende cursos (interesse); mede tarefas substituidas, nao vagas; IA saturada e tese 'IA na reposicao' ja usada 01/12
+Reclame Aqui: 76,7% ainda nao fecharam lista de Natal | Agencia Brasil 20/12 (texto integral) | metodologia nao informada; envelhece em 25/12, antes da gravacao
+Sebrae-SP: gasto de R$ 267 por presente em pequenos negocios | Correio da Manha/AtaNews 17-19/12 (titulos) | envelhece com o Natal; sem decisao
+CNDL/SPC: 'Parcelar sem precisar' 27% | CNDL 17/12 (titulo) | estudo original nao localizado (WebSearch sem resultado); evidencia insuficiente
+CNDL: 17% usam ChatGPT/Gemini/Claude para pesquisar presentes | CNDL 19/12 (titulo) | IA saturada; envelhece com o Natal
+SAMY 'Marketing Trends 2027': redes sociais superam buscadores na descoberta de marcas | ABC da Comunicacao/Times Brasil (trecho de busca) | opiniao de lideres de marketing de agencia, global; sem decisao especifica
+'83% trocam de marca apos experiencia ruim' | O Estado CE 20/12 (titulo) | dado reciclado do Zendesk CX Trends 2025 (trecho de busca); nao e pesquisa nova
+ElevenLabs: brasileiros abrem espaco para atendimento por voz com IA | Valor 17/12 (titulo) | pesquisa da propria vendedora; IA saturada
+'43% autorizam IA a usar meios de pagamento' | Times Brasil 16/12 (titulo) | fora do periodo; fonte nao identificada; IA saturada
+NeoAssist/Opinion Box: acesso a humano faz 51% confiarem em IA de compras | E-Commerce Brasil 15/12 | ja descartado 14/12
+HBR 'AI Is Rewriting the Economics of Fraud' (Heiding & Pentland, 17/12) | hbr.org (documento parcial, paywall) | sem acesso a pesquisa citada; gancho com Res. BCB 639 seria bom, mas evidencia insuficiente
+HBR '3 M&A Earnout Traps that Can Result in Litigation' (18/12) | hbr.org (titulo) | artigo, nao estudo original; earnout/venda de empresa ja tocado (Heringer 14/12)
+HBR 'How Large Companies Can Reinvigorate Growth' (BCG, 17/12) | hbr.org (titulo) | grandes empresas; consultoria
+McKinsey 'State of Customer Care 2027' (14/12) | mckinsey.com | bloqueado (503/403); fora do periodo; area clientes ja coberta por Alice (17/12)
+PwC 'Global Digital Trust Insights 2027' | PwC Brasil 18/12 (titulo) | survey global publicado em out/2026 (release PwC Portugal 02/10); recorte Brasil nao localizado; grandes empresas
+EY: 20% dos CFOs veem financas prontas para IA / 80% preveem negocios com IA | Valor/Brasil Inovador 16-19/12 (titulos) | IA saturada; grandes empresas
+Exame: 'IA prioridade para 79% dos CEOs, so 46% planejam requalificar' | Exame 17/12 (titulo) | IA saturada; fonte de origem nao verificada
+FGV: estudo mapeia efeitos colaterais da IA | portal FGV 16/12 (titulo) | IA saturada; fora do periodo
+FGV: fim da 6x1 pode elevar 6,2% a folha do agro | CNN 16/12 (titulo) | 6x1 saturado; fora do periodo
+Estadao: monitorar terceirizadas e o maior desafio de compliance | Estadao 19/12 (titulo) | pesquisa de origem nao identificada (provavel consultoria); sem acesso
+Cide-Digital sancionada (5% a partir de abril/2027) | Contadores.cnt.br 18/12 | ja avaliada em 17/12 (Lei 15.588)
+Ato Conjunto RFB/CGIBS 15 (prazo maior para pagar CBS/IBS jan-out/2027) | gov.br/JOTA 16-19/12 | ja no rascunho de 17/12
+Simples: cancelamento de opcoes de IBS/CBS e conferencia de receitas ate 20/12 | G1/SBT/gov.br 16-21/12 | prazo vencido em 20/12 e ja usado/descartado
+Pix: regras contra pagamento duplicado/golpe 'a partir de fevereiro' | Mix Vale 19/12 (titulo) | WebSearch nao localizou norma de dezembro; possivelmente regras antigas (comprovante sem publicidade em 01/03/2027 e MED) -- evidencia insuficiente
+PGFN suspende prazos de manifestacao na divida ativa e FGTS de 20/12 a 20/01 | atlaspublico 19/12 (titulo) | ato administrativo sem acao para a empresa
+Refaz ICMS RO prorrogado ate 29/12 | ro.gov.br 16/12 | refis estadual regional; refis de ICMS ja usado 24/11 e descartado 14/12 e 17/12
+Receita amplia lista de beneficios da Dirbi | gov.br 17/12 (titulo) | publico de beneficios fiscais (fora da lente PME); Dirbi descartada 07/12
+Lei adapta a reforma tributaria a reciclagem (sancao 18/12) | gov.br 18/12 | setor de nicho (catadores/reciclagem)
+Resolucao CMN 5.360 (credito rural para composicao de dividas) | normativos BC 17/12 | agro; sem data-limite verificada; fora da lente
+Fiscalizacao do FGTS mais rigorosa em 2027 (meta de R$ 8,77 bi) | Contadores.cnt.br/radio 18/12 (titulos) | meta do Conselho Curador aprovada em 15/12; sem obrigacao nova
+Itaipu corta tarifa em 27,7% em 2027 | Exame 18/12 (titulo) | efeito pequeno e difuso na conta; custo
+PYMNTS 'SMB Growth Gap' (formal tracking) | pymnts.com (texto integral) | publicado em jul/2026 (>90 dias) -> BANCO
+# subagente C (linhas 6/7)
+Qualcomm confirma demissoes globais e corta 5% da Alphawave | Reuters/TheNextWeb 18/12 | os cortes foram anunciados em out/2026 (memorando de Amon) e a novidade e so o aviso de 5% na Alphawave; sem numero total; marca pouco ligada a decisao de PME
+Multinacional francesa fecha unica fabrica no Brasil apos 75 anos | GMC Online/Portal Tempo Novo 16-17/12 | caca-clique que reposta noticia de out/nov 2026; fato fora do periodo
+GPA entra com pedido de recuperacao extrajudicial de R$ 4,5 bi | Nord Investimentos 17/12 | pedido de 10/03/2026, homologado em out/2026; repostagem antiga
+Maior rede de supermercados demite 6 mil e fecha 28 lojas | Portal Tempo Novo 21/12 | ja no historico (12-14 desc); caca-clique que reposta
+Novo Nordisk anuncia mais demissoes nos EUA e na Dinamarca apos 13 mil saidas | IBTimes/TheStreet 19-20/12 | WebSearch so achou rodadas de 01/12 e anteriores; data e numero da nova rodada nao confirmados; evidencia insuficiente
+Raizen contrata Moelis e Citi para vender a distribuicao de combustiveis | InfoMoney/CNN Brasil 19/12 (Bloomberg, fontes) | fato ainda nao concretizado (so 'fontes'); Raizen ja aparece duas vezes no historico (12-04, 12-14); a troca de comando foi em 16/12, fora do periodo
+Bradesco: demissoes e fechamento de agencias | sindicatos dos bancarios 17/12 | so fonte sindical, sem numero ou posicao do banco; fechamento de agencias e tendencia antiga
+SBT/Record/veiculos de imprensa (769 demissoes) | Poder360, UOL, Veja 17-21/12 | ja no historico (12-17 aprovada e descartadas); carta de 20/12 sem fato novo relevante
+JBS: Wesley Batista Filho CEO global | Exame/Forbes 16/12 | fato de 16/12, fora do periodo
+Santander corta ate 2.308 (depois menos de 2.000) na unidade de tecnologia da Espanha | Reuters 01/12 e 15/12 | fora do periodo
+Santander: acionistas aprovam oferta no Brasil | TradingView recap 21/12 | noticia de bolsa/investidor
+Beyond Meat como pauta de 'corte de 7%' | 8-K 18/12 | o corte (38 pessoas) e irrelevante; aproveitada so a sucessao (C4)
+Superbac pede recuperacao judicial com R$ 700 mi | The AgriBiz/AgFeed 17-18/12 | RJ de startup de bioinsumos sem decisao de gestao clara; ver triagem se outra linha quiser
+Medabil (estruturas metalicas) encerra producao apos leilao da fabrica; demite 70 | iG/Agencia GBC 16-18/12 | parte do fato e de 16/12; empresa endividada com ativo leiloado, sem decisao gerencial aproveitavel
+Mitsubishi encerra vendas de veiculo no Brasil apos 34 anos | Terra 16/12 | fora do periodo (16/12) e descontinuacao de modelo
+Optimum Communications (Drahi) pede Chapter 11 | WSJ/Reuters 17/12 | empresa desconhecida do brasileiro
+Guggenheim corta 14% em Nova York depois de abrir Abu Dhabi | NYT/Artforum 18/12 | museu, sem lente de PME; relacao causal nao declarada
+IBM corta 230 na Costa Rica e transfere para a India | varios 17/12 | escala pequena; tese 'IA/offshore corta' saturada no historico
+Deel lanca 'layoffs as a service' | Fortune/Inc 17/12 | area pessoas saturada; produto controverso, sem decisao de gestao clara para o publico
+Kroger fecha 60 lojas | Yahoo 19-20/12 | Kroger ja no historico (12-14 desc); varejo dos EUA sem presenca no Brasil
+Audi: mais 12.500 cortes | Motor1 20/12 | ja no historico (12-10 desc)
+Stellantis demissoes na America do Norte (reacao de trabalhadores) | WSWS 21/12 | ja no historico (12-17 aprovada); fonte militante
+Volvo CEO avisa que situacao e 'critica' antes de reuniao | Motor1 20/12 | ja no historico (12-14 aprovada); aproveitada a venda das fabricas (C2)
+Gap corta 124 em SF | SFGATE 16/12 | ja descartada em 17/12
+Spotify 400, Meta 8.000 (rastreador) | shattered.io 19/12 | rastreador que mistura datas; Spotify ja no historico
+Magalu: foco em grandes marcas, R$ 70 bi em 2027, brandplace | Valor/Mundo do Marketing 16-18/12 | nao e corte nem reestruturacao; o brandplace e de 2026 (antes do periodo); entrevista de projecao
+Amazon Pay India: CEO sai | Reuters 18/12 | subsidiaria indiana, sem relevancia
+Omnicom: Philippe Krakowsky deixa o cargo | LBB 17/12 | nao verificado; publico de agencias, fora da lente
+Nestle vende sorvetes da Malasia para a Froneri | just-food 17/12 | operacao regional sem gancho no Brasil
+Unilever: Fabian Garcia vai ser CEO da Clorox | BW People 19/12 | troca de executivo sem decisao aproveitavel
+Telefonica (dona da Vivo) da mais um passo para fora da America Latina | Minha Operadora 18/12 | fonte especializada fraca; nao verificado; investidor
+Allianz Trade integra operacao no Brasil a Solunion (JV com Mapfre) | UOL 17/12 | relevancia baixa para o publico
+Lupin vende a Medquimica para a Biolab e sai do Brasil | Dealroom 18/12 | empresa pouco conhecida; nao verificado em fonte primaria
+Foxconn demite suspeitos de desvio de chips da Nvidia | O Cafezinho 20/12 | fonte fraca; caso policial
+Crumbl explica fechamento de 116 lojas | Yahoo Finance 17/12 | marca sem presenca relevante no Brasil; nao verificado
+Walmart fecha a loja por 4 semanas para reformar mais rapido (rapid remodel) | Mass Market Retailers/PPC Land 17/12 | teste comecou em mar/2026 (Grocery Dive); nao e reestruturacao; possivel pauta de operacoes para outra linha (ver triagem)
+
+======================================================================
+TRIAGEM (resultados so encontrados, sem avaliacao -- titulo | fonte | data) -- 213
+======================================================================
+# subagente A
+Replit compra a Cline (agentes de programacao) | Startups | 16/12
+Live Nation compra a Suhai Music Hall (SP) | Mundo da Musica | 17/12
+Apos compra da Medley, Grupo EMS olha para o exterior em 2027 | brazileconomy | 17/12
+EDP chega a todos os municipios do ES com nova aquisicao | Canal Solar | 17/12
+Grupo imobiliario gaucho (20 mil imoveis) pede RJ com R$ 307 mi | Jornal do Comercio / abc+ | 17-18/12
+Diarios Associados (Estado de Minas, TV Alterosa) entram em RJ | BHAZ | 19/12
+Apex (ES): RJ deferida limitada a 21 empresas | Valor / Folha Vitoria | 18/12
+Casa & Video e Le Biscuit: credores aprovam plano de RJ | BPMoney | 16/12
+Condor anuncia 7 lojas e ampliacao de CD para 2027 | Giro News / NSC | 16/12
+Monaco Atacado abre 3 lojas no interior do RS em 2027 | Portal Martin Behrend | 20/12
+Oxxo quer superar 100 lojas no litoral paulista em 2027 | Estadao / Abramark | 18/12
+Drogal inaugura 500a loja | Panorama Farmaceutico | 18/12
+Havan encerra 2026 com 203 megalojas e anuncia Uruguai | NSC Total / Gazeta SP | 16-20/12
+Dream Store estreia em SP com meta de 40 lojas em 3 anos | Mercado&Consumo | 18/12
+Alles Alimentos entra no foodservice com marca propria (20 produtos) | Mercado&Consumo | 18/12
+Casa Riachuelo lanca novo conceito de loja | Mercado&Consumo | 18/12
+Nanica estreia dark kitchens e projeta 6 operacoes em 2027 | Mercado&Consumo | 15/12
+Dipaes amplia unidade de Itajai para pao frances | Grupo Amanha | 18/12
+Poggere Bebidas mira marcas proprias e sucos em 2027 | Grupo Amanha | 18/12
+Aldo Solar: novo CD e entrega em ate 4 dias em 2027 | Canal Solar | 20/12
+Portonave investe R$ 2 bi em expansao | InfoMoney | 18/12
+Raizen contrata Moelis e Citi para vender distribuicao de combustiveis | Valor / Reuters | 19-20/12
+Moove troca comando com sucessao interna; Espacolaser passa o bastao | Brazil Journal | 18/12
+Casas Bahia anuncia Frederico Oldani como CFO | NeoFeed | 18/12
+Bradesco: Alexandre Gluher preside conselho apos saida de Trabuco | NeoFeed/Forbes | 18/12
+Dona do colegio mais antigo de SP fatura R$ 2,2 bi e segue comprando escolas | Exame | 19/12
+Casal se divorciou mas manteve sorveteria com mais de 100 lojas | Exame | 20/12
+Supermercado dara lugar a shopping de R$ 320 mi no Rio | Exame | 20/12
+Maior supermercado do Brasil parcela a ceia e abre 144 h seguidas no Natal | Exame | 18/12
+Gigante dos supermercados (310 lojas) com cestas a R$ 45,90 no Natal | Exame | 20/12
+Gigante dos supermercados (5 mil funcionarios) fecha mais cedo e aos domingos com fim da 6x1 | Exame | 18-19/12
+Empresa de saude de R$ 360 mi quer encurtar caminho entre ChatGPT e medico | Exame | 20/12
+Seguradora que paga indenizacao via Pix em segundos preve R$ 360 mi | Exame | 18/12
+Empresa de IA para cobranca de dividas mira R$ 40 mi com crise do varejo | Exame | 18/12
+Empresa achou R$ 1,2 bi em impostos pagos a mais e aposta na reforma | Exame | 18/12
+Gaucho conquista grandes varejistas com 'Street View' para obras (R$ 20 mi) | Exame | 17/12
+Com 3 socios e 12 agentes de IA, empresa chega a US$ 300 mil de receita anual | Exame | 17/12
+Fundador da Ricardo Eletro: 'varejo nunca mais', nova aposta | Exame | 19/12
+Empresa de vale-refeicao vendida ao iFood movimenta R$ 20 bi e mira salario | Exame | 19/12
+Shopee acelera no credito e avanca sobre o Mercado Livre | NeoFeed | 16/12
+Shopee lanca assinatura com YouTube Premium por R$ 19,90 | Mercado&Consumo | 20/12
+inDrive vai alem de corridas e fortalece ecossistema no Brasil | Estadao | 18/12
+Creditas traz simulacao de credito por agentes de IA | Mobile Time | 19/12
+Zenvia cria 'RTVs' de IA no WhatsApp para o agro | AgFeed | 15/12
+Tractian: como virou um dos maiores unicornios com IA | Estadao | 17/12
+Simpar: estrategia para o retorno sobre capital investido | NeoFeed | 17/12
+Blau Farmaceutica: engenharia financeira para biotecnologia | NeoFeed | 17/12
+A fintech que sustenta o iFood na guerra do delivery | Brazil Journal | 16/12
+Como transformar 'likes' em 'bottom line': 3 cases da creators economy | Brazil Journal | 17/12
+Pirelli fabrica pneus de neve no Brasil | Exame | 17/12
+Fornecedora da Leroy Merlin (10 fabricas) investe R$ 35 mi em energia a madeira | Exame | 18/12
+Jornada de 40 h pode mais que dobrar horas extras em farmacias (simulacao) | Mercado&Consumo / InfoMoney | 19-20/12
+Varejo corre para a 5x2, que pode custar R$ 1,7 bi | InfoMoney | 19/12
+Fim da 6x1: o que Renner, Assai e RD Saude estao fazendo | Seu Dinheiro | 19/12
+Empresas usam educacao ilimitada contra escassez de talentos | Valor | 18/12
+Comerciantes anunciam que deixarao de aceitar Pix em 2027 (split payment) | aRede | 18/12
+Desconto no Pix vai acabar? Efeito do split payment | Exame | 20/12
+Adiamento da reforma tributaria: governo e empresas propoem adiar etapa para marco | InfoMoney/Valor/Estadao | 19-20/12 (IMPORTANTE para quem cobre tributos)
+Juiza concede liminar e suspende cobranca da CBS por 90 dias | Migalhas | 19/12
+De Renner a Estrela, CEOs do varejo cobram governo sobre 'taxa das blusinhas' | Forbes Brasil | 18/12
+Fim da taxa das blusinhas impulsiona Shein e Shopee | Enfoque MS | 20/12
+Santander conclui 1a operacao de duplicata escritural | InfoMoney | 20/12
+STJ impede Buser de vender passagens so de ida em fretamento | Folha | 17/12
+BC reduz para 0,7% a previsao de PIB de 2027 | Grupo Amanha | 17/12
+Negativacoes de empresas chegam a 9,47 milhoes | SpaceMoney | 20/12
+Alta na produtividade das MPMEs pode gerar R$ 400 bi | Estadao | 18/12
+Turistas estrangeiros gastaram recorde de R$ 55,5 bi em 2026 | Mercado&Consumo | 19/12
+Maioria dos consumidores deixa compras de Natal para a ultima semana | Mercado&Consumo | 20/12
+Natal mais economico: 67% vao reduzir gastos com presentes | Mercado&Consumo | 18/12
+Meta planeja versao corporativa do Muse no 1o semestre de 2027 | Reuters/Forbes | 17-18/12
+Meta lanca Muse na India | Folha | 16/12
+Google lanca Gemini Helium | CNBC/Exame | 18/12
+Amazon escolhe Zipline para entregas por drone | Valor | 18/12
+Amazon testa robos de entrega ate a porta em Austin | E-Commerce Brasil | 17/12
+Walmart completa mais de 25 reformas rapidas de lojas | Retail Dive / Grocery Dive | 16-17/12
+Asda leva telas digitais a lojas | RTIH | 21/12
+Carrefour implanta video com IA (Lumana/NVIDIA) em mais de 80 lojas | RTIH / Inavate | 17/12
+Cash Converters: autenticacao por IA em 198 lojas no Reino Unido | RTIH | 17/12
+Tesco prepara teste de entrega por drone (Wing) | RTIH | dez/2026
+Shell vende negocio de mobilidade na Franca a DCC | Reuters | 18/12
+Beyond Meat: fundador deixa o cargo de CEO | Reuters | 18/12
+Caesarstone pede falencia apos litigios por silica | Reuters | 16/12
+AppLovin oferece US$ 1,5 bi pela Criteo | Reuters | 16/12
+Stripe compra OpenRouter (~US$ 7,5 bi) | Channel Insider | 17/12
+Progressive compra Fetch Pet Insurance | Nasdaq | 18/12
+Tilray compra negocio canadense da Carlsberg | Seeking Alpha | 18/12
+Bouygues, Iliad e Orange assinam compra da SFR | The Fast Mode | 20/12
+Brenntag compra distribuidora norueguesa de quimicos | chemeurope | 21/12
+General Mills reafirma previsao; custos altos | Reuters | 17/12
+Volvo Car vende fabrica na China a Geely | Valor | 18/12
+KLM nao vai encerrar programa de fidelidade (noticia baseada em comunicado falso) | Valor | 18/12
+eBay: 'parar de tentar brigar com a Amazon' (Jamie Iannone) | Fortune | 18/12
+How Small Businesses Can Take Advantage Of Amazon's New Discount Policy | Forbes | 17/12
+Boneca viralizou mas so vendeu apos catalogo de Natal da Amazon | Business Insider | 18/12
+HBR 'How McDonald's Is Reinventing Its Strategy' | HBR | 21/12
+HBR 'Making It Safe to Speak Up About AI' | HBR | 18/12
+HBR 'How Large Companies Can Reinvigorate Growth and Value Creation' | HBR | 17/12
+HBR 'Companies Can't Just Adopt AI. They Need to Rethink How They're Organized' | HBR | 16/12
+HBR 'Nvidia's Governance Crisis Is a Warning for Boards' | HBR | 17/12
+FDC/Seja Relevante 'Como delegar sem cair no microgerenciamento?' | FDC | 18/12
+FDC/Seja Relevante 'Com IA, mercado de trabalho deve ganhar 89 milhoes de vagas ate 2032' (WEF) | FDC | 16/12
+FDC 'Que papeis a proxima geracao pode assumir na empresa familiar?' | FDC | 14/12
+Mercado&Consumo 'Escala 5x2 e Natal desafiador: desenvolva quem ja esta dentro' | M&C | 17/12
+# subagente B
+Juros futuros recuam diante da piora nas perspectivas para a economia | Acia Aracatuba | 21/12/2026
+'A economia esta parando' | O Globo | 20/12/2026
+Natal disputa espaco com as dividas no orcamento das familias (analise) | CNN Brasil | 20/12/2026
+Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026 | Agencia Brasil | 19/12/2026
+Deficit em conta corrente de US$ 4,375 bi em novembro | Money Times | 18/12/2026
+Cesta da ABRAS avanca 10,27% no ano e consumo sobe 5,98% | SpaceMoney | 19/12/2026
+Brasil tem 38,8 milhoes de trabalhadores na informalidade | Folha BV | 20/12/2026
+FGV: 46,1% dizem que esta dificil conseguir trabalho | UOL Economia | 17/12/2026
+Credito rural a juros livres cai mais de 50% | brasilagro | 18/12/2026
+Fintechs de credito terao de lidar com juros altos e novas regras do BC em 2027 | Finsiders | 15/12/2026
+BC: liquidacao extrajudicial da BK Instituicao de Pagamento (Ato 1.398) | BC normativos | 17/12/2026
+BC: liquidantes do Banco Pleno e Pleno DTVM substituidos (Atos 709-710) | BC normativos | 18/12/2026
+Instrucao Normativa BCB 798 (Manual de Iniciacao do Pix v2.11.0) | BC normativos | 18/12/2026
+Resolucoes BCB 631 e CMN 5.356 (autorizacao de debitos em conta) | BC normativos | 17/12/2026
+Resolucao BCB 622 (duplicata escritural) | BC normativos | 15/12/2026
+Lula edita MP de socorro ao BRB apos homologacao no STF | BPMoney | 20/12/2026
+Congresso estende trabalhos para votar marco da IA antes do recesso | UOL | 20/12/2026
+Marco legal da IA pode sufocar financeiramente pequenas empresas (opiniao) | DComercio | 18/12/2026
+Comissao aprova Marco da Economia Digital | Camara | 17/12/2026
+Receita publica DeCripto 2.0 com regras para 2027 | gov.br/Mix Vale | 17-18/12/2026
+Receita: politica de governanca de dados | atlaspublico | 17/12/2026
+Receita abre consulta ao lote residual de restituicao do IRPF (22/12) | gov.br | 18/12/2026
+Domesticos: prazo para atualizar jornada no eSocial ate 15/01 | Portal Contabeis/O Globo | 15-16/12/2026
+Telemarketing tera jornada de 36h na 5x2 | SBT News | 18/12/2026
+EC 141: desafios para o transporte rodoviario de cargas | Setcesp | 18/12/2026
+Fim da 6x1 encarece hora de trabalho as vesperas do Natal | InfoMoney | 17/12/2026
+Empresas que anteciparam 5x2 testam modelos dinamicos | InfoMoney | 16/12/2026
+Brasil supera EUA e China no uso frequente de IA no trabalho (estudo) | CNN Brasil | 20/12/2026
+Metade dos pequenos negocios ja usou IA em marketing | Terra | 16/12/2026
+Cai a participacao do RH nas decisoes sobre adocao de IA | Inforchannel | 17/12/2026
+Empresas engatinham em testes de IA por falta de profissionais | Estadao | 16/12/2026
+Vivo cria hub de agentes de IA para PMEs com Gemini | ConvergenciaDigital | 18/12/2026
+Agilize integra servicos ao ChatGPT, Claude e Gemini | Valor | 18/12/2026
+Deloitte confirma vazamento de dados de folha de 389 mil funcionarios | iMasters | 18/12/2026
+C6 usa 1a loja fisica no Morumbi como vitrine e laboratorio | Bloomberg Linea | 18/12/2026
+Oxxo quer superar 100 lojas no litoral paulista em 2027 | Estadao | 18/12/2026
+Superbac pede recuperacao judicial (R$ 863 mi) | Globo Rural/AgFeed | 17-18/12/2026
+Gol obtem credito de R$ 2,7 bi com BNDES | Exame | 18/12/2026
+Juros altos: alternativas de credito do BNDES para PME | SBT News | 18/12/2026
+Empresas gauchas terao R$ 35 bi via BNDES (politica industrial) | Extra Classe | 17/12/2026
+Certidoes vencidas podem impedir empresas de fechar negocios em 2027 | Jornal Contabil | 18/12/2026
+Trocas de presentes de Natal mobilizam a logistica reversa | Agencia Transporte Moderno | 18/12/2026
+Procon/SC: loja fisica nao e obrigada a trocar produto sem defeito | varios | 18-19/12/2026
+Serasa: tres em cada quatro tentativas de fraude de dezembro ate o dia 20 | E-Commerce Brasil | 14/12/2026
+FecomercioSP: comercio, imobiliario e industria concentram metade das perdas com cibercrime | FecomercioSP | 11/12/2026
+Serasa: 39% querem limpar o nome em 2027 | varios | 15-20/12/2026
+Folha/FGV Diversidade nas Empresas 2026 | Folha | 18/12/2026
+Estudo FGV: integrar comunidades aos negocios | O Cafezinho | 15/12/2026
+McKinsey 'Economic conditions outlook, 2026' (survey de executivos) | mckinsey.com | 18/12/2026
+McKinsey 'From muscle to momentum: velocity premium in synergy realization' | mckinsey.com | 17/12/2026
+McKinsey 'Agents need master data management' | mckinsey.com | 16/12/2026
+HBR 'Making It Safe to Speak Up About AI' | hbr.org | 18/12/2026
+HBR 'Leading in Your Second Language' | hbr.org | 18/12/2026
+HBR 'Nvidia's Governance Crisis Is a Warning for Boards' | hbr.org | 17/12/2026
+Luiza Helena Trajano lidera ranking de empresarios mais citados pelo ChatGPT | Mercado&Consumo | 17/12/2026
+Magalu leva comercio agentico a NRF 2027 | Mercado&Consumo | 15/12/2026
+Abono PIS/Pasep 2027 a partir de 15/02 | Jornal do Brasil | 20/12/2026
+INSS muda regra da biometria a partir de janeiro de 2027 | Previdenciarista | 17/12/2026
+Conselho do FGTS corta juro do Minha Casa nas faixas 3 e 4 em 2027 | Blog do Esmael | 18/12/2026
+Corsan: bandeiras tarifarias na conta de agua a partir de fevereiro | Diario de Santa Maria | 18/12/2026
+Dolar em 2027 deve oscilar entre R$ 5,30 e R$ 5,70 (projecoes) | Portal IN | 21/12/2026
+# subagente C
+Karsten, Lunelli e Cativa fecham unidades em SC em 41 dias | ND Mais | 17/12/2026
+Gigante brasileira do setor textil fecha fabrica no Brasil apos inaugurar unidade no Paraguai (provavelmente Karsten) | GMC Online | 18/12/2026
+Recuperacao judicial e falencia atingem 15,3 mil empresas em 2026, R$ 250 bi em dividas | Estadao/Times Brasil | 18/12/2026
+Tradicional grupo imobiliario gaucho pede RJ com R$ 307 mi | Jornal do Comercio | 17/12/2026
+Superbac pede RJ com R$ 700 mi (sem plano) | The AgriBiz / AgFeed | 17/12/2026
+Fechamento de 300 lojas da Casas Bahia poe R$ 7,5 bi em vendas em disputa (XP) | Noticias ao Minuto/ND Mais | 18/12/2026
+Casas Bahia troca vice-presidente financeiro e renova o conselho | Money Times/BPMoney | 18-19/12/2026
+GPA cria comite estrategico financeiro | Mercado&Consumo | 19/12/2026
+Americanas e Raizen: transacoes de R$ 30 bi com a Receita | CartaCapital/UOL | 17-19/12/2026
+Raizen conclui a recuperacao extrajudicial de R$ 61,4 bi | UOL/Money Times | 18/12/2026
+Braskem obtem novo prazo para reestruturar dividas; Petrobras avalia aporte de US$ 1,3 bi | Times Brasil/CNBC | 18/12/2026
+BRB: MP para reestruturar o banco apos o caso Master; Fux homologa acordo | varios | 18-20/12/2026
+Investidor estrategico e corte de divida puxam fusoes e aquisicoes no Brasil em 2026 | InfoMoney | 20/12/2026
+Escala 5x2 fecha lojas no sabado e esvazia a XV de Novembro em Cuiaba | Veja Bem MT | 20/12/2026
+Rede de supermercados com mais de 15 lojas em SC adota 5x2 sem fechar mais cedo nem subir preco | NSC Total | 16/12/2026
+Bouygues compra a SFR por US$ 21,7 bi | Reuters | 19/12/2026
+Stripe compra a OpenRouter (cerca de US$ 7,5 bi) | Channel Insider | 17/12/2026
+CGI compra a Aubay por US$ 1 bi | WSJ | 17/12/2026
+Renesas compra a Aras por US$ 2,25 bi | TradingView | 18-19/12/2026
+Micron: lucro recorde (US$ 47 bi) e acao cai | Gazeta do Povo/Reuters | 17-18/12/2026
+Anthropic fecha acima de US$ 2 tri de valor de mercado | CNBC | 18/12/2026
+WestJet corta voos citando combustivel; Transat diz que o querosene ameaca a sobrevivencia | Reuters | 17/12/2026
+Optimum e Brightspeed pedem Chapter 11 | WSJ/WITN | 17-18/12/2026
+Caesarstone pede Chapter 11 | Yahoo Finance | 16/12/2026
+Florida: pequenos negocios quebram em ritmo recorde | Bloomberg | 19/12/2026
+Subchapter V (falencia de pequenas empresas nos EUA) dispara em 2026 | Hoodline | 20/12/2026
+New Layoff Data Show Job Cuts Down 41% So Far This Year | WSJ | 20/12/2026
+Famous Footwear eleva meta de fechamento para 50 lojas | Coresight | 18/12/2026
+Rimac encerra o Nevera com 71 unidades, menos da metade das 150 planejadas | (titulo RSS) | 19/12/2026
+Geely assume duas fabricas da Volvo (cobertura adicional: Car and Driver, Motor1) | varios | 18-20/12/2026
+Nike limita contratacoes e viagens | Reuters | 18/12/2026
+EyePoint corta 59% do quadro | BioSpace | 18/12/2026
+PowerSchool (Bain) nova reestruturacao | Education Week | 16/12/2026
+Noble (perfuracao) preve ate 170 demissoes com o fim de contrato | KHOU | 17/12/2026
+Skydance: aumentos, bonus e demissoes no ano novo | Business Insider | 18/12/2026
+Volkswagen: investidores questionam a sucessao Porsche-Piech | Reuters | 17/12/2026
+Italia vai conversar com a Stellantis sobre risco de cortes | Reuters | 17/12/2026
+J&F mira grau de investimento a partir de 2028 | Reuters | 18/12/2026
+Walmart corta o tempo de reforma da Neighborhood Market para 4 semanas fechando a loja | Mass Market Retailers | 17/12/2026
+Uniao Europeia quer impedir que a IA decida demissoes | CSB | 16/12/2026
+Demissoes por IA: decisoes de corte tomadas longe de quem executa | SEGS | 18/12/2026
+Raspberry Pi fecha a loja principal em Cambridge | Jornal de Brasilia | 19/12/2026
+Maison Rabih Kayrouz encerra atividades | FashionNetwork | 21/12/2026
+Corporacion America assume 100% do aeroporto de Brasilia (R$ 309 mi) | Latin Times | 18/12/2026
+BYD planeja R$ 10 bi em fabrica de baterias em MG | Estadao | 20/12/2026
+Realcafe suspende pela primeira vez as ferias coletivas | A Gazeta | 16/12/2026
+Empresas adotam ferias coletivas no fim de ano | G1 | 17/12/2026
+Hyosung TNS compra as operacoes de ATM da Brink's no Reino Unido | KED Global | 18/12/2026
+F&F desiste de comprar a TaylorMade | FashionUnited | 18/12/2026
+
+======================================================================
+LINHAS VAZIAS
+======================================================================
+Nenhuma linha vazia. Linhas fracas: 3 (1 candidata -- IPCA-15 dez, Caged nov e confianca FGV dez nao divulgados no periodo); 4 (1 candidata -- feeds HBR/MIT SMR vazios, HBR com paywall, McKinsey Customer Care 2027 bloqueado); 8 (1 candidata -- HBR so resumo, GV-executivo sem edicao nova desde 03/11, sem artigo novo de MIT SMR Brasil, Insper ou Revista DOM no periodo).
+
+======================================================================
+ENVIADO AO BANCO (banco/conteudos-gestao.md) -- 9 itens
+======================================================================
+1) Titulo: Por que projetos de IA agentica falham nas empresas brasileiras? | Fonte: GV-executivo v.25 n.4 (Coelho, Boeira, Bonin, Carvalho) -- https://periodicos.fgv.br/gvexecutivo/article/view/97666 | Data: 03/11/2026 | Achado: survey com 48 executivos brasileiros sobre 24 modos de falha nao tecnicos (336 mencoes); framework em tres camadas; 31% das friccoes surgem antes do go-live | Limitacoes: amostra pequena e de conveniencia; autores de consultoria que implanta agentes (IAlto); opiniao declarada; modos de falha predefinidos pelos autores | Possivel aplicacao: preparar a equipe e calibrar expectativa antes de ligar um agente (a fase pre-implantacao concentra quase 1/3 dos problemas); pode servir de apoio se a candidata 1.1 for aprovada.
+2) Titulo: Buried in 'Time Confetti' (troca de aplicativos ~940 vezes por dia) | Fonte: HBR (Gretchen Gavett, newsletter The Insider) -- https://hbr.org/2026/12/buried-in-time-confetti ; mtsprout.nl | Data: 15/12/2026 | Achado: segundo resumo, 103 milhoes de interacoes digitais de 1.017 trabalhadores do conhecimento na India (nov/2025-fev/2026), media de 940 trocas de aplicativo por dia | Limitacoes: estudo de origem e autores nao identificados; amostra indiana; HBR em paywall (documento parcial); outras medicoes variam de 350 a 1.200 | Possivel aplicacao: produtividade (reduzir numero de ferramentas e canais de mensagem da equipe) -- so se a fonte primaria for achada.
+3) Titulo: Research: Feedback Can Backfire When It's Too Specific | Fonte: HBR (Jan Lampe, Daniel Schaupp) -- https://hbr.org/2026/12/research-feedback-can-backfire-when-its-too-specific | Data: 16/12/2026 | Achado (so resumo): estudo com 1.718 trabalhadores de escritorio indica que detalhar demais as fraquezas pode atrapalhar o desenvolvimento; ferramentas de IA que redigem avaliacao tendem a ser muito especificas | Limitacoes: paywall; desenho e pais nao verificados; area pessoas | Possivel aplicacao: revisar avaliacoes de desempenho geradas por IA antes de entregar.
+4) Titulo: 3 M&A Earnout Traps that Can Result in Litigation | Fonte: HBR (Bishop, Partnoy, Williams) | Data: 18/12/2026 | Achado (so resumo): earnouts (parte do preco condicionada a metas futuras) geram litigio; 'nearly 30% of earnouts are formally...' (frase cortada) | Limitacoes: paywall, dado central cortado | Possivel aplicacao: dono de PME que vende a empresa com parte do preco atrelada a meta (ganchos possiveis: Heringer/Eurochem 14/12).
+
+1) Titulo: 'When Merchandise Crowds the Aisle and Carts Crowd the Shopper: Joint Effects on Sales' | Fonte: PLOS One (DOI 10.1371/journal.pone.0346492); release Univ. Innsbruck/EurekAlert -- https://e3.eurekalert.org/news-releases/1124613 | Data: 22/04/2026 | Achado: tirar as exposicoes secundarias (pontas/ilhas) de um corredor congestionado de supermercado aumentou as vendas em cerca de 11,5% em 12 semanas, mesmo com menos produtos expostos; paradas e interacoes com a gondola subiram; carrinhos agravam o efeito do aperto; testes de laboratorio sugerem perda de sensacao de controle em espaco confinado | Limitacoes: um corredor, uma loja (Tirol, Austria), 12 semanas; tamanho de amostra e numeros de laboratorio nao informados no release; financiamento nao informado; vale para corredores congestionados | Possivel aplicacao: varejo/supermercado em pico (Natal, volta as aulas) -- revisar se 'mais exposicao' esta congestionando o corredor; bom gancho em periodo de alta circulacao.
+2) Titulo: 'The SMB Growth Gap: What Leaders Track That Others Miss' (SMB Growth Monitor) | Fonte: PYMNTS Intelligence -- https://www.pymnts.com/report/study/the-smb-growth-gap-what-leaders-track-that-others-miss/ | Data: jul/2026 (campo 1-24/05/2026) | Achado: 526 PMEs dos EUA; 51% das que medem formalmente de onde vem o cliente cresceram a receita em 2025, contra 34% das que medem informalmente e 22% das que nao medem; 58% das que medem e investem em um canal alem do principal cresceram; empresas em crescimento usam mais busca paga, avaliacoes online, e-mail e perfil no Google; as em queda dependem mais do boca a boca (72% x 58%) | Limitacoes: declarado pelos donos; associacao, nao causalidade (o proprio relatorio diz); EUA; editora com interesse em pagamentos | Possivel aplicacao: vendas/clientes -- medir a origem de cada cliente (perguntar, cupom, CRM) antes de decidir onde investir; risco de depender so de indicacao.
+3) Titulo: 'Designing Customization Journeys to Build More Valuable Customer Relationships' | Fonte: MIT Sloan Management Review (Rebecca W. Hamilton e Suh Yeon Kim) | Data: 17/11/2026 | Achado: nao lido (so titulo na home) | Limitacoes: base de pesquisa nao confirmada | Possivel aplicacao: clientes/personalizacao de produto -- verificar se ha experimento antes de usar.
+4) Titulo: 'What Interruptions Say About Your Organizational Culture' | Fonte: MIT SMR (Ghulam Murtaza et al.) | Data: 27/10/2026 | Achado: nao lido (so titulo) | Limitacoes: base de pesquisa nao confirmada | Possivel aplicacao: produtividade (interrupcoes e foco), area sub-representada.
+5) Titulo: 'State of Customer Care 2027: Leaders pull ahead in race to agentic value' | Fonte: McKinsey (14/12/2026) | Achado: nao acessado (503/403) | Limitacoes: survey de lideres de atendimento de grandes empresas; acesso bloqueado | Possivel aplicacao: clientes/atendimento -- tentar outra via (PDF) em execucao futura.
+
+
+======================================================================
+CANDIDATAS DESCARTADAS NA SELECAO -- REGISTRO COMPLETO (para referencia)
+======================================================================
+
+CANDIDATA 1.3 -- Itau BBA: agentes de compra como o Muse, da Meta, podem dificultar a diferenca entre preco promocional e preco cheio em servicos recorrentes   [ref. subagente: A1.3]
+Linha / tipo / area de decisao: 1 / noticia empresarial (relatorio de banco sobre tecnologia) / clientes (secundaria: vendas/precificacao)
+Fato central: Relatorio do Itau BBA a clientes (noticiado em 17/12) avalia que o Muse, agente da Meta que chegou ao Brasil no inicio de dezembro, pode levar pedidos para as lojas proprias das marcas (bom para VTEX/LWSA) e, se repetir a funcao disponivel nos EUA desde 12/11 (ligar para empresas e negociar a conta em nome do assinante), pode tornar mais dificil manter a diferenca entre preco promocional e preco padrao em servicos comoditizados -- telecom e o exemplo citado.
+Datas: publicacao 17/12/2026 (NeoFeed) | fato: relatorio ~17/12; Muse no Brasil desde o inicio de dez; funcao de negociacao nos EUA desde 12/11 | por que agora: chegada recente do Muse ao WhatsApp no Brasil; Meta prepara versao corporativa para 2027 (Reuters/The Information 17-18/12).
+Afirmacoes essenciais:
+ A1. Muse negocia contas por telefone nos EUA desde 12/11 | Fonte: NeoFeed -- https://neofeed.com.br/inovacao/da-vtex-as-teles-os-potenciais-efeitos-da-chegada-do-muse-ao-brasil/ | Trecho: 'Desde 12 de novembro, os assinantes do plano pago da plataforma no mercado americano podem recorrer ao Muse para ligar, em seu nome, para empresas e negociar uma reducao no valor das suas contas' | Acesso: texto integral | Origem: apuracao propria sobre relatorio do Itau BBA
+ A2. Mecanismo de risco para precos | Fonte: idem | Trecho: '"Quando a comparacao de ofertas e a negociacao de condicoes exigem apenas uma solicitacao, fica mais dificil sustentar a diferenca entre precos promocionais e precos padrao"' | Acesso: texto integral | Origem: citacao do relatorio (relatorio original nao acessado -- documento de cliente)
+ A3. Funcao nao disponivel no Brasil; risco "remoto" | Fonte: idem | Trecho: 'Apesar de destacar que essa funcionalidade ainda nao esta disponivel no Brasil... Embora ressalte que esse e um risco ainda remoto no Pais' | Acesso: texto integral | Origem: apuracao propria
+Limitacoes: e projecao de analista sell-side, nao fato; funcao inexistente no Brasil; pesquisa indigo.ai (07/12, fornecedora) mostra 68% nao deixariam agente comprar sozinho -- consumidor cauteloso.
+Divergencias: nenhuma.
+Bloqueios de acesso: relatorio Itau BBA nao publico.
+Avaliacao 1 RELEVANCIA: passa com ressalva -- empresas de servico recorrente (academia, internet, software, escola) usam desconto de entrada e preco cheio depois; a tese e plausivel, mas o mecanismo ainda nao chegou.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para "o banco avalia" e "a funcao existe nos EUA"; qualquer afirmacao de efeito no Brasil e so risco.
+Avaliacao 3 APLICACAO (preliminar): revisar a politica de retencao (quanto de desconto se da a quem ameaca cancelar) antes que a negociacao fique automatica; uniformizar preco de base para nao depender de quem "pede desconto". Limites: risco remoto; telecom e o caso central.
+Repeticao: Walmart/Muse (25/11, "o proximo cliente pode ser um robo"); Meta bloqueia agentes rivais (14/12, descartada); Cade/Meta (17/12, descartada); bancos/ChatGPT 74% (25/11). Diferenca: negociacao de conta por agente e efeito na precificacao de servicos recorrentes -- angulo novo, mas o tema agente-de-compra ja teve pauta aprovada ha menos de 30 dias. Candidata mais fraca da linha.
+
+CANDIDATA 2.4 -- Farmais: franqueados compraram a marca em leilao (R$ 3,65 mi, 2019), cortaram royalties pela metade e cresceram de 138 para 300 farmacias convertendo farmacias independentes   [ref. subagente: A2.4]
+Linha / tipo / area de decisao: 2 (pode ser 8) / noticia empresarial (case) / vendas (crescimento por conversao) -- secundaria: estrategia
+Fato central: 34 donos de farmacias Farmais compraram a franqueadora falida em leilao judicial (2019) por R$ 3,65 mi, retomaram em 2021, reduziram os royalties pela metade em 2023 e cresceram de 138 para 300 lojas (300a inaugurada em novembro), com faturamento da rede de R$ 628 mi (2020) para R$ 1,08 bi (2025) e ~R$ 1,2 bi esperado em 2026. O crescimento vem de converter farmacias independentes (investimento de R$ 200-400 mil contra R$ 800 mil-1 mi de uma loja nova); diz que a farmacia convertida fatura 20-30% mais nos primeiros seis meses; tem o "Projeto Crescer" para lojas abaixo do esperado.
+Datas: publicacao 18/12/2026 (Exame; repercutido pela Super Radio Tupi 19/12) | fato: 300a loja em nov/2026 (fora do periodo); plano de +50 lojas em 2027 | por que agora: fraco -- perfil publicado no periodo; o marco (300 lojas) e de novembro. Registrar como tal.
+Afirmacoes essenciais:
+ A1. Compra pelos franqueados em leilao | Fonte: Exame -- https://exame.com/negocios/rede-de-farmacias-comprada-em-leilao-por-franqueados-chega-a-300-lojas-e-vai-faturar-r-12-bilhao/ | Trecho: 'Ao todo, 34 empresarios participaram da aquisicao de R$ 3,65 milhoes. Ao vencerem o leilao, passaram de franqueados a donos da franqueadora' | Acesso: texto integral | Origem: apuracao propria (entrevista com o CEO)
+ A2. Crescimento e royalties | Fonte: idem | Trecho: 'a Farmais passou de 138 para 300 farmacias... Uma das primeiras medidas da gestao foi estabelecer novos contratos com os franqueados, incluindo a reducao dos royalties pela metade em 2023.' | Acesso: texto integral | Origem: apuracao propria
+ A3. Conversao de independentes: custo e efeito declarado | Fonte: idem | Trecho: 'Segundo Kunimi, o faturamento de uma farmacia independente costuma aumentar entre 20% e 30% nos primeiros seis meses apos a conversao... Transformar uma farmacia existente em uma Farmais demanda um investimento de aproximadamente R$ 200 mil a R$ 400 mil' | Acesso: texto integral | Origem: declaracao da empresa
+Afirmacoes acessorias: 49 mil farmacias independentes de 94 mil (IQVIA, abr/2026); IA para abastecimento e preco por regiao; marca propria Etterna (~100 itens); meta 500 lojas em 5 anos; BTG (controlador da Exame) foi dono da Brasil Pharma -- registrar conflito potencial.
+Limitacoes: efeito de +20-30% e afirmacao do CEO sem base; parte do crescimento de faturamento vem do aumento de lojas (nao e mesmo-loja); vies de sobrevivencia; possivel conflito (BTG/Exame).
+Divergencias: nenhuma.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- franqueado/rede associativa, conversao de independentes e alivio de royalty sao decisoes de PME do varejo.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o case; insuficiente para efeito da conversao (so declaracao).
+Avaliacao 3 APLICACAO (preliminar): para dono de loja independente que avalia virar bandeira/associativismo: comparar o custo de conversao com o ganho declarado e exigir dados de lojas convertidas; para franqueador: royalty como alavanca de saude do franqueado. Limites: gancho de data fraco.
+Repeticao: Polachini franquias (07/12), Love Brands (04/12 desc), Camarotti Domino's (17/12 desc), FarMelhor/Poupaqui (17/12 desc, "redes de farmacias se unem para poder de negociacao" -- tema proximo: farmacia independente ganhando escala). Diferenca: franqueados donos da franqueadora e royalty pela metade. Risco de soar repetido com FarMelhor.
+
+Alternativa registrada (nao entrou nas 4 por limite): Boticario -- Malbec foi o perfume masculino mais vendido do mundo no varejo em 2025 (Euromonitor), apuracao Bloomberg (InfoMoney 18/12, Folha 17/12, texto integral InfoMoney): >80% das 4 mil lojas sao de franqueados ("limita a exposicao a custo de financiamento"), aquisicoes pequenas (Vult, Beleza na Web, Truss), multicanal (160 mil pontos de terceiros, 40 mil saloes). Dado Euromonitor refere-se a 2025 (nao e fato novo do periodo; a reportagem e). Boticario apareceu 14/12 (desc) e 17/12 (credito, desc). Area estrategia ja tem 10.
+
+CANDIDATA B5-3 -- Congresso derruba veto e cria contrato de primeiro emprego com FGTS de 2% a 6% e INSS patronal de 10%   [ref. subagente: B5-3]
+Linha / tipo / area de decisao: 5 / prazo (oportunidade) / pessoas -- secundaria: caixa (custo de contratacao)
+Fato central: Em sessao do Congresso de 17/12/2026, foi derrubado o veto integral ao PL 5.228/2019 (Contrato de Primeiro Emprego / 'Lei Bruno Covas'). Texto restabelecido: jovens de 18 a 29 anos sem carteira assinada anterior, estudando ou com formacao (superior, tecnico ou EJA); FGTS cai de 8% para 2% (microempresa), 4% (EPP e entidades sem fins lucrativos) e 6% (demais); contribuicao patronal ao INSS de 20% para 10%; contrato por prazo determinado de no minimo 6 meses, ate 3 prorrogacoes, maximo 24 meses.
+Datas: publicacao: derrubada do veto em 17/12/2026 | fato 17/12/2026 | entrada em vigor: NAO VERIFICADA (texto segue para promulgacao; numero da lei e vigencia nao localizados) | prazo de adequacao: n/a | prazo de declaracao: n/a (eSocial/FGTS Digital dependerao de regulamentacao) | por que agora: decisao de contratacao para 2027 e efetivacao de temporarios de fim de ano.
+Ato normativo: lei promulgada -- NAO LOCALIZADA/NAO LIDA. 'ato normativo precisa ser lido'.
+Afirmacoes essenciais:
+ A1. Veto derrubado; texto segue para promulgacao | Fonte: Tribuna do Sertao 17/12/2026 (reproducao de texto da Camara dos Deputados) -- https://www.tribunadosertao.com.br/politica/2026/12/17/1048205-congresso-rejeita-vetos-a-18-projetos-que-se-tornam-leis | Trecho: 'O texto a ser promulgado e a maior parte do substitutivo da deputada Adriana Ventura.' | Acesso: texto integral (WebFetch) | Origem: reproducao de Agencia Camara
+ A2. FGTS 2%/4%/6% e INSS patronal 10% para jovens 18-29 no primeiro emprego | Fonte: idem | Trecho: 'a contribuicao a Seguridade Social passa de 20% para 10% do salario' | Acesso: texto integral | Origem: reproducao de Agencia Camara
+ A3. Contrato de 6 a 24 meses | Fonte: idem | Acesso: texto integral (resumo do WebFetch) | Origem: reproducao
+Afirmacoes acessorias: veto original de Alckmin publicado no DOU de 18/06/2026 (trecho de busca); UOL/Poder360/Portal Contabeis 18/12 noticiam a derrubada (titulos RSS).
+Limitacoes: sem lei publicada, nao ha vigencia nem regras operacionais (limite por empresa, vedacao de substituir empregados, recolhimento no FGTS Digital); tema politicamente disputado (CUT/PT contra; governo vetou por inconstitucionalidade e equilibrio do RGPS) -- risco de ADI; pessoas e a area mais saturada do historico; texto fala em adaptacao a jornada de 40h apos transicao de um ano.
+Divergencias: numero de vetos derrubados na sessao (17 x 18) -- acessoria.
+Bloqueios de acesso: Planalto (portal de leis ordinarias 2026) -- pagina vazia via curl; busca do DOU via curl -- nao funcional; Agencia Senado RSS sem materia sobre o tema.
+Avaliacao 1 RELEVANCIA: passa em tese (corte relevante de encargo para microempresa contratar jovem), mas sem vigencia definida.
+Avaliacao 2 EVIDENCIA (preliminar): insuficiente -- ato nao publicado/lido; regras so por reproducao de release.
+Avaliacao 3 APLICACAO (preliminar): decisao de contratar/efetivar jovem de 18-29 sem carteira previa em 2027 com custo de FGTS+INSS menor; depende da promulgacao e regulamentacao.
+Repeticao: sem precedente no historico. Area pessoas saturada (14+). Recomendo so entrar se a lei for publicada no DOU antes da gravacao; caso contrario, segurar para execucao futura.
+
+Consultas da linha 5 sem candidata (ver DESCARTADAS): Desenrola 3.0 (aguarda sancao), MEI perdao automatico (LC 238), salario minimo (decreto previsto 23/12), PGFN (suspensao de prazos), refis estaduais, Simples (prazos de 20/12 ja vencidos e usados), eSocial jornada 15/01 (ja descartado), Pix (outras regras), Dirbi.
+
+CANDIDATA 4 -- Beyond Meat tira o fundador do comando e poe o COO contratado ha quatro meses   [ref. subagente: C4]
+Linha / tipo / area de decisao: 6 / noticia empresarial / estrategia (sucessao do fundador e governanca; o corte de 7% e acessorio)
+Fato central: O conselho da Beyond Meat nomeou o COO Brijesh Krishnaswamy (vindo da ofi/Olam, no cargo desde ago/set de 2026) como CEO interino a partir de 17/12, no lugar do fundador Ethan Brown, que deixa o emprego em 23/12 e segue no conselho. O presidente do conselho diz que o desempenho financeiro e operacional 'nao atendeu as expectativas'. Em 14/12 a empresa aprovou o corte de cerca de 38 pessoas (7% do quadro global).
+Datas: publicacao 18/12/2026 | fato 17/12/2026 (troca de CEO) e 14/12/2026 (aprovacao do corte) | por que agora: troca anunciada no periodo; a busca por CEO definitivo pode trazer novidade.
+Afirmacoes essenciais:
+ A1. Brown deixa de ser CEO em 17/12, o emprego termina em 23/12 e ele segue no conselho | Fonte: 8-K da Beyond Meat de 18/12/2026 -- https://www.sec.gov/Archives/edgar/data/1655210/000119312526502211/d32028d8k.htm | Trecho: 'Ethan Brown ceased to be the Company's President and Chief Executive Officer, effective December 17, 2026, and Mr. Brown's employment will terminate on December 23, 2026' | Acesso: texto integral | Origem: original
+ A2. Justificativa do conselho | Fonte: Exhibit 99.1 -- https://www.sec.gov/Archives/edgar/data/1655210/000119312526502211/d32028dex991.htm | Trecho: 'our financial and operational performance has not met expectations. The Board believes this is the time for a change in leadership' (Seth Goldman, chair) | Acesso: texto integral | Origem: original
+ A3. Perfil do sucessor: COO em tempo parcial desde 24/08/2026 e integral desde 30/09/2026, mais de duas decadas em ingredientes (ofi) | Fonte: 8-K (mesma URL) | Trecho: 'has served as the Company's Chief Operating Officer on a part-time basis since August 24, 2026 and on a full-time basis since September 30, 2026' | Acesso: texto integral | Origem: original
+ A4. Corte de cerca de 38 pessoas, 7% do quadro global, economia de US$ 5-6 mi em 12 meses | Fonte: 8-K Item 2.05 | Trecho: 'reduce the Company's current workforce in North America by approximately 38 employees, representing approximately 7% of the Company's total global workforce' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: prioridades do interino: 'strengthen operating discipline', 'evaluate all aspects of our operations'; titulos de imprensa falam em queda de 99,9% da acao desde o pico (nao verificado, nao usar); Reuters e WSJ usam 'steps down' e 'ousted' (divergencia de enquadramento).
+Limitacoes: empresa pequena (cerca de 540 pessoas); presenca no Brasil limitada (nao verificada nesta rodada); a palavra 'destituido' nao esta no documento: o 8-K diz que Brown 'ceased to be' CEO, sem desacordo. Nao afirmar demissao.
+Divergencias: enquadramento 'saiu' (Reuters) x 'destituido' (WSJ/Food Dive, so titulos); o documento original e neutro. Aberta quanto a iniciativa; usar a formulacao do 8-K.
+Bloqueios de acesso: Reuters, WSJ e Food Dive via Google News -- 429 no decodificador.
+Avaliacao 1 RELEVANCIA: passa com ressalva -- marca conhecida de quem acompanha alimentos e de PMEs do setor; menos conhecida que Nike ou GM.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente (documentos originais na SEC).
+Avaliacao 3 APLICACAO (preliminar): o fundador que criou a categoria nem sempre e quem opera a fase de disciplina; o conselho trouxe um operador como COO meses antes e so depois trocou o comando (sucessao preparada dentro de casa). Vale para empresa familiar ou de fundador que pensa em profissionalizar: contratar o numero 2 antes da troca. Variaveis: conselho atuante; em PME sem conselho, quem decide e o proprio dono.
+Repeticao: historico tem 'O preco de esperar o sucessor' (11-25), 'Onze dias sem o fundador' e 'Nvidia readmite Jensen Huang' (11-26), 'Buffett morre; comando ja resolvido' (12-02), 'Honda troca o CEO global' (12-14 desc). O tema sucessao de fundador ja apareceu varias vezes; diferenca: o COO 'teste' de quatro meses vira CEO e o fundador fica no conselho. Risco de tese repetida: MEDIO-ALTO.
