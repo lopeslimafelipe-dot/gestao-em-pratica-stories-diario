@@ -1,0 +1,95 @@
+RASCUNHO -- RADAR DE REPERCUSSAO -- 2026-12-21
+Periodo coberto: 17/12/2026 a 21/12/2026 (desde a execucao anterior, inclusive)
+Checagem de repeticao (saidas/ ultimos 10 dias): 14/12 escala 6x1 (fim da 6x1) e 17/12 Raizen -- ambos fora. Casas Bahia apareceu pela ultima vez neste pipeline em 10/11 (fora da janela) -> elegivel.
+
+----------------------------------------------------------------------
+
+CANDIDATO 1 -- Casas Bahia: prejuizo de R$ 4,5 bi no 3T26, receita -37,7% e 299 lojas fechadas, a 4 dias do prazo do plano de RJ
+Fato: Em comunicado a CVM (20/12/2026) com o balanco do 3T26, adiado duas vezes (11/11 -> 10/12 -> 18/12), o Grupo Casas Bahia reportou prejuizo liquido de R$ 4.477 milhoes, EBITDA ajustado negativo de R$ 1.888 milhoes (ante +R$ 587 mi no 3T25), receita liquida de R$ 4.281 milhoes (-37,7% a/a), margem bruta de 10,4% (30,0% um ano antes), GMV de R$ 6,5 bi (-37,9%). Fechou 299 lojas no trimestre (735 em operacao em 30/09). Caixa e equivalentes de R$ 1.689 mi (so R$ 429 mi em caixa e aplicacoes). Passivo sujeito a RJ: R$ 15,5 bi. O plano de recuperacao judicial tem de ser apresentado ate 24/12/2026; a empresa admitiu a CVM que pode prever conversao de divida em acoes, sem estrutura definida.
+Data do fato: 20/12/2026 (comunicado na CVM; balanco previsto para 18/12) -- desdobramento: plano de RJ ate 24/12/2026
+Fonte: Atlas Publico (resumo do comunicado a CVM) -- https://atlaspublico.com.br/cvm/noticias/casas-bahia-tem-ebitda-ajustado-negativo-de-rs-1-888-113038
+Fontes de apoio: SpaceMoney -- https://www.spacemoney.com.br/investimentos/acoes/grupo-casas-bahia-prejuizo-3t26/ ; Visno Invest -- https://visnoinvest.com.br/news/17281/casas-bahia-bhia3-tem-prejuizo-de-r-45-bi-no-3t26-em-meio-a-rj ; Suno (resposta a CVM sobre conversao de divida) -- https://www.suno.com.br/noticias/bhia3-casas-bahia-esclarece-cvm-plano-recuperacao/
+Score de Repercussao:
+- Frescor: 5/5 (comunicado de 20/12; prazo do plano em 24/12 mantem o assunto no auge)
+- Relevancia do protagonista: 5/5
+- Gravidade: 5/5 (prejuizo de R$ 4,5 bi em um trimestre, receita quase 40% menor, 299 lojas fechadas)
+- Polemica adjacente: 4/5 (juros a 13,75%, BC cortando PIB 2027 para 0,7%, recorde de RJs no pais)
+- Volume de cobertura: 4/5
+- Clareza do angulo: 4/5 (juro alto + crediario/caixa -> perda de credito com fornecedor -> menos estoque -> menos venda -> fechar lojas; licao: espiral de caixa)
+- Identificacao com audiencia: 4/5 (capital de giro, prazo com fornecedor, divida cara)
+TOTAL: 31/35
+Status: VENCEDOR DO DIA (empate com Candidato 2 em 31; desempate por GRAVIDADE 5 x 4)
+GUARDRAIL POLITICO: o fator 'Polemica adjacente' pesa (4/5) por causa do debate sobre juros/economia do pais. O briefing da Etapa 2 NAO deve comentar politica monetaria do governo, partidos ou figuras politicas -- usar juros/PIB apenas como dado de contexto do efeito sobre a empresa. Angulo: gestao de caixa e alavancagem.
+Obs. para a Etapa 2: conferir se o plano de RJ foi protocolado (prazo 24/12) antes de gravar; o caso de referencia do canal (video Casas Bahia/juros) teve boa repercussao -- este e um desdobramento com dado novo e forte, nao repeticao.
+
+----------------------------------------------------------------------
+
+CANDIDATO 2 -- Banco Central corta PIB de 2027 pela metade (1,4% -> 0,7%) e ve inflacao acima do teto o ano todo
+Fato: Relatorio de Politica Monetaria de 17/12/2026: PIB 2027 de 1,4% para 0,7%; PIB 2026 de 1,8% para 1,7%; IPCA fim de 2026 em 5,5% e fim de 2027 em 5,1% (teto 4,5%), volta ao intervalo so no 1o tri de 2028. Selic mantida em 13,75% (reuniao de 8-9/12). PIB do 3T26 caiu 0,4%. Credito 2027 de 8,8% para 7,1%; endividamento das familias recorde (50,1% da renda); inadimplencia recorde de 5,1%; investimentos 2027 de 1,5% para 0,5%.
+Data do fato: 17/12/2026
+Fonte: Agencia Brasil -- https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 4/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5 (2027 de juro alto, credito escasso e cliente endividado)
+TOTAL: 31/35
+Status: runner-up (perdeu no desempate por Gravidade; otimo contexto para o video do vencedor)
+
+----------------------------------------------------------------------
+
+CANDIDATO 3 -- Recorde de empresas em recuperacao judicial/falencia em 2026: 15,3 mil e R$ 250 bi em dividas
+Fato: Levantamento da PreservaCred divulgado em 18/12/2026 (dados de 01/01 a 15/12): ~15,3 mil empresas em RJ, extrajudicial ou falencia (9,2 mil em RJ, +29%; 6,1 mil em falencia, +25%); 1.478 novos pedidos de RJ e 95 de extrajudicial no ano; mais de R$ 250 bi em dividas listadas. Motivos: endividamento/falta de liquidez (86%) e juros/custo do credito (66%).
+Data do fato: 18/12/2026
+Fonte: Times Brasil -- https://timesbrasil.com.br/brasil/judiciario/recuperacao-judicial/recuperacao-judicial-falencia-empresas-2026/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 2/5 (estudo, sem marca protagonista)
+- Gravidade: 4/5
+- Polemica adjacente: 4/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 5/5
+- Identificacao com audiencia: 5/5
+TOTAL: 29/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+CANDIDATO 4 -- BC limita a R$ 7 mil (PF/MEI) e R$ 30 mil (PJ) o dinheiro recebido a noite, fim de semana e feriado
+Fato: Resolucao BCB 639, de 18/12/2026, vale a partir de 01/03/2027: valores recebidos entre 20h e 6h, sabados, domingos e feriados acima de R$ 7 mil (pessoa fisica e empresario individual) ou R$ 30 mil (PJ nao autorizada pelo BC) ficam retidos ate as 6h do proximo dia util. Objetivo: conter golpes. Limite maior pode ser pedido ao banco, sujeito a analise de risco.
+Data do fato: 18/12/2026
+Fonte: InfoMoney -- https://www.infomoney.com.br/minhas-financas/bc-vai-limitar-uso-de-dinheiro-recebido-a-noite-e-fins-de-semana-para-conter-golpes/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 3/5
+- Polemica adjacente: 3/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 5/5
+- Identificacao com audiencia: 4/5 (comercio que vende a noite/fim de semana, delivery, eventos)
+TOTAL: 29/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+CANDIDATO 5 -- Teto do Simples a R$ 7 milhoes: votacao adiada na Camara sem acordo com o governo
+Fato: PLP 108/2021 (relator Jorge Goetten) eleva o teto do Simples de R$ 4,8 mi para R$ 7 mi em tres etapas ate 2029. Fazenda estima perda de ate R$ 100 bi/ano (somando entes); relator fala em ~R$ 20 bi. O presidente da Camara retirou da pauta na noite de 17/12/2026, sem nova data, antes do recesso.
+Data do fato: 17/12/2026
+Fonte: Mix Vale -- https://www.mixvale.com.br/2026/12/18/motta-adia-votacao-do-simples-nacional-sem-acordo-com-o-governo/
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5 (nada aprovado ainda)
+- Polemica adjacente: 5/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5
+TOTAL: 28/35
+Status: runner-up (risco alto de virar debate politico; so usar se aprovado)
+
+----------------------------------------------------------------------
+
+Outros checados e descartados: Pernambucanas troca o CEO apos 5 meses e prepara negociacao com credores no 1T27 (Brazil Journal -- https://braziljournal.com/exclusivo-ceo-da-pernambucanas-renuncia-empresa-deve-abrir-conversa-com-credores ; saida em 14-16/12, borda/antes do periodo -- score estimado 27/35); Kinea/Brookfield R$ 1,64 bi em predios para aluguel residencial (baixa identificacao); Raizen (vencedor de 17/12 -- inelegivel).
