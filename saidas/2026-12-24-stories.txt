@@ -1,0 +1,96 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- O imposto novo aparece na nota antes da cobrança
+"Se um imposto novo aparecer na sua nota fiscal em janeiro, ele ainda não está sendo cobrado. A cobrança dos impostos da reforma tributária foi adiada para 1º de março de 2027. Mas a nota não esperou. Segundo a Receita Federal, 🟡`a partir de 1º de janeiro, muitas empresas precisam mostrar esses impostos na nota, só como teste`🟡. Até o fim de fevereiro, ninguém paga esse valor, e os impostos atuais continuam. Nem toda empresa entra nessa regra: depende do regime de impostos de cada uma. Imagine um cliente que vê o imposto novo na nota e pergunta se pagou a mais: a resposta é que aquilo é um teste. 🟡`Antes de 1º de janeiro, pergunte ao seu contador o que a sua nota precisa mostrar`🟡."
+Duracao: 126 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: CGIBS e Receita Federal, comunicado conjunto -- https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+Data: publicacao 23/12/2026 | fato 21/12/2026 (homologacao do acordo no STF). Gravar ate 30/12. A decisao vale ja, mas o Plenario do STF ainda vai referendar: conferir no dia da gravacao.
+
+ROTEIRO 2 -- O aviso de multa do carro da empresa vai ser digital
+"Se a sua empresa tem carro, moto ou furgão no nome dela, a próxima multa pode não chegar pelo correio. A partir de 1º de janeiro de 2027, a lei diz que o aviso de multa passa a ser eletrônico, como regra. Funciona assim: o aviso entra no Sistema de Notificação Eletrônica, do governo, e abre 🟡`o prazo de 30 dias para a empresa dizer quem estava dirigindo`🟡. Se ninguém indicar o motorista, ela recebe uma segunda multa, com o dobro do valor da primeira. Imagine um furgão de entrega multado em janeiro: se ninguém abrir o sistema, o prazo pode passar sem a empresa perceber. 🟡`Escolha uma pessoa para entrar nesse sistema com o acesso da empresa e conferir os avisos toda semana`🟡."
+Duracao: 124 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Lei 14.440/2022, arts. 15 e 24 -- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/L14440.htm ; CTB, art. 257 -- https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; NTC&Logistica -- https://setcesp.org.br/noticias/ntclogistica-alerta-transportadoras-para-mudanca-nas-notificacoes-de-multas-de-transito-em-2027
+Data: publicacao 22/12/2026 (alerta da NTC) | fato: vigencia em 01/01/2027. Gravar ate 31/12.
+
+ROTEIRO 3 -- O plano caro que tira algo do plano comum
+"Criar uma versão mais cara do seu serviço pode irritar quem compra a versão comum. A Disney viu isso com o novo filme dos Vingadores. A cena depois dos créditos, que o fã já se acostumou a ver em qualquer sala, passou só nas salas especiais, de ingresso mais caro. Os fãs reclamaram, e, poucos dias depois da estreia, 🟡`a Disney liberou a cena para todas as salas`🟡. O problema, na minha leitura, é que o ingresso comum perdeu uma coisa que já tinha. Imagine uma academia que cria um plano especial e tira do plano básico a aula que todo mundo já fazia. 🟡`Antes de lançar a versão mais cara, confira se ela traz algo novo ou só tira algo de quem já paga`🟡."
+Duracao: 125 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: NSC Total -- https://www.nsctotal.com.br/entretenimento/depois-de-reclamacao-dos-fas-marvel-libera-cena-pos-creditos-de-vingadores-doutor-destino-para-todas-as-salas ; Omelete -- https://www.omelete.com.br/filmes/vingadores-doutor-destino-disney-confirma-cena-infinity-vision-todos-os-formatos
+Data: publicacao 21 e 22/12/2026 | fato 21/12/2026 (recuo); estreia no Brasil 16/12/2026. Gravar ate 27/12 (gancho envelhece).
+
+ROTEIRO 4 -- Dez dias de licença para quem vai ser pai
+"Se alguém da sua equipe vai ser pai nos próximos meses, você pode precisar de alguém para cobrir a ausência dele. 🟡`A partir de 1º de janeiro de 2027, a licença-paternidade passa a ser de dez dias`🟡 para quem tem carteira assinada. O decreto com as regras saiu em dezembro. Funciona assim: o funcionário se afasta e continua recebendo. Em geral, a empresa paga esses dias e depois recebe o dinheiro de volta da Previdência. E o pai precisa avisar a empresa pelo menos 30 dias antes, com um atestado da data prevista do parto. Imagine uma oficina com três mecânicos: sabendo antes, dá para remarcar serviços. 🟡`Conte para a equipe que esse aviso precisa ser feito com 30 dias de antecedência`🟡."
+Duracao: 122 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Lei 15.371/2026 -- https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm ; Decreto 13.213/2026 -- https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm
+Data: publicacao 23/12/2026 (decreto) | fato: vigencia em 01/01/2027. Gravar ate 31/12.
+
+ROTEIRO 5 -- Entregar no prazo não garante produto na prateleira
+"Você pode entregar tudo no prazo e, mesmo assim, o consumidor chegar na loja e não achar o seu produto. A P&G, dona das fraldas Pampers, percebeu isso. Segundo o Wall Street Journal, ela media se a carga chegava completa e no prazo ao depósito das redes de lojas. Só que a entrega podia estar ótima e o produto faltar na prateleira. Agora ela mede também se o produto está lá na hora da compra. 🟡`A meta é encontrar o produto disponível em 98% das vezes`🟡. Imagine uma fábrica de molhos que entrega no mercado, mas a caixa fica parada no estoque dos fundos. 🟡`Visite os clientes que mais compram de você e confira se o seu produto mais vendido está na prateleira`🟡."
+Duracao: 123 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: PYMNTS, citando o Wall Street Journal -- https://www.pymnts.com/news/retail/2026/procter-gamble-turns-to-tech-to-keep-retailers-stocked/ ; P&G (meta de 98%) -- https://us.pg.com/blogs/product-supply-four-priorities/
+Data: publicacao 22/12/2026 | fato: entrevista de 22/12/2026; meta publicada pela P&G em 05/10/2026
+
+ROTEIRO 6 -- O porquê do erro ajuda mais que a lista de erros
+"Na hora de avaliar um funcionário, uma lista detalhada de erros pode não ajudar muito. Pesquisadores leram avaliações escritas por chefes de uma grande empresa europeia de vendas pela internet e viram como cada pessoa foi no ano seguinte. No elogio, o detalhe apareceu junto com a melhora. 🟡`No erro, o que apareceu junto com a melhora foi a explicação do porquê`🟡. Imagine um vendedor que perdeu três pedidos. A lista diz quais foram os três. A explicação diz: os clientes desistiram porque o orçamento demorou a chegar. Com a explicação, ele sabe o que mudar. 🟡`Na próxima avaliação, escolha o erro mais importante e explique por que ele acontece`🟡."
+Duracao: 110 palavras, ~48 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Great Place To Work, entrevista com o autor -- https://www.greatplacetowork.com/resources/blog/written-performance-feedback-research ; adaptacao do artigo da HBR (36kr) -- https://eu.36kr.com/en/p/4116981005945088
+Data: publicacao 21/12/2026 (GPTW) e 16/12/2026 (HBR) | fato: avaliacoes de um ano para o seguinte (anos nao informados)
+
+ROTEIRO 7 -- A marca parada na gaveta pode mudar de dono
+"Uma marca que você registrou e parou de usar pode acabar nas mãos de outra empresa. A multinacional Mondelez era dona dos chicletes Ping Pong e Ploc, mas não vendia os produtos havia anos. A brasileira ASC Brands pediu o cancelamento desses registros e, em dezembro, 🟡`as duas fecharam um acordo para a ASC assumir as marcas`🟡. Funciona assim: quando uma marca registrada fica mais de cinco anos sem uso, outra empresa interessada pode pedir o cancelamento. Aí o dono precisa provar que usou a marca ou justificar por que parou. Imagine uma confecção que aposentou uma linha de roupas e esqueceu o nome registrado na gaveta. 🟡`Liste as marcas que a sua empresa registrou e veja quais ainda estão em uso`🟡."
+Duracao: 122 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Veja -- https://veja.abril.com.br/economia/asc-fecha-acordo-com-mondelez-para-assumir-marcas-ping-pong-e-ploc/ ; INPI, pedido de caducidade -- https://www.gov.br/pt-br/servicos/solicitar-a-caducidade-de-registro-de-marca
+Data: publicacao 23/12/2026 | fato 18/12/2026 (acordo) e 22/12/2026 (desistencias no INPI)
+
+ROTEIRO 8 -- Um lugar na agenda para quem faltou
+"Quando um cliente falta e não acha outro horário, você pode perder o cliente, e não só aquela consulta. A OrthoDontic, rede de clínicas de ortodontia, orienta as unidades a 🟡`guardar os últimos dias do mês para remarcar quem faltou`🟡. Funciona assim: as consultas normais são marcadas nas primeiras semanas do mês. Se o paciente falta, um sistema de inteligência artificial entra em contato e oferece um novo horário. E o fim do mês já tem vagas guardadas para isso. Segundo a rede, ir todo mês é uma das coisas que mais pesam para o paciente continuar o tratamento. Imagine uma escola de música em que o aluno falta, não consegue repor a aula e desiste. 🟡`Conte quantos clientes faltaram no último mês e guarde horários para remarcar com eles`🟡."
+Duracao: 130 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Mercado&Consumo -- https://mercadoeconsumo.com.br/22/12/2026/servicos/com-350-clinicas-orthodontic-aposta-em-tecnologia-e-cidades-menores-para-sustentar-expansao/
+Data: publicacao 21/12/2026 (URL de 22/12) | fato: pratica atual da rede, relatada pela CEO
+
+ROTEIRO 9 -- Quem fica com o produto que não vendeu
+"Se uma loja não quer testar o seu produto, o medo dela pode ser ficar com ele encalhado. A Vitrola, distribuidora do interior do Rio Grande do Sul, vende livros em farmácias, supermercados e cafeterias. Segundo a empresa, 🟡`já são 5 mil pontos de venda`🟡. Funciona assim: a distribuidora acompanha o que vende em cada lugar. Se um livro fica tempo demais sem vender, ela troca por outro, e a loja não fica com o livro parado. Imagine quem faz velas e quer entrar numa loja de presentes: prometer a troca do que não vender pode ajudar o lojista a aceitar o teste. Isso serve para produto que não estraga. 🟡`Antes de prometer a troca, calcule quanto custa buscar o que não vender`🟡."
+Duracao: 123 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Exame -- https://exame.com/negocios/negocio-escondido-no-interior-do-rs-fatura-r-210-milhoes-vendendo-livros-em-mercados-e-farmacias/
+Data: publicacao 22/12/2026 | fato: pratica atual da empresa, relatada pelo fundador
+
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+nenhum
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 2] "Na sua empresa, quem confere as multas dos carros?" Opções: "Uma pessoa definida" / "Quem abrir a carta" / "Ninguém"
+2. [Pergunta/Participacao, Roteiro 8] "Quando um cliente falta, o que a sua empresa faz para remarcar? Responde aqui que eu leio."
+3. [Virar Historia, Roteiro 3 -> Duplo Eu] Você faz o dono que anuncia o plano especial e o cliente do plano básico que descobre o que perdeu. Fechar com a verificação do roteiro: a versão cara traz algo novo ou só tira algo de quem já paga?
+
+============================================================
+OBSERVACOES DE APURACAO
+- Periodo coberto: 21/12 a 24/12.
+- Totais: encontrados triados 85 pela Etapa 1 (fora da conta) | avaliadas 18 = prontos 9 + pendentes 0 + reservas 6 + descartadas 3. Outras 76 foram descartadas na Etapa 1 e seguem no historico (D1 a D76), fora desta conta.
+- Roteiro 1 (C1): PRONTO, ALERTA. comunicado oficial em texto integral; STF reconferido (homologado, eficacia imediata, referendo pendente). Aliquotas ficaram na apuracao.
+- Roteiro 2 (C2): PRONTO, EXPLICACAO. lei e CTB em texto integral. A multa em dobro ja existia; o que muda e o canal do aviso. A carta segue possivel a pedido; falta a resolucao do Contran que detalha a migracao.
+- Roteiro 3 (C13): PRONTO, EXPLICACAO. NSC Total e Omelete em texto integral confirmam a restricao e o recuo. A bilheteria foi recorde: o texto nao diz que houve perda de venda.
+- Roteiro 4 (C3): PRONTO, EXPLICACAO. lei em texto integral; decreto so em trechos (WebFetch). O caminho do reembolso depende de ato da Receita, nao localizado. Empregado de MEI recebe direto da Previdencia (por isso 'em geral').
+- Roteiro 5 (C9): PRONTO, EXPLICACAO. PYMNTS e P&G em texto integral; WSJ nao aberto, citado por meio do PYMNTS. 98% e meta, nao resultado.
+- Roteiro 6 (C5): PRONTO, EXPLICACAO. associacao, nao causa; uma empresa europeia. Tamanho da amostra diverge entre as fontes (1.718 x 5.000) e ficou fora do texto.
+- Roteiro 7 (C8): PRONTO, EXPLICACAO. Veja e pagina do INPI em texto integral. A transferencia ainda depende de conclusao no INPI; o texto fala em acordo.
+- Roteiro 8 (C15): PRONTO, EXPLICACAO. Mercado&Consumo em texto integral; efeito sobre a permanencia e afirmacao da rede. Sem resultado medido.
+- Roteiro 9 (C7): PRONTO, EXPLICACAO. Exame em texto integral; 5 mil pontos e dado da empresa. Crescimento de 275% fora do texto (inclui album da Copa).
+- Reserva: H&M e Syre (C10) -- roteiro escrito e aprovado pelo leitor; excede o teto de 9 (caso mais distante da PME).
+- Reserva: Oriental Weavers, passar o comando (C12) -- roteiro escrito e aprovado pelo leitor; excede o teto de 9 (caso unico, sem resultado medido; proximo de Buffett, 02/12).
+- Reserva: Nova Era fecha mais cedo no domingo (C4) -- aprovada, sem roteiro; tema 5x2 ja muito usado em dezembro.
+- Reserva: Conserto sobe, eletrodomestico cai (IPCA-15) (C18) -- aprovada, sem roteiro; tese depende de dois numeros.
+- Reserva: Treino de vendas com IA (Cornell) (C6) -- aprovada, sem roteiro; exige varias ressalvas (ligacoes, nao vendas; vantagem perde forca em 5 semanas).
+- Reserva: Mercado Livre e comissao de afiliados (C16) -- aprovada, sem roteiro; comunicado original nao lido, base e relatorio do Itau BBA.
+- Descartadas: McDonald's em 3x -- CNN Brasil/Exame -- teste sem resultado e sem fonte para o custo do parcelamento ao lojista, que e a base da decisao.
+- Descartadas: Lufthansa encolhe a frota de curta distancia -- airliners.de -- uma so origem (Handelsblatt, nao aberto); aplicacao distante e com risco trabalhista no Brasil.
+- Descartadas: Casas Bahia, plano para fornecedores -- NeoFeed -- proposta ja em renegociacao; a decisao do credor depende de varias condicoes que nao cabem em video curto.
+- ATENCAO, roteiros antigos: com o adiamento da reforma para 01/03/2027, o de 27/11 (35 dias para o fim do PIS e da Cofins) ficou com data errada; os de 07/12 sobre Google Ads e regime de caixa do Simples e o de 04/12 sobre credito de estoque precisam de nova conferencia antes de gravar.
+- Pendentes de 21/12 nao reapurados aqui: retencao na nota de servico (perdeu a premissa de janeiro, nao gravar) e Lepper (motivo segue so pela voz do sindicato).
+- Leitor independente: 11 textos testados; 10 sem erro grave na primeira rodada. O Roteiro 8 foi reescrito porque "atende ate o dia 20" podia ser entendido como parar de atender depois do dia 20; passou na segunda rodada com novo leitor.
+- Quantidade: 9 prontos (meta e teto). Busca complementar nao foi necessaria.
+- Historico: publicacao nao confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: decreto 13.213 lido em trechos; WSJ, HBR e o artigo academico das avaliacoes nao abertos no original. Duracoes sao estimativas.
+- Registro completo: apuracao/2026-12-24-apuracao.txt

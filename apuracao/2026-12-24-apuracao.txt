@@ -1,0 +1,189 @@
+APURACAO -- ETAPA 2 -- 2026-12-24 (quinta-feira) -- Manual v4.1
+Rascunho: rascunhos/2026-12-24-rascunho.txt | commit do rascunho: 2860e324e2b0eda9b9d783b488199338f7839fcc
+Periodo coberto: 21/12 a 24/12/2026. Execucao: v1.
+Fontes reabertas em 24/12/2026 por curl (texto integral), salvo indicacao. IDs A# seguem o rascunho, onde estao os registros completos (trechos, limitacoes, dados de pesquisa); novos marcados (E2).
+
+======================================================================
+C1 -- Em janeiro a nota fiscal ja mostra 10,4% de CBS, mas ninguem paga CBS antes de 1o de marco -> ROTEIRO 1 (PRONTO)
+======================================================================
+Fonte: CGIBS e Receita Federal, comunicado conjunto -- https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+Area: tributos e regulacao (com efeito em vendas: preco) | Data: publicacao 23/12/2026 | fato 21/12/2026 (homologacao do acordo no STF). Gravar ate 30/12. A decisao vale ja, mas o Plenario do STF ainda vai referendar: conferir no dia da gravacao.
+Conferido: Trechos conferidos: 'sera em 1o de marco de 2027'; 'deverao ser realizados com indicacao das aliquotas reais da CBS (10,4%) e do IBS (0,1%)'; 'continuara como teste ate 28/02/2027, sem incidencia ou recolhimento'; Simples puro 'nao precisam modificar seus procedimentos'. A6: WebSearch 24/12 (so descoberta) nao achou mudanca apos o destaque do ministro Dino; o proprio comunicado diz 'com eficacia imediata, submetido a referendo do Plenario'. Diferenca em relacao a 27/11: data nova e nota sem cobranca.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas ((i) nao reajustar tabela nem acionar clausula de contrato "a partir do inicio da CBS" em 01/01: rever a data para 01/03; (ii) deixar pronta a resposta de quem atende o cliente que vir 10,4% na nota de janeiro: e teste, n...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem emite nota e ouviu que a reforma foi adiada; (2) a cobranca foi para 01/03/2027, mas a nota mostra os impostos novos ja em janeiro, como teste; (3) a empresa escreve o imposto na nota; ninguem paga esse valor ate 28/02; os impostos atuais seguem; (4) perguntar ao contador antes de 01/01 o que a nota precisa mostrar; (5) nem toda empresa entra: depende do regime de impostos; (6) ALERTA.
+MAPA: 'foi adiada para 1o de marco' -> A1 | 'a partir de 1o de janeiro, muitas empresas precisam mostrar ... so como teste' -> A2, A3 | 'Ate o fim de fevereiro, ninguem paga ... impostos atuais continuam' -> A3, A4 | 'Nem toda empresa' -> A5 | 'Imagine um cliente' -> didatico
+Leitor r1: entendeu. 4a: pediu detalhe de quais empresas -> sugestao.
+Destino: ROTEIRO 1 (PRONTO).
+
+======================================================================
+C2 -- Multa de transito do carro da empresa deixa de chegar por carta em 1o de janeiro; quem nao indica o motorista em 30 dias paga outra multa, do dobro -> ROTEIRO 2 (PRONTO)
+======================================================================
+Fonte: Lei 14.440/2022, arts. 15 e 24 -- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/L14440.htm ; CTB, art. 257 -- https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; NTC&Logistica -- https://setcesp.org.br/noticias/ntclogistica-alerta-transportadoras-para-mudanca-nas-notificacoes-de-multas-de-transito-em-2027
+Area: operacoes | Data: publicacao 22/12/2026 (alerta da NTC) | fato: vigencia em 01/01/2027. Gravar ate 31/12.
+Conferido: Art. 282-A, art. 24 I e CTB 257 par. 7o e 8o relidos em texto integral. Limite: Detran-MS informa que a empresa e considerada notificada 30 dias apos a inclusao no sistema e o envio da mensagem; o texto nao fixa o inicio do prazo. Resolucao do Contran pendente (NTC 22/12; Detran-MS 23/12).
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (antes de 31/12, acessar o SNE com o CNPJ, conferir se todos os veiculos aparecem, nomear quem olha e quando, e manter registro de quem dirigiu cada veiculo em cada dia (sem isso nao da para indicar em 30 dias)....). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) empresa com carro, moto ou furgao no CNPJ; (2) o aviso de multa passa a ser eletronico em 01/01/2027; (3) orgao de transito poe o aviso no SNE -> abre prazo -> empresa indica motorista em 30 dias -> sem indicacao, nova multa de 2x; (4) escolher quem confere o sistema toda semana; (5) como regra (a carta segue possivel a pedido); (6) EXPLICACAO.
+MAPA: 'a lei diz que o aviso ... eletronico, como regra' -> A1, A2, A3 | 'abre o prazo de 30 dias' -> A4 (CTB 257 par. 7o) e NTC 'abre os prazos para indicar o condutor' | 'segunda multa, com o dobro' -> A4 (par. 8o) | 'o prazo pode passar' -> A5, NTC | 'acesso da empresa' -> A6 (NTC: conta gov.br vinculada ao CNPJ) | furgao -> didatico
+Leitor r1: entendeu. 4a: pediu como obter o acesso e o inicio do prazo -> pedido de informacao.
+Destino: ROTEIRO 2 (PRONTO).
+
+======================================================================
+C13 -- Disney tira do ingresso comum a cena final de Vingadores e volta atras em tres dias -> ROTEIRO 3 (PRONTO)
+======================================================================
+Fonte: NSC Total -- https://www.nsctotal.com.br/entretenimento/depois-de-reclamacao-dos-fas-marvel-libera-cena-pos-creditos-de-vingadores-doutor-destino-para-todas-as-salas ; Omelete -- https://www.omelete.com.br/filmes/vingadores-doutor-destino-disney-confirma-cena-infinity-vision-todos-os-formatos
+Area: clientes | Data: publicacao 21 e 22/12/2026 | fato 21/12/2026 (recuo); estreia no Brasil 16/12/2026. Gravar ate 27/12 (gancho envelhece).
+Conferido: (E2) NSC Total, texto integral: 'Novo Vingadores estreou nos cinemas brasileiros 16 de dezembro'; 'reclamaram de precisar pagar mais caro em uma sala Infinity Vision'. (E2) Omelete, texto integral: 'todas as sessoes ... passarao a incluir a cena'. Origem comum: THR/Deadline, com fala nominal do chefe de distribuicao da Disney. A3 (reembolso) nao usado.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (ao criar plano premium, separar 'acrescentar algo novo no caro' de 'tirar do basico o que o cliente ja recebia'. Se for mesmo tirar, avisar ANTES da compra e combinar com o revendedor, que ouvira a reclamacao. Limita: ma...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem vende versao comum e versao cara; (2) a Disney deixou a cena final so nas salas caras e recuou; (3) cena que passava em toda sala -> so na sala cara -> reclamacao -> liberada em todas; (4) conferir se a versao cara acrescenta ou so tira; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'passou so nas salas especiais, de ingresso mais caro' -> A1 | 'Os fas reclamaram' -> A1, NSC | 'poucos dias depois da estreia ... liberou' -> A2, NSC (estreia no Brasil 16/12; recuo noticiado em 21-22/12) | 'na minha leitura' -> interpretacao anunciada | academia -> didatico
+Leitor r1: entendeu.
+Destino: ROTEIRO 3 (PRONTO).
+
+======================================================================
+C3 -- Licenca-paternidade de 10 dias comeca em 1o de janeiro: saiu o decreto. A empresa paga e pede reembolso; o funcionario avisa 30 dias antes -> ROTEIRO 4 (PRONTO)
+======================================================================
+Fonte: Lei 15.371/2026 -- https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm ; Decreto 13.213/2026 -- https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm
+Area: pessoas | Data: publicacao 23/12/2026 (decreto) | fato: vigencia em 01/01/2027. Gravar ate 31/12.
+Conferido: Lei relida em texto integral (arts. 3o, 4o, 11, 73-D). Decreto por WebFetch: art. 103-E par. unico, art. 255, art. 103-M I, art. 4o. A4 (estabilidade) e parto antecipado ficaram fora do texto. Nao se compara com o prazo anterior. Diferenca em relacao a 10/12 (descartada): decreto publicado em 23/12.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (perguntar agora quem sera pai no 1o trimestre, pedir o aviso com atestado e montar cobertura de 10 dias por funcao; conferir com a folha como o reembolso entra. Variavel: tamanho da equipe, banco de horas....). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem tem funcionario que vai ser pai; (2) a licenca-paternidade passa a dez dias em 01/01/2027; (3) pai se afasta e recebe -> empresa paga -> Previdencia reembolsa; pai avisa 30 dias antes; (4) avisar a equipe do prazo de 30 dias; (5) em geral (empregado de MEI recebe direto da Previdencia); (6) EXPLICACAO.
+MAPA: 'dez dias' -> A1 | 'decreto ... saiu em dezembro' -> A2 | 'a empresa paga ... recebe de volta' -> A2, A5, art. 73-D | 'avisar 30 dias antes, com atestado' -> A3 (art. 3o) | oficina -> didatico
+Leitor r1: entendeu. 4a: pediu detalhe de 'em geral' -> pedido de informacao.
+Destino: ROTEIRO 4 (PRONTO).
+
+======================================================================
+C9 -- P&G: entregar no prazo nao garantia produto na prateleira, e o indicador mudou -> ROTEIRO 5 (PRONTO)
+======================================================================
+Fonte: PYMNTS, citando o Wall Street Journal -- https://www.pymnts.com/news/retail/2026/procter-gamble-turns-to-tech-to-keep-retailers-stocked/ ; P&G (meta de 98%) -- https://us.pg.com/blogs/product-supply-four-priorities/
+Area: vendas (com operacoes) | Data: publicacao 22/12/2026 | fato: entrevista de 22/12/2026; meta publicada pela P&G em 05/10/2026
+Conferido: PYMNTS e P&G relidos em texto integral. WSJ nao aberto: apuracao propria do WSJ com o executivo, via reproducao; a meta esta na fonte original.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (quem vende por revenda, mercado ou marketplace: pegar os 5 clientes que mais compram e conferir (foto do promotor, ligacao, estoque do anuncio) se o item mais vendido esta exposto, antes de culpar preco ou demanda. Dentr...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) fabricante ou distribuidor que vende por meio de lojas; (2) a P&G viu que entregar no prazo nao garantia produto na prateleira; (3) carga -> deposito do varejista -> pode nao chegar a prateleira; a empresa passou a medir a prateleira; (4) visitar os principais clientes e conferir o item mais vendido; (5) nenhuma (98% dito como meta); (6) EXPLICACAO.
+MAPA: 'media se a carga chegava completa e no prazo ao deposito' -> A1 e PYMNTS ('on-time, in-full delivery') | 'entrega podia estar otima e faltar' -> A1 | 'mede tambem se o produto esta la' -> A2 | '98%' -> A2, A3 | fabrica de molhos -> didatico
+Leitor r1: entendeu. 4a: '98% de que' -> pedido de informacao.
+Destino: ROTEIRO 5 (PRONTO).
+
+======================================================================
+C5 -- Avaliacao de fim de ano: detalhar o que foi bem ajuda; lista detalhada de erros atrapalha -- no erro, o que funciona e explicar o porque -> ROTEIRO 6 (PRONTO)
+======================================================================
+Fonte: Great Place To Work, entrevista com o autor -- https://www.greatplacetowork.com/resources/blog/written-performance-feedback-research ; adaptacao do artigo da HBR (36kr) -- https://eu.36kr.com/en/p/4116981005945088
+Area: pessoas | Data: publicacao 21/12/2026 (GPTW) e 16/12/2026 (HBR) | fato: avaliacoes de um ano para o seguinte (anos nao informados)
+Conferido: GPTW e 36kr relidos em texto integral. Analise por software ('leram' e simplificacao). Pesquisa: Lampe (ESSEC) e outros; financiamento e periodo nao informados; uma empresa; observacional com controles, sem causa. Divergencia de amostra aberta e fora do texto. 'lista ... pode nao ajudar muito' -> GPTW: 'A laundry list of errors and mistakes did not correlate to improved performance'.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (reescrever a avaliacao: exemplos concretos nos acertos; nos erros, um ou dois temas com o porque ('foi barrado porque quem executa so viu o plano na aprovacao')...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) chefe que vai avaliar funcionario; (2) estudo com avaliacoes escritas de uma empresa europeia de e-commerce; (3) chefe escreve -> pesquisadores comparam com o ano seguinte; elogio detalhado e erro explicado aparecem junto com melhora; (4) escolher o erro mais importante e explicar o porque; (5) associacao: 'apareceu junto com'; (6) EXPLICACAO.
+MAPA: 'leram avaliacoes ... grande empresa europeia de vendas pela internet ... ano seguinte' -> A3, 36kr | 'No elogio, o detalhe apareceu junto com a melhora' -> A1 | 'No erro ... explicacao do porque' -> A2 | vendedor -> didatico
+Leitor r1: entendeu, inclusive que e associacao.
+Destino: ROTEIRO 6 (PRONTO).
+
+======================================================================
+C8 -- Mondelez cede Ping Pong e Ploc: 11 anos sem vender custaram as marcas -> ROTEIRO 7 (PRONTO)
+======================================================================
+Fonte: Veja -- https://veja.abril.com.br/economia/asc-fecha-acordo-com-mondelez-para-assumir-marcas-ping-pong-e-ploc/ ; INPI, pedido de caducidade -- https://www.gov.br/pt-br/servicos/solicitar-a-caducidade-de-registro-de-marca
+Area: estrategia | Data: publicacao 23/12/2026 | fato 18/12/2026 (acordo) e 22/12/2026 (desistencias no INPI)
+Conferido: Veja 23/12, Veja 10/04 e pagina do INPI relidas em texto integral. A5: transferencia pendente no INPI, registrada aqui e nas observacoes.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (decidir quais marcas registradas e paradas manter: voltar a vender (e guardar notas fiscais, embalagens e anuncios datados como prova de uso) ou abrir mao. Serve tambem para quem comprou empresa, trocou de nome ou aposen...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) dono de marca registrada fora de uso; (2) Mondelez e ASC fecharam acordo sobre Ping Pong e Ploc; (3) mais de cinco anos sem uso -> interessado pede cancelamento -> dono prova uso ou justifica; (4) listar as marcas registradas e ver quais estao em uso; (5) justificativa valida afasta a perda; (6) EXPLICACAO.
+MAPA: 'nao vendia os produtos havia anos' -> A2 | 'pediu o cancelamento' -> Veja 23/12 | 'fecharam um acordo para a ASC assumir' -> A1 | 'mais de cinco anos sem uso ... provar ou justificar' -> A3 (INPI) e art. 143 LPI (lido pela Etapa 1) | confeccao -> didatico
+Leitor r1: entendeu. 4a: forma juridica do acordo -> pedido de informacao.
+Destino: ROTEIRO 7 (PRONTO).
+
+======================================================================
+C15 -- OrthoDontic (350 clinicas): agenda fechada ate o dia 20 e ultimos dias do mes reservados para remarcar quem faltou; IA chama o faltoso -> ROTEIRO 8 (PRONTO)
+======================================================================
+Fonte: Mercado&Consumo -- https://mercadoeconsumo.com.br/22/12/2026/servicos/com-350-clinicas-orthodontic-aposta-em-tecnologia-e-cidades-menores-para-sustentar-expansao/
+Area: clientes (retencao) e operacoes | Data: publicacao 21/12/2026 (URL de 22/12) | fato: pratica atual da rede, relatada pela CEO
+Conferido: Mercado&Consumo relido em texto integral. Fonte interessada; sem resultado medido.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (em negocio recorrente, reservar capacidade fixa no fim do mes para quem faltou, em vez de encaixar onde der; limites: ociosidade se poucos faltarem, tamanho da equipe...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) servico recorrente com cliente que falta; (2) a OrthoDontic guarda o fim do mes para remarcar faltas; (3) consultas normais nas primeiras semanas -> IA chama quem faltou -> vagas guardadas no fim do mes; (4) contar as faltas do ultimo mes e guardar horarios; (5) nenhuma (efeito atribuido a rede); (6) EXPLICACAO.
+MAPA: 'guardar os ultimos dias' -> A1 | 'primeiras semanas' -> A1 (ate o dia 20) | 'IA entra em contato' -> A2 | 'ir todo mes' -> A1 ('um dos fatores que mais influenciam a permanencia') | escola de musica -> didatico
+Leitor r1: explicou certo, mas 'atende os pacientes ate o dia 20' 'pode ser lido como a clinica so atende ate o dia 20, o que me faria cortar atendimento' -> ERRO GRAVE (d). Data cortada; roteiro reescrito a partir da ficha. r2 (novo subagente): entendeu; 4a pediu quantas vagas guardar -> pedido de informacao. Sem erro grave.
+Destino: ROTEIRO 8 (PRONTO).
+
+======================================================================
+C7 -- Vitrola vende livro no balcao da farmacia: 5 mil pontos, e o que nao gira em 120 dias e trocado -> ROTEIRO 9 (PRONTO)
+======================================================================
+Fonte: Exame -- https://exame.com/negocios/negocio-escondido-no-interior-do-rs-fatura-r-210-milhoes-vendendo-livros-em-mercados-e-farmacias/
+Area: vendas (canal) | Data: publicacao 22/12/2026 | fato: pratica atual da empresa, relatada pelo fundador
+Conferido: Exame relida em texto integral (--compressed). PublishNews 2025 confirma troca (90 dias a epoca) e expositor cedido. Previsao de receita fora do texto.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (para entrar em ponto de venda que nunca vendeu seu produto, assumir o risco do encalhe com prazo definido de troca; limites: produto que nao estraga, margem que pague a logistica reversa...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem quer por o produto numa loja que nunca vendeu; (2) a Vitrola vende livros em farmacias e supermercados e troca o que nao vende; (3) distribuidora acompanha -> livro parado sai -> outro entra; (4) calcular o custo de buscar o que nao vender antes de prometer a troca; (5) serve para produto que nao estraga; (6) EXPLICACAO.
+MAPA: 'farmacias, supermercados e cafeterias'; '5 mil pontos' -> A1 | 'tempo demais sem vender, ela troca' -> A2 (120 dias) | velas -> didatico | 'pode ajudar' -> hipotese do exemplo
+Leitor r1: entendeu. 4a: quanto tempo -> pedido de informacao.
+Destino: ROTEIRO 9 (PRONTO).
+
+======================================================================
+C10 -- H&M cancela contrato de US$ 600 mi: dois tercos dos pedidos da fornecedora vinham de um cliente que tambem era socio -> RESERVA (roteiro escrito)
+======================================================================
+Fonte: FashionUnited -- https://fashionunited.com/news/business/h-m-group-exits-syre-and-scraps-600-million-dollar-recycled-polyester-deal/2026122276436 ; ESG Today -- https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/
+Area: vendas (risco de cliente grande) | Data: ver rascunho
+Conferido: FashionUnited e ESG Today relidos em texto integral.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (antes de investir (maquina, galpao, equipe) contando com um contrato longo, refazer a conta sem o maior cliente e negociar aviso previo longo, compra minima ou pagamento do investimento dedicado se ele sair. Limita: PME ...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem vai investir contando com um cliente grande; (2) H&M e Syre encerraram o acordo; (3) -; (4) refazer a conta sem o maior cliente; (5) nenhuma; (6) EXPLICACAO.
+MAPA: todas as frases -> A1 a A4; confeccao -> didatico
+Leitor r1: entendeu.
+Destino: RESERVA (roteiro escrito).
+
+Texto guardado (121 palavras): "Um contrato longo com um cliente grande pode acabar antes do que você planejou. A Syre, empresa que recicla tecido, tinha um acordo de vários anos para vender poliéster reciclado à rede de moda H&M, que também era sócia dela. Em dezembro, as duas confirmaram o fim do acordo, e a H&M decidiu vender a sua parte. 🟡`Só a H&M era cerca de dois terços das vendas que a Syre tinha em contrato`🟡. A Syre diz que segue com outros clientes e investidores. Imagine uma confecção que compra máquinas contando com os pedidos de uma única rede de lojas. Se a rede sai, as parcelas das máquinas continuam. 🟡`Antes de investir por causa de um cliente, refaça a conta sem ele`🟡."
+Motivo: roteiro escrito e aprovado pelo leitor; excede o teto de 9 (caso mais distante da PME)
+
+======================================================================
+C12 -- Passou o comando, mas todo mundo ainda procura o dono: caso Oriental Weavers (Harvard, 22/12) -> RESERVA (roteiro escrito)
+======================================================================
+Fonte: HBR Cold Call (transcricao) -- https://hbr.org/podcast/2026/12/how-a-family-business-passed-the-torch-to-its-first-non-family-ceo
+Area: estrategia (sucessao) e pessoas | Data: ver rascunho
+Conferido: Transcricao da HBR relida em texto integral.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: relevancia e aplicacao aprovadas (teste de uma semana para quem ja nomeou gerente: contar quantas decisoes ainda chegam ao dono e devolver todas ao responsavel, com copia so depois; limites: gestor sem alcada ou sem informacao...). Repeticao: conferida no historico; sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) dono que ja nomeou gerente; (2) na crise a equipe procurou a antiga chefe; (3) -; (4) encaminhar ao gerente; (5) nenhuma; (6) EXPLICACAO.
+MAPA: todas as frases -> A1, A2; gerente -> didatico
+Leitor r1: entendeu.
+Destino: RESERVA (roteiro escrito).
+
+Texto guardado (125 palavras): "Você já colocou alguém para comandar, mas a equipe ainda corre para você? Aconteceu na Oriental Weavers, fabricante de tapetes do Egito, controlada por uma família. A filha do fundador passou o comando para um executivo de fora. 🟡`Cerca de um ano depois, numa crise, todo mundo procurou por ela, e não por ele`🟡. Quem conta é uma professora de Harvard que estudou a empresa e estava lá no dia. Segundo a professora, a antiga chefe respondia os e-mails antes de todos, mesmo quando o assunto era de outra pessoa. Imagine um gerente novo que vai decidir um desconto, e o dono responde primeiro: a equipe aprende a pular o gerente. 🟡`Quando chegar até você um assunto que é do gerente, encaminhe para ele decidir`🟡."
+Motivo: roteiro escrito e aprovado pelo leitor; excede o teto de 9 (caso unico, sem resultado medido; proximo de Buffett, 02/12)
+
+======================================================================
+RESERVAS SEM ROTEIRO (4)
+======================================================================
+C4 Nova Era fecha mais cedo no domingo -- Exame -- https://exame.com/negocios/rede-com-31-supermercados-e-6-mil-funcionarios-vai-fechar-mais-cedo-ate-aos-domingos-com-fim-da-6x1/ -- aprovada, sem roteiro; tema 5x2 ja muito usado em dezembro.
+C18 Conserto sobe, eletrodomestico cai (IPCA-15) -- IBGE/SIDRA tabela 7062 -- https://apisidra.ibge.gov.br/values/t/7062/n1/all/v/355,356,1120/p/202612/c315/7169 -- aprovada, sem roteiro; tese depende de dois numeros.
+C6 Treino de vendas com IA (Cornell) -- Manzoor, Sun, Peng e Kadiyali -- https://emaadmanzoor.com/salestraining.pdf -- aprovada, sem roteiro; exige varias ressalvas (ligacoes, nao vendas; vantagem perde forca em 5 semanas).
+C16 Mercado Livre e comissao de afiliados -- InfoMoney -- https://www.infomoney.com.br/mercados/mercado-livre-meli34-corta-comissao-de-afiliados-e-pode-economizar-us-113-mi/ -- aprovada, sem roteiro; comunicado original nao lido, base e relatorio do Itau BBA.
+Fontes de C4, C6, C16 e C18 relidas em texto integral ou base de dados; numeros do rascunho conferem.
+
+======================================================================
+DESCARTADAS (3)
+======================================================================
+C11 McDonald's em 3x -- CNN Brasil/Exame -- teste sem resultado e sem fonte para o custo do parcelamento ao lojista, que e a base da decisao.
+C14 Lufthansa encolhe a frota de curta distancia -- airliners.de -- uma so origem (Handelsblatt, nao aberto); aplicacao distante e com risco trabalhista no Brasil.
+C17 Casas Bahia, plano para fornecedores -- NeoFeed -- proposta ja em renegociacao; a decisao do credor depende de varias condicoes que nao cabem em video curto.
+
+======================================================================
+HISTORICO DE STATUS
+======================================================================
+Aprovadas: C1 (R1), C2 (R2), C13 (R3), C3 (R4), C9 (R5), C5 (R6), C8 (R7), C15 (R8), C7 (R9) | Reservas: C10, C12, C4, C18, C6, C16 | Descartadas: C11, C14, C17 | Pendentes: nenhuma.
+
+======================================================================
+LEITOR INDEPENDENTE
+======================================================================
+Rodada 1: 1 subagente (modelo menor), 11 titulos e textos, sem fontes: 10 sem erro grave, 1 com erro grave (C15). Rodada 2: novo subagente, so C15 reescrito: sem erro grave.
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao feita: 9 prontos.
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Triados pela Etapa 1: 85 (fora da conta). Avaliadas pela Etapa 2: 18 = prontos 9 + pendentes 0 + reservas 6 + descartadas 3. tsv: 18 linhas C1-C18 (9 aprovada, 6 candidata, 3 descartada). As 76 linhas D sao descartes da Etapa 1.
