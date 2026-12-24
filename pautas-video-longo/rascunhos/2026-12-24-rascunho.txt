@@ -1,0 +1,92 @@
+RASCUNHO -- RADAR DE REPERCUSSAO -- 2026-12-24
+Periodo coberto: 21/12/2026 a 24/12/2026 (desde a execucao anterior, inclusive)
+Checagem de repeticao (saidas/ ultimos 10 dias): 14/12 fim da escala 6x1, 17/12 Raizen e 21/12 Casas Bahia -- todos fora. Reforma tributaria foi pauta pela ultima vez em 04/12 (20 dias atras, fora da janela) -> elegivel; naquela data o STF ainda nao tinha decidido, agora ha fato novo.
+
+----------------------------------------------------------------------
+
+CANDIDATO 1 -- Reforma tributaria adiada a 10 dias da largada: cobranca passa de 1o de janeiro para 1o de marco de 2027 (e o STF ainda vai confirmar)
+Fato: Em 21/12/2026 o ministro Dias Toffoli (STF) homologou acordo entre Uniao, Comite Gestor do IBS e confederacoes (CNA, CNC, CNT, CNI e CNS) que adia o inicio da cobranca da CBS, das novas aliquotas do IBS e do Imposto Seletivo de 01/01/2027 para 01/03/2027, data descrita como "excepcional e improrrogavel". Ate 28/02/2027 seguem PIS/Cofins, IPI e IOF-Seguros como hoje. Tres dias antes (18/12) o plenario tinha mantido janeiro por 7 a 3. Na noite de 21/12 um pedido de destaque tirou o referendo do plenario virtual e o levou ao plenario fisico, SEM DATA; a homologacao continua valendo ate la. Em 23/12 (18h10) Receita e CGIBS publicaram comunicado conjunto com as regras praticas:
+ - empresas obrigadas ao destaque informam na nota, a partir de 01/01/2027, CBS de 10,4% e IBS de 0,1%, apenas como teste, sem recolhimento, ate 28/02/2027;
+ - Simples Nacional "puro": sem obrigacao de destaque ate 28/02/2027;
+ - sem responsabilizacao por erro de destaque ate 28/02/2027, desde que cumpridos os requisitos do Programa de Conformidade.
+Despreparo (pesquisa apresentada pelas confederacoes, ate 17/12): 43% das empresas fora do Simples ainda nao destacavam a CBS em todos os documentos; entre as do Simples, a ausencia de destaque chegava a 83,8% dos documentos. Custo estimado do adiamento para a Uniao: ate R$ 11,3 bi em 2027 (Broadcast).
+Data do fato: 21/12/2026 (homologacao) -- desdobramento: 23/12/2026 (comunicado Receita/CGIBS)
+Fonte: Advocacia-Geral da Uniao -- https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1
+Fontes de apoio:
+ - CGIBS/Receita (comunicado de 23/12) -- https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+ - Agencia Brasil -- https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco
+ - Congresso em Foco (destaque; homologacao segue valendo) -- https://www.congressoemfoco.com.br/noticia/132712/dino-leva-adiamento-da-reforma-tributaria-ao-plenario-fisico-do-stf
+ - Jornal de Brasilia (dados de despreparo e custo) -- https://jornaldebrasilia.com.br/noticias/politica-e-poder/toffolli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-1o-de-marco/
+Score de Repercussao:
+- Frescor: 5/5 (21 a 23/12; comunicado pratico saiu ontem)
+- Relevancia do protagonista: 3/5 (tema conhecido por todos, mas sem marca protagonista)
+- Gravidade: 5/5 (mudanca do maior cronograma tributario do pais a 10 dias da entrada)
+- Polemica adjacente: 5/5
+- Volume de cobertura: 5/5 (Agencia Brasil, InfoMoney, CNN Brasil, Gazeta do Povo, Migalhas, entre outros)
+- Clareza do angulo: 3/5 (causa -> efeito e simples, mas ha uma pendencia juridica que precisa ser dita em uma frase)
+- Identificacao com audiencia: 5/5 (preco, contrato, nota fiscal, sistema e caixa de toda empresa)
+TOTAL: 31/35
+Status: VENCEDOR DO DIA
+GUARDRAIL POLITICO: o fator 'Polemica adjacente' pesa (5/5). O briefing da Etapa 2 NAO deve comentar disputa entre ministros do STF, governo, Congresso ou partidos, nem opinar se a reforma ou o adiamento sao bons ou ruins. Dizer apenas "a decisao vale hoje e ainda sera confirmada pelo plenario, sem data". Angulo: gestao -- o que o dono faz com dois meses a mais.
+Angulo sugerido: prazo adiado nao e trabalho adiado. Causa: sistemas e regras nao ficaram prontos a tempo. Efeito: janeiro e fevereiro viram ensaio com nota real, sem cobranca. Licao: usar o ensaio para revisar preco, contrato e caixa, em vez de esperar a vespera de novo.
+Obs. para a Etapa 2: (1) reconferir se o STF marcou ou concluiu o julgamento; nao tratar 1o de marco como definitivo sem a ressalva, embora o comunicado use "definitivo e improrrogavel"; (2) separar Simples de nao optante, porque a obrigacao de destaque e diferente; (3) os percentuais de 43% e 83,8% vem das confederacoes que assinaram o acordo -- atribuir.
+
+----------------------------------------------------------------------
+
+CANDIDATO 2 -- Previa da inflacao acelera para 0,67% em dezembro e chega a 5,08% em 12 meses
+Fato: IPCA-15 de dezembro (IBGE, 23/12/2026): 0,67%, ante 0,22% em novembro; 5,08% em 12 meses, acima do teto da meta (4,5%). Alimentacao e bebidas subiram 1,34% (tomate 16,52%, cebola 15,76%, batata 11,81%, carnes 2,47%); passagens aereas 12,47%; energia eletrica 1,39%. Selic em 13,75%.
+Data do fato: 23/12/2026
+Fonte: InfoMoney (dados do IBGE) -- https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5 (veio em linha com o esperado)
+- Polemica adjacente: 4/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 4/5 (custo sobe, repasse trava)
+TOTAL: 28/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+CANDIDATO 3 -- Natal quase parado: CNC projeta R$ 103,7 bi em vendas, alta real de so 0,4%
+Fato: A CNC projeta R$ 103,7 bi em vendas de Natal (R$ 103,3 bi em 2025), alta real de 0,4%, citando juros altos e endividamento. Itens mais comprados no Natal devem custar 7,1% mais. Temporarios: 103,3 mil vagas, com efetivacao prevista de 3,2%, a menor em sete anos.
+Data do fato: em discussao no periodo (materias de 22/12/2026); a data exata da divulgacao pela CNC NAO foi confirmada e pode ser anterior ao periodo
+Fonte: Central do Varejo (dados da CNC) -- https://centraldovarejo.com.br/natal-2026-e-as-projecoes-de-vendas-do-varejo-brasileiro/
+Score de Repercussao:
+- Frescor: 4/5 (semana do Natal, mas e projecao, nao resultado)
+- Relevancia do protagonista: 3/5
+- Gravidade: 2/5
+- Polemica adjacente: 4/5
+- Volume de cobertura: 5/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5
+TOTAL: 27/35
+Status: runner-up (fica mais forte na proxima execucao, se sair o resultado real das vendas)
+
+----------------------------------------------------------------------
+
+CANDIDATO 4 -- Diarios Associados (Estado de Minas, Correio Braziliense, Radio Tupi) pedem recuperacao judicial
+Fato: A Justica de Minas Gerais concedeu protecao de 180 dias contra execucoes, em decisao divulgada em 18/12/2026. Divida declarada noticiada: R$ 313,5 milhoes. O grupo atribui a crise a migracao de audiencia e publicidade para o digital.
+Data do fato: 18/12/2026 (repercussao ate 22/12) -- anterior ao inicio do periodo
+Fonte: Correio Braziliense (veiculo do proprio grupo) -- https://www.correiobraziliense.com.br/economia/2026/12/7557175-justica-autoriza-recuperacao-judicial-dos-diarios-associados.html
+Fonte de apoio (valor da divida): Diario do Centro do Mundo -- https://www.diariodocentrodomundo.com.br/diarios-associados-pede-recuperacao-judicial-divida/
+Atencao: as fontes divergem -- umas dizem que a RJ foi "autorizada", outras que so houve tutela de urgencia, com constatacao previa pendente. Conferir antes de usar.
+Score de Repercussao:
+- Frescor: 3/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 4/5
+- Polemica adjacente: 3/5
+- Volume de cobertura: 3/5
+- Clareza do angulo: 5/5 (a receita principal mudou de lugar e o custo ficou)
+- Identificacao com audiencia: 4/5
+TOTAL: 25/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+Outros checados e descartados:
+- Casas Bahia apresenta o plano de RJ (21/12; divida de R$ 15,5 bi, debentures conversiveis e troca de credito por acoes) -- INELEGIVEL, vencedor de 21/12. Exame -- https://exame.com/invest/mercados/casas-bahia-plano-recuperacao-judicial-credores-acoes/
+- Equipe economica do futuro ministro da Fazenda -- noticia essencialmente politica e a indicacao e de 26/11.
+- Notificacao do DPDC a marketplaces por anuncios irregulares (22/12) -- so um veiculo encontrado, fato nao confirmado em fonte original.
