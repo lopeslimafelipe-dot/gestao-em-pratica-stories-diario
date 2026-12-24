@@ -1,0 +1,76 @@
+PAUTA -- 2026-12-24 (periodo coberto: 21/12 a 24/12)
+Assunto: Reforma tributaria adiada a 10 dias da largada: a cobranca passa de 1o de janeiro para 1o de marco de 2027 -- o que o dono de empresa faz com dois meses a mais
+Data do fato: 21/12/2026 (homologacao do acordo no STF) | Situacao em 2026-12-24: adiamento EM VIGOR, mas ainda sujeito a confirmacao pelo plenario do STF, sem data marcada. Desdobramento: em 23/12 a Receita Federal e o Comite Gestor do IBS publicaram comunicado conjunto com as regras praticas de janeiro e fevereiro. Nao foi encontrada noticia de julgamento marcado ou concluido ate a manha de 24/12. RECONFERIR ANTES DE GRAVAR.
+Score final: 31/35 (Frescor 5, Relevancia do protagonista 3, Gravidade 5, Polemica adjacente 5, Volume de cobertura 5, Clareza do angulo 3, Identificacao com audiencia 5)
+
+Fato central verificado: Em 21/12/2026 o STF homologou, por decisao do relator, um acordo entre a Uniao, o Comite Gestor do IBS e confederacoes empresariais (CNA, CNC, CNT, CNI e CNS). O inicio da cobranca da CBS, das novas aliquotas do IBS e do Imposto Seletivo passou de 01/01/2027 para 01/03/2027, data descrita como "excepcional e improrrogavel". A decisao tem eficacia imediata e sera submetida ao plenario (AGU -- https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1).
+O que vale na pratica, segundo o comunicado de 23/12 (CGIBS/Receita -- https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria):
+- Ate 28/02/2027 seguem PIS/Cofins, IPI e IOF-Seguros, com as mesmas regras e obrigacoes de hoje. ICMS e ISS tambem seguem normalmente.
+- O destaque na nota NAO foi adiado: quem esta obrigado continua destacando, conforme o cronograma de documentos fiscais. A partir de 01/01/2027 a nota leva as aliquotas reais, CBS de 10,4% e IBS de 0,1% (com eventuais redutores), so como teste, sem recolhimento, ate 28/02/2027.
+- Simples Nacional "puro" (que nao optou pelo regime regular de CBS/IBS): sem obrigacao de destacar CBS e IBS ate 28/02/2027.
+- Erro de destaque nao gera responsabilizacao ate 28/02/2027, DESDE QUE a empresa cumpra os requisitos do Programa de Conformidade, em especial o aumento continuo de notas com destaque correto.
+- Quem ja estava pronto para janeiro tambem deve esperar 01/03/2027: o adiamento vale para todos.
+
+Cadeia causal (o que levou a isso):
+1. A data era conhecida, mas a regra detalhada demorou: segundo a decisao, parte importante das providencias so foi adotada em dezembro, a poucos dias da largada, com instabilidades e mudancas em especificacoes tecnicas, leiautes e sistemas de documentos fiscais (Jornal de Brasilia).
+2. Do outro lado, muita empresa chegou ao fim do ano sem estar pronta: levantamento das confederacoes aponta que, ate 17/12, 43% das empresas fora do Simples ainda nao destacavam a CBS em todos os documentos.
+3. Sistema incompleto dos dois lados = risco de travar a operacao: nota com dado fora da regra de validacao pode ser rejeitada, e nota rejeitada interrompe o faturamento (Central do Varejo).
+4. O acordo troca a largada com cobranca por um ensaio: janeiro e fevereiro ficam para testes, ajuste de sistemas, normas complementares e adaptacao das empresas.
+5. Efeito colateral para a gestao: o alivio pode virar acomodacao. Se a empresa parar agora, chega a 1o de marco com o mesmo problema que tinha em dezembro.
+-> Espinha dorsal do video: regra saiu tarde + empresa nao se preparou -> risco de travar o faturamento -> prazo novo -> quem usa o ensaio chega pronto, quem relaxa repete a correria.
+(Os passos 1 a 4 vem das fontes; o passo 5 e leitura editorial de gestao, nao dado.)
+
+Por que esta repercutindo: Gravidade maxima (mudanca no calendario do novo sistema de impostos a 10 dias da entrada), Frescor maximo (decisao de 21/12, regras praticas de 23/12), cobertura ampla e Identificacao total com a audiencia: mexe com preco, contrato, nota, sistema e caixa. O tema tambem encosta em debate institucional (Polemica adjacente 5/5) -- isso explica parte do barulho, mas fica FORA do video.
+
+Angulo de gestao sugerido: "Prazo adiado nao e trabalho adiado." O que foi adiado foi a cobranca; a preparacao continua. Janeiro e fevereiro sao um ensaio com nota real e sem recolhimento dos novos tributos. O que fazer com ele:
+(1) Sistema: perguntar ao fornecedor do ERP o que ja foi entregue e o que tem data; revisar cadastro de produtos e servicos; emitir, conferir e corrigir.
+(2) Preco: simular a margem por produto ou servico antes de marco, nao depois.
+(3) Contrato e fornecedor: ver o que o contrato diz sobre mudanca de imposto e quais fornecedores geram credito.
+(4) Caixa: em muitas empresas, o dinheiro do imposto fica no caixa entre a venda e o recolhimento e acaba virando capital de giro. Calcular quanto a operacao depende disso.
+(5) Responsavel e data: uma pessoa dona do projeto e uma meta interna antes de 1o de marco (sugestao editorial: meados de fevereiro).
+Pergunta pro publico: "Se a cobranca comecasse amanha, sua empresa conseguiria emitir a nota certa e saberia dizer qual e a sua margem?"
+
+Dados de apoio:
+- 43% das empresas fora do Simples nao destacavam a CBS em todos os documentos ate 17/12; entre as do Simples, faltava destaque em 83,8% dos documentos. Levantamento apresentado pelas confederacoes que assinaram o acordo (Jornal de Brasilia -- https://jornaldebrasilia.com.br/noticias/politica-e-poder/toffolli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-1o-de-marco/)
+- Pesquisa Grant Thornton/ANEFAC, 115 empresas, abril a junho de 2026: 14% se consideram muito preparadas; 24% tem ERP e tecnologia fiscal plenamente prontos; 63% tem lacunas relevantes; 81% esperam impacto relevante ou moderado no caixa com o split payment; 71% preveem mexer na precificacao; so 19% concluiram o mapeamento de fornecedores e creditos (BPMoney -- https://bpmoney.com.br/noticias/reforma-tributaria-so-14-das-empresas-estao-preparadas-aponta-pesquisa/ ; Central do Varejo -- https://centraldovarejo.com.br/reforma-tributaria-2027-so-24-tem-sistemas-prontos/)
+- Levantamento da Qive, 337,3 mil CNPJs do Lucro Real e Presumido, 1o semestre de 2026: 40,71% nao atingiram adesao completa no preenchimento de IBS/CBS; nas notas de servicos, 71,65% estavam fora do padrao, contra 14,58% nas de mercadorias. Dado antigo e nao representativo de todas as empresas do pais (Gazeta Mercantil -- https://gazetamercantil.com/reforma-tributaria-empresas-notas-fiscais-ibs-cbs)
+- Ambientes de teste da Receita: o PILOTO segue aberto (com pausa breve na virada do ano); o BETA reabre em 04/01/2027 e fecha de novo em meados de fevereiro. A janela util de teste no BETA e menor que dois meses (comunicado CGIBS/Receita)
+- Credito de PIS/Cofins apurado em janeiro e fevereiro podera ser usado no calculo da CBS devida a partir de marco; a Receita ainda vai ajustar a norma (comunicado CGIBS/Receita)
+- Simples: o prazo para cancelar a opcao pelo Simples 2027 ou pelo regime regular de IBS/CBS do 1o semestre terminou em 20/12/2026 (Receita Federal -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro). Nao foi encontrada informacao de reabertura por causa do adiamento.
+
+Ressalva/limite:
+- GUARDRAIL POLITICO (Polemica adjacente 5/5): NAO comentar votos ou divergencia entre ministros, governo, Congresso ou partidos; NAO opinar se a reforma ou o adiamento sao bons ou ruins; nao entrar no custo do adiamento para o governo. Basta uma frase neutra: "a decisao esta valendo e ainda sera confirmada pelo plenario do STF, sem data marcada".
+- 1o de marco nao e 100% garantido: o comunicado diz "definitivo e improrrogavel", mas o plenario pode confirmar, modificar ou rejeitar a decisao. As sessoes ordinarias voltam em 1o/02/2027; uma sessao extraordinaria antes disso nao esta descartada (Barbieri Advogados -- https://www.barbieriadvogados.com/adiamento-reforma-tributaria-stf-marco-2027/).
+- NAO dizer "a reforma foi adiada, nao precisa fazer nada": a cobranca mudou, o destaque para quem esta obrigado continua.
+- Separar SEMPRE Simples "puro" de nao optante. Os 83,8% do Simples nao provam desleixo: esse grupo nao tem obrigacao de destaque ate 28/02/2027. Para o hook, prefira os 43%.
+- A ausencia de penalidade e condicionada ao Programa de Conformidade. Nao dizer "pode errar a vontade".
+- Atribuir os 43% e 83,8% as confederacoes (parte interessada no adiamento). A pesquisa Grant Thornton/ANEFAC tem amostra pequena (115): dizer "numa pesquisa com 115 empresas".
+- Split payment (separacao do imposto na hora do pagamento): NAO afirmar que comeca em 1o de marco. O comunicado diz so que ele ainda nao estara totalmente disponivel, e as fontes divergem sobre as datas. Tratar como efeito futuro no caixa.
+- As fontes divergem sobre a possibilidade de novos pedidos de adiamento apos a homologacao; nao citar esse ponto.
+- Cada caso depende do regime e do tipo de documento: orientar a confirmar com o contador. O video nao e consultoria tributaria.
+- O tema ja foi pauta em 04/12: posicionar como desdobramento com fato novo.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "A dez dias da largada, a cobranca dos novos impostos foi adiada em dois meses. E essa pode ser a pior noticia pra empresa que nao se preparou."
+- Contexto/causa raiz: a cobranca saiu de 1o de janeiro para 1o de marco de 2027. Parte das regras e sistemas so ficou definida em dezembro e, segundo as confederacoes empresariais, 43% das empresas fora do Simples ainda nao destacavam o novo imposto em todas as notas. Uma frase de ressalva: a decisao esta valendo e ainda sera confirmada pelo plenario.
+- Desenvolvimento da cadeia causal (o espaco extra do formato longo): cadastro errado -> nota rejeitada -> faturamento parado -> caixa apertado. O que muda e o que nao muda: cobranca so em marco; nota com destaque continua para quem esta obrigado; Simples puro sem destaque ate o fim de fevereiro. Virar para "janeiro e fevereiro sao o ensaio geral".
+- Licao de gestao (a virada): "Prazo adiado nao e trabalho adiado." Sistema, preco, contrato, caixa -- com um responsavel e uma data interna antes de marco.
+- Fechamento + CTA: "Se a cobranca comecasse amanha, sua empresa emitiria a nota certa? Comenta aqui o que ainda falta e segue o Entre Gestores."
+(Se o video for gravado depois de 1o de janeiro, trocar "a dez dias da largada" por "a dez dias da data original". Se for depois de o plenario julgar, atualizar a ressalva.)
+
+Fonte(s) abertas no fact-check:
+- AGU -- https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1
+- CGIBS/Receita Federal (comunicado de 23/12) -- https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+- Receita Federal (cronograma dos documentos fiscais) -- https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+- Receita Federal (prazo do Simples) -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro
+- Agencia Brasil (plenario fisico, sem data; adiamento segue em vigor) -- https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico
+- Jornal de Brasilia -- https://jornaldebrasilia.com.br/noticias/politica-e-poder/toffolli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-1o-de-marco/
+- Barbieri Advogados -- https://www.barbieriadvogados.com/adiamento-reforma-tributaria-stf-marco-2027/
+- BPMoney -- https://bpmoney.com.br/noticias/reforma-tributaria-so-14-das-empresas-estao-preparadas-aponta-pesquisa/
+- Central do Varejo -- https://centraldovarejo.com.br/reforma-tributaria-2027-so-24-tem-sistemas-prontos/
+- Gazeta Mercantil (dados da Qive) -- https://gazetamercantil.com/reforma-tributaria-empresas-notas-fiscais-ibs-cbs
+
+Runners-up (registro/transparencia):
+- Previa da inflacao (IPCA-15) acelera para 0,67% em dezembro e chega a 5,08% em 12 meses -- 28/35
+- Natal quase parado: CNC projeta R$ 103,7 bi em vendas, alta real de so 0,4% -- 27/35
+- Diarios Associados pedem recuperacao judicial -- 25/35
