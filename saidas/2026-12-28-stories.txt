@@ -1,0 +1,94 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- O salário mínimo por hora
+"Se você paga alguém por hora, o valor que você usa pode ficar abaixo do mínimo em janeiro. O governo publicou o salário mínimo de 2027. Todo mundo olha o valor do mês, mas o decreto também traz o valor da hora. 🟡`A partir de 1º de janeiro, a hora do salário mínimo passa a ser de R$ 8,30`🟡. Isso interessa a quem tem funcionário registrado que recebe pelas horas trabalhadas. Nem toda empresa vai usar esse número: algumas categorias e alguns estados têm um piso maior. Imagine um restaurante que chama um garçom registrado só nos fins de semana e paga pelas horas dele. 🟡`Antes de fechar a folha de janeiro, pergunte ao seu contador qual é o valor mínimo da hora para a sua equipe`🟡."
+Duracao: 127 palavras, ~55 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Decreto 13.219/2026 -- https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372
+Data: publicacao 23/12/2026 | fato: vigencia em 01/01/2027. Gravar ate 31/12.
+
+ROTEIRO 2 -- A carteira de motorista vencida na sua empresa
+"Alguém que dirige pela sua empresa pode estar com a carteira de motorista vencida sem ninguém perceber. Em 2026, o governo deu um tempo extra para uma parte dos motoristas renovar. Pela contagem dos dias, 🟡`esse tempo extra termina em 8 de janeiro de 2027`🟡. Mas nem todo mundo ganhou esse prazo: depende da data em que a carteira venceu. Quem ficou de fora pode já estar irregular. Dirigir assim pode dar multa para o motorista e também para quem deixou essa pessoa dirigir. E o carro fica parado até chegar alguém habilitado. Imagine um furgão parado na rua com a mercadoria do cliente dentro. 🟡`Peça uma foto da carteira de todos que dirigem pela empresa e, se alguma estiver vencida, confirme com o Detran se a pessoa ainda pode dirigir`🟡."
+Duracao: 131 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Contran, Deliberacao 279/2026 -- https://www.in.gov.br/web/dou/-/deliberacao-contran-n-279-de-9-de-setembro-de-2026-730790561 ; Resolucao 1.033/2026 -- https://www.in.gov.br/web/dou/-/resolucao-contran-n-1.033-de-22-de-outubro-de-2026-740829938 ; CTB, arts. 162 e 164 -- https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; A Critica (contagem ate 08/01) -- https://acritica.net/automoveis/cnh-prorrogada-prazo-8-janeiro-multa-detran-ms/
+Data: publicacao 09/09/2026 (deliberacao) e 17/12/2026 (A Critica) | fato: prazo termina em 08/01/2027. Gravar ate 05/01.
+
+ROTEIRO 3 -- A transportadora que parou com a mercadoria dentro
+"Se só uma transportadora entrega as suas vendas, um problema dela pode virar um problema seu com o cliente. Em dezembro, a canadense UniUni, que entregava compras feitas pela internet, parou de funcionar nos Estados Unidos. 🟡`Mais de um milhão de encomendas ficaram presas`🟡, segundo o site FreightWaves, especializado em transporte. Funciona assim: a loja vende, entrega o pacote à transportadora, e ela leva até o cliente. Quando ela parou, muitas lojas tiveram que mandar o pedido de novo, pagando outro frete, ou devolver o dinheiro. Imagine uma loja de roupas com cem pedidos dentro de um galpão que fechou. Ter outra transportadora já cadastrada permite mandar os próximos pedidos por ela. 🟡`Veja se você tem uma segunda transportadora pronta para usar`🟡."
+Duracao: 122 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: FreightWaves -- https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse ; The Globe and Mail -- https://www.theglobeandmail.com/canada/article-delivery-uniuni-leaves-packages-stranded-holiday-rush-receivership/
+Data: publicacao 26 e 27/12/2026 | fato 16/12/2026 (parada nos EUA) e 23/12/2026 (Canada)
+
+ROTEIRO 4 -- O estoque antigo e o preço novo
+"Se o fornecedor aumentou o preço e você continua vendendo pelo preço antigo, pode faltar dinheiro para comprar de novo. Você pode estar esperando o estoque velho acabar para só então mexer no preço. Num estudo divulgado em dezembro, com empresas dos Estados Unidos, 🟡`esperar foi a resposta mais comum`🟡 de quem tem estoque. O estudo mostra o que as empresas fazem. O risco de esperar é uma conta minha. Imagine uma loja que vende uma panela pelo preço antigo. Na hora de comprar outra igual, o fornecedor cobra mais caro, e quase todo o dinheiro da venda vai embora nessa compra. 🟡`Antes de decidir esperar, pegue um produto que subiu e veja quanto sobra da venda depois de comprar outro igual`🟡."
+Duracao: 122 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Gutmann e Sangani, 'Pricing Off Accounting Costs' -- https://kunalsangani.com/files/fifo_pricing_live.pdf (registro no NBER: https://www.nber.org/papers/w36188)
+Data: publicacao 28/12/2026 | fato: pesquisa de novembro/2026
+
+ROTEIRO 5 -- O dinheiro da sua venda no caixa de outro
+"Se você vende dentro da loja de outra empresa, o dinheiro da sua venda pode ficar parado no caixa dela. É a queixa de 29 empresas contra o BHV, uma loja de departamentos famosa de Paris, que em dezembro 🟡`anunciou que ia fechar de vez`🟡. Funciona assim: as marcas vendiam em espaços dentro da loja. O cliente pagava no caixa do BHV, que ficava com uma comissão e repassava o resto. Segundo as empresas, o repasse parou, mas as vendas continuaram. O grupo que era dono da loja diz que a acusação não tem fundamento. Imagine quem deixa bijuterias para vender num salão de beleza. 🟡`Peça a quem vende o seu produto a lista do que já foi vendido e some o que ainda não chegou na sua conta`🟡."
+Duracao: 129 palavras, ~56 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: AFP via Fortuneo -- https://bourse.fortuneo.fr/actualites/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-9875704 ; AFP via FashionUnited -- https://fashionunited.fr/actualite/retail/bhv-une-trentaine-de-societes-portent-plainte-pour-abus-de-confiance/2026121543856
+Data: publicacao 15 e 24/12/2026 | fato 15/12/2026 (queixa) e 24/12/2026 (anuncio do fechamento). Conferir antes de gravar se sair decisao; o tribunal decide em 11/01/2027.
+
+ROTEIRO 6 -- Quando o produto da moda enche de concorrente
+"O produto que fez a sua empresa crescer pode perder força quando todo mundo começa a vender igual. Aconteceu com a BerryBites, uma empresa brasileira que vendia frutas congeladas cobertas de chocolate. Apareceram muitas marcas parecidas, e o consumidor cansou. A empresa passou a fazer outras sobremesas congeladas e também a fabricar doces para outras marcas venderem com o nome delas. Hoje, 🟡`o produto que era o principal representa só 10% do negócio`🟡, segundo o site Pipeline. Imagine uma confeitaria famosa por um doce da moda: a mesma cozinha pode fazer tortas para os restaurantes do bairro. 🟡`Pense no seu produto mais copiado e escolha uma outra coisa que a sua equipe e as suas máquinas já conseguem fazer`🟡."
+Duracao: 119 palavras, ~52 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Pipeline Valor -- https://pipelinevalor.globo.com/negocios/noticia/berrybites-esquece-a-franui-e-abre-fabrica-de-outras-sobremesas-geladas.ghtml
+Data: publicacao 28/12/2026 | fato: mudanca iniciada em julho/2026; fabrica nova aberta agora (dia nao informado)
+
+ROTEIRO 7 -- A regra para fechar uma loja
+"Uma loja ou um produto que só dá prejuízo pode continuar aí porque ninguém marcou a hora de decidir. A Leitura, rede de livrarias, tem uma regra para isso. O presidente contou ao site Pipeline que a meta é 🟡`fechar uma loja por ano`🟡: a que dá mais prejuízo, ou a que está no vermelho há dois anos. E a rede continua crescendo, porque abre mais lojas do que fecha. Imagine uma padaria com um segundo ponto que perde dinheiro desde que abriu. Com uma regra combinada antes, a conversa sobre fechar já tem data. Antes de fechar, some também o custo de sair, como a multa do aluguel e as demissões. 🟡`Escreva por quanto tempo você aceita prejuízo antes de sentar para decidir`🟡."
+Duracao: 124 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Pipeline Valor -- https://pipelinevalor.globo.com/negocios/noticia/tao-importante-quanto-abrir-loja-e-fechar-diz-ceo-da-leitura.ghtml
+Data: publicacao 23/12/2026 | fato: regra atual da rede, relatada pelo presidente
+
+ROTEIRO 8 -- Quanto tempo cada cliente ocupa o lugar
+"Se a sua casa lota e tem fila, aumentar o espaço pode não ser a única saída. O Standing Sushi, restaurante de São Paulo, colocou parte dos clientes para comer em pé, no balcão. Segundo o dono, foi uma decisão de negócio: 🟡`na mesa, o cliente fica cerca de 20% mais tempo do que no balcão`🟡. Funciona assim: quando um cliente termina mais cedo, o lugar fica livre para o próximo, e a casa consegue atender mais gente na mesma noite. Imagine uma barbearia com três cadeiras cheias no sábado, em que o cliente já atendido continua sentado esperando para pagar. 🟡`No seu dia mais cheio, marque quanto tempo cada cliente ocupa o lugar e veja em que parte ele só está esperando`🟡."
+Duracao: 123 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Bloomberg Linea -- https://www.bloomberglinea.com.br/estilo-de-vida/a-economia-de-comer-em-pe-como-o-standing-sushi-tirou-cadeiras-e-mira-faturar-r-1-mi-por-mes/
+Data: publicacao 27/12/2026 | fato: pratica atual da casa, relatada pelo socio
+
+ROTEIRO 9 -- O empréstimo que desconta todo dia
+"Um dinheiro que cai na conta em minutos pode começar a sair dela já no dia seguinte. Foi o que contou o dono de uma rede de três pizzarias da Flórida, nos Estados Unidos, que pediu ajuda da Justiça para renegociar as dívidas e continuar aberta. Ele recebeu dinheiro adiantado por conta das vendas futuras. Em troca, o pagamento era descontado da conta da empresa. Segundo ele, 🟡`saíam cerca de 1.500 dólares por dia`🟡, e isso foi parte do problema. Imagine uma lanchonete que vende bem no sábado e quase nada na segunda: se o desconto for um valor fixo, ele sai igual nos dois dias. 🟡`Antes de aceitar um desconto diário, veja se a sua pior semana de vendas consegue pagar`🟡."
+Duracao: 122 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Fox Business -- https://foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders ; American Bazaar -- https://americanbazaaronline.com/2026/12/25/florida-pizza-chain-blames-lenders-as-it-files-for-bankruptcy-495431/
+Data: publicacao 24 e 25/12/2026 | fato 20/12/2026
+
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+nenhum
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 3] "Se a sua transportadora parasse agora, você teria outra pronta?" Opções: "Sim, já cadastrada" / "Teria que procurar"
+2. [Pergunta/Participacao, Roteiro 4] "Quando o fornecedor aumenta, você sobe o preço na hora ou espera o estoque acabar? Responde aqui que eu leio."
+3. [Virar Historia, Roteiro 7 -> Duplo Eu] Você faz o dono que diz "mais uns meses e melhora" e o sócio que pergunta há quantos meses ele diz isso. Fechar com a verificação do roteiro: por quanto tempo você aceita prejuízo antes de sentar para decidir?
+
+============================================================
+OBSERVACOES DE APURACAO
+- Periodo coberto: 24/12 a 28/12.
+- Totais: encontrados triados 477 pela Etapa 1 (fora da conta) | avaliadas 17 = prontos 9 + pendentes 0 + reservas 5 + descartadas 3. Outras 90 foram descartadas na Etapa 1 e seguem no historico (D1 a D90), fora desta conta.
+- Roteiro 1 (C2): PRONTO, ALERTA. decreto em texto integral. A alta por hora e o segundo degrau de dezembro/2027 ficaram na apuracao.
+- Roteiro 2 (C1): PRONTO, ALERTA. atos do Contran em texto integral e CTB por WebFetch. O ato da 30 dias depois de 09/12; 08/01 e a contagem desses dias, nao uma data escrita. So vale para carteira vencida entre 05/06 e 08/12/2026.
+- Roteiro 3 (C3): PRONTO, EXPLICACAO. duas reportagens com apuracao propria em texto integral. O numero de encomendas e estimativa. Ter segunda transportadora e recomendacao nossa, nao da fonte.
+- Roteiro 4 (C6): PRONTO, EXPLICACAO. estudo em texto integral; EUA, 211 empresas nesta pergunta, 30% esperariam (24% subiriam logo). O estudo nao mede prejuizo: o texto anuncia a conta como nossa.
+- Roteiro 5 (C7): PRONTO, EXPLICACAO. AFP em texto integral por dois sites. Acusacao em andamento e contestada: texto atribui as empresas e traz o outro lado. Fechamento tratado como anunciado; nao achei confirmacao posterior.
+- Roteiro 6 (C5): PRONTO, EXPLICACAO. entrevista em texto integral, fonte unica. O proprio fundador diz que o produto original segue forte; 10% e do negocio dele.
+- Roteiro 7 (C4): PRONTO, EXPLICACAO. entrevista em texto integral. Publicada em 23/12, um dia antes do periodo: entra como caso, pela ligacao com o planejamento de 2027.
+- Roteiro 8 (C8): PRONTO, EXPLICACAO. entrevista em texto integral, fonte unica. 16 dos 48 lugares sao em pe; tempo de mesa e estimativa do socio.
+- Roteiro 9 (C11): PRONTO, EXPLICACAO. registro judicial relatado pela Fox em texto integral; o desconto diario e versao so do dono, dita ao TheStreet (nao aberto). O caso americano nao e igual a antecipacao no Brasil.
+- Reserva: Rota do fretado igual ha 20 anos (BUSUP) (C9) -- roteiro escrito e aprovado pelo leitor na segunda rodada; excede o teto de 9 (caso antigo, contado por quem vende o servico).
+- Reserva: Alugar do concorrente (Grupo Pleno) (C13) -- roteiro escrito e aprovado pelo leitor; excede o teto de 9 (fato do inicio dos anos 2000).
+- Reserva: Troca programada x parada de surpresa (Novelis) (C10) -- aprovada, sem roteiro; muito perto de 'A maquina que avisa antes de parar' (17/12) e circula desde 07/12.
+- Reserva: Dreame e o dinheiro das novas frentes (C12) -- aprovada, sem roteiro; caso distante da PME, com duas causas misturadas e muita fonte anonima.
+- Reserva: Buffet infantil fecha e devolve o dinheiro (C14) -- aprovada, sem roteiro; mesma ideia do BHV (dinheiro de outro no caixa); devolucao so declarada pela empresa e tema sensivel.
+- Descartadas: Brasal: cliente que ainda nao pediu no mes -- Valor -- mesma decisao de 07/12 (cliente que parou de comprar) e de 24/12 (OrthoDontic); so o primeiro paragrafo acessivel.
+- Descartadas: LG HelloVision corta reunioes pela metade -- Maeil Business -- so anuncio, sem resultado e sem explicar como as decisoes seriam passadas; aplicacao generica.
+- Descartadas: Indicacao de parceiro rende mais que anuncio -- Exame -- coluna de opiniao, sem fato novo; dado de venda de software, em parte estrangeiro e de fornecedor.
+- ATENCAO, roteiros antigos (achados da Etapa 1, nao reabertos aqui): (a) 24/12 'aviso de multa digital': a data segue 01/01/2027, mas a resolucao do Contran que explica a mudanca ainda nao tinha saido. (b) 21/12 'retencao na nota de servico': nao gravar. (c) 17/12 'o novo imposto sai antes do que parece' e a parte de imposto de 07/12 'anuncio do Google': o calendario de janeiro mudou para 01/03/2027. (d) 04/12 'estoque de 31 de dezembro' e 07/12 'venda a prazo na guia de dezembro': nenhum ato encontrado mudou a data de 31/12; confirmar com o contador antes de gravar.
+- Leitor independente: 11 textos na primeira rodada; 7 passaram sem mudanca. A rota da BUSUP foi reescrita por erro grave (o leitor nao soube dizer quem paga e quem usa). Os roteiros 2, 4 e 5 foram reescritos ou ajustados por risco de acao errada (achar que todos tem o prazo; copiar a espera; 'vendido por outros'). Os 4 passaram na segunda rodada, com novo leitor.
+- Quantidade: 9 prontos (meta e teto). Busca complementar nao foi necessaria.
+- Historico: publicacao nao confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: indicadores que saem em 28, 29 e 30/12 (Focus, credito, emprego) nao foram cobertos. TheStreet nao aberto. Roteiros 5, 6, 7 e 8 dependem de uma so origem cada. Duracoes sao estimativas.
+- Registro completo: apuracao/2026-12-28-apuracao.txt

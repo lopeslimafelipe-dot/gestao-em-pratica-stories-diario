@@ -1,0 +1,197 @@
+APURACAO -- ETAPA 2 -- 2026-12-28 (segunda-feira) -- Manual v4.1
+Rascunho: rascunhos/2026-12-28-rascunho.txt | commit do rascunho: c99932d3c55138be1b0a3b64a2511887adb24934
+Periodo coberto: 24/12 a 28/12/2026. Execucao: v1.
+Fontes reabertas em 28/12/2026. IDs A# seguem o rascunho, onde estao os registros completos (trechos, limitacoes, dados de pesquisa). As afirmacoes acessorias do rascunho nao usadas nos textos nao foram reconferidas.
+
+======================================================================
+C2 -- Salario minimo de 2027: o mes sobe 7,5%, mas a hora sobe 12,6% sobre o valor oficial de 2026 (e sobe de novo em 16/12/2027) -> ROTEIRO 1 (PRONTO)
+======================================================================
+Fonte: Decreto 13.219/2026 -- https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372
+Area: pessoas (com caixa) | Data: publicacao 23/12/2026 | fato: vigencia em 01/01/2027. Gravar ate 31/12.
+Conferido: Decreto 13.219, art. 1o, par. 2o, I: 'R$ 8,30 (...) a partir de 1o de janeiro de 2027, considerado o divisor 210'; Decreto 13.173, art. 5o (divisor mais favoravel prevalece). Ambos por curl, texto integral. A3 (R$ 7,37 em 2026) nao reaberta e nao usada. Diferenca em relacao a 02/12 (pendente): valor oficial da hora publicado em 23/12.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem paga funcionario registrado por hora; (2) saiu o minimo de 2027, com valor da hora; (3) horas trabalhadas x valor da hora, nunca abaixo do minimo; (4) perguntar ao contador o minimo da hora da equipe; (5) ha pisos maiores em categorias e estados; (6) ALERTA.
+MAPA: 'publicou o salario minimo de 2027' -> A1 | 'R$ 8,30' -> A2 | 'algumas categorias e alguns estados tem piso maior' -> limitacao registrada no rascunho (conhecimento geral de piso; Decreto 13.173 art. 5o par. unico preserva regra mais favoravel) | garcom -> didatico
+Leitor r1: entendeu. 4a: pedidos de informacao -> sugestao.
+Destino: ROTEIRO 1 (PRONTO).
+
+======================================================================
+C1 -- CNH do motorista da empresa: a prorrogacao acabou e a tolerancia termina em 8 de janeiro -> ROTEIRO 2 (PRONTO)
+======================================================================
+Fonte: Contran, Deliberacao 279/2026 -- https://www.in.gov.br/web/dou/-/deliberacao-contran-n-279-de-9-de-setembro-de-2026-730790561 ; Resolucao 1.033/2026 -- https://www.in.gov.br/web/dou/-/resolucao-contran-n-1.033-de-22-de-outubro-de-2026-740829938 ; CTB, arts. 162 e 164 -- https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; A Critica (contagem ate 08/01) -- https://acritica.net/automoveis/cnh-prorrogada-prazo-8-janeiro-multa-detran-ms/
+Area: operacoes (com pessoas) | Data: publicacao 09/09/2026 (deliberacao) e 17/12/2026 (A Critica) | fato: prazo termina em 08/01/2027. Gravar ate 05/01.
+Conferido: Deliberacao 279, art. 2o: 'fica prorrogada ate 9 de dezembro de 2026'; par. 1o: 'disporao de trinta dias para renovacao' (curl, texto integral). Resolucao 1.033 aprova. CTB 162 V: 'vencida ha mais de 30 (trinta) dias', 'retencao do veiculo ate a apresentacao de condutor habilitado'; art. 164: 'Permitir que pessoa nas condicoes referidas nos incisos do art. 162 tome posse do veiculo' (WebFetch). A Critica 17/12: 'so ate 8 de janeiro de 2027, pela contagem de 30 dias'. Busca de 28/12 nao achou nova prorrogacao (so descoberta).
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) empresa com gente dirigindo; (2) o prazo extra de renovacao acaba em 08/01/2027; (3) carteira vencida -> multa para quem dirige e quem deixou -> carro retido; (4) pedir foto da carteira e, se vencida, confirmar com o Detran; (5) nem todos tem o prazo: depende da data de vencimento; (6) ALERTA.
+MAPA: 'tempo extra para uma parte dos motoristas' -> A1 | '8 de janeiro' -> A2, A4 | 'depende da data' -> A1 | 'pode ja estar irregular' -> A5 | 'multa para o motorista e para quem deixou' -> A5, A6 | 'carro fica parado' -> A5 | furgao -> didatico
+Leitor r1: entendeu, mas apontou risco de achar que todos tem ate 08/01; a versao mandava renovar as vencidas ate a data, o que podia liberar quem ja estava irregular -> reescrito da ficha. r2: entendeu, acao correta; pediu datas de corte -> sugestao (formato alerta nao lista condicoes).
+Destino: ROTEIRO 2 (PRONTO).
+
+Texto da rodada 1 (substituido): Quem dirige pela sua empresa pode estar com a habilitação vencida, e o prazo extra do governo está acabando. Muitas carteiras que venceram entre junho e dezembro de 2026 ganharam um tempo a mais para renovar. Pela contagem, 🟡`esse tempo termina em 8 de janeiro de 2027`🟡. Nem todo motorista tem esse prazo: depende do dia em que a carteira venceu. Depois disso, quem dirigir com ela vencida pode levar multa, e quem deixou essa pessoa dirigir também. O carro fica parado até chegar alguém habilitado. Imagine um entregador parado na rua com a mercadoria do cliente dentro do furgão. 🟡`Peça uma foto da habilitação de todos que dirigem pela empresa, confira o vencimento e mande renovar as vencidas antes de 8 de janeiro`🟡.
+
+======================================================================
+C3 -- Transportadora barata quebra na semana do Natal e prende 1 milhao de encomendas: o lojista paga o frete duas vezes -> ROTEIRO 3 (PRONTO)
+======================================================================
+Fonte: FreightWaves -- https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse ; The Globe and Mail -- https://www.theglobeandmail.com/canada/article-delivery-uniuni-leaves-packages-stranded-holiday-rush-receivership/
+Area: operacoes (com clientes) | Data: publicacao 26 e 27/12/2026 | fato 16/12/2026 (parada nos EUA) e 23/12/2026 (Canada)
+Conferido: FreightWaves: 'stranding more than 1 million shipments'; 'redelivering orders a second time using expensive express services or offering refunds'. Globe and Mail: 'Industry estimates suggest up to a million shipments were potentially affected'. Curl, texto integral.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) loja que entrega por uma so transportadora; (2) a UniUni parou nos EUA em dezembro; (3) loja -> pacote -> transportadora -> cliente; parou -> loja reenvia pagando de novo ou devolve o dinheiro; (4) ver se ha segunda transportadora pronta; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'parou de funcionar nos Estados Unidos' -> A1 | 'mais de um milhao' -> A2 (atribuido) | 'mandar de novo ou devolver' -> A3 | galpao -> didatico | segunda transportadora -> recomendacao nossa
+Leitor r1: entendeu. 4a: 'cadastrada' -> sugestao. Divergencia 'mais de 1 milhao' x 'ate 1 milhao': mesma ordem de grandeza; usado o texto da FreightWaves com atribuicao.
+Destino: ROTEIRO 3 (PRONTO).
+
+======================================================================
+C6 -- 'So aumento quando acabar o estoque velho': estudo mostra que muita empresa define preco pelo custo que ja pagou -> ROTEIRO 4 (PRONTO)
+======================================================================
+Fonte: Gutmann e Sangani, 'Pricing Off Accounting Costs' -- https://kunalsangani.com/files/fifo_pricing_live.pdf (registro no NBER: https://www.nber.org/papers/w36188)
+Area: vendas (preco), com caixa | Data: publicacao 28/12/2026 | fato: pesquisa de novembro/2026
+Conferido: PDF do autor (17/12/2026), Figura 4c: 'Wait until selling higher-cost goods 30%', 'Promptly 24%', 'At next price review 23%' (N = 211, empresas com estoque nos ultimos 12 meses; pergunta sobre alta de tarifa com tres meses de estoque). Autores: Northwestern e Columbia; perguntas na pesquisa mensal do Fed de Atlanta; financiamento nao declarado no trecho lido. Comportamento declarado; nao permite falar em causa nem prejuizo.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem segura o preco ate acabar o estoque velho; (2) estudo nos EUA: esperar foi a resposta mais comum; (3) vende pelo preco antigo -> dinheiro entra -> reposicao mais cara leva quase tudo; (4) conta de quanto sobra depois de repor um item; (5) o risco e leitura nossa, nao do estudo; (6) EXPLICACAO.
+MAPA: 'esperar foi a resposta mais comum de quem tem estoque' -> A2 | 'O estudo mostra o que as empresas fazem' -> limitacao | 'uma conta minha' -> interpretacao anunciada | panela -> didatico
+Leitor r1: entendeu; risco de copiar a espera por ser comum -> reescrito com o risco na abertura. r2: entendeu, acao correta; pediu numeros -> sugestao.
+Destino: ROTEIRO 4 (PRONTO).
+
+Texto da rodada 1 (substituido): Quando o fornecedor aumenta o preço, você pode estar segurando o seu até acabar o estoque antigo. Num estudo divulgado em dezembro, pesquisadores perguntaram a empresas dos Estados Unidos o que elas fariam se o custo subisse e ainda houvesse mercadoria antiga no estoque. 🟡`A resposta mais comum foi esperar e só subir o preço quando começasse a vender a mercadoria mais cara`🟡. O cuidado, na minha leitura, é com o dinheiro da reposição. Imagine uma loja que vende uma panela pelo preço antigo. Na hora de comprar outra, o fornecedor cobra mais, e quase todo o dinheiro da venda pode ir embora nessa compra. 🟡`Pegue um produto que subiu no fornecedor e veja quanto sobra da venda depois de comprar outro igual`🟡.
+
+======================================================================
+C7 -- BHV fecha em Paris e o detalhe que interessa ao lojista: o dinheiro da venda das marcas passava pelo caixa da loja -> ROTEIRO 5 (PRONTO)
+======================================================================
+Fonte: AFP via Fortuneo -- https://bourse.fortuneo.fr/actualites/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-9875704 ; AFP via FashionUnited -- https://fashionunited.fr/actualite/retail/bhv-une-trentaine-de-societes-portent-plainte-pour-abus-de-confiance/2026121543856
+Area: caixa (com vendas: canal) | Data: publicacao 15 e 24/12/2026 | fato 15/12/2026 (queixa) e 24/12/2026 (anuncio do fechamento). Conferir antes de gravar se sair decisao; o tribunal decide em 11/01/2027.
+Conferido: AFP/FashionUnited: 'l'enseigne encaissant les paiements avant de les leur reverser, moyennant une commission'; 'a compter de 2024 (...) ont cesse de reverser'; entorno da SGM: 'totalement infondee juridiquement'; 29 empresas mais a federacao. AFP/Fortuneo: 'fermeront definitivement leurs portes dimanche'. Curl, texto integral. Fechamento atribuido na fonte a varias causas: o texto nao liga uma coisa a outra.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem vende dentro da loja de outro; (2) 29 empresas acusam o BHV de nao repassar; (3) cliente -> caixa da loja -> comissao fica -> resto vai para a marca; (4) pedir a lista do vendido e somar o que falta receber; (5) acusacao contestada; (6) EXPLICACAO.
+MAPA: 'queixa de 29 empresas' -> A3 | 'anunciou que ia fechar' -> A1 | 'pagava no caixa ... comissao ... repassava' -> A2 | 'o repasse parou' -> A3 (atribuido) | 'nao tem fundamento' -> A4 | bijuterias -> didatico
+Leitor r1: entendeu; 'vendido por outros' tinha segunda leitura -> frase final trocada. r2: entendeu, acao correta.
+Destino: ROTEIRO 5 (PRONTO).
+
+Texto da rodada 1 (substituido): Se você vende dentro da loja de outra empresa, o dinheiro da sua venda pode ficar parado no caixa dela. É a queixa de 29 empresas contra o BHV, uma loja de departamentos famosa de Paris, que em dezembro 🟡`anunciou que ia fechar de vez`🟡. Funciona assim: as marcas vendiam em espaços dentro da loja. O cliente pagava no caixa do BHV, que ficava com uma comissão e repassava o resto. Segundo as empresas, o repasse parou, mas as vendas continuaram. O grupo que era dono da loja diz que a acusação não tem fundamento. Imagine quem deixa bijuterias para vender num salão de beleza. 🟡`Some quanto já foi vendido por outros e ainda não chegou na sua conta`🟡.
+
+======================================================================
+C5 -- BerryBites: o produto da moda saturou, virou 10% do negocio, e a empresa passou a fabricar outras sobremesas, inclusive para outras marcas -> ROTEIRO 6 (PRONTO)
+======================================================================
+Fonte: Pipeline Valor -- https://pipelinevalor.globo.com/negocios/noticia/berrybites-esquece-a-franui-e-abre-fabrica-de-outras-sobremesas-geladas.ghtml
+Area: estrategia (com vendas) | Data: publicacao 28/12/2026 | fato: mudanca iniciada em julho/2026; fabrica nova aberta agora (dia nao informado)
+Conferido: Pipeline: 'A categoria original acabou saturada, tanto por novas marcas quanto pela fadiga do consumidor'; 'o que era carro-chefe passou a 10% do negocio'; 'producao de sobremesas congeladas para outras marcas'. Curl, texto integral. Divergencia de volume de producao aberta: numeros de producao fora do texto.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem depende de um produto copiado; (2) a BerryBites trocou o foco; (3) mesma empresa -> outras sobremesas e doces para outras marcas; (4) escolher outra coisa que a equipe e as maquinas ja fazem; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'muitas marcas parecidas, e o consumidor cansou' -> A1 | 'outras sobremesas ... para outras marcas' -> A3 | '10% do negocio' -> A1 | confeitaria -> didatico
+Leitor r1: entendeu. 4a: queria saber se deu certo -> informacao extra, sugestao.
+Destino: ROTEIRO 6 (PRONTO).
+
+======================================================================
+C4 -- Leitura: a livraria que cresceu tem meta de fechar uma loja por ano -> ROTEIRO 7 (PRONTO)
+======================================================================
+Fonte: Pipeline Valor -- https://pipelinevalor.globo.com/negocios/noticia/tao-importante-quanto-abrir-loja-e-fechar-diz-ceo-da-leitura.ghtml
+Area: estrategia | Data: publicacao 23/12/2026 | fato: regra atual da rede, relatada pelo presidente
+Conferido: Pipeline: 'tem como meta encerrar uma loja por ano - a mais deficitaria ou que esteja deficitaria ha dois anos - mantendo-se liquido em aberturas'. Curl, texto integral. Fora do periodo por um dia: ligacao atual = planejamento de 2027. Caso permanente respeitado: custo de saida no texto.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) dono com loja ou produto no vermelho; (2) a Leitura tem meta de fechar uma loja por ano; (3) regra escolhe a loja -> decisao tem data -> rede segue abrindo mais; (4) escrever por quanto tempo aceita prejuizo; (5) somar o custo de sair; (6) EXPLICACAO.
+MAPA: 'fechar uma loja por ano ... dois anos' -> A1 | 'abre mais lojas do que fecha' -> A1, A3 | padaria -> didatico
+Leitor r1: entendeu. 4a: duvida sobre o 'ou' -> a fonte tambem usa 'ou'; nao muda a acao.
+Destino: ROTEIRO 7 (PRONTO).
+
+======================================================================
+C8 -- Standing Sushi: tirar as cadeiras do balcao e nao vender salmao -> ROTEIRO 8 (PRONTO)
+======================================================================
+Fonte: Bloomberg Linea -- https://www.bloomberglinea.com.br/estilo-de-vida/a-economia-de-comer-em-pe-como-o-standing-sushi-tirou-cadeiras-e-mira-faturar-r-1-mi-por-mes/
+Area: operacoes (com produtividade) | Data: publicacao 27/12/2026 | fato: pratica atual da casa, relatada pelo socio
+Conferido: Bloomberg Linea: 'permanecem em media entre 70 e 80 minutos no balcao, enquanto o tempo de permanencia nas mesas e cerca de 20% superior'; 'A decisao de montar assim foi 100% de gestao e de negocio'; 16 lugares no balcao e 32 em mesas. Curl, texto integral.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) casa que lota; (2) restaurante pos parte dos clientes em pe; (3) cliente termina antes -> lugar livre -> proximo entra; (4) marcar o tempo de cada cliente e achar a espera; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'decisao de negocio' -> A1 | '20% mais tempo' -> A2 | 'atender mais gente' -> A1 (giro) | barbearia -> didatico
+Leitor r1: entendeu. 4a: pedidos de informacao -> sugestao.
+Destino: ROTEIRO 8 (PRONTO).
+
+======================================================================
+C11 -- Pizzaria com tres lojas pede recuperacao: o dinheiro caiu em 25 minutos e no dia seguinte comecaram a sair US$ 1.500 por dia -> ROTEIRO 9 (PRONTO)
+======================================================================
+Fonte: Fox Business -- https://foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders ; American Bazaar -- https://americanbazaaronline.com/2026/12/25/florida-pizza-chain-blames-lenders-as-it-files-for-bankruptcy-495431/
+Area: caixa | Data: publicacao 24 e 25/12/2026 | fato 20/12/2026
+Conferido: Fox: 'filed a voluntary bankruptcy petition on Dec. 20'; 'drained roughly $1,500 a day from his business account'; 'plans to keep all three pizza restaurants open'; pagamentos 'may fluctuate depending on sales' (FTC). American Bazaar: '25 minutes later they put the money in your account (...) The next day, they start taking money out'. Curl, texto integral. Outras causas na fonte: acordo judicial de US$ 200 mil.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem pensa em pegar dinheiro com desconto diario; (2) dono de tres pizzarias pediu ajuda da Justica; (3) dinheiro adiantado entra -> desconto sai todo dia da conta; (4) testar o desconto com a pior semana; (5) nao foi a unica causa ('parte do problema'); (6) EXPLICACAO.
+MAPA: 'cai em minutos ... dia seguinte' -> A3 | 'tres pizzarias ... continuar aberta' -> A1 | '1.500 dolares por dia', 'parte do problema' -> A2 | lanchonete -> didatico, condicional
+Leitor r1: entendeu. 4a: 'se for fixo' -> condicional correto; sugestao.
+Destino: ROTEIRO 9 (PRONTO).
+
+======================================================================
+C9 -- BUSUP: as pessoas mudaram de casa e a rota do fretado continuou a mesma por 20 anos -> RESERVA (roteiro escrito)
+======================================================================
+Fonte: Exame -- https://exame.com/negocios/como-levar-pessoas-ao-trabalho-virou-um-negocio-que-mira-r-435-milhoes-sem-frota-propria/
+Area: operacoes | Data: publicacao 24/12/2026 | fato: relato do presidente na America Latina
+Conferido: Exame: 'O operador tradicional estava ali havia 20 anos, e as rotas continuavam as mesmas, embora os funcionarios ja tivessem mudado'; 'As rotas tinham baixa ocupacao'. Curl, texto integral.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) empresa que paga rota antiga; (2) rotas iguais depois de 20 anos; (3) empresa paga onibus -> busca funcionarios -> pessoas mudam -> rota nao; (4) comparar rota com enderecos atuais; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'rotas iguais depois de 20 anos' -> A1 | 'lugares vazios' -> A1 | distribuidora -> didatico
+Leitor r1: ERRO GRAVE (b): 'Nao fica claro quem paga as rotas nem quem usa o servico' -> cortado o dado do Walmart e reescrito da ficha. r2: entendeu.
+Destino: RESERVA (roteiro escrito).
+
+Texto da rodada 1 (substituido): Você pode estar pagando por uma rota desenhada para uma empresa que já mudou. A BUSUP organiza o ônibus que leva funcionários ao trabalho em grandes empresas. O presidente dela na América Latina contou à revista Exame que encontrou rotas iguais havia 20 anos, com ônibus rodando com poucos passageiros. Os funcionários já eram outros, e o caminho continuava o mesmo. Num projeto de 2019 com o Walmart, segundo a empresa, 🟡`redesenhar os trajetos cortou 42% das rotas`🟡. Imagine uma distribuidora de bebidas que ainda manda o caminhão toda terça a um bairro onde quase não tem mais cliente. 🟡`Pegue a sua rota mais antiga e compare o caminho com os endereços de quem usa esse serviço agora`🟡.
+
+Texto guardado (129 palavras): "A rota de entrega ou de transporte que a sua empresa paga pode ter sido desenhada para pessoas que já não estão lá. A BUSUP organiza ônibus que levam funcionários ao trabalho. Funciona assim: a empresa paga o ônibus, que busca os funcionários em vários pontos e leva até o trabalho. Com os anos, uns funcionários saem e outros entram, mas o ônibus continua fazendo o mesmo caminho, com muitos lugares vazios. Um dos fundadores contou à revista Exame que 🟡`encontrou rotas que continuavam iguais depois de 20 anos`🟡. Imagine uma distribuidora de bebidas que manda o caminhão toda terça a um bairro onde quase não tem mais cliente. 🟡`Pegue a rota mais antiga que você paga e compare o caminho com os endereços de quem é atendido agora`🟡."
+Motivo: roteiro escrito e aprovado pelo leitor na segunda rodada; excede o teto de 9 (caso antigo, contado por quem vende o servico)
+
+======================================================================
+C13 -- Grupo Pleno: os concorrentes viraram fornecedores do equipamento que ficava parado -> RESERVA (roteiro escrito)
+======================================================================
+Fonte: InfoMoney -- https://www.infomoney.com.br/business/tv-de-plasma-aluguel-grupo-pleno/
+Area: estrategia (com caixa) | Data: publicacao 27/12/2026 | fato: inicio dos anos 2000
+Conferido: InfoMoney: 'os concorrentes que iam buscar a tela passaram a lhe oferecer as deles para os dias em que estivessem paradas'; 'cerca de R$ 30 mil por tela'; 'Eu preciso ganhar R$ 100'. Curl, texto integral.
+Afirmacoes usadas: sustentadas.
+Avaliacoes: evidencia, relevancia e aplicacao aprovadas pelos motivos do rascunho e pela conferencia acima. Repeticao: sem repeticao, ou com a diferenca registrada no rascunho.
+FICHA: (1) quem pensa em comprar equipamento; (2) fundador alugava telas dos concorrentes; (3) cliente paga -> ele paga diaria ao dono -> fica com uma parte; (4) descobrir concorrente que toparia alugar; (5) combinar quem paga o conserto; (6) EXPLICACAO.
+MAPA: '30 mil reais' -> A2 | 'paradas nos concorrentes' -> A1 | 'fica com uma parte' -> A3 | locadora -> didatico
+Leitor r1: entendeu.
+Destino: RESERVA (roteiro escrito).
+
+Texto guardado (119 palavras): "O equipamento que você pensa em comprar pode estar parado num concorrente seu. Foi assim que Leonardo Ferreira, fundador do Grupo Pleno, começou no aluguel de telas para eventos, no início dos anos 2000. Ele tinha uma única TV, que custava 🟡`cerca de 30 mil reais`🟡. Quando um cliente pedia mais telas, ele alugava as que estavam paradas nos concorrentes. Funciona assim: o cliente paga a ele, ele paga a diária ao dono da tela e fica com uma parte pelo serviço. A história foi contada por ele ao InfoMoney. Imagine uma locadora de ferramentas que recebe um pedido maior do que o estoque. Combine antes quem paga se o equipamento quebrar. 🟡`Descubra qual concorrente toparia alugar para você`🟡."
+Motivo: roteiro escrito e aprovado pelo leitor; excede o teto de 9 (fato do inicio dos anos 2000)
+
+======================================================================
+RESERVAS SEM ROTEIRO (3)
+======================================================================
+C10 Troca programada x parada de surpresa (Novelis) -- aprovada, sem roteiro; muito perto de 'A maquina que avisa antes de parar' (17/12) e circula desde 07/12.
+C12 Dreame e o dinheiro das novas frentes -- aprovada, sem roteiro; caso distante da PME, com duas causas misturadas e muita fonte anonima.
+C14 Buffet infantil fecha e devolve o dinheiro -- aprovada, sem roteiro; mesma ideia do BHV (dinheiro de outro no caixa); devolucao so declarada pela empresa e tema sensivel.
+Fontes principais de C10, C12 e C14 relidas em texto integral; trechos do rascunho conferem.
+
+======================================================================
+DESCARTADAS (3)
+======================================================================
+C15 Brasal: cliente que ainda nao pediu no mes -- Valor -- mesma decisao de 07/12 (cliente que parou de comprar) e de 24/12 (OrthoDontic); so o primeiro paragrafo acessivel.
+C16 LG HelloVision corta reunioes pela metade -- Maeil Business -- so anuncio, sem resultado e sem explicar como as decisoes seriam passadas; aplicacao generica.
+C17 Indicacao de parceiro rende mais que anuncio -- Exame -- coluna de opiniao, sem fato novo; dado de venda de software, em parte estrangeiro e de fornecedor.
+Demais 90 descartes: feitos pela Etapa 1, ver rascunho.
+
+======================================================================
+HISTORICO DE STATUS
+======================================================================
+Aprovadas: C2 (R1), C1 (R2), C3 (R3), C6 (R4), C7 (R5), C5 (R6), C4 (R7), C8 (R8), C11 (R9) | Reservas: C9, C13, C10, C12, C14 | Descartadas: C15, C16, C17 | Pendentes: nenhuma.
+
+======================================================================
+LEITOR INDEPENDENTE
+======================================================================
+Rodada 1: 1 subagente (modelo menor), 11 titulos e textos, sem fontes: 1 erro grave (C9) e 3 com risco de acao errada, tratados por cautela (C1, C6, C7). Rodada 2: novo subagente, 4 textos: nenhum erro grave; ressalvas classificadas como pedido de informacao ou estilo.
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao feita: 9 prontos.
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Triados pela Etapa 1: 477 (fora da conta). Avaliadas pela Etapa 2: 17 = prontos 9 + pendentes 0 + reservas 5 + descartadas 3. tsv: 17 linhas C1-C17 (9 aprovada, 5 candidata, 3 descartada). As 90 linhas D sao descartes da Etapa 1.
