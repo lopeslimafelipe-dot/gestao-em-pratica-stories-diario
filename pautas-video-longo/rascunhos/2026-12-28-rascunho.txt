@@ -1,0 +1,114 @@
+RASCUNHO -- RADAR DE REPERCUSSAO -- 2026-12-28
+Periodo coberto: 24/12/2026 a 28/12/2026 (desde a execucao anterior, inclusive; Natal e fim de semana no meio)
+Checagem de repeticao (saidas/ ultimos 10 dias): 21/12 Casas Bahia e 24/12 reforma tributaria -- fora. Tema vizinho do vencedor: recorde de RJs, pauta de 15/11 (43 dias atras, fora da janela). Aquela contava empresas que ja foram a Justica; esta mostra o estagio anterior: quem ainda opera, mas nao cobre os juros com o caixa.
+Semana fraca de fatos novos por causa do feriado. Focus de 28/12, IGP-M e Caged ainda nao tinham saido na hora da pesquisa.
+
+----------------------------------------------------------------------
+
+CANDIDATO 1 -- Uma em cada cinco grandes empresas nao gera caixa nem para pagar os juros da divida
+Fato: Estudo da consultoria RGF BIZDOC com balancos do 3T26 de 594 companhias abertas (listadas ou nao): 121 (20%) estao em situacao critica, ou seja, a geracao de caixa nao cobre os juros. Dessas, 63 seguem operando sem recorrer a Justica e 56 estao em recuperacao judicial/extrajudicial, falencia ou protecao contra credores. Outras 139 (23%) merecem atencao e 334 (56%) estao saudaveis. Setores mais fracos: servicos medicos, telecomunicacoes, varejo e agronegocio. Total de empresas em RJ no pais: 8,83 mil ate 18/12/2026, recorde, +20,8% em 12 meses. Especialistas esperam numero alto de reestruturacoes tambem em 2027.
+Data do fato: 27/12/2026 (divulgacao; dados do 3T26)
+Fonte: Estadao (Coluna do Broad) -- https://www.estadao.com.br/economia/coluna-da-broad/ao-menos-121-companhias-estao-em-situacao-critica-mostra-estudo/
+Fontes de apoio:
+ - Sem Pauta (reproducao da materia, LIDA) -- https://sempauta.com.br/noticia/55585/ao-menos-121-companhias-estao-em-situacao-critica-mostra-estudo.html
+ - InfoMoney, 28/12 (LIDA; 8.478 em RJ no 3T26, 701 pedidos ainda sem analise, 571 tutelas cautelares no ano) -- https://www.infomoney.com.br/business/tutelas-e-pedidos-nao-julgados-sinalizam-para-ritmo-elevado-de-rjs-em-2027/
+ - NeoFeed, dez/2026 (LIDA; confirma os 121 e 56; juro medio de credito novo a empresas de 24,4% para 25,1% ao ano; micro, pequenas e medias sao 95% da alta de RJs em 12 meses) -- https://neofeed.com.br/negocios/apertem-os-cintos-o-credito-sumiu/
+Score de Repercussao:
+- Frescor: 5/5 (27/12, com desdobramento hoje no InfoMoney)
+- Relevancia do protagonista: 4/5 (o estudo nao tem marca unica, mas os exemplos da materia sao Casas Bahia, Raizen e Braskem)
+- Gravidade: 4/5
+- Polemica adjacente: 4/5 (juros altos e situacao economica do pais)
+- Volume de cobertura: 3/5 (Estadao, NeoFeed, Guia do Investidor e reproducoes; InfoMoney com outro recorte da mesma consultoria)
+- Clareza do angulo: 5/5 (juro sobe -> caixa vai para o banco -> empresa vende e nao respira)
+- Identificacao com audiencia: 5/5
+TOTAL: 30/35
+Status: VENCEDOR DO DIA
+GUARDRAIL POLITICO: 'Polemica adjacente' pesa (4/5). O briefing da Etapa 2 NAO deve comentar governo, eleicao, pacote fiscal, Banco Central ou quem seria culpado pelos juros. O juro alto entra como condicao dada. Angulo: gestao de caixa.
+Angulo sugerido: empresa pode ter venda, marca e porta aberta e mesmo assim trabalhar so para pagar juros. Causa: divida contratada ou renovada a juro alto. Efeito: a operacao gera caixa, mas menos do que o juro consome; a diferenca vira divida nova. Licao: a conta que o dono pode fazer hoje -- caixa gerado pela operacao no mes dividido pelos juros pagos no mes. Abaixo de 1, a divida esta crescendo sozinha: renegociar enquanto ainda esta em dia, e nao quando faltar.
+Obs. para a Etapa 2:
+ (1) A pagina do Estadao NAO foi aberta (dominio bloqueado para a ferramenta de leitura); a URL foi confirmada na capa de Economia do site e o conteudo veio da reproducao do Sem Pauta.
+ (2) 63 + 56 = 119, nao 121. A materia nao explica os 2 restantes. Usar "121" e "63 ainda nao foram a Justica", sem somar as partes.
+ (3) A amostra e de companhias abertas, grandes: NAO dizer "uma em cada cinco empresas do Brasil".
+ (4) 8,83 mil (18/12) e 8.478 (fim do 3T26) sao datas diferentes da mesma serie. Nao misturar com Serasa ou PreservaCred.
+ (5) Casas Bahia foi pauta em 21/12: no maximo citar como exemplo, sem recontar o caso.
+ (6) A regra "caixa / juros < 1" para PME e aplicacao nossa do criterio do estudo.
+
+----------------------------------------------------------------------
+
+CANDIDATO 2 -- Pague Menos amplia a escala 5x2: "Sou o primeiro a ir embora", diz o CEO
+Fato: O CEO Jonas Marques contou que a sede, em Fortaleza, encerra as 15h as sextas e que ele sai primeiro. A escala 5x2 alcanca cerca de 28 mil funcionarios; lojas e centros de distribuicao tem folga de tres dias seguidos a cada seis semanas. A empresa quer reduzir faltas e rotatividade (hoje em 32%). O impacto financeiro nao foi detalhado.
+Data do fato: 26/12/2026 (entrevista); mudanca de jornada em vigor desde 16/12/2026
+Fonte: Folha de S.Paulo (original, URL nao obtida); repercussao em Revista Oeste -- https://revistaoeste.com/politica/escala-5x2-ceo-da-pague-menos-e-o-primeiro-a-ir-embora-nas-sextas-feiras/
+Atencao: nenhuma das paginas pode ser aberta (403); dados vindos de resumo de busca. Conferir antes de usar.
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 2/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 3/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5
+TOTAL: 28/35
+Status: runner-up (jornada foi a pauta de 14/12, fora da janela de 10 dias)
+
+----------------------------------------------------------------------
+
+CANDIDATO 3 -- Primeiro sinal do Natal: lojistas de Goiania relatam queda de 8%
+Fato: Balanco parcial do Sindilojas-GO aponta vendas 8% menores que em 2025, com quedas de ate 30% em algumas operacoes de grandes marcas e franquias. Causas citadas: familias endividadas (47% em Goias) e estoque alto financiado com juro caro, o que deve antecipar promocoes no inicio de 2027.
+Data do fato: 26/12/2026 (repercussao; dia exato da divulgacao nao confirmado)
+Fonte: Brasil em Folhas (dados do Sindilojas-GO) -- https://brasilemfolhas.com.br/2026/12/vendas-de-natal-em-goiania-caem-8-em-2026
+Atencao: dado LOCAL e parcial. Nao foi encontrado resultado nacional (Cielo, Serasa, Alshop) e ha cidades relatando alta. O texto tambem e ambiguo sobre os 8% serem de faturamento ou de pecas.
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5
+- Polemica adjacente: 4/5
+- Volume de cobertura: 3/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5
+TOTAL: 27/35
+Status: runner-up (rever na proxima execucao, se sair o numero nacional)
+
+----------------------------------------------------------------------
+
+CANDIDATO 4 -- Lei do Primeiro Emprego: Congresso derruba o veto e reduz FGTS e INSS na contratacao de jovens
+Fato: Contrato de 6 meses a 2 anos para jovens de 18 a 29 anos sem emprego formal anterior e com exigencia de formacao ou matricula. FGTS de 2% (microempresa), 4% (pequeno porte) ou 6% (demais), em vez de 8%. INSS patronal cai de 20% para 10%, mas nao para MEI nem Simples. Limite de 10% do quadro; empresa com ate 10 funcionarios pode contratar um.
+Data do fato: 17/12/2026 (votacao) -- anterior ao periodo; ainda repercutindo entre 24 e 27/12
+Fonte: Portal Contabeis -- https://www.contabeis.com.br/noticias/81946/primeiro-emprego-tera-fgts-reduzido-e-menor-contribuicao-patronal/
+Atencao: so vale depois de publicada no Diario Oficial, o que nao foi confirmado ate hoje.
+Score de Repercussao:
+- Frescor: 3/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5
+- Polemica adjacente: 5/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 4/5
+TOTAL: 26/35
+Status: runner-up (fica mais forte se a lei for publicada)
+
+----------------------------------------------------------------------
+
+CANDIDATO 5 -- Dona do arroz Tio Jorge pede nova recuperacao judicial um ano e meio depois de sair da anterior
+Fato: O Grupo CDA, de Anapolis (GO), declarou R$ 961,6 milhoes em creditos somando as listas de quatro empresas (ha divida contada em duplicidade; so a CDA Alimentos declarou R$ 403,08 milhoes). Comprou e financiou estoque a preco alto e o arroz caiu. A RJ anterior foi de 2016 a junho de 2025. A Justica ainda nao autorizou o processamento, e a protecao provisoria contra cobrancas termina em 28/12/2026.
+Data do fato: 23/12/2026 (divulgacao); 28/12/2026 (fim da protecao)
+Fonte: Portal 6 -- https://portal6.com.br/2026/12/23/dona-do-arroz-tio-jorge-empresa-de-anapolis-pede-recuperacao-judicial-com-dividas-declaradas-de-quase-r-1-bilhao/
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 3/5 (marca regional)
+- Gravidade: 4/5
+- Polemica adjacente: 2/5
+- Volume de cobertura: 3/5
+- Clareza do angulo: 5/5 (estoque caro financiado + preco em queda)
+- Identificacao com audiencia: 4/5
+TOTAL: 25/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+Outros checados e descartados:
+- Casas Bahia (desconto de ate 80% a credores; emprestimo de ate R$ 1 bi em negociacao) -- INELEGIVEL, pauta de 21/12.
+- Reforma tributaria (OAB pede adiamento para 2028; e pedido, nao decisao) -- INELEGIVEL, pauta de 24/12.
+- Grupo Mateus, 28 lojas fechadas e 6.673 vagas a menos -- voltou a circular de 23 a 28/12 como se fosse novo, mas e fato antigo (ja circulava em agosto/2026).
+- CSN vende siderurgica alema por 550 milhoes de euros (23/12) -- depende de aval regulatorio e esta distante do publico. Money Times -- https://www.moneytimes.com.br/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/
+- "Quatro em cada dez carros vendidos sao chineses" (O Globo, 27/12) -- outras fontes dao de 19% a 24%; divergencia nao resolvida.
