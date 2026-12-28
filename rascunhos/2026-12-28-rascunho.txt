@@ -1,0 +1,1066 @@
+RASCUNHO -- ETAPA 1 (DESCOBERTA E PRE-APURACAO) -- 2026-12-28 (segunda-feira)
+Canal: Entre Gestores | Manual v4.1
+PERIODO COBERTO: 24/12/2026 (quinta, data do rascunho anterior) a 28/12/2026 (segunda, ate cerca de 7h30 UTC / 4h30 de Brasilia), inclusive -- 5 dias, com o feriado de Natal e o fim de semana.
+Versao: v1 (primeira execucao do dia; nao e reexecucao)
+Busca: 3 subagentes em paralelo -- A (linhas 1/2/8: 29 WebSearch), B (linhas 3/4/5: 38), C (linhas 6/7: 45), mais 1 na consolidacao; Google News RSS, feeds e DOU. Total: 113 WebSearch.
+TOTAIS: encontrados triados 477 | avaliadas 107 = rascunho 17 + descartadas 90
+(descartadas = 4 em formato completo, cortadas na selecao + 86 descartadas pelos subagentes; 3 repetidas entre subagentes foram unificadas)
+Distribuicao do rascunho por area principal: operacoes 4 (1, 3, 8, 9) | estrategia 5 (4, 5, 12, 13, 14) | caixa 2 (7, 11) | produtividade 2 (10, 16) | vendas 2 (6, 17) | pessoas 1 (2) | tecnologia 1 (15). Clientes, tributos: so secundarias ou ausentes.
+Roteiros desta execucao cobrem segunda 28/12 a quarta 30/12.
+
+ALERTAS PARA A ETAPA 2
+- PRAZOS primeiro: candidata 1 (08/01/2027) e candidata 2 (01/01/2027).
+- SAEM HOJE E AMANHA, nao cobertos (a busca terminou antes): 28/12 confianca da industria (8h), Focus (8h25) e credito de novembro (8h30); 29/12 IGP-M, confianca de comercio e servicos, desemprego; 30/12 Caged.
+- MONITORAR: Lei do Primeiro Emprego (veto derrubado) nao estava no DOU ate a edicao da manha de 28/12.
+- Conferencia na consolidacao: trechos-chave das 17 candidatas reencontrados nas paginas originais (curl ou WebFetch); na 17, so a materia da Exame (relatorio da Ebsta e pagina da Omie valem pela leitura do subagente). Nem todas as afirmacoes de cada candidata foram reabertas.
+- CANDIDATA 1: 08/01 e contagem de 30 dias, nao esta escrita no ato; vale so para CNH vencida entre 05/06 e 08/12/2026.
+- CANDIDATA 2: parte da alta da hora ja valia desde 16/12/2026; nao virar pauta de jornada.
+- CANDIDATA 3: 1 milhao e estimativa do setor; ter segunda transportadora e aplicacao nossa.
+- CANDIDATA 4: publicada em 23/12 (um dia antes do periodo): usar como caso, nao como noticia da semana.
+- CANDIDATA 6: as perguntas de 30%/24%/8%/22% partem de um cenario hipotetico de TARIFA de importacao nos EUA; o estudo NAO diz que esperar da prejuizo; a conta de reposicao e nossa.
+- CANDIDATA 7: acusacao em andamento e negada: usar "segundo a queixa". Nova busca em 28/12 so achou textos anteriores ao fechamento: dizer "anunciou o fechamento para 27/12" ate confirmar. Compete com a 14 (dinheiro de terceiro no caixa).
+- CANDIDATA 9: caso de 2019, dado da empresa; menos rotas nao e 42% de economia.
+- CANDIDATA 10: caso circula desde 07/12; 72 h x 12 h e um exemplo, nao media.
+- CANDIDATA 11: versao so do dono, via TheStreet (nao aberto); causa parcial.
+- CANDIDATA 13: fato do inicio dos anos 2000: dizer na abertura.
+- CANDIDATA 14: tema sensivel; devolucao so declarada pela empresa.
+- CANDIDATA 15: so o 1o paragrafo do Valor; vizinha da OrthoDontic (24/12).
+- CANDIDATA 16: so anuncio, sem resultado; nao e a LG de eletrodomesticos.
+- ALERTA DE FONTE: a Exame segue republicando materias antigas com data de 24 a 27/12 (Protege, Hoomy, Tenda, Casa de Bolos, Lobits).
+
+ATUALIZACAO DE ROTEIROS ANTERIORES (apurada pelo subagente B)
+6.1 NOTA COM CBS EM JANEIRO (24/12): CONTINUA CERTO, agora com fonte mais forte. Comunicado Conjunto RFB/CGIBS de 24/12, 7h30 (lido): https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs
+ - 10,4% de CBS e 0,1% de IBS destacados a partir de 01/01; so teste ate 28/02; cobranca em 01/03/2027.
+ - Simples 'puro' nao precisa destacar ate 28/02.
+ - NOVO: erro no destaque nao gera responsabilizacao ate 28/02, desde que cumpridos os requisitos do programa de conformidade (Ato Conjunto 5, que 'sera prorrogado').
+ - Titulos como 'emissao de notas e prorrogada para marco' (Jornal Contabil 24/12) so valem para Simples puro e para alguns documentos (locacao, condominio).
+ STF: nada mudou desde 24/12. A homologacao de Toffoli (21/12) produz efeito; Dino pediu destaque e o referendo vai ao plenario presencial, sem data (imprensa fala em fevereiro). OAB pediu adiamento para 2028 (25/12): e pedido, nao decisao. Dizer 'esta valendo 1o de marco' e nao 'definitivo'.
+6.2 LICENCA-PATERNIDADE (24/12): CONTINUA CERTO (Decreto 13.213 relido em parte, no DOU). Complementos:
+ - Portaria MTE 2.246 (DOU extra 24/12, lida): licenca-paternidade entra na lista de motivos de afastamento informados no eSocial em 01/01/2027 -- https://www.in.gov.br/web/dou/-/portaria-mte-n-2.246-de-23-de-dezembro-de-2026-752659600
+ - EXCECAO relevante: 'a empresa paga e pede reembolso' vale para o empregado comum. O INSS paga direto ao intermitente, ao empregado de MEI, ao domestico e ao de jornada parcial que ganha abaixo do minimo mensal (arts. 103-F, 103-H, 103-I).
+ - O modo do reembolso depende de regra da Receita (art. 255). Nao localizei essa regra.
+6.3 MULTA ELETRONICA (24/12): data MANTIDA (01/01/2027), nenhuma prorrogacao no DOU de 23, 24 e 28/12. RESSALVA NOVA: a resolucao do Contran que explica a migracao e a opcao por receber pelos Correios ainda nao tinha saido (NTC&Logistica, nota de 21/12, publicada pelo SETCESP em 22/12, lida: 'ainda e pendente de publicacao oficial a nova resolucao do Contran'); tambem nao apareceu na varredura do DOU ate 28/12 (edicao da manha). Se o roteiro ensina a pedir carta, falta o procedimento. Prazo de 30 dias e multa em dobro para PJ: confirmados na mesma nota.
+6.4 OUTROS ROTEIROS ATINGIDOS PELO ADIAMENTO (importante):
+ - 07/12 'Google Ads +2,9% mais CBS/IBS em 01/01/2027': a parte de CBS/IBS nao pode ser cobrada antes de 01/03 (Comunicado). Os 2,9% sao preco do Google; nao achei aviso novo do Google mudando a data.
+ - 17/12 'Ato Conjunto 15, pagar CBS/IBS de janeiro': calendario comecava em janeiro; agora nao ha CBS de janeiro e fevereiro. Ajuste do ato ainda nao publicado.
+ - 21/12 (pendente) 'Retencao: 4,65% vira 1%': NAO GRAVAR. PIS/Cofins segue ate 28/02 e a Receita nao disse se a retencao de 4,65% continua no bimestre (escritorios, trecho de busca).
+ - 04/12 'Estoque em 31/12 e credito de 9,25%': nenhum ato mudou a data do inventario. O Comunicado so fala de creditos de PIS/Cofins de janeiro e fevereiro. Orientacao prudente: contar em 31/12 mesmo assim. Vence em 3 dias.
+ - 07/12 'Fim do regime de caixa no Simples': nenhum ato encontrado muda o corte de 31/12. A CGSN 199 (22/12, lida) nao trata disso. Continua em aberto se havera ajuste; o Comunicado promete ajustes 'nos proximos dias'.
+ - 27/11 '35 dias pro fim do PIS e da Cofins': superado; agora ate 28/02/2027.
+
+======================================================================
+CANDIDATAS NO RASCUNHO (formato REGISTRO)
+======================================================================
+
+CANDIDATA 1 -- CNH do motorista da empresa: a prorrogacao acabou e a tolerancia termina em 8 de janeiro   [ref. subagente: B1]
+Linha / tipo / area de decisao: 5 / prazo / operacoes (secundaria: pessoas)
+Fato central: o Contran prorrogou ate 09/12/2026 as CNHs vencidas entre 05/06 e 08/12/2026 e deu mais 30 dias para renovar. Contando de 10/12, o ultimo dia e 08/01/2027. Depois, dirigir com CNH vencida ha mais de 30 dias e infracao gravissima, com retencao do veiculo; o CTB pune tambem quem permite que essa pessoa conduza.
+Datas: publicacao da deliberacao 09/09/2026 (DOU extra) | aprovada pela Resolucao 1.033, de 22/10/2026 (DOU 28 e 29/10/2026) | fim da prorrogacao 09/12/2026 | FIM DOS 30 DIAS 08/01/2027 | por que agora: faltam 11 dias corridos, com feriado no meio, e a renovacao exige exame.
+ Ato: Deliberacao Contran 279/2026 (LIDO) + Resolucao Contran 1.033/2026 (LIDA) + CTB arts. 162, V, 163 e 164 (LIDOS). Entrada em vigor: na publicacao. Prazo de adequacao: 30 dias apos 09/12/2026. Prazo de declaracao: nao ha.
+Afirmacoes essenciais:
+ A1. CNHs com vencimento entre 05/06 e 08/12/2026 valeram ate 09/12/2026 | Fonte: Deliberacao Contran 279/2026 -- https://www.in.gov.br/web/dou/-/deliberacao-contran-n-279-de-9-de-setembro-de-2026-730790561 | Trecho: 'fica prorrogada ate 9 de dezembro de 2026' | Acesso: texto integral | Origem: original
+ A2. Depois disso ha 30 dias para renovar | Fonte: mesma, art. 2o, par. 1o | Trecho: 'Encerrado o prazo de prorrogacao previsto no caput, os condutores nele referidos disporao de trinta dias para renovacao do documento de habilitacao' | Acesso: texto integral | Origem: original
+ A3. A deliberacao foi aprovada pelo colegiado | Fonte: Resolucao Contran 1.033/2026 -- https://www.in.gov.br/web/dou/-/resolucao-contran-n-1.033-de-22-de-outubro-de-2026-740829938 | Trecho: 'Esta Resolucao aprova a Deliberacao Contran no 279' | Acesso: texto integral | Origem: original
+ A4. Ultimo dia = 08/01/2027 | Fonte: A Critica (Campo Grande), 17/12/2026 -- https://acritica.net/automoveis/cnh-prorrogada-prazo-8-janeiro-multa-detran-ms/ | Trecho: 'so ate 8 de janeiro de 2027, pela contagem de 30 dias' | Acesso: texto integral | Origem: apuracao propria. A data NAO esta escrita no ato: e a contagem de 30 dias a partir de 10/12. ND Mais (07/12) chega a mesma data.
+ A5. CNH vencida ha mais de 30 dias: infracao gravissima, multa e retencao do veiculo ate chegar condutor habilitado | Fonte: CTB, art. 162, V -- https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm | Trecho: 'com Carteira Nacional de Habilitacao vencida ha mais de 30 (trinta) dias' / 'retencao do veiculo ate a apresentacao de condutor habilitado' | Acesso: texto integral (WebFetch) | Origem: original
+ A6. Quem permite que essa pessoa conduza comete infracao propria | Fonte: CTB, art. 164 (mesma URL) | Trecho: 'Permitir que pessoa nas condicoes referidas nos incisos do art. 162 tome posse do veiculo automotor e passe a conduzi-lo na via' | Acesso: texto integral (WebFetch) | Origem: original
+Afirmacoes acessorias: multa de R$ 293,47 e sete pontos (A Critica); veiculo de PJ enquadrado no art. 164 pelo Manual Brasileiro de Fiscalizacao (SO trecho de busca, minuta em gov.br/participamaisbrasil -- nao usar sem abrir); renovacao exige exame medico; valor de exames varia por estado.
+Limitacoes: vale so para CNH com vencimento ORIGINAL entre 05/06 e 08/12/2026; nao vale para suspenso ou cassado. CNH que venceu fora dessa faixa segue os 30 dias comuns do CTB contados do proprio vencimento. Nao afirmar perda de seguro nem culpa automatica da empresa em acidente: nao apurado. O texto do CTB nao cita "empresa" no art. 164; dizer "quem permite" ou "o dono do veiculo pode ser multado tambem" com cautela.
+Divergencias: (a) um site citado pela busca fala em multa a partir de 10/01, os demais em 09/01 -- aberta, sem efeito pratico: orientar "ate 8 de janeiro". (b) A Resolucao 1.033 aparece duas vezes no DOU de 28-29/10 (republicacao); mesmo teor.
+Bloqueios de acesso: PDFs do Contran em gov.br/transportes -- 404; ctbdigital.com.br -- so menu; planalto via curl -- falha de conexao (resolvido por WebFetch).
+Avaliacao 1 RELEVANCIA: passa -- atinge qualquer empresa com entrega, vendedor externo, tecnico ou carro proprio, em todo o pais.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- atos lidos; so a data de 08/01 e contagem (duas reportagens batem).
+Avaliacao 3 APLICACAO (preliminar): pedir hoje foto da CNH de todos que dirigem pela empresa, separar vencidas entre junho e dezembro, marcar exame ja e tirar da escala de direcao quem nao renovar ate 08/01. Limites: disponibilidade do Detran e do medico local; categorias C/D/E podem exigir exame toxicologico.
+Repeticao: grep por CNH/habilitacao no historico: nada. Mesmo dominio de 24/12 (multa eletronica). Diferenca relevante em relacao a 24/12 -- 'Multa de transito do carro da empresa...': la a decisao e quem confere o SNE; aqui e quem pode dirigir a partir de 09/01.
+
+CANDIDATA 2 -- Salario minimo de 2027: o mes sobe 7,5%, mas a hora sobe 12,6% sobre o valor oficial de 2026 (e sobe de novo em 16/12/2027)   [ref. subagente: B2]
+Linha / tipo / area de decisao: 5 / prazo / pessoas (secundaria: caixa)
+Fato central: o Decreto 13.219 fixou o minimo em R$ 1.743 e traz dois valores-hora: R$ 8,30 a partir de 01/01/2027 (divisor 210) e R$ 8,72 a partir de 16/12/2027 (divisor 200). O decreto de 2026 trazia R$ 7,37.
+Datas: ato 23/12/2026 (DOU extra de 23/12) | vigencia 01/01/2027 | segundo degrau 16/12/2027 | por que agora: vale na folha de janeiro.
+Afirmacoes essenciais:
+ A1. Minimo mensal de R$ 1.743 em 01/01/2027 | Fonte: Decreto 13.219/2026 -- https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372 | Trecho: 'o valor mensal do salario minimo sera de R$ 1.743,00' | Acesso: texto integral | Origem: original
+ A2. Hora de R$ 8,30 e depois R$ 8,72 | Fonte: mesma, art. 1o, par. 2o | Trecho: 'R$ 8,30 (...) a partir de 1o de janeiro de 2027, considerado o divisor 210' / 'R$ 8,72 (...) a partir de 16 de dezembro de 2027, considerado o divisor 200' | Acesso: texto integral | Origem: original
+ A3. Em 2026: R$ 1.621 por mes e R$ 7,37 por hora | Fonte: Decreto 12.797/2025 (Camara) -- https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12797-23-dezembro-2025-798569-publicacaooriginal-177587-pe.html | Trecho: 'o valor horario, a R$ 7,37' | Acesso: texto integral | Origem: original
+ A4. O divisor mudou porque a jornada caiu para 42 h (e 40 h em 12/2027) | Fonte: Decreto 13.173/2026, art. 5o -- https://www.in.gov.br/web/dou/-/decreto-n-13.173-de-19-de-novembro-de-2026-745538217 | Trecho: 'o divisor 210, quando a duracao normal maxima do trabalho for de quarenta e duas horas semanais' | Acesso: texto integral | Origem: original
+ CONTAS NOSSAS: 1.743/1.621 = +7,53%; 8,30/7,37 = +12,6%; 8,72/8,30 = +5,1%. Conferidas.
+Afirmacoes acessorias: diaria de R$ 58,10; EC 141 proibe reducao salarial 'nominal, proporcional ou de qualquer outra especie' e estende aos pisos (Planalto, WebFetch, texto integral).
+Limitacoes: a comparacao de 12,6% e entre os valores ESCRITOS nos dois decretos. Parte da alta ja valia desde 16/12/2026, quando entrou o divisor 210 (1.621/210 = R$ 7,72, conta nossa); sobre essa base a alta de janeiro e de 7,5%. Para o mensalista no minimo com jornada cheia, a alta e 7,5%. Categoria com piso maior ou piso estadual segue o piso. Contrato com jornada menor pode ter divisor mais favoravel (Decreto 13.173, art. 5o, par. unico): conferir com o contador.
+Divergencias: sites (Salario.com.br) ainda trazem R$ 7,92-7,93 com divisor 220 -- resolvida: o decreto adota 210. Imprensa arredonda 7,51% ou 7,53% -- resolvida: 7,53% (nossa conta).
+Bloqueios de acesso: planalto.gov.br d12797.htm via curl -- falha de conexao (resolvido pela Camara).
+Avaliacao 1 RELEVANCIA: passa -- quem paga por hora (freelancer CLT intermitente, meio periodo, diarista fixo, comissionado com garantia minima) usa a hora, nao o mes.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- tudo em ato oficial lido.
+Avaliacao 3 APLICACAO (preliminar): listar quem recebe por hora e comparar com R$ 8,30 antes de fechar a escala de janeiro; no orcamento de 2027, ja lancar R$ 8,72 a partir de 16/12. Risco: virar noticia de servico que todos ja deram; o diferencial e a hora.
+Repeticao: 'Salario minimo 2027' foi descartado em 03, 07, 17 e 21/12 so porque o decreto nao existia. Diferenca relevante em relacao a 02/12 -- 'Portaria MTE 2.041: divisor 210' (pendente): agora ha valor-hora oficial e segundo degrau com data. Subtema de jornada e saturado: tratar como custo da hora, sem falar de 6x1.
+
+CANDIDATA 3 -- Transportadora barata quebra na semana do Natal e prende 1 milhao de encomendas: o lojista paga o frete duas vezes   [ref. subagente: C1]
+Linha / tipo / area de decisao: 6 e 7 / noticia empresarial / operacoes (secundaria: clientes)
+Fato central: a UniUni, transportadora canadense de ultima milha que entrega para Shein, Temu e marcas proprias, parou nos EUA em 16/12, foi posta sob interventor judicial em 18/12 e parou tambem no Canada em 23/12. Mais de 1 milhao de encomendas ficaram retidas; lojistas reenviaram pedidos por frete expresso ou devolveram dinheiro.
+Datas: publicacao 26/12/2026 (FreightWaves) e 27/12/2026 (Globe and Mail) | fato 16, 18 e 23/12/2026 | por que agora: o encerramento no Canada, relatado em 26-27/12, completa o colapso; epoca de trocas e de renegociar contrato de frete para 2027
+Afirmacoes essenciais:
+ A1. A UniUni parou de receber encomendas nos EUA em 16/12 e foi posta sob interventor (receiver) em 18/12, por nao pagar o banco RBC | Fonte: FreightWaves -- https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse | Trecho: 'on Dec. 18, UniUni was placed in receivership by the Supreme Court of British Columbia after it was unable to repay a $30 million loan to the Royal Bank of Canada' | Acesso: texto integral | Origem: apuracao propria (documentos judiciais)
+ A2. Mais de 1 milhao de encomendas ficaram retidas (estimativa do setor) | Fonte: FreightWaves (mesma URL) | Trecho: 'stranding more than 1 million shipments and creating havoc for merchants' ; Globe and Mail -- https://www.theglobeandmail.com/canada/article-delivery-uniuni-leaves-packages-stranded-holiday-rush-receivership/ | Trecho: 'Industry estimates suggest up to a million shipments were potentially affected' | Acesso: texto integral (as duas) | Origem: apuracao propria
+ A3. Lojistas pagaram de novo ou devolveram dinheiro | Fonte: FreightWaves (mesma URL de A1) | Trecho: 'redelivering orders a second time using expensive express services or offering refunds... Comfrt had nearly 50,000 packages stranded and is offering shoppers refunds plus a $40 credit' | Acesso: texto integral | Origem: apuracao propria
+ A4. Havia sinais publicos antes: prejuizo de US$ 118 mi em 2025 no prospecto e abertura de capital cancelada em outubro; o proprio CEO escreveu que grandes clientes nao podiam entrar no pico com uma transportadora de saude financeira incerta | Fonte: FreightWaves (mesma URL de A1) | Trecho: 'Major shippers cannot risk entering peak with a carrier whose financial or operating stability is uncertain' (memorando do CEO Peter Lu, em processo judicial) | Acesso: texto integral | Origem: apuracao propria sobre documento judicial
+Afirmacoes acessorias: Ridge (carteiras) teve ~30 mil pedidos presos (20 mil na UniUni + 10 mil na Gofo, segundo o CEO no X, via Newsweek) e gastou mais de US$ 1 mi em reenvio (Value Added Resource -- https://www.valueaddedresource.net/uniuni-shutdown/, texto integral; blog especializado, conferir antes de usar); rival Gofo ofereceu resgatar pacotes cobrando de novo e sem prazo garantido (FreightWaves -- https://www.freightwaves.com/news/gofo-steps-in-to-rescue-stranded-uniuni-parcels, texto integral); 827 -> 547 empregados assalariados; receita prevista de US$ 1 bi em 2026; a Gofo ja recebia parte do volume da UniUni desde outubro.
+Pesquisa: nao se aplica
+Limitacoes: 1 milhao e estimativa do setor, nao numero oficial. A UniUni nao confirmou publicamente fechamento definitivo; interventor nao comentou. O fechamento no Canada vem de fontes nao identificadas e de avisos de parceiros (Globe and Mail: autos mostram que o caixa acabou). Nada na fonte diz que lojistas com duas transportadoras se salvaram: 'ter alternativa contratada' e aplicacao editorial. A reserva nao basta se a alternativa depender da mesma rede (a Gofo recebia volume da UniUni).
+Divergencias: divida com o RBC aparece como US$ 28 mi + C$ 4 mi (Newsweek), US$ 30 mi (FreightWaves) e ~C$ 40 mi + C$ 3,96 mi (Globe and Mail): coerentes entre si pela diferenca de moeda; resolvida, evitar numero no video. Pedidos da Ridge: 20 mil x 30 mil: resolvida (30 mil soma a Gofo).
+Bloqueios de acesso: https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/ -- HTTP 403
+Avaliacao 1 RELEVANCIA: passa -- toda PME que vende online terceiriza a entrega; o cliente cobra a loja, nao a transportadora.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- A1 a A4 em texto integral, duas apuracoes independentes (FreightWaves, Globe and Mail).
+Avaliacao 3 APLICACAO (preliminar): decidir quanto do volume pode ficar numa so transportadora e deixar uma segunda ja cadastrada, com tabela e integracao prontas, antes de precisar; ao primeiro sinal (coleta parada, rastreio que nao anda, prazo negociado) parar de despachar por ela. Variaveis: volume minimo para ter desconto, custo de integracao, regiao atendida. Distancia: EUA/Canada, marcas grandes; UniUni nao opera no Brasil.
+Repeticao: grep UniUni/transportadora/Loggi: nada. Parente de 24/12 (H&M: dependencia de UM CLIENTE); aqui a dependencia e de UM FORNECEDOR de servico que segura a mercadoria ja vendida. Diferenca relevante em relacao a 07/12 (LG Energy, plano de contingencia apos ataque): aqui e quebra financeira de terceiro, com sinais antecedentes. Sem repeticao.
+
+CANDIDATA 4 -- Leitura: a livraria que cresceu tem meta de fechar uma loja por ano   [ref. subagente: A8]
+Linha / tipo / area de decisao: 8 / aplicacao (caso com regra explicita) / estrategia (secundaria: pessoas)
+Fato central: a rede vai fechar 2026 com 144 lojas, mira 155 em 2027 e tem como meta encerrar uma por ano: a mais deficitaria, ou a que da prejuizo ha dois anos. Em 35 anos fechou 37.
+Datas: publicacao 23/12/2026 (UM DIA FORA do periodo 24-28/12; entra como caso documentado, regra de ate 90 dias, nunca como noticia da semana) | fato: politica atual e numeros de 2026 | por que agora: fechamento do ano, quando se decide o que continua em 2027
+Afirmacoes essenciais:
+ A1. Regra de fechamento | Fonte: Pipeline Valor -- https://pipelinevalor.globo.com/negocios/noticia/tao-importante-quanto-abrir-loja-e-fechar-diz-ceo-da-leitura.ghtml | Trecho: 'tem como meta encerrar uma loja por ano - a mais deficitaria ou que esteja deficitaria ha dois anos - mantendo-se liquido em aberturas' | Acesso: texto integral | Origem: apuracao propria (entrevista com o CEO)
+ A2. 37 fechadas em 35 anos | mesma fonte | Trecho: 'Nos ultimos 35 anos, a companhia fechou 37 lojas' | Acesso: texto integral | Origem: idem
+ A3. Continua crescendo | mesma fonte | Trecho: 'comecou o ano com 136 lojas, vai encerra-lo com 144 unidades e quer chegar a 155 em 2027' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: gerentes que se destacam viram socios da loja com 10% a 49% (a familia tem em media 70%); expansao com recursos proprios; e-commerce 17% usando estoque das lojas; R$ 1,2 bi e ESTIMATIVA de mercado (empresa nao divulga).
+Limitacoes: declaracao do CEO; a disciplina nao e prova de causa da sobrevivencia; fechar tem custo (aluguel, rescisao, estoque); a rede tem 144 lojas -- para quem tem uma, a regra vale para produto, linha, rota ou contrato (adaptacao nossa).
+Divergencias: nenhuma (37 em 35 anos e coerente com ~1 por ano).
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa. Avaliacao 2 EVIDENCIA (preliminar): suficiente (fonte unica, entrevista).
+Avaliacao 3 APLICACAO (preliminar): escrever antes do ano comecar a regra que encerra uma loja/linha/produto: quantos meses de prejuizo e quem decide. Limitam: multa do aluguel, custo fixo rateado que a unidade deficitaria ajuda a pagar.
+Repeticao: grep Leitura = 0 como empresa. Ford 01/12 (custo passado nao decide) e ARCOS 02/12 (regra para abandonar oportunidade comercial) sao vizinhas. Diferenca relevante: regra PERIODICA e pre-definida de fechamento em empresa que cresce. Angulo alternativo (gerente vira socio da loja) nao tem vizinho no historico visto.
+
+CANDIDATA 5 -- BerryBites: o produto da moda saturou, virou 10% do negocio, e a empresa passou a fabricar outras sobremesas, inclusive para outras marcas   [ref. subagente: A1]
+Linha / tipo / area de decisao: 2 / noticia empresarial / estrategia (secundaria: vendas)
+Fato central: a BerryBites, que nasceu como concorrente da Franui (fruta congelada com chocolate), abriu fabrica maior em Mogi Mirim (SP) para fazer outras sobremesas congeladas. O carro-chefe original caiu para 10% do negocio; produzir para outras marcas (Swift e uma das clientes) ja e 25% da receita.
+Datas: publicacao 28/12/2026 (00h05, Pipeline/Valor) | fato: "acaba de abrir" a fabrica (dia exato nao informado); diversificacao comecou em jul/2026 | por que agora: definicao de portfolio de 2027 e materia do dia
+Afirmacoes essenciais:
+ A1. A categoria original saturou e o produto carro-chefe virou 10% do negocio | Fonte: Pipeline Valor -- https://pipelinevalor.globo.com/negocios/noticia/berrybites-esquece-a-franui-e-abre-fabrica-de-outras-sobremesas-geladas.ghtml | Trecho: 'A categoria original acabou saturada, tanto por novas marcas quanto pela fadiga do consumidor' / 'o que era carro-chefe passou a 10% do negocio' | Acesso: texto integral | Origem: apuracao propria (entrevista com o fundador)
+ A2. Meta de 2025 nao batida: R$ 3 mi contra R$ 5 mi | mesma fonte | Trecho: 'nao bateu a meta de R$ 5 milhoes de faturamento para 2025, fechando com R$ 3 milhoes' | Acesso: texto integral | Origem: apuracao propria
+ A3. Fabricar para outras marcas responde por 25% da receita | mesma fonte | Trecho: 'Swift, do grupo JBS, e uma das clientes nessa vertical, que ja responde por 25% da receita' | Acesso: texto integral | Origem: apuracao propria
+ A4. Nova fabrica, R$ 2,5 mi do proprio caixa | mesma fonte | Trecho: 'Com investimento de R$ 2,5 milhoes do proprio caixa' | Acesso: texto integral | Origem: apuracao propria
+Afirmacoes acessorias: 1 mil m2, mais de 3x a fabrica antiga; expectativa de Ebitda positivo pela 1a vez e R$ 5 mi em 2026; meta de R$ 7 mi em 2027; vendas empurradas para 2027 por falta de capacidade; em mar/2025 o fundador ja dizia que quem vivesse so desse produto viraria "a nova paleta mexicana" (FoodBiz 28/03/2025 citando a Pipeline -- https://foodbizbrasil.com/negocios/berrybites-franui-inspiracao-inovacao-mercado-frutas-congeladas/ -- texto integral, reproducao da Pipeline).
+Limitacoes: numeros declarados pelo fundador; 2026 ainda e expectativa ("deve registrar"), nao resultado fechado; nao ha margem por linha; "Franui" segue vendendo bem segundo o proprio fundador (nao dizer que a categoria morreu); a producao para terceiros troca marca propria por volume e pode criar dependencia de cliente grande (risco, nao fato).
+Divergencias: ABERTA -- a materia fala em inicio com 'cinco mil unidades de doces por mes' e em '1,5 milhao de sobremesas ao longo de 2027' (media de ~125 mil/mes). Nao usar os numeros de producao.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- empresa pequena (R$ 3-5 mi), situacao comum (produto da moda com muitos imitadores).
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- fonte unica com entrevista, texto integral; atribuir ao fundador.
+Avaliacao 3 APLICACAO (preliminar): medir quanto da receita vem do produto que atraiu imitadores e definir, antes da proxima safra, o que mais a mesma cozinha/maquina/equipe pode fazer (outra linha propria ou producao para outra marca). Limitam: capacidade ociosa, exigencia do cliente de marca propria, margem menor do white label, caixa para adaptar a linha.
+Repeticao: grep "BerryBites/Franui" = 0. Vizinhos: Condor 14/12 (mesmo produto, outro cliente), Lululemon 10/12 (sair de linha), Louvada/Tarantino 17/12 (descartada). Diferenca relevante: aqui o PRODUTO principal foi substituido porque a moda saturou, e a fabrica virou fornecedora de terceiros.
+
+CANDIDATA 6 -- 'So aumento quando acabar o estoque velho': estudo mostra que muita empresa define preco pelo custo que ja pagou   [ref. subagente: B3]
+Linha / tipo / area de decisao: 4 / pesquisa / vendas (precificacao); secundaria: caixa
+Fato central: working paper do NBER (28/12/2026) mostra que a maioria das empresas ouvidas usa custo passado para definir preco e que a resposta mais comum a uma alta de custo e esperar vender o estoque comprado barato.
+Datas: publicacao 28/12/2026 (NBER w36188; citation_publication_date 2026/12/28) | versao lida: 17/12/2026 | pesquisa de campo: novembro/2026 | por que agora: fato do periodo e semana em que fornecedores mandam tabela nova de janeiro.
+Afirmacoes essenciais:
+ A1. 59% usam medidas de custo olhando para tras; 25% usam custo de reposicao ou custo futuro previsto | Fonte: Gutmann e Sangani, 'Pricing Off Accounting Costs' -- https://kunalsangani.com/files/fifo_pricing_live.pdf (registro: https://www.nber.org/papers/w36188) | Trecho: 'only 25 percent of firms report using current replacement costs or a forecast of future input costs to set prices' | Acesso: texto integral | Origem: original
+ A2. Com tres meses de estoque antigo e custo subindo, 30% esperam comecar a vender a mercadoria mais cara; 24% sobem logo (N = 211) | Fonte: mesma, Figura 4c | Trecho: 'Wait until selling higher-cost goods 30%' / 'Promptly 24%' | Acesso: texto integral | Origem: original
+ A3. Com o custo caindo, so 8% baixam logo, 35% esperam e 22% nao baixariam | Fonte: mesma, Figura 4d | Trecho: 'Would not lower prices 22%' | Acesso: texto integral | Origem: original
+ A4. Outra pesquisa citada, com 400 decisores de preco: 40% esperariam vender o estoque existente | Fonte: mesma, p. 1 | Trecho: 'Forty percent of respondents report that they would delay raising prices until they sell their existing inventory' | Acesso: texto integral | Origem: original (dado de Schoenle, 2026, relatado no estudo)
+Afirmacoes acessorias: caso das companhias aereas (custo do combustivel com hedge passa para a tarifa com atraso); setores de giro lento repassam mais devagar; 37% dos que esperaram disseram que o custo ainda nao tinha chegado ao produto vendido.
+Pesquisa: Michel Gutmann (Northwestern) e Kunal Sangani (Columbia) | financiamento: nao declarado no trecho lido; perguntas incluidas na pesquisa mensal do Fed de Atlanta, em parceria | cerca de 600 painelistas da 6a regiao do Fed, 482 respostas de empresas; cerca de 25% com menos de 20 empregados | EUA | novembro/2026 | N entre 211 e 476 conforme a pergunta | medido: comportamento DECLARADO e situacoes hipoteticas | permite associacao, nao prova que esperar da prejuizo.
+Limitacoes: o estudo explica inflacao; NAO mede lucro nem diz que esperar e erro. A licao 'se vender pelo custo velho, falta dinheiro para repor' e aritmetica de gestao, nao achado do estudo: separar no roteiro. Contexto de tarifas dos EUA. Working paper, sem revisao por pares.
+Divergencias: nenhuma. Ha versao anterior no SSRN (abstract 6570478), data nao conferida: dizer 'publicado agora pelo NBER', nao 'descoberta inedita'.
+Bloqueios de acesso: PDF do NBER -- 403 (resolvido pelo site do autor); pagina do Fed de Atlanta 2611_sq abriu sem os numeros (documento parcial).
+Avaliacao 1 RELEVANCIA: passa -- duvida diaria de quem tem estoque.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente.
+Avaliacao 3 APLICACAO (preliminar): escolher um item que ja tem tabela nova do fornecedor e fazer a conta: vendendo o estoque ao preco de hoje, o dinheiro compra a mesma quantidade? Se nao, decidir se sobe agora, em etapas, ou se segura de proposito para ganhar do concorrente. Limites: concorrencia, item sensivel, preco ja contratado.
+Repeticao: proxima de 14/12 -- 'IPCA: refazer custo dos pratos com notas de dezembro'. Diferenca relevante: la era atualizar o custo; aqui e QUANDO mexer no preco do que ja esta na prateleira. Fora isso, inedita.
+
+CANDIDATA 7 -- BHV fecha em Paris e o detalhe que interessa ao lojista: o dinheiro da venda das marcas passava pelo caixa da loja   [ref. subagente: C2]
+Linha / tipo / area de decisao: 6 e 7 / noticia empresarial / caixa (secundaria: vendas, canal)
+Fato central: a direcao do BHV, loja de departamentos parisiense de 170 anos, anunciou em 24/12 o fechamento definitivo em 27/12. Marcas vendiam em espacos proprios la dentro, a loja recebia do cliente e repassava descontando comissao. Vinte e nove empresas foram a Justica dizendo que o repasse parou em 2024 e que faltam EUR 2,9 milhoes.
+Datas: publicacao 24/12/2026 | fato: anuncio 24/12, fechamento 27/12 as 19h; queixa penal 15/12/2026; decisao do tribunal prevista para 11/01/2027 | por que agora: o fechamento caiu dentro do periodo
+Afirmacoes essenciais:
+ A1. O BHV Marais e o BHV Parly 2 fechariam definitivamente no domingo 27/12, segundo a direcao | Fonte: AFP via Fortuneo -- https://bourse.fortuneo.fr/actualites/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-9875704 | Trecho: 'fermeront definitivement leurs portes dimanche a 19H00, a indique jeudi la direction du magasin a l'AFP' | Acesso: texto integral | Origem: reproducao de AFP
+ A2. A loja recebia o pagamento das vendas das marcas e repassava depois, com comissao | Fonte: AFP via FashionUnited -- https://fashionunited.fr/actualite/retail/bhv-une-trentaine-de-societes-portent-plainte-pour-abus-de-confiance/2026121543856 | Trecho: 'de nombreuses marques vendaient leurs produits au BHV dans des espaces dedies, l'enseigne encaissant les paiements avant de les leur reverser, moyennant une commission' | Acesso: texto integral | Origem: reproducao de AFP
+ A3. Segundo a queixa, os repasses pararam a partir de 2024 enquanto as vendas continuavam: EUR 3,96 mi retidos, EUR 2,92 mi ainda nao pagos | Fonte: AFP via FashionUnited (mesma URL de A2) | Trecho: 'a compter de 2024... ont cesse de reverser... Les sommes ainsi retenues s'elevent a 3.961.699,92 euros, dont 2.924.622,94 euros restent impayes' | Acesso: texto integral | Origem: reproducao de AFP citando o texto da queixa
+ A4. As partes acusadas negam | Fonte: FashionUnited -- https://fashionunited.fr/actualite/retail/bhv-marais-lurgence-sociale-derriere-la-plainte-penale-de-la-ffpapf/2026121643869 | Trecho: 'elle dement tout detournement d'argent' | Acesso: texto integral | Origem: apuracao propria
+Afirmacoes acessorias: 660 empregados; chegada da Shein no fim de 2025 e saida de marcas; venda com perda em junho/2026; disputa com a Brookfield, dona do predio; federacao diz que algumas marcas fecharam loja e demitiram por causa dos impagos.
+Limitacoes: acusacao em andamento: usar 'segundo a queixa'; nao dizer que houve desvio. A queixa mira a operadora (SEGM BHV), a SGM e dirigentes; SGM contesta e Merlin diz ter processado por difamacao. O fechamento teve varias causas (vendas em queda, disputa com o dono do imovel, falta de comprador, fornecedores): nao atribuir ao atraso de repasse nem a Shein. A liquidacao ainda depende de decisao em 11/01.
+Divergencias: faturamento 242,7 -> 170,3 mi de euros (2024-2025) so em portal sem apuracao clara (Tribunal du Net): nao usar. Que o fechamento de fato ocorreu em 27/12 aparece so em titulos de 27/12 (Jovem Pan, UOL, Brazil Beauty News): conferir antes de dizer 'fechou'.
+Bloqueios de acesso: https://www.lsa-conso.fr/dior-guerlain-paraboot-sandro-... -- curl devolveu 775 bytes, sem conteudo
+Avaliacao 1 RELEVANCIA: passa -- quem vende em marketplace, consignacao, loja colaborativa, quiosque dentro de loja ou app de entrega esta na mesma posicao: vendeu, mas quem recebeu foi o outro.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente, com atribuicao -- A1 a A3 sao uma origem (AFP); A4 independente.
+Avaliacao 3 APLICACAO (preliminar): por canal que recebe por voce, somar vendido e ainda nao repassado; fixar um teto; no primeiro repasse atrasado parar de mandar mercadoria, em vez de assinar contrato novo. Variaveis: prazo contratual, peso do canal nas vendas, possibilidade de receber direto (split, maquininha propria). Distancia: varejo de moda frances; regra juridica brasileira e outra.
+Repeticao: BHV nunca usado. Diferenca relevante em relacao a 03/12 (Dolly) e 02/12 (prazo do fornecedor): la o fornecedor VENDEU A PRAZO; aqui a marca vendeu ao consumidor a vista e o dinheiro ficou com o intermediario. Diferente de 24/12 (H&M, concentracao de cliente). Sem repeticao.
+
+CANDIDATA 8 -- Standing Sushi: tirar as cadeiras do balcao e nao vender salmao   [ref. subagente: A4]
+Linha / tipo / area de decisao: 2 / noticia empresarial (caso de PME) / operacoes (secundaria: produtividade por lugar)
+Fato central: restaurante de Pinheiros (SP) pos 16 dos 48 lugares em pe, no balcao, para girar mais; fatura R$ 700-800 mil/mes com tiquete de ~R$ 270 e deixou de fora o salmao, que o socio estima que seria ~70% das vendas.
+Datas: publicacao 27/12/2026 | fato: casa aberta em mar/2025; meta para 2027 | por que agora: materia do periodo; revisao de cardapio/mix para 2027
+Afirmacoes essenciais:
+ A1. Comer em pe foi decisao de negocio, para giro | Fonte: Bloomberg Linea -- https://www.bloomberglinea.com.br/estilo-de-vida/a-economia-de-comer-em-pe-como-o-standing-sushi-tirou-cadeiras-e-mira-faturar-r-1-mi-por-mes/ | Trecho: 'o servico em pe no balcao permite aumentar o giro de clientes de uma operacao que depende do volume' ; 'A decisao de montar assim foi 100% de gestao e de negocio' | Acesso: texto integral | Origem: apuracao propria (entrevista)
+ A2. Mesa ocupa mais tempo que o balcao | mesma fonte | Trecho: 'permanecem em media entre 70 e 80 minutos no balcao, enquanto o tempo de permanencia nas mesas e cerca de 20% superior' | Acesso: texto integral | Origem: idem
+ A3. Sem salmao | mesma fonte | Trecho: 'se oferecesse o peixe, ele poderia representar cerca de 70% das vendas, o que reduziria o espaco para a oferta de outras especies' | Acesso: texto integral | Origem: idem
+ A4. Resultado declarado | mesma fonte | Trecho: 'chega a faturar entre R$ 700 mil e R$ 800 mil por mes' ; 'margem de lucro de cerca de 15%, em media' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: CMV 27%-30%; ate 110 pessoas em noite cheia; meta de R$ 1 mi/mes em 2027 com eventos, aulas e almoco; o plano inicial era 100% em pe e virou hibrido por projecao financeira e imovel.
+Limitacoes: o titulo 'tirou cadeiras' exagera: 32 dos 48 lugares sao em mesa; a casa nunca teve salmao (nao ha antes/depois); 70% e estimativa do socio; margem 'muito baixa ou inexistente' em meses ruins; publico de alta renda; tempo no balcao nao mede sozinho receita por lugar.
+Divergencias: CNN Brasil (08/10/2025) falava em 14 lugares em pe + 32 sentados; Bloomberg, 16 + 32 -- aberta, provavel mudanca de layout; usar Bloomberg.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- PME real, numeros abertos, decisao contraintuitiva.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente, atribuida ao socio (fonte unica).
+Avaliacao 3 APLICACAO (preliminar): dois recortes possiveis, escolher UM: (a) medir quanto tempo cada lugar/box/baia fica ocupado e faturamento por hora do lugar, antes de ampliar o espaco; (b) decidir se o item que vende sozinho define o negocio ou apaga o diferencial. Limitam: tiquete, conforto esperado, tipo de cliente.
+Repeticao: grep Standing/Erlinger = 0; Savegnago 21/12 trata de mix por cidade; sem tese igual.
+
+CANDIDATA 9 -- BUSUP: as pessoas mudaram de casa e a rota do fretado continuou a mesma por 20 anos   [ref. subagente: A5]
+Linha / tipo / area de decisao: 2 / noticia empresarial / operacoes (secundaria: estrategia)
+Fato central: gestora de fretamento que nao tem onibus preve faturar R$ 435 mi em 2026 (+52%), corrigindo rotas de empresas que nunca foram revistas; num projeto de 2019 com o Walmart, reduziu em 42% o numero de rotas.
+Datas: publicacao 24/12/2026 | fato: projecao de 2026; caso Walmart de 2019; entrada no Brasil em 2018 | por que agora: escalas de trabalho mudaram em 16/12 e contratos de transporte sao revistos na virada (INFERENCIA nossa; a materia nao faz essa ligacao)
+Afirmacoes essenciais:
+ A1. Rotas antigas com baixa ocupacao | Fonte: Exame -- https://exame.com/negocios/como-levar-pessoas-ao-trabalho-virou-um-negocio-que-mira-r-435-milhoes-sem-frota-propria/ | Trecho: 'O operador tradicional estava ali havia 20 anos, e as rotas continuavam as mesmas, embora os funcionarios ja tivessem mudado' | Acesso: texto integral | Origem: apuracao propria (fala do presidente LatAm)
+ A2. Walmart: -42% de rotas | mesma fonte | Trecho: 'A iniciativa reduziu em 42% o numero de rotas da operacao' | Acesso: texto integral | Origem: apuracao propria (dado da empresa)
+ A3. Empresa de gestao, nao de tecnologia | mesma fonte | Trecho: 'somos muito mais uma empresa de gestao operacional do que de tecnologia' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: R$ 285 mi em 2025; Brasil 65%-70% do negocio; 160 clientes; 75 mil passageiros/dia; modelo de onibus compartilhado que funcionou em Portugal nao teve o mesmo resultado no Brasil e foi trocado; gere 23 unidades do Mercado Livre.
+Limitacoes: interesse comercial direto (vende a revisao de rotas); menos rotas nao e o mesmo que 42% de economia (nao dizer isso); caso de 2019, sem confirmacao do Walmart; clientes sao grandes empresas.
+Divergencias: o resumo da Exame diz 'faturou R$ 435 milhoes em 2026' e o corpo diz 'projeta' -- usar projecao. Conta confere: 285 -> 435 = +52,6%.
+Bloqueios de acesso: nenhum. Busca adicional nao achou 2a fonte do caso Walmart.
+Avaliacao 1 RELEVANCIA: passa -- contrato que ninguem revisa e problema de qualquer porte.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente, com atribuicao a empresa.
+Avaliacao 3 APLICACAO (preliminar): pegar o servico contratado ha mais tempo (rota de entrega, fretado, coleta, limpeza) e conferir se o desenho ainda corresponde a quem usa hoje: lista de enderecos/pontos x ocupacao real. Limitam: contrato, acordo coletivo sobre transporte, efeito no funcionario que perde a rota.
+Repeticao: grep BUSUP/fretad = 0. RTC 17/12 e agendamento de caminhoes (outra decisao). A Exame publicou perfil anterior em 11/04/2024 (R$ 160 mi); a de 24/12/2026 e materia nova, com numeros novos.
+
+CANDIDATA 10 -- Novelis (Pindamonhangaba): a troca programada levou 12 horas; a parada de surpresa, 72   [ref. subagente: A2]
+Linha / tipo / area de decisao: 1 / noticia empresarial (case) / produtividade (secundaria: operacoes)
+Fato central: sistema com mais de 680 sensores e aprendizado de maquina evitou, segundo estimativa da propria Novelis, 247 horas de paradas nao planejadas nos anos fiscais de 2025 e 2026. Num exemplo da empresa, uma ocorrencia nao planejada parou 72 horas; a troca programada foi feita em 12.
+Datas: publicacao 24/12/2026 (Valor) e 07/12/2026 (Automacao Industrial) | fato: anos fiscais 2025 e 2026; premio em out/2026 | por que agora: recesso/baixa de janeiro e a janela usual de manutencao; a noticia NAO e nova de 24/12, circula desde 07/12 (nao apresentar como novidade do dia)
+Afirmacoes essenciais:
+ A1. 247 horas evitadas, por estimativa da empresa | Fonte: Automacao Industrial -- https://www.automacaoindustrial.info/novelis-evita-247-horas-de-paradas-nao-planejadas-com-ia-aplicada-a-manutencao-preditiva/ | Trecho: 'permitiu evitar, segundo estimativas da Novelis, 247 horas de paradas nao planejadas nos anos fiscais de 2025 e 2026' | Acesso: texto integral | Origem: reproducao de informacoes da Novelis (com falas do gerente de Confiabilidade)
+ A2. 72 h x 12 h | mesma fonte | Trecho: 'uma ocorrencia nao planejada demandou 72 horas de paralisacao, enquanto uma substituicao realizada de forma programada pode ser concluida em 12 horas' | Acesso: texto integral | Origem: idem
+ A3. Comecou pelo mapa de falhas, nao pelo sensor | mesma fonte | Trecho: 'utilizou a metodologia FMEA (Analise de Modos de Falha e Efeitos) para identificar esses mecanismos e selecionar as tecnologias de sensoriamento' ; 'A aplicacao da tecnologia foi priorizada no equipamento mais criti[co]' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: 750 mil t/ano de laminacao; modelo sera levado a fabrica nos EUA; premio na Alemanha em out/2026; equipes passaram de coletar dado para analisar.
+Limitacoes: estimativa por comparacao com historico de falhas parecidas, nao medicao com controle; 72 x 12 e UM exemplo, nao media, e a fonte nao garante que sejam identicas as duas intervencoes; escala muito distante de PME; o ganho vem da programacao da troca, nao da IA isoladamente. A fornecedora SymphonyAI tem caso proprio sobre a Novelis (interesse comercial; nao usado como prova).
+Divergencias: titulo do Valor diz '250 horas'; as outras fontes, 247 -- resolvida como arredondamento provavel (usar 247 "por estimativa da empresa").
+Bloqueios de acesso: Valor https://valor.globo.com/inovacao/noticia/2026/12/24/ia-evita-250-horas-de-paradas-nao-planejadas-em-fabrica-da-novelis-no-brasil-e-modelo-se-torna-referencia-global.ghtml -- paywall (documento parcial: titulo, subtitulo e 1o paragrafo).
+Avaliacao 1 RELEVANCIA: passa -- custo de parar sem aviso existe em padaria, oficina, clinica.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o contraste atribuido a empresa; origem unica (Novelis).
+Avaliacao 3 APLICACAO (preliminar): escolher a UMA maquina que para tudo, listar como ela costuma falhar, e marcar a troca da peca para horario fechado. Sensor/IA so depois. Limitam: custo de peca em estoque, contrato de assistencia, historico de falhas inexistente.
+Repeticao: vizinho: SKF/Dynamox aprovada em 17/12 (sensor sem fio; tese = fabricante cresce em servico recorrente). Diferenca relevante em relacao a 17/12: tese e decisao de quem USA a maquina (programar parada), nao de quem vende servico.
+
+CANDIDATA 11 -- Pizzaria com tres lojas pede recuperacao: o dinheiro caiu em 25 minutos e no dia seguinte comecaram a sair US$ 1.500 por dia   [ref. subagente: C4]
+Linha / tipo / area de decisao: 7 / noticia empresarial / caixa
+Fato central: a Rustic Dough Works, rede da Florida com 3 pizzarias e 29 empregados, pediu recuperacao (Chapter 11, trilha para pequenas empresas) em 20/12. O dono culpa em parte os adiantamentos sobre vendas futuras, descontados todo dia da conta.
+Datas: publicacao 24/12/2026 (Fox Business) e 25/12/2026 (American Bazaar) | fato 20/12/2026 | por que agora: janeiro fraco apos dezembro e a hora em que se contrata antecipacao; segue aberta sem data de vencimento
+Afirmacoes essenciais:
+ A1. Pediu Chapter 11 em 20/12; ativos de ate US$ 50 mil e dividas de US$ 100 mil a US$ 500 mil | Fonte: Fox Business -- https://foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders | Trecho: 'filed a voluntary bankruptcy petition on Dec. 20... estimated assets of up to $50,000 and liabilities ranging from $100,000 to $500,000' | Acesso: texto integral | Origem: apuracao propria sobre registro judicial (What Now cita o PACER de forma independente, texto integral)
+ A2. O dono atribui parte da crise aos adiantamentos, com retirada de ~US$ 1.500 por dia | Fonte: Fox Business (mesma URL) | Trecho: 'high-cost financing arrangements that drained roughly $1,500 a day from his business account' | Acesso: texto integral | Origem: reproducao de TheStreet (entrevista com o dono)
+ A3. O dinheiro entra em minutos e o desconto comeca no dia seguinte | Fonte: American Bazaar -- https://americanbazaaronline.com/2026/12/25/florida-pizza-chain-blames-lenders-as-it-files-for-bankruptcy-495431/ | Trecho: '25 minutes later they put the money in your account, and the clock starts ticking that day. The next day, they start taking money out of your account' | Acesso: texto integral | Origem: reproducao de TheStreet
+ A4. Havia outro golpe no caixa: acordo judicial de US$ 200 mil, com US$ 80 mil fora do seguro | Fonte: Fox Business (mesma URL) | Trecho: 'his insurance provider covered 60% of the settlement, leaving the business responsible for the remaining $80,000' | Acesso: texto integral | Origem: reproducao de TheStreet
+Afirmacoes acessorias: barraca em 2024 -> food truck -> 3 lojas em menos de tres anos; lojas seguem abertas e sem demissao; taxas de 17% a 20% segundo o dono. PONTE BRASIL: o iFood Pago diz que o credito mensal a restaurantes foi de R$ 75 mi (nov/2024) a R$ 225 mi (nov/2026) e levara a oferta a mercados, farmacias e petshops em 2027 (Let's Money -- https://www.letsmoney.com.br/credito/ifood-pago-8-por-cento-credito-restaurantes/, texto integral, dados da propria empresa). O produto brasileiro NAO e o mesmo da Florida; nao equiparar nem sugerir que quebra restaurante.
+Limitacoes: versao de uma so parte (o dono), via TheStreet, original nao aberto; financeiras nao ouvidas. Causa parcial: ha tambem o processo e a expansao rapida. Prazo dos contratos nao informado, logo nao da para calcular custo anual. Empresa desconhecida no Brasil.
+Divergencias: SZF Enterprises aparece com US$ 59 mil (Fox) e US$ 110 mil (American Bazaar): aberta, nao usar credor nominal. Acordo x sentenca de US$ 200 mil: aberta, acessorio.
+Bloqueios de acesso: TheStreet original nao localizado em busca
+Avaliacao 1 RELEVANCIA: passa -- porte real de PME, mecanismo que o dono brasileiro conhece (antecipacao, desconto no repasse).
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o pedido judicial; A2 a A4 so como declaracao atribuida ao dono.
+Avaliacao 3 APLICACAO (preliminar): antes de aceitar credito com desconto diario, transformar a parcela em semana de caixa e testar com a venda da PIOR semana, nao a da media; somar todos os descontos ja existentes sobre a mesma venda. Variaveis: percentual da venda x valor fixo, prazo, renovacao empilhada, margem.
+Repeticao: grep adiantamento/antecipacao/iFood Pago: nada com esta decisao. Diferenca relevante em relacao a 30/11 ('O banco cobra mais e empresta menos'): la e custo e oferta do credito; aqui e a FREQUENCIA do desconto contra o caixa. Sem repeticao.
+
+CANDIDATA 12 -- Dreame: de robo aspirador a carro-foguete, satelite e companhia aerea sem aviao; agora precisou de socorro da JD.com   [ref. subagente: C3]
+Linha / tipo / area de decisao: 6 e 7 / noticia empresarial / estrategia
+Fato central: a chinesa Dreame, segunda maior em robos aspiradores no mundo e com operacao oficial no Brasil desde junho, abriu varias frentes fora do ramo com dinheiro facil de fundos de governos locais. Quando a fonte apertou, cortou milhares de vagas, fechou carro, satelites e aviacao, atrasou fornecedor e nesta semana aceitou capital da JD.com.
+Datas: publicacao 24/12/2026 (Reuters, exclusiva) | fato: anuncio da JD.com 22/12/2026; desmonte entre junho e dezembro/2026 | por que agora: reconstituicao publicada em 24/12, na semana do planejamento de 2027
+Afirmacoes essenciais:
+ A1. A empresa cortou milhares de vagas, fechou o negocio de carros e recebeu reclamacoes de fornecedores por faturas nao pagas; a JD.com entrou com socorro de termos nao divulgados | Fonte: Reuters via SRN News -- https://srnnews.com/exclusive-how-chinas-dreame-went-from-2-billion-in-state-pledges-to-bailout/ | Trecho: 'has cut thousands of jobs, shuttered its car business and weathered complaints from suppliers over unpaid invoices' | Acesso: texto integral | Origem: apuracao propria da Reuters (reproduzida; ~20 entrevistas)
+ A2. A expansao foi sustentada por dinheiro prometido por governos locais: 14,2 bi de yuans (US$ 2 bi) para o braco de investimento | Fonte: Reuters (mesma URL) | Trecho: 'pledged 14.2 billion yuan ($2 billion) to its venture arm... Reuters could not determine how much of the pledged money was disbursed' | Acesso: texto integral | Origem: apuracao propria (registros societarios)
+ A3. Voltou a quatro negocios em agosto; satelites e outras unidades fecharam em junho; a aviacao tambem | Fonte: Reuters (mesma URL) | Trecho: 'By August, Dreame had narrowed its focus to just four businesses and scrapped its car project' | Acesso: texto integral | Origem: apuracao propria
+ A4. O fundador diz que vai voltar ao negocio principal | Fonte: China Daily -- https://global.chinadaily.com.cn/a/202612/24/WS6b2c6ddfe4b03ebf851a41a3.html | Trecho: 'pledging to refocus on Dreame's core businesses and improve corporate governance' | Acesso: texto integral | Origem: apuracao propria (jornal estatal; publicacao do fundador no WeChat)
+Afirmacoes acessorias: comercial de US$ 10 mi no Super Bowl e Cristiano Ronaldo como embaixador; mais de 80 startups investidas em dois anos; na Europa havia pedido, faltava produto para entregar (China Daily, fonte anonima, trecho: 'still had plenty of orders but was running short of models it could ship'); lancamento oficial no Brasil em junho/2026 (Canaltech -- https://canaltech.com.br/eletro/dreame-oficializa-operacao-no-brasil-e-destaca-crescimento-de-617-no-pais/, texto integral).
+Limitacoes: boa parte vem de fontes anonimas; empresa nao respondeu a Reuters. A reversao tem duas causas juntas (frentes demais e aperto regulatorio sobre os fundos): nao dizer que so a diversificacao causou a crise. Nada informa efeito sobre garantia ou assistencia no Brasil. China Daily e estatal.
+Divergencias: valor do aporte: nao divulgado (JD/Reuters), ~2 bi de yuans (China Daily, anonima), ~500 mi na primeira parcela (trecho de busca): aberta, nao usar valor. Numero de empregados: queda de ~10 mil em quatro meses, para 13 mil, segundo ex-funcionario; Reuters nao verificou: usar so 'milhares'. Crescimento de 617% no Brasil tem bases diferentes nas fontes: nao usar.
+Bloqueios de acesso: nenhum (SCMP: documento parcial)
+Avaliacao 1 RELEVANCIA: passa -- marca vendida aqui, imagem forte, erro reconhecivel em escala menor.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- A1 a A3 numa so origem (Reuters), robusta; A4 independente.
+Avaliacao 3 APLICACAO (preliminar): antes de abrir a proxima linha em 2027, perguntar qual dinheiro paga a nova frente se o credito, socio ou incentivo parar: se a resposta for o caixa do produto que ja vende, definir limite de aporte e data de corte por frente. Variaveis: margem do produto principal, custo fixo novo, reversibilidade. Distancia de escala enorme: usar como contraste, nao como modelo.
+Repeticao: grep Dreame: nada. Parentes: 10/12 Lululemon (saida de calcados), 21/12 Nike (menos lancamentos), 02/12 SLC (diversificar onde reaproveita competencia). Diferenca relevante em relacao a 02/12 -- SLC: aqui o criterio e a FONTE do dinheiro que sustenta a nova frente, nao a competencia. Risco medio de repeticao da tese 'foco'.
+
+CANDIDATA 13 -- Grupo Pleno: os concorrentes viraram fornecedores do equipamento que ficava parado   [ref. subagente: A6]
+Linha / tipo / area de decisao: 2 / aplicacao (caso de fundador) / estrategia (secundaria: caixa)
+Fato central: no comeco dos anos 2000, o fundador alugava uma TV de plasma e, quando precisava de mais telas, pegava as que estavam paradas nos concorrentes: pagava a diaria deles e cobrava R$ 100 pelo servico. O grupo hoje fatura R$ 150 mi, segundo a reportagem.
+Datas: publicacao 27/12/2026 (podcast Do Zero ao Topo/InfoMoney) | fato: inicio dos anos 2000 (HISTORICO, dizer na abertura) | por que agora: entrevista do periodo; decidir compra de equipamento com juro alto
+Afirmacoes essenciais:
+ A1. Concorrentes ofereciam telas paradas | Fonte: InfoMoney -- https://www.infomoney.com.br/business/tv-de-plasma-aluguel-grupo-pleno/ | Trecho: 'os concorrentes que iam buscar a tela passaram a lhe oferecer as deles para os dias em que estivessem paradas' | Acesso: texto integral | Origem: apuracao propria (relato do fundador)
+ A2. Atendia pedido maior sem comprar outra | mesma fonte | Trecho: 'Ferreira conseguia atender a pedidos maiores sem desembolsar outros R$ 30 mil' | Acesso: texto integral | Origem: idem
+ A3. A conta | mesma fonte | Trecho: 'a TV saia por R$ 350, ja com os R$ 100 de Ferreira, uma economia de R$ 150 em relacao ao que pagaria a outra locadora' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: TV custava R$ 30 mil; diaria de R$ 250 contra ~R$ 500 entre locadoras; quando uma TV alheia pifou com ele, deu uma das suas duas; em <2 anos tinha 10; comprou a parte do socio em 12x de R$ 100 mil; tela antiga bancou 4 anos de LED.
+Limitacoes: relato retrospectivo do proprio fundador, sem verificacao; nao atribuir os R$ 150 mi a essa pratica; preco baixo foi definido sem conhecer o mercado; o arranjo exige combinar quem paga se quebrar.
+Divergencias: Diario do Comercio (trecho de busca) citava previsao de R$ 140-150 mi; compativel.
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa -- locadora, grafica, construtora, transportadora, clinica.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente como relato do fundador; insuficiente para afirmar causa.
+Avaliacao 3 APLICACAO (preliminar): antes de comprar a segunda maquina, listar tres concorrentes que tem a mesma parada e combinar diaria, prazo, sua comissao e quem paga o conserto. Limitam: confianca, regra setorial, seguro, conflito por cliente.
+Repeticao: grep Pleno/ocioso: Louvada/Tarantino 17/12 e Onlog/Next 07/12 foram DESCARTADAS (nao usadas) com ideia vizinha; sem roteiro aprovado igual.
+
+CANDIDATA 14 -- Buffet infantil fecha depois da segunda enchente e devolve o dinheiro de todas as festas de 2027   [ref. subagente: C5]
+Linha / tipo / area de decisao: 7 / noticia empresarial / estrategia (encerrar) com caixa
+Fato central: o Villa Conceicao, buffet infantil de Santa Barbara d'Oeste (SP), aberto em 2019 e com mais de 1.500 festas, encerrou as atividades semanas apos a segunda enchente. Decidiu nao reinvestir no imovel e informou que cancelou os contratos de 2027 com devolucao total.
+Datas: publicacao 23 e 24/12/2026 (24/12 pela data do Google Noticias para o SB Noticias) | fato: enchente 07/12/2026; anuncio nas redes em 21 ou 22/12/2026 | por que agora: periodo de chuvas e de sinal recebido para eventos de 2027
+Afirmacoes essenciais:
+ A1. O buffet encerrou definitivamente apos enchentes recorrentes; em 07/12 a agua chegou a cerca de 1,5 metro | Fonte: SB Noticias -- https://sbnoticias.com.br/noticia/Apos-enchentes-e-prejuizo-de-R-65-mil-buffet-Villa-Conceicao-encerra-as-atividades-em-Santa-Barbara-dOeste/233981 | Trecho: 'um forte temporal alagou o salao e a agua chegou a aproximadamente 1,5 metro de altura' | Acesso: texto integral | Origem: apuracao propria (jornal local, com base na mensagem da empresa)
+ A2. Os contratos do ano seguinte foram cancelados com devolucao total | Fonte: SB Noticias (mesma URL) | Trecho: 'todos os contratos fechados para o proximo ano foram cancelados com a devolucao total dos valores pagos' | Acesso: texto integral | Origem: reproducao da mensagem da empresa
+ A3. A administracao concluiu que nao havia seguranca nem viabilidade para seguir investindo no imovel | Fonte: SB Noticias (mesma URL) | Trecho: 'nao havia mais seguranca nem viabilidade para seguir investindo no imovel' | Acesso: texto integral | Origem: apuracao propria
+ A4. Encerramento confirmado por segundo veiculo | Fonte: SB24Horas -- https://sb24horas.com.br/villa-conceicao-buffet-encerra-as-atividades-apos-sete-anos-em-santa-barbara-doeste/ | Trecho: 'anunciou o encerramento definitivo das atividades. O comunicado foi feito pelo perfil oficial do buffet no Instagram' | Acesso: texto integral | Origem: apuracao propria
+Afirmacoes acessorias: cerca de 40 pessoas entre fixos e indiretos; prejuizo de R$ 65 mil.
+Limitacoes: devolucao e declaracao da empresa; nenhuma fonte ouviu clientes nem diz se ja foi paga, nem de onde saiu o dinheiro. NAO afirmar que o sinal estava separado em conta: isso e aplicacao, nao fato. Nada sobre seguro, valor dos contratos ou contas. Ha critica da empresa ao poder publico: deixar de fora. Tema sensivel: respeito com a familia e a equipe.
+Divergencias: R$ 65 mil e da enchente de fev/2025 (SB Noticias) ou das duas somadas (SB24Horas): aberta, nao usar ou atribuir. '22/12, segunda-feira' no SB24Horas nao fecha (22/12/2026 e terca): aberta, dizer 'na semana do Natal'.
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- PME brasileira, decisao rara de ver documentada: fechar honrando o cliente.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para fechamento e motivo; devolucao so com atribuicao.
+Avaliacao 3 APLICACAO (preliminar): quem recebe antes de entregar (festa, reforma, curso, viagem, moveis sob medida) precisa saber hoje quanto teria de devolver se parasse amanha, e comparar com o caixa; esse numero define ate quando da para fechar em ordem. Variaveis: politica de sinal, custos ja incorridos, contrato.
+Repeticao: Diferenca relevante em relacao a 01/12 -- O investimento passado nao decide sozinho (Ford Colonia): la a decisao era comparar caixa futuro com gasto ja feito; aqui o eixo e o DINHEIRO DO CLIENTE por servico nao prestado. Se o roteiro cair em 'nao insista porque ja gastou', vira repeticao. Combina ou compete com candidata 7 (dinheiro de terceiro no caixa): escolher no maximo uma, ou separar datas.
+
+CANDIDATA 15 -- Brasal (Coca-Cola em Brasilia): o alerta nao e para quem comprou menos, e para quem ainda nao comprou neste mes   [ref. subagente: A3]
+Linha / tipo / area de decisao: 1 / noticia empresarial (case) / tecnologia aplicada a vendas e clientes
+Fato central: a Brasal Refrigerantes passou a usar agentes de IA para achar pontos de venda que ainda nao fizeram pedido no mes e sugerir produtos ao consultor. Em novembro a iniciativa 'contribuiu para recuperar' quase R$ 2 mi; R$ 331 mil viraram venda depois do alerta no WhatsApp do consultor.
+Datas: publicacao 26/12/2026 | fato: novembro/2026 | por que agora: virada de mes e de ano, hora de olhar a carteira que nao pediu
+Afirmacoes essenciais:
+ A1. IA identifica clientes que deixam de comprar e sugere pedidos | Fonte: Valor -- https://valor.globo.com/empresas/marketing/noticia/2026/12/26/ia-ajuda-brasal-a-recuperar-r-2-milhoes-em-compras-de-pontos-de-venda.ghtml | Trecho: 'para identificar clientes que deixam de comprar seus produtos e sugerir pedidos aos pontos de venda' | Acesso: documento parcial (paywall; o 1o paragrafo, integral, contem todas as afirmacoes) | Origem: apuracao/redacao do Valor com dados da empresa
+ A2. Quase R$ 2 mi em novembro de estabelecimentos que ainda nao tinham pedido no mes | mesma fonte | Trecho: 'contribuiu para recuperar quase R$ 2 milhoes em compras de estabelecimentos que ainda nao haviam feito pedidos no mes' | Acesso: idem | Origem: idem
+ A3. R$ 331 mil apos alertas ao consultor | mesma fonte | Trecho: 'R$ 331 mil foram convertidos em vendas apos alertas enviados aos consultores comerciais por WhatsApp' | Acesso: idem | Origem: idem
+Afirmacoes acessorias: fornecedora Runflow (startup fundada em 2025, site proprio).
+Limitacoes: parte desses pontos compraria de qualquer forma ate o fim do mes -- sem grupo de comparacao, "recuperar" e termo da empresa; so R$ 331 mil (cerca de 1/6 do total) esta ligado ao alerta; custo do sistema nao informado; interesse comercial da Runflow e da Brasal.
+Divergencias: nenhuma.
+Bloqueios de acesso: Valor -- paywall apos o 1o paragrafo; https://www.collector.com.tr/1036092064 -- 403 (Cloudflare). Busca (2) nao achou segunda fonte nem release.
+Avaliacao 1 RELEVANCIA: passa -- distribuidor, atacado, representante, servico recorrente.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente so para o que o 1o paragrafo diz; fonte unica e parcial. Se a Etapa 2 exigir o "como" (criterio do alerta), e insuficiente.
+Avaliacao 3 APLICACAO (preliminar): no dia 20, tirar do sistema a lista de quem comprou nos ultimos 3 meses e ainda nao pediu neste; o vendedor liga com sugestao do ultimo pedido. Da para fazer em planilha. Limitam: ciclo de compra do cliente, sazonalidade, tempo da equipe.
+Repeticao: vizinhos: Growth 07/12 ("ligar para quem parou"), OrthoDontic 24/12 (IA chama quem faltou), "O negocio que ninguem perdeu" 14/12 (voltar aos adiados). Diferenca relevante: gatilho MENSAL sobre cliente ativo que ainda nao pediu (antes de virar perdido) e valor atribuido ao alerta. RISCO de o avaliador considerar mesma decisao de 24/12.
+
+CANDIDATA 16 -- Novo CEO da LG HelloVision visita 710 funcionarios em um mes e corta pela metade as reunioes de diretoria   [ref. subagente: C6]
+Linha / tipo / area de decisao: 6 (parcial) / noticia empresarial / produtividade (secundaria: pessoas, delegar)
+Fato central: com lucro operacional 97,5% menor no 3o trimestre, a empresa de TV a cabo e internet do grupo LG na Coreia vai cortar pelo menos metade das reunioes de executivos a partir de janeiro e passar decisoes para as equipes de campo.
+Datas: publicacao 27/12/2026 | fato: anuncio interno em 23/12/2026; vigencia em janeiro/2027 | por que agora: medida para o inicio do ano, facil de copiar na virada
+Afirmacoes essenciais:
+ A1. Corte de pelo menos metade das reunioes de executivos a partir de janeiro, para dar autoridade a linha de frente e encurtar a decisao | Fonte: Maeil Business -- https://www.mk.co.kr/en/it/12243512 | Trecho: 'Starting in January next year, the company plans to cut executive meetings by at least half. The goal is to give front-line teams more authority, shorten decision-making times' | Acesso: texto integral | Origem: apuracao com base em comunicado (traducao automatica publicada pelo jornal)
+ A2. Lucro operacional: 5,096 -> 2,968 -> 0,222 bi de wons do 1o ao 3o tri; queda anual de 97,5% no 3o | Fonte: Maeil Business (mesma URL) | Trecho: '222 million won in the third... 97.5% in the third' | Acesso: texto integral | Origem: idem
+ A3. O CEO, um mes no cargo, fez 26 visitas, ouviu 710 empregados e recolheu 115 sugestoes | Fonte: Maeil Business (mesma URL) | Trecho: 'Kim has made 26 field visits, meeting 710 employees... and collecting 115 suggestions' | Acesso: texto integral | Origem: idem
+ A4. Confirmacao | Fonte: Herald -- https://biz.heraldcorp.com/article/10979954 | Trecho: 'the company will cut executive meetings by more than half starting in January... meant to keep employees out of conference rooms' | Acesso: texto integral | Origem: reproducao do mesmo comunicado (conta como UMA origem com A1)
+Afirmacoes acessorias: hackathon de IA; prestacao de contas trimestral aos empregados.
+Limitacoes: e plano, sem nenhum resultado; quantas reunioes existiam nao foi dito. Sao reunioes de executivos, nao todas. A fonte liga a queda do lucro a streaming e custos de reestruturacao, NAO a reunioes: nao sugerir causa. LG HelloVision nao e a LG de eletrodomesticos e nao atua no Brasil. O texto nao diz como as decisoes serao delegadas (limites de valor).
+Divergencias: 'pelo menos metade' (Maeil) x 'mais da metade' (Herald): usar 'pelo menos metade'.
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa com ressalva -- produtividade, em falta na distribuicao recente; empresa pouco conhecida.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o anuncio; insuficiente para qualquer efeito.
+Avaliacao 3 APLICACAO (preliminar): antes de cortar uma reuniao, listar que decisoes sao tomadas nela e escrever quem passa a decidir e ate que valor; reuniao cortada sem dono da decisao vira fila na porta do chefe. Variaveis: porte, risco da decisao, maturidade da equipe.
+Repeticao: Parente de 24/12 (Oriental Weavers: todos ainda procuram o dono) e 04/12 (Higra, chefe zero). Diferenca relevante em relacao a 24/12: aqui o gatilho e a agenda de reunioes, nao a sucessao; e em relacao a 04/12: nao muda a estrutura, muda quem decide. Risco medio.
+
+CANDIDATA 17 -- "Sua maquina de vendas ficou cara demais": a indicacao de parceiro rende mais que o anuncio   [ref. subagente: A10]
+Linha / tipo / area de decisao: 8 / aplicacao / vendas (secundaria: clientes)
+Fato central: coluna argumenta que conquistar cliente por anuncio encareceu e que a indicacao de parceiro rende acima da media; exemplo brasileiro: a Omie, que vende por uma rede de mais de 25 mil contadores.
+Datas: publicacao 26/12/2026 | fato: dados de estudos de 2025 e 2026 | por que agora: orcamento comercial de 2027; reajuste de midia em janeiro (ja coberto em 07/12)
+Afirmacoes essenciais:
+ A1. Indicacao de parceiro 30% acima da media em indice de eficiencia | Fonte: Ebsta/Pavilion, GTM Benchmarks Report 2025, p. 15 -- https://benchmarks.ebsta.com/2025-gtm-benchmarks (PDF aberto) | Trecho: 'Partner Referrals Are Best for Efficiency, Exceeding the Average by 30%' ; indices: pago 0,68x; evento 0,78x; ativo 1,05x; organico 1,2x; parceiro 1,3x | Acesso: texto integral (pagina relevante do PDF) | Origem: original
+ A2. Omie: +25 mil contadores parceiros e +200 mil clientes | Fonte: Omie -- https://www.omie.com.br/novidades/ | Trecho: '+200 mil clientes / +25 mil contadores parceiros' | Acesso: texto integral | Origem: original (a propria empresa)
+ A3. Tese do parceiro | Fonte: Exame -- https://exame.com/negocios/sua-maquina-de-vendas-ficou-cara-demais/ | Trecho: 'O parceiro vale quando alcanca uma regiao, um porte de cliente ou uma especialidade em que a venda direta nao fecha a conta, e perde valor quando apenas revende' | Acesso: texto integral | Origem: original (coluna de opiniao de Jean Carlo Klaumann)
+Afirmacoes acessorias: 6sense nov/2026: 82% dos compradores iniciam o contato (trecho de busca; so compras B2B acima de US$ 25 mil); Dreamdata: clique +29%.
+Pesquisa: Ebsta com Pavilion | financiadores: as proprias, vendem software/treinamento de vendas | ~655 mil oportunidades de clientes da Ebsta | predominio B2B/software, paises nao detalhados na pagina lida | relatorio 2025 | resultado observado em CRM (taxa de ganho x valor / ciclo) | associacao, nao causalidade.
+Limitacoes: dado de software B2B, em parte estrangeiro; a coluna nao diz que o relatorio e da edicao 2025; indicacao melhor pode refletir cliente ja mais convencido; colunista e ex-CEO/COO do setor.
+Divergencias: paginas da Omie variam entre 180 mil e 200 mil clientes -- resolvida: usar 'mais de 200 mil', numero da pagina mais recente.
+Bloqueios de acesso: https://6sense.com/buyer-experience-report-2026 -- 403.
+Avaliacao 1 RELEVANCIA: passa. Avaliacao 2 EVIDENCIA (preliminar): suficiente.
+Avaliacao 3 APLICACAO (preliminar): descobrir quem ja atende o seu cliente antes de voce (contador, arquiteto, oficina, sindico) e fechar com um deles uma troca de indicacao com regra e prazo. Limitam: comissao vedada em algumas profissoes, qualidade do parceiro.
+Repeticao: mesmo colunista de 14/12 (tese diferente: negocio adiado). Hinode 01/12 trata de conflito de canais. Vendas ja concentrada: prioridade media/baixa.
+
+======================================================================
+DESCARTADAS (90)
+======================================================================
+Segurar a banana, recuperar na pinca: como varejistas escolhem onde nao repassar o custo (Fed de Nova York) | Fed de Nova York, SR 1217 | cortada na selecao: mesmo subtema da candidata 6 (quando e onde repassar custo ao preco); dia de publicacao nao localizado. Achado vai para o banco (registro completo abaixo)
+'Talvez funcione' ou 'eu acho que funciona': o jeito de admitir duvida muda a persuasao | HBS Working Knowledge 04/12 | cortada na selecao: efeito pequeno, estudo em ingles, gancho e republicacao na HBR; ninguem mediu venda (registro completo abaixo)
+Lockton Brasil: aceitar 20% de margem quando o concorrente persegue 30%, para contratar melhor | Exame Insight 27/12 | cortada na selecao: aplicacao beira a moral generica de margem; margem dos concorrentes e so opiniao do CEO (registro completo abaixo)
+Dois pedidos de R$ 200: quanto sobra na loja propria e no marketplace | E-Commerce Brasil 25/12 | cortada na selecao: numeros hipoteticos e tese ja usada (27/11, 30/11, 01/12 e 21/12: quanto sobra por canal) (registro completo abaixo)
+Grupo Protege desliga o computador apos o expediente e paga faculdade | Exame 25/12 (texto integral) | republicacao da 'retrospectiva de negocios de 2026': original de 26/11/2026; caso ligado a premiacao da Exame; sem resultado medido. Ver BANCO
+Hoomy: R$ 88 mi vendendo lencois e 40 lojas | Exame 26/12 (texto integral) | republicada; original de 18/11/2026 (texto fala da loja de dezembro no futuro). Ver BANCO
+Lobits/Milho de Ouro: salgadinhos, 700 t/mes | Exame 26/12 (texto integral) | republicacao da retrospectiva; dado de abril; aplicacao fraca
+Ex-GPA assume o Tenda Atacado | Exame 26/12 (texto integral) | republicada; original de 22/06/2026
+Casa de Bolos vendida a AB Mauri | Exame 24/12 (texto integral) | republicada; original de 26/05/2026
+Boa LED perde o controle do caixa | Exame (texto integral) | de 07/07/2026; programa patrocinado
+Ad'oro mira R$ 3,5 bi em 2027 | Exame 27/12 (texto integral) | perfil de RH e crescimento, sem 'como' especifico; meta
+Allos/helloo: publicidade rende R$ 82 mi no trimestre | Exame 27/12 (texto integral) | dado do 3T26; aplicacao (vender midia no proprio espaco) distante de PME
+Assai: 96% mais marcas anunciantes nas telas | Mercado&Consumo 28/12 (texto integral) | release; sem receita divulgada; mesma aplicacao distante
+Assai: farmacias, marcas proprias e postos | Exame 27/12 (texto integral) | planos e metas; nenhum resultado; decisao so de grande rede
+iFood Pago chega a 8% do credito para restaurantes | Mercado&Consumo 24/12 (texto integral) | release da empresa com pesquisa encomendada; divulgacao de produto financeiro
+Lupo cria estudio para franquias venderem no TikTok Shop | Mercado&Consumo 25/12 (texto integral) | programa comeca em jan/2027; piloto em lojas proprias sem resultado informado
+Supernosso Prime: assinantes +78,3% | SuperHiper 25/12 (texto integral) | release; sem preco nem custo do programa; frequencia +5% e gasto +2,5% modestos e sem comparacao com nao assinantes
+Grupo Master: fornecedores regionais = 45% do faturamento | SuperHiper 25/12 (texto integral) | release institucional; proximo de Savegnago 21/12
+Cat My Pet volta a priorizar o e-commerce proprio | TI Inside 25/12 (texto integral) | nenhum numero de resultado ou margem; tese de canal ja usada (Business Insider 03/12, Olive Garden 21/12)
+Seara: 60 lancamentos por ano e comite que tira produto de linha | InfoMoney 26/12 (texto integral) | historia de 2013 em podcast da casa; sem taxa de corte nem resultado
+Reserva prioriza caixa e reduz promocao | Valor 27/12 (documento parcial, paywall) | repete Nike 21/12 (parar de vender com desconto, menos oferta ao canal); numeros so em trecho de busca
+Bala de Banana Antonina para a fabrica pela 1a vez em 47 anos | Tribuna do Parana 27/12 (texto integral) | origem unica em rede social da marca; ferias coletivas ja usadas em 02/12; sem 'como'
+Muffato do Centro de Curitiba deixa de abrir 24 horas | Tribuna do Parana 27/12 (texto integral) | rede nao informou o motivo do fim da madrugada; vizinha de Grupo Nova Era 24/12 e tema 5x2 a evitar
+Rede de 12 lavanderias aos 60 anos | NSC Total 27/12 (texto integral) | reproducao da Exame; historia de carreira; B2B 15%-20% das vendas sem 'como'
+Intecnial encerra recuperacao judicial | GZH 27/12 (titulo) e buscas | fato anunciado em 18/11; nao se confirmou decisao judicial em dezembro; causa da recuperacao nao apurada
+Grupo Vega / Grupo CDA (Arroz Tio Jorge) pede RJ | varios 24-26/12 (titulos) | ja avaliada em 24/12 sem fato novo sobre a causa
+So 1 em cada 5 projetos de IA da retorno | InfoMoney 25/12 (texto integral) | dado do Gartner em segunda mao dentro de lista de tendencias de fornecedora (Quality Digital); IA generica saturada
+Agentes de IA em compras: R$ 1,6 mi por R$ 20 mi | TI Inside 24/12 (texto integral) | numero da vendedora UpFlux, sem cliente nem metodo
+LATAM: tecnologia medida por valor, nao prazo | TI Inside 24/12 (texto integral) | sem numero de resultado alem de identificacao de ~90% dos clientes no 1o contato; discurso institucional
+Quatro linhas da margem do varejo e o CIO | Mercado&Consumo 25/12 (texto integral) | opiniao; decisao de grande varejista
+Intelbras: trava e IA contra furto de canetas em farmacias | Exame 17/12, NSC/ND | fora do periodo; a propria Exame registra que a empresa nao informou numero de casos nem comparacao anterior
+ZEN (Brusque): pre-analise tecnica de 17 dias para 10 minutos | Araguaia Brusque 29/10 (texto integral) | release; fora do periodo; sem gancho. Ver BANCO
+Empresas gastam mais para evitar erro na folha (69%) | Valor 24/12 (documento parcial, paywall) | autor da pesquisa nao aparece na parte aberta; busca nao localizou o original
+Funcionarios nos canais digitais e promocoes (Dialog, 800 mil pessoas) | Valor 25/12 (documento parcial) | fornecedora da plataforma; correlacao vendida como efeito; linha 4
+Bares de Minas: 68% ja subiram ou vao subir preco | Diario do Comercio 24/12 (texto integral) | tema 6x1/reajuste ja usado (Firmus 17/12); linha 4
+Fast Escova/Stylebar: beleza sem hora marcada | Consumidor Moderno 15/12 (texto integral) | fora do periodo; sem numero que ligue pratica a resultado
+FDC: semana de quatro dias | Seja Relevante 14/12 (texto integral) | tema jornada a evitar; relato de 11 empresas que se voluntariaram
+FDC/Inventta: 42% comprovam impacto da inovacao | Seja Relevante 15/12 (texto integral) | aplicacao generica (medir); coautoria de consultoria
+Startup usa IA contra churn em grupos de WhatsApp; IA na cobranca de condominios; Fiscalizacao eletronica no seguro de carga | Valor/Dino 24/12 (titulos e URL) | conteudo patrocinado (/patrocinado/dino/)
+Lei do Primeiro Emprego (FGTS 2% a 6% e INSS patronal 10% para jovens) | DOU de 23, 24 e 28/12 varrido; reportagens de 17 a 25/12 (trecho de busca) | NAO publicada no DOU ate a edicao de 28/12: sem numero, texto oficial nem vigencia. MONITORAR: vira candidata forte de PESSOAS no dia em que sair
+Transacao de dividas: Receita ate 30/12 (Editais 9 e 10) e PGFN ate 29/01/2027 (Edital PGDAU 10) | legisweb, rochaesantos, oset (trecho de busca) | ja usada em 20/11 e 26/11 e registrada em 07/12; sem fato novo; atos nao abertos nesta rodada
+Resolucao CGSN 199 (DOU 22/12): aliquota provisoria, ajuste de IBS/CBS, gov.br obrigatorio em 05/04/2027 | DOU, lida integral | tecnica, tarefa do contador; fora do periodo; reforma saturada
+Portaria MTE 2.246 (DOU extra 24/12): licenca-paternidade vira motivo de afastamento no eSocial em 01/01/2027 | DOU, lida integral | detalhe operacional do roteiro de 24/12; foi para o bloco 6
+Comunicado Conjunto RFB/CGIBS de 24/12 (perguntas e respostas da reforma) | Receita, lido integral | confirma o roteiro de 24/12; foi para o bloco 6
+CNPJ tecnico para autonomos ate 28/02/2027 | Comunicado RFB/CGIBS 24/12 (lido) e Agencia Brasil 27/12 (titulo) | publico e autonomo pessoa fisica, nao empresa
+Ato Conjunto RFB/CGIBS 27: nota de locacao e de condominio so em 01/03/2027 | DOU extra 23/12, lido integral | setorial, prazo distante; reforma saturada
+Canal da Receita para manifestacoes de conformidade (PNCT 2027) | Receita 24/12 (listagem; pagina nao abriu, HTTP 000) | sem prazo nem acao para PME
+Agenda Tributaria de janeiro/2027 (ADE Corat 185, DOU 28/12) | DOU, lida em parte (anexo fora do DOU) | rotina sem fato novo
+Lei 14.871 (depreciacao acelerada): veto derrubado e promulgado em 23/12 | DOU, lida integral | so cria avaliacao do TCU; nao reabre beneficio
+Perdao de dividas do MEI em 01/01/2027 | PGFN 22/12, Agencia Brasil 25/12 (titulos) | ja descartada em 21/12; publico MEI
+Abono salarial: saque ate 30/12, 239,6 mil trabalhadores | MTE 22/12 (listagem oficial) | prazo do trabalhador; vence antes de boa parte das exibicoes
+NR-1: multas de risco psicossocial suspensas por mais 90 dias | varios 23 a 27/12 (titulos) | ja descartada em 24/12, nada novo
+Focus de 21/12: Selic 2027 em 12,75% | BC, API Olinda (ultimo dado 18/12, lido) e trecho de busca | Selic/Focus ja usados; edicao de 28/12 nao publicada na hora da busca
+Credito vai desacelerar em 2027, dizem bancos | Folha 28/12 (titulo); Febraban de novembro (trecho de busca) | repete 20/11, 30/11 e 21/12; pesquisa localizada e de novembro
+Robert Half: 57% querem buscar novo emprego em 2027 | reproducoes 22 a 26/12 (trecho de busca) | 244 respondentes, recrutadora com interesse; aplicacao repete 03/12 (Michael Page)
+Desengajamento custa R$ 77 bilhoes (Flash/FGV EAESP) | reproducoes 24 a 27/12 (trecho de busca) | pesquisa de 2025 requentada
+52% das empresas planejam contratar no 1o tri/2027 | Voce RH 25/12 (titulo) | ManpowerGroup ja descartada em 10/12
+Chefe com filha contrata mais mulheres (Dinamarca) | Aarhus University e outros (trecho de busca) | nao e pratica acionavel; cobertura desde 2025
+46% esqueceram parte do trabalho por usar IA (Alteryx) | StudyFinds (trecho de busca) | encomendada por fornecedora; IA saturada
+Numerologia no preco: o '8' na China (NBER w36205, 28/12) | NBER, resumo lido | sem efeito nos EUA e Reino Unido; curiosidade cultural
+O que certificacoes certificam (NBER w36177, 28/12) | NBER, resumo lido | assessores financeiros dos EUA; distante
+Fechamento de fronteira Ruanda-Uganda e troca de fornecedor (NBER w36207, 28/12) | NBER, resumo lido | contexto distante; foi para o BANCO
+Bandeira verde em janeiro/2027 | Aneel via imprensa 24/12 (titulos) | quarto mes igual, nenhuma decisao
+Nova regra contabil para balancos em 2027 | Valor e Times Brasil 27/12 (titulos) | grandes empresas; nao verificada
+Produtividade do trabalho 3o tri (FGV Ibre) | FGV 23/12 (resumo lido) | ja avaliada em 24/12
+Simples 'adesao ate quarta-feira' | Rondonoticias 24/12 (titulo) | parece texto de setembro requentado; o prazo real acabou em 15/10
+BYD para a fabrica de Szeged, Hungria, ate 11/01 por condicoes de trabalho e licenca | CarNewsChina 23/12, Daily News Hungary, Observador 25/12 (texto integral) | nao se sabe se a ordem foi da empresa ou do governo (versoes conflitantes); parada comunicada em 22/12; montadoras saturadas no historico
+Leilao da fabrica Ditalia (RS): lance vencedor de R$ 174,48 mi cancelado por falta de pagamento, segunda oferta e de R$ 126 mi | GZH 22/12 e Portal Adesso (texto integral) | decisao anterior ao periodo; em litigio; tese proxima de 14/12 (Heringer: quem vendeu ainda nao recebeu)
+Qantas suspende voos diretos Australia-India por 7 meses, com demanda em alta | Skift 23/12 (documento parcial, assinatura) | anuncio em 18/12 e texto em 23/12, fora do periodo; decisao de parar na baixa ja coberta por 24/12 (Nova Era, fechar domingo)
+Volvo Cars vende 75% da fabrica de Gante a Geely por EUR 343 mi | varios via busca | anuncio de 18/12; ja aproveitado em 21/12
+CSN assina venda da siderurgica alema SWT por EUR 550 mi | InfoMoney/Forbes/O Povo via busca, 24/12 | venda de ativo para reduzir divida, acordo preliminar desde outubro; interesse de investidor; sem decisao transferivel a PME; valores de divida divergentes
+Meta abandonou plano de trocar equipes por IA (Projeto OT) | Engadget, TNW, CTV via busca | apuracao da Reuters de outubro/2026, republicada em 27/12; fato antigo, tese de IA e corte saturada
+KPMG Australia recebe socorro da rede global apos escandalo de auditoria | Business Today 25/12, Zawya/FT via busca; City AM (texto integral) | fonte primaria e o FT com anonimato; valor nao informado; licao de reputacao generica
+Skydance cobra de volta pagamento a mais em demissao voluntaria | varios via busca, 22-24/12 | ja descartado em 24/12, sem fato novo
+Nissan retoma conversa com Honda e negocia motor da Toyota | FT/NHK/Nikkei via busca, 23-24/12 | so fontes anonimas; Toyota nega alianca de capital; Nissan e Honda nao comentam; nada decidido
+Wendy's compra 163 lojas de franqueado quebrado | NRN, QSR e outros via busca | ja avaliado em 24/12; marca pouco presente no Brasil
+Amazon abre a loja ao assistente de IA Instinct apos bloquear outros | Fortune/Chain Store Age via busca, 21/12 | anuncio fora do periodo; canal estreito e sem efeito no Brasil
+Casas Bahia: 'prioridade nao e participacao, e liquidez' (CEO) | Estadao 26/12 (pagina abriu sem texto); Seu Dinheiro via busca | mesma fala da teleconferencia do 3o tri; Casas Bahia saturada (07, 10, 14 e 24/12)
+Casas Bahia fecha 299 lojas e rivais ganham | Estadao 27/12 (titulo) | mesmo fato do balanco e do plano ja avaliados
+EPA/Supermercados BH, rede de 600 lojas | Diario do Comercio, InvestNews via busca | acordo de abril e aval do Cade ate novembro; nada novo no periodo
+Alpargatas sai da Mizuno e da Osklen | titulo Crusoe 27/12 | vendas de 2020-2022 requentadas como noticia
+Grupo Mateus fecha 28 lojas e corta 6,6 mil | portais 23-28/12 (titulos) | republicacao de fato de novembro, ja descartado em 14/12
+Isover/Saint-Gobain fecha fabrica em Santo Amaro | portais regionais via busca | encerramento de julho/2026 republicado
+AirAsia Filipinas corta 250 vagas | People Matters e outros via busca | anuncio de novembro; titulo de 26/12 do SCMP nao aberto
+E-Mart (Coreia) oferece 40 salarios a veteranos | Asia Business Daily, Seoul Economic Daily via busca, 23-25/12 | saida voluntaria ja usada em 10/12 (Volkswagen); empresa desconhecida aqui
+7-Eleven fecha 645 lojas | TheStreet 28/12 (titulo); CBS e outros via busca | plano de abril/2026 republicado
+David Jones (Australia) fecha nove lojas em 28/12 | News24 (titulo); Smart Company via busca | fechamento anunciado em novembro; marca desconhecida no Brasil; motivos nao detalhados
+Stellantis para fabricas na Franca | L'Argus, La Libre/AFP via busca, 23/12 | mesma tese da candidata de 17/12 (parar para queimar estoque)
+Volkswagen Puebla desconta parada das ferias | Milenio via busca; titulo Super Noticias 26/12 | esquema de dezembro nao confirmado; direito mexicano, risco de confundir com a CLT
+Correios um ano apos a reestruturacao | Folha 27/12 (titulo) | conteudo nao localizado; estatal e tema com carga politica; ja descartado em 02/12
+
+--- REGISTROS COMPLETOS DAS CORTADAS NA SELECAO ---
+
+CANDIDATA B4 (DESCARTADA) -- Segurar a banana, recuperar na pinca: como varejistas escolhem onde nao repassar o custo (Fed de Nova York)
+Linha / tipo / area de decisao: 4 / pesquisa / vendas (precificacao)
+Fato central: entrevistas com 33 decisores e duas pesquisas mostram que as empresas raramente repassam todo o aumento; varios varejistas seguram o preco dos poucos itens que o cliente compara e recuperam nos demais.
+Datas: publicacao dezembro/2026 (Staff Report 1217; DIA NAO LOCALIZADO -- EconPapers registra 01/12 como data generica) | fato: entrevistas mar/2020 e abr-out/2021; pesquisas fim de 2022/inicio de 2023 e 2025 | por que agora: remarcacao de janeiro.
+Afirmacoes essenciais:
+ A1. Repasse medio de 54% em 2025 (65% em 2022/23) | Fonte: Dogra e outros, 'The Language of Prices' -- https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf | Trecho: 'It declined from 65 percent in 2022/23 to 54 percent in 2025 for the average firm' | Acesso: texto integral | Origem: original
+ A2. Varias empresas seguram o item que atrai cliente e compensam em outros | Fonte: mesma, p. 22 | Trecho: 'they are reluctant to pass through cost increases for items that drive customer traffic' | Acesso: texto integral | Origem: original
+ A3. Exemplo do supermercado | Fonte: mesma, p. 22 | Trecho: 'they may not know the price for their entire basket, but they can tell you if you're 59 cents a pound, and your competition's 69 cents a pound' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: cerca de um terco trataria aumento de mao de obra diferente de outro custo; quase todas tem meta de margem do negocio todo.
+Pesquisa: economistas dos Feds de Nova York, Cleveland e Atlanta, USC e Brandeis | financiamento: os proprios Feds; autores declaram nao ter conflito | contatos dos Feds (amostra de conveniencia nas entrevistas; os autores dizem que as frequencias podem nao representar a populacao) | EUA | 33 entrevistas; cerca de 300 empresas nas duas ondas (total por onda nao anotado) | comportamento declarado | descritivo, nao causal.
+Limitacoes: nao mede se a tatica aumentou lucro. O exemplo e de quem tem milhares de itens; loja com 30 produtos tem menos onde compensar. Dia da publicacao desconhecido: nao dizer 'esta semana'.
+Divergencias: nenhuma numerica.
+Bloqueios de acesso: nenhum (pagina e PDF abriram).
+Avaliacao 1 RELEVANCIA: passa.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente, com data incompleta.
+Avaliacao 3 APLICACAO (preliminar): antes de aplicar o mesmo percentual na tabela inteira, perguntar a equipe de balcao quais 10 itens o cliente compara e tratar esses separadamente.
+Repeticao: proxima de 24/12 -- 'Consertar ficou 6,29% mais caro...' (candidata, nao aprovada: nao reajustar tudo pela media). Diferenca: la o criterio era o indice do item; aqui e o item que o cliente compara. MESMO SUBTEMA de candidata 6: usar SO UMA das duas; candidata 6 tem gancho melhor.
+
+CANDIDATA B5 (DESCARTADA) -- 'Talvez funcione' ou 'eu acho que funciona': o jeito de admitir duvida muda a persuasao
+Linha / tipo / area de decisao: 4 / pesquisa / vendas (atendimento)
+Fato central: em avaliacoes da Amazon e experimentos, frases de incerteza em primeira pessoa e com probabilidade alta ('eu acho', 'provavelmente') convencem mais que as vagas ('pode ser', 'talvez').
+Datas: artigo cientifico julho/2026 (Journal of Consumer Psychology) | texto da Harvard Business School 04/12/2026 | versao na HBR 24/12/2026 | por que agora: republicacao no periodo; gancho fraco.
+Afirmacoes essenciais:
+ A1. Primeira pessoa associada a +0,37 ponto percentual de avaliacoes 'util' | Fonte: HBS Working Knowledge -- https://www.library.hbs.edu/working-knowledge/want-to-sound-more-convincing-admit-that-youre-not-sure | Trecho: 'associated with a 0.37 percentage-point-higher helpfulness ratio' | Acesso: texto integral | Origem: original (instituicao do autor)
+ A2. No experimento com 704 pessoas, a versao pessoal subiu 0,35 ponto em escala de 7 | Fonte: mesma | Trecho: 'increased the combined persuasion rating by 0.35 points' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: 55 expressoes, 4,7 milhoes de avaliacoes.
+Pesquisa: Demi Oba (HBS), Jonah Berger (Wharton), Reihane Boghrati (Arizona State) | financiamento nao informado | textos em ingles da Amazon + participantes de experimentos | pais nao informado | avaliacao de utilidade e persuasao percebida, NAO venda | observacional + experimentos.
+Limitacoes: efeito pequeno; ingles; quando quem fala e uma marca, a vantagem diminui; ninguem mediu venda.
+Divergencias: resumo antigo (2022) fala em seis estudos, o publicado em sete -- versoes diferentes.
+Bloqueios de acesso: hbr.org fora do ar por incidente de seguranca (ver bloco 7); artigo cientifico nao aberto.
+Avaliacao 1 RELEVANCIA: passa com ressalva.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o achado; insuficiente para prometer venda.
+Avaliacao 3 APLICACAO (preliminar): trocar 'talvez sirva' por 'eu acho que esse serve para voce, porque...' na resposta do vendedor, sem inventar certeza.
+Repeticao: nenhuma no historico.
+
+CANDIDATA A7 (DESCARTADA) -- Lockton Brasil: aceitar 20% de margem quando o concorrente persegue 30%, para contratar melhor
+Linha / tipo / area de decisao: 2 / noticia empresarial / estrategia (secundaria: pessoas)
+Fato central: a corretora de seguros encerrou o ultimo exercicio fiscal com R$ 4,8 bi em premios administrados no Brasil (+28%) e o CEO diz trabalhar com margem ~10 pontos abaixo da que atribui aos concorrentes, para investir em equipe e tecnologia.
+Datas: publicacao 27/12/2026 | fato: ultimo exercicio fiscal (data nao informada na materia) | por que agora: definicao de meta de margem de 2027
+Afirmacoes essenciais:
+ A1. +28%, R$ 4,8 bi em premios administrados | Fonte: Exame Insight -- https://exame.com/insight/como-a-lockton-chegou-a-r-48-bilhoes-em-premios-no-brasil-apostando-em-margem-menor/p/ | Trecho: 'encerrou seu ultimo exercicio fiscal com R$ 4,8 bilhoes em premios de seguros administrados no Brasil, alta de 28%' | Acesso: texto integral | Origem: apuracao propria
+ A2. Margem ~20%, ~10 pontos abaixo | mesma fonte | Trecho: 'margem na casa de 20%, cerca de 10 pontos percentuais abaixo da referencia que atribui aos concorrentes' | Acesso: texto integral | Origem: idem
+ A3. Para que serve a folga | mesma fonte | Trecho: 'A gente quer trabalhar com margem menor para conseguir dar um servico melhor e contratar melhor as pessoas' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: controle familiar da liberdade para investir; ~700 pessoas, o dobro desde a compra da THB (2023); 100+ corretores parceiros.
+Limitacoes: premio administrado NAO e receita nem faturamento da corretora; a margem dos concorrentes e opiniao do CEO; crescimento tambem vem de aquisicao, venda cruzada e canais -- margem menor nao e causa demonstrada; empresa global de capital fechado, com folego que a PME nao tem.
+Divergencias: titulo da pagina varia ('margem menor'/'margens menores'); sem efeito.
+Bloqueios de acesso: 1a URL deduzida (exame.com/negocios/...) 404; a correta abriu.
+Avaliacao 1 RELEVANCIA: passa. Avaliacao 2 EVIDENCIA (preliminar): suficiente se a tese for a ESCOLHA declarada, nao o resultado.
+Avaliacao 3 APLICACAO (preliminar): escrever qual margem o negocio aceita e onde os pontos "abertos mao" serao gastos (cargo, prazo de resposta), com data para conferir se o cliente ficou/comprou mais. Limitam: folga de caixa, servico em que a pessoa faz diferenca. PRIORIDADE BAIXA: beira a "moral generica de margem".
+Repeticao: grep Lockton = 0; atencao a P&G/Nike (margem) -- decisao distinta.
+
+CANDIDATA A9 (DESCARTADA) -- Dois pedidos de R$ 200: quanto sobra na loja propria e no marketplace
+Linha / tipo / area de decisao: 8 / aplicacao (metodo) / vendas (secundaria: caixa)
+Fato central: artigo propoe montar a conta por canal; na SIMULACAO, R$ 200 deixam R$ 33 na loja propria e R$ 13 no marketplace depois de anuncio, com a mesma mercadoria.
+Datas: publicacao 25/12/2026 | fato: metodo (sem data) | por que agora: revisao de precos na virada do ano
+Afirmacoes essenciais:
+ A1. Simulacao com numeros hipoteticos | Fonte: E-Commerce Brasil -- https://www.ecommercebrasil.com.br/artigos/voce-vendeu-r-200-quanto-sobrou-na-loja-propria-e-no-marketplace | Trecho: 'sao uma simulacao didatica, com numeros hipoteticos' | Acesso: texto integral | Origem: original (artigo de opiniao/metodo)
+ A2. Resultado loja propria | mesma fonte | Trecho: 'sobram R$ 33, ou 16,5% da venda' | A3. Marketplace | Trecho: 'sobram R$ 13, ou 6,5%' | Acesso: texto integral | Origem: original
+ A4. Teto de anuncio sobre a sobra | mesma fonte | Trecho: 'para preservar R$ 15 de contribuicao por pedido, o teto seria R$ 58 na loja propria e R$ 28 no marketplace' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: parte tributaria -- NAO usar: o artigo diz que a CBS e cobrada 'em 2027' sem tratar do adiamento para 1o de marco ja coberto em 24/12.
+Limitacoes: numeros inventados para ensinar; nao provam que loja propria rende mais (o autor diz 'Nao existe vencedor universal'); e margem antes de custo fixo; o autor atua com e-commerce (possivel interesse em loja propria).
+Divergencias: aritmetica conferida: 200-80-20-6-15-6=73; -40=33. 200-80-20-36-15-6=43; -30=13. Fecha. 
+Bloqueios de acesso: nenhum.
+Avaliacao 1 RELEVANCIA: passa. Avaliacao 2 EVIDENCIA (preliminar): suficiente como metodo; insuficiente como dado de mercado.
+Avaliacao 3 APLICACAO (preliminar): pegar um pedido real de cada canal, descontar os custos um a um e definir o maximo de anuncio por pedido. Limitam: devolucao, prazo de repasse, frete por regiao.
+Repeticao: RISCO ALTO -- "Mais pedidos, mesmo caixa" 27/11, "Mais pedidos, menos venda" 30/11, cupom do delivery 01/12 e Olive Garden 21/12 (mesma margem por canal) rodeiam a tese. Diferenca relevante: teto de anuncio calculado por canal. PRIORIDADE BAIXA (vendas ja concentrada).
+
+======================================================================
+TRIAGEM (477 resultados so encontrados, sem avaliacao e fora dos totais de avaliadas)
+======================================================================
+Com R$ 100 milhoes, fabrica de doces no RS amplia espaco para produzir 300 toneladas por dia | Exame (26/12)
+Da possivel bolha da IA ao El Nino, os 5 riscos para a economia global em 2027 | Exame (26/12)
+Quais sao os maiores shopping centers do Brasil? Veja ranking | Exame (25/12)
+Parque que superou Disney no interior de SP fatura R$ 260 milhoes e fara maior expansao da historia | Exame (25/12)
+Mesbla: como uma das maiores lojas do Brasil dos anos 1980 chegou ao fim | Exame (25/12)
+Ele foi garimpeiro e hoje fatura R$ 43 bilhoes com o terceiro maior supermercado do Brasil | Exame (24/12)
+Mensagem de Natal para clientes: 20 opcoes para enviar e desejar boas festas | Exame (25/12)
+No Bradesco, ele tenta convencer 25 milhoes de clientes de que vale a pena ser digital | Exame (24/12)
+Reforma tributaria exige que empresas revisem operacoes antes de janeiro | Exame (24/12)
+Esqueca private equity e venture capital: os ultrarricos que investem direto nas empresas | Exame (24/12)
+O que falta para a Eztec vender o complexo de R$ 1,4 bi que alugou inteiro ao Itau | Exame (27/12)
+Proxima aposta da Nvidia sera em modelos de IA, diz Jensen Huang | Exame (26/12)
+Varejo: o que os dados de dezembro podem ensinar para janeiro | Exame (25/12)
+IA pode superar todos os humanos 'em tudo' no ano que vem, preve Elon Musk | Exame (26/12)
+Por que 2027 pode marcar uma virada para a industria de energia eolica no Brasil | Exame (27/12)
+Electrolux diz que ciberataque em lojas on-line na Australia pode ter afetado 18 mil clientes | Valor (27/12)
+Rogers Communications afirma que incidente cibernetico afetou clientes de internet e TV; dados foram acessados | Valor (26/12)
+CSN assina contrato para venda da alema SWT ao grupo Megasa por 550 milhoes de euros | Valor (24/12)
+Tribunal holandes determina suspensao da venda de oculos inteligentes da Meta; companhia vai recorrer | Valor (24/12)
+SK Hynix antecipa producao de nova geracao de chips e acirra disputa com Samsung e Micron por memoria de IA | Valor (27/12)
+IA representa risco maior a cargos tradicionalmente ocupados por mulheres | Valor (27/12)
+Marcas ampliam apoio financeiro a blocos independentes no Carnaval de 2027 | Valor (24/12)
+Novos arranjos redesenham o mercado de trabalho | Valor (25/12)
+Marcas antecipam planejamento para o carnaval 2027, com a novidade de acoes regionalizadas | Valor (26/12)
+Capacidade de adaptacao e 'fluencia em IA' estao entre as competencias mais desejadas em 2027 | Valor (24/12)
+Babas de agentes: programadores relatam mudanca no dia a dia de trabalho com avanco da IA | Valor (25/12)
+Inteligencia artificial avanca na cobranca de condominios | Valor (24/12)
+Como atingir o 'estado de fluxo' no trabalho | Valor (26/12)
+Dispositivos cerebrais com IA podem abrir caminho para vigilancia mental, alerta pesquisador | Valor (25/12)
+Bancos avancam no uso de IA agentica, mas esbarram em desafios para ganhar escala, aponta Capgemini | Valor (26/12)
+Tecban conecta cultura as decisoes de negocio | Valor (28/12)
+Agenda de mercados: ata do Fed e dados fiscais do Brasil marcam ultima semana do ano | Valor (27/12)
+IA e ambiente digital seguro sao prioridades da ANPD em 2027-2028 | Valor (27/12)
+Na vespera de Natal, Wall Street sobe com recuperacao de acoes de IA e chance de rali de final de ano | Valor (24/12)
+Na disputa pelos mais ricos, Mastercard quer vender acesso  nao apenas cartoes | Mercado&Consumo (28/12)
+A crescente complexidade de cuidar de quem cuida dos clientes | Mercado&Consumo (28/12)
+Turismo brasileiro deve registrar faturamento recorde na alta temporada 26/27 | Mercado&Consumo (27/12)
+Mercado Ads e Johnnie Walker se unem para impulsionar marca de whisky no marketplace | Mercado&Consumo (26/12)
+Netshoes lanca colecao licenciada da Sao Silvestre e tera loja na Expo | Mercado&Consumo (26/12)
+Foodservice cresce 3,4% em novembro, mas registra queda real de 2,7% nas vendas | Mercado&Consumo (25/12)
+Toys R Us volta a Manhattan com loja na Estacao Grand Central | Mercado&Consumo (25/12)
+Cencosud lanca programa gratuito de qualificacao para supermercados no Rio de Janeiro | Mercado&Consumo (25/12)
+IA: 5 tendencias que marcaram 2026  e o que esperar para 2027 | Mercado&Consumo (25/12)
+2026: o ano em que o varejo precisou repensar o seu proprio negocio | Mercado&Consumo (24/12)
+Sprite, Heineken e Perdigao estao entre marcas que mais crescem nas favelas em 2026 | Mercado&Consumo (24/12)
+O restaurante do futuro vai muito alem da comida: o que esperar de 2027 | PEGN (26/12)
+3 perguntas para aprender a controlar as emocoes no trabalho, segundo especialista | PEGN (26/12)
+O que o varejo precisa fazer para voltar a crescer em 2027 | PEGN (26/12)
+O que esperar de 2027? Empresarios revelam perspectivas, desafios e oportunidades para os negocios | PEGN (25/12)
+WiFeed centraliza o controle de acesso ao Wi-Fi em empresas com varias unidades | PEGN (27/12)
+Maislaser lanca microfranquia para entrar em clinicas e espacos de beleza | PEGN (24/12)
+As 5 historias de startups mais lidas de 2026 | PEGN (24/12)
+As maiores rodadas de investimento em startups em 2026 | PEGN (26/12)
+melatonina - Pequenas Empresas & Grandes Negocios - Globo | PEGN (27/12)
+Bolha de IA a petroleo: 8 riscos que podem mudar o rumo da economia em 2027 | Bloomberg Linea (27/12)
+Negocios bilionarios ligados ao Pentagono colocam Goldman Sachs sob pressao politica | Bloomberg Linea (24/12)
+Com a febre dos medicamentos para emagrecer, empresas indianas tem ganhos expressivos | Bloomberg Linea (27/12)
+Varejo da Oxford Street ganha forca no Natal apos proibicao de carros na rua comercial | Bloomberg Linea (24/12)
+Juros e aposta em IA ampliam divergencias em Wall St sobre 2027 apos ano turbulento | Bloomberg Linea (25/12)
+Negocios: As empresas e Companhias do Brasil e do mundo em Bloomberg Linea | Bloomberg Linea (24/12)
+Noticias sobre inovacao tecnologica, empresas, Apple, Google, Iphone, Microsoft e mais | Bloomberg Linea (24/12)
+Queda das reservas de gas da UE perde forca e estoques voltam a niveis de 2021 | Bloomberg Linea (26/12)
+A Lindt cobrou caro demais e agora tenta reconquistar a base de clientes perdida | Bloomberg Linea (27/12)
+De clientes a donos: moradores de vilarejos irlandeses se unem para manter pubs vivos | Bloomberg Linea (25/12)
+As melhores e as piores acoes do Reino Unido em 2026: IA puxa alta e construtoras amargam perdas | Bloomberg Linea (26/12)
+Inovacao na agenda do Board: como traduzir risco em decisao de negocio | TI Inside (25/12)
+Hotmart acelera ecossistema de criadores com solucoes avancadas de Inteligencia Artificial | TI Inside (25/12)
+IA no RH: "O julgamento final e a estrategia sao sempre humanos" | TI Inside (25/12)
+Em 2026, a IA ganhou as chaves; em 2027, o desafio sera controlar o acesso | TI Inside (24/12)
+Logicalis redefine estrategia de negocios para a era da inteligencia artificial agentica | TI Inside (24/12)
+IA redefine o trabalho e pede novo papel de lideres e equipes | TI Inside (24/12)
+Supermercado usa tema ferroviario em volta ao passado | SuperHiper (25/12)
+O verao chegou ao carrinho antes da ceia e aqueceu as vendas de Natal | E-Commerce Brasil (27/12)
+Busca por credito desacelera, mas dispara na baixa renda | E-Commerce Brasil (27/12)
+DF lidera buscas por restaurantes abertos no Natal, diz iFood | E-Commerce Brasil (26/12)
+Natal no e-commerce: o brasileiro compra mais, paga menos e se antecipa | E-Commerce Brasil (24/12)
+Inadimplencia das familias deve bater novo recorde ate fevereiro | E-Commerce Brasil (24/12)
+Direitos de uso em UGC: o que o e-commerce precisa negociar antes de anunciar | E-Commerce Brasil (24/12)
+Vale deixar a IA montar sua agenda? | Fast Company Brasil (27/12)
+Electrolux: Ataque Cibernetico Pode Afetar 18 Mil Clientes na Australia | Forbes Brasil (27/12)
+Troca de Presentes de Natal Tem Regras Diferentes para Lojas Fisicas e Online | Forbes Brasil (27/12)
+O Empresario Que Vendeu o Pornhub por US$ 400 Milhoes Mas Nunca Abriu Mao do Controle | Forbes Brasil (27/12)
+Uma Empresa, uma Planta: a Estrategia Japonesa Chika Furuya para Dar Valor Economico As Florestas | Forbes Brasil (27/12)
+Afinal, Estamos Condenados ou Nao? Bilionarios da Tecnologia Divergem sobre o Futuro da IA | Forbes Brasil (26/12)
+Melhores CEOs de 2026 Indicam Seus Livros Preferidos do Ano | Forbes Brasil (26/12)
+Ele Largou o Emprego para Abrir uma Loja de Brinquedos Colecionaveis. Hoje, Ganha Seis Digitos Fazendo o Que Ama | Forbes Brasil (25/12)
+Semana do Natal Movimenta R$ 8,96 Bilhoes no E-commerce Brasileiro, Alta de 23,5% | Forbes Brasil (25/12)
+Vendas de CDs Aumentam 16% nos EUA Impulsionadas Pela Geracao Z | Forbes Brasil (25/12)
+Agentes de Compras com IA Ja Chegaram, e o Impacto no Varejo Esta So Comecando | Forbes Brasil (25/12)
+CSN (CSNA3) Fecha Acordo para Vender Siderurgica na Alemanha A Espanhola Megasa | Forbes Brasil (24/12)
+Ele Trocou o Escritorio por Loja de Brinquedos Antigos  e Hoje Fatura Seis Digitos com o Que Ama | Forbes Brasil (24/12)
+Calor Intenso Deve Marcar o Natal em Quatro Regioes do Brasil | Forbes Brasil (24/12)
+Saiba as 12 Habilidades Que Serao Essenciais no Mercado de Trabalho ate 2031 | Forbes Brasil (24/12)
+O Negocio Bilionario das Musicas de Natal: Como Classicos Antigos Ainda Faturam Milhoes Todo Dezembro | Forbes Brasil (24/12)
+Onda global de ataques ciberneticos com IA coloca bancos em alerta | InfoMoney (27/12)
+Electrolux diz que ataque a lojas online na Australia pode afetar 18 mil clientes | InfoMoney (27/12)
+Como a air fryer esta transformando a industria de alimentos | InfoMoney (27/12)
+Eletricidade e o novo ouro da IA: como investir na corrida por energia em 2027 | InfoMoney (27/12)
+Marmita no trabalho: como novos habitos de consumo inspiram a Seara | InfoMoney (26/12)
+Fim da escala 61 e pejotizacao devem marcar agenda trabalhista de 2027 | InfoMoney (26/12)
+Patrao o viu como rival e o demitiu; hoje ele fatura R$ 150 milhoes com eventos | InfoMoney (26/12)
+Comprar imovel em 2027: mais chance de negociar preco, mas juros seguem altos | InfoMoney (26/12)
+Coreia do Sul investiga uso de IA em ataque que expos dados de 860 mil viajantes | InfoMoney (25/12)
+Empresas entram em 2027 com menos demanda, credito caro e pressao sobre custos | InfoMoney (25/12)
+Acoes da CSN sobem forte em Nova York apos anuncio de acordo para vender ativo | InfoMoney (24/12)
+Casal transforma restos de comida em adubo e fatura R$ 488 mil | g1 (27/12)
+Empreendedora cria hotel para gatos e fatura R$ 20 mil por mes | g1 (27/12)
+Amigas investem R$ 20 mil em confeccao fitness e faturam R$ 100 mil por mes | g1 (28/12)
+Empresas tem ate 31 de dezembro para destinar Imposto de Renda ao Erasto Gaertner | g1 (24/12)
+Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferencia ilegal de chips | g1 (28/12)
+Empresaria do interior de SP entra para lista da Forbes e celebra: 'Representar mulheres empreendedoras' | g1 (26/12)
+Empresas demonstram interesse em operar linhas de onibus entre Curitiba e o Litoral | g1 (24/12)
+Retrospectiva 2026: relembre os fatos que marcaram o Vale do Paraiba e regiao bragantina ao longo do ano | g1 (26/12)
+Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas nao estao preparadas' | g1 (28/12)
+Zootecnista transforma receitas de queijo de familia em negocio | g1 (27/12)
+Fabrica de reciclagem textil pega fogo em Porto Feliz | g1 (26/12)
+Empresario que vendia doces na praia para bancar ferias criou empresa, perdeu tudo na enchente e hoje fatura R$ 40 milhoes | g1 (27/12)
+Funcionarios da RP Mobi entram em greve apos impasse sobre mudancas na jornada de trabalho | g1 (25/12)
+IA esta tirando empregos dos jovens? Estudos reforcam preocupacao | g1 (24/12)
+Zootecnista transforma receitas de familia de queijos em negocio | g1 (27/12)
+Compras de Natal movimentam lojas e aquecem comercio de Araguaina | g1 (24/12)
+Natal em Palmas: veja o que abre e fecha nos servicos publicos, comercio e shoppings | g1 (24/12)
+Compras de ultima hora movimentam o comercio e os supermercados de Curitiba | g1 (25/12)
+Calor aumenta venda de ar-condicionado no comercio de SC | g1 (24/12)
+Americana registra queda de dois baloes de grande porte em areas industriais | g1 (25/12)
+Calor aumenta procura por sorvetes e acais e dobra vendas em loja de Rio Preto | g1 (26/12)
+Casal transforma tradicao de familia em fabrica de chocolates e usa casca do cacau para fazer cha no ES | g1 (27/12)
+Apos decadas de historia, fabrica de charutos anuncia fechamento | iG Economia (24/12)
+Chuvas em MS: Banco do Brasil destina recursos e oferece credito para familias e empresas | OREPORTER.COM (27/12)
+Montadora compra antiga fabrica da Troller e anuncia investimento de R$ 1,4 bilhao no Brasil | GMC Online (24/12)
+Industria farmaceutica anuncia investimento de R$ 180 milhoes no Norte de Minas | RCWTV (24/12)
+Tencent lanca Hy4.1 Flash e anuncia 74,9% de sucesso em tarefas de desktop | CEO Economy (24/12)
+Taiwanesa EVA Air anuncia compra de 16 avioes Boeing por 6.322 milhoes | Jornal Economico (24/12)
+Gigante da producao de frango de 87 anos fecha fabrica e anuncia o corte imediato de 1.382 trabalhadores a partir de fevereiro de 2027 | Serra Noticia (24/12)
+Hiperconectividade desafia as relacoes humanas no trabalho | Mundo RH (27/12)
+MV usa inteligencia artificial para otimizar tarefas na gestao de pessoas | Movimento Economico (24/12)
+Grupo Supero aponta que 50% das grandes empresas usam IA mas enfrentam travas operacionais | Brasil Inovador (26/12)
+Colaborador digital: como empresas podem crescer sem aumentar proporcionalmente suas equipes | Estadao Blue Studio (24/12)
+Recuperacao de pastagens pode elevar produtividade de mais de 100 milhoes de hectares no Brasil | LOCAL MT (27/12)
+IA gera retorno em 15 das 19 grandes mineradoras e pode elevar EBITDA em ate 15% | Cidades e Minerais (25/12)
+Robos humanoides com rodas vao comecar a trabalhar em fabricas da Alemanha a partir de janeiro de 2027. O projeto e uma parceria entre a startup bri | None (26/12)
+Avanco da IA nas empresas brasileiras contrasta com a preferencia pela gestao tradicional | Economic News Brasil (25/12)
+A psicologia indica que fazer pequenas pausas mentais durante o recesso de fim de ano nao reduz a produtividade, mas ajuda o cerebro a recuperar foco | None (25/12)
+Presidente da Capcom comenta sobre o uso de IA na criacao de jogos | PSX Brasil (24/12)
+Robotizacao Industrial: uma oportunidade de aumentar produtividade | Observador (25/12)
+The Economist: Quem foi o melhor CEO de 2026? | Estadao (26/12)
+Eliminar os gargalos e desbloquear o impeto para o aumento da produtividade. | Vietnam.vn (24/12)
+Vincular o aumento da produtividade a melhoria da renda e essencial para que o movimento de emulacao se torne verdadeiramente eficaz. | Vietnam.vn (24/12)
+Otimizar a produtividade e acelerar o fluxo de cargas no porto. | Vietnam.vn (27/12)
+Empresas de tecnologia, midia e telecom lideram uso da IA em escala, mas conversao em valor estrategico ainda e desafio, aponta Deloitte | Deloitte (27/12)
+Firjan aponta desafios de saude e gestao na industria para 2027 / Radioagencia Nacional | Agencia Brasil (24/12)
+Inteligencia artificial no mercado de trabalho: quais empregos estao mais ameacados | JM Online (27/12)
+Inteligencia artificial pode aprofundar desigualdades entre homens e mulheres na India, aponta estudo | Brasil 247 (25/12)
+Quando o vendedor da loja fisica e a Inteligencia Artificial | SAPO 24 (27/12)
+Sera que muitas empresas de tecnologia estao culpando a IA para mascarar os verdadeiros motivos por tras da onda de demissoes? | Vietnam.vn (27/12)
+Com o aumento da produtividade, o valor do trabalho precisa ser reavaliado. | Vietnam.vn (25/12)
+OPINIAO: Em 2026, IA trouxe expansao, produtividade e uma nova agenda de governanca | Monitor do Mercado (24/12)
+Produtividade com IA avanca 16%, e nao os 50% prometidos | SpaceMoney (25/12)
+Brasileiros aceitam IA para comparar precos, mas nao compra autonoma | Jornal de Brasilia (27/12)
+SKF compra startup catarinense Dynamox por R$ 637 milhoes | TV Sim Brasil (26/12)
+Saiba regras para trocar e devolver compras de Natal em lojas | Poder360 (26/12)
+Grupo HP: Cade oficializa retirada de pauta da compra de quatro empresas de onibus de Campo Grande; aquisicao segue em analise | Diario do Transporte (24/12)
+Fabricante italiana de superiates firma acordo de  220 milhoes apos disputa empresarial - Portal IN | Pompeu Vasconcelos (26/12)
+Grupo MCaetano compra 20% da empresa-mae da Noticias Ilimitadas, dona do JN | Dinheiro Vivo (24/12)
+Casa propria em 2027: credito imobiliario exige mais planejamento | Jornal da Cidade Online (27/12)
+Mitsubishi negocia compra de ate 20% da Atvos, gigante de biocombustiveis com presenca em MS e SP | Andravirtual (24/12)
+Recuperacao judicial ou extrajudicial: entenda as diferencas e quando uma divida empresarial leva a cada caso | InvestNews (25/12)
+De Casas Bahia a Raizen: as gigantes que entraram em recuperacao judicial ou extrajudicial em 2026 | Money Times (26/12)
+Goias redefine criterios para devedores contumazes de ICMS e restringe acesso a recuperacao judicial | Rota Juridica (27/12)
+BHIA3: prejuizo de R$ 4,47 bilhoes e recuperacao judicial em 2026 | ativovirtual.com.br (26/12)
+Medias empresas lideram recuperacao judicial no ES | ES Brasil (24/12)
+Moto Club planeja recuperacao judicial para temporada 2027 | Imirante.com (24/12)
+Com assembleia de credores marcada para marco, Hospital Saude mantem funcionamento parcial em Caxias do Sul | GZH (25/12)
+Juros altos deixam 121 empresas em situacao critica no Brasil | Guia do Investidor (27/12)
+Queda gradual dos juros pode prolongar crise das empresas em 2027 | Times Brasil | CNBC (24/12)
+121 empresas nao cobrem juros com caixa e crise pode avancar | Guia do Investidor (27/12)
+Com divida de R$ 44,92 bilhoes, CSN assina contrato para vender usina na Alemanha e tenta ganhar tempo para pagar credores | Crusoe (24/12)
+Recuperacao judicial: 8.478 empresas no cadastro da Receita | SpaceMoney (25/12)
+Aposta de bilionarios no agro entra em recuperacao judicial e planeja "calote" de 90% em credores | Jornal da Cidade Online (25/12)
+Casas Bahia e Americanas: recuperacao judicial e credores | SpaceMoney (24/12)
+Cifarma negocia venda de 51% da fabrica enquanto funcionarios cobram salarios atrasados em Goias | Portal 6 (27/12)
+Casas Bahia renegocia R$ 17,3 bilhoes em dividas | Seu Credito Digital (24/12)
+Muse, o agente de IA da Meta, promete mudar o jeito de comprar no Brasil | UOL Economia (24/12)
+Reforma tributaria pode favorecer a industria e elevar a carga dos servicos | UOL Economia (26/12)
+CSN fecha acordo para vender siderurgica alema ao grupo espanhol Megasa | UOL Economia (24/12)
+Fazenda confirma Helena Chagas como chefe de comunicacao do Ministerio sob gestao de Trabuco | UOL Economia (24/12)
+Centauro e condenada a indenizar cliente por atraso em presentes de Natal em SP | UOL Economia (25/12)
+Justica encerra 'divorcio do seculo' e manda empresario pagar R$ 4 bilhoes a ex-mulher | UOL Economia (24/12)
+CSN vende acoes da Stahlwerk Thuringen a Megasa por 550 milhoes de euros | UOL Economia (24/12)
+Congresso cria comissao para monitorar protecao de dados, IA e seguranca cibernetica | UOL Economia (24/12)
+Gigante de iluminacao, catarinense Taschibra fecha 2026 com alta de 20% nas vendas | NSC Total (26/12)
+Bolachas de Natal geram negocio de familia que se torna parque encantado cinco estrelas em SC | NSC Total (26/12)
+Inteligencia artificial e eleita maior avanco cientifico de 2026 por revista | NSC Total (26/12)
+Abono salarial 2026: trabalhadores tem so mais seis dias para sacar ate R$ 1.621 e R$ 263 milhoes seguem disponiveis | NSC Total (24/12)
+Ex-garimpeiro e engraxate criou pequena mercearia e hoje comanda rede de 600 lojas e fatura R$ 43 bilhoes | NSC Total (24/12)
+A reforma tributaria sera um dos maiores testes de integracao e capacidade operacional das empresas | IT Forum (26/12)
+Inteligencia Artificial | IT Forum (25/12)
+Ansiedade de profissionais com impactos da IA mais que dobra em 2026, aponta LinkedIn | IT Forum (24/12)
+Check Point aponta inteligencia artificial como fator de ampliacao das ameacas ciberneticas - IT Forum | IT Forum (24/12)
+Conta dos agentes de IA vai subir sem mudanca no preco de tabela, preve IDC - IT Forum | IT Forum (24/12)
+A IA nao precisa de mais autonomia. Precisa de guardrails | IT Forum (24/12)
+Neoindustrializacao brasileira, tecnologias emergentes e soberania - IT Forum | IT Forum (24/12)
+Letramento de demanda: o que ainda nos falta na contratacao de IA - IT Forum | IT Forum (27/12)
+PapoFacil: Microsoft Elevate mostra caminhos para transformar a educacao com inteligencia artificial | IT Forum (24/12)
+Agentes de IA vao expor os limites da operacao de TI em 2027, preve CEO - IT Forum | IT Forum (26/12)
+80% dos lideres brasileiros esperam que agentes de IA superem humanos no atendimento ate 2029 | IT Forum (26/12)
+Interacao entre agentes de IA deve desafiar a governanca corporativa em 2027 | IT Forum (27/12)
+Forrester aponta que ferramentas de inteligencia artificial aceleram violacoes e geram filas em provedores | IT Forum (25/12)
+Agentes de inteligencia artificial assumem compras e desafiam seguranca do varejo - IT Forum | IT Forum (27/12)
+80% dos CFOs preveem modelos de negocios habilitados por IA nos proximos 12 meses | IT Forum (26/12)
+Inteligencia artificial altera o processo de decisao de compradores corporativos - IT Forum | IT Forum (25/12)
+Ataques a data centers e codigos gerados por IA estao entre as ameacas ciberneticas para 2027 | IT Forum (26/12)
+Liferay projeta choque de realidade em inteligencia artificial para 2027 | IT Forum (27/12)
+Ex-JLL cria casa para assessorar fusoes e aquisicoes em hoteis | Estadao (27/12)
+Chefes criticam escolas por nao preparar a Geracao Z para o ambiente de trabalho, e jovens concordam | Estadao (26/12)
+CEO da OpenAI refora segurana de propriedade enquanto alerta para riscos da IA | Folha (28/12)
+Datafolha: Maioria v fim da escala 6x1 como ganho para trabalhadores, mas cresce preocupao com empresas | Folha (27/12)
+Busca da Amazon mistura anncios, imagens de IA e avaliaes suspeitas | Folha (27/12)
+Com crdito imobilirio mais caro, compra da casa prpria vai exigir mais planejamento em 2027 | Folha (26/12)
+A ascenso, a queda e o retorno das mquinas de venda automtica | Folha (26/12)
+Vendas de vinhos sem lcool sobem 25% na Alemanha | Folha (26/12)
+Reino Unido proibir patrocnios esportivos por empresas de apostas sem licena | Folha (26/12)
+Como o calor extremo afeta a sade dos trabalhadores e a economia brasileira | Folha (26/12)
+'Sou o primeiro a ir embora', diz CEO da Pague Menos aps ampliar escala 5x2 | Folha (26/12)
+Amazon abre caminho para assistentes de compras com IA apesar da ameaa  receita publicitria | Folha (25/12)
+CVC lidera entre as marcas mais lembradas pelos brasileiros quando pensam em frias | Folha (25/12)
+OpenAI revela o que levou seus agentes de IA a realizar um casamento virtual | Folha (25/12)
+Quem foi o melhor CEO de 2026? | Folha (25/12)
+Como a inteligncia artificial est transformando a hierarquia das empresas | Folha (25/12)
+Banco do Japo diz que demanda por IA pressiona inflao e pode influenciar altas de juros | Folha (24/12)
+OpenAI retomar uso de modelo de IA cujos agentes organizaram casamento virtual | Folha (24/12)
+CSN fecha acordo para vender siderrgica alem ao grupo espanhol Megasa | Folha (24/12)
+Trabalhadores podem sacar R$ 263 mi do abono do PIS/Pasep at dia 30; veja quem tem direito | Folha (24/12)
+Contagem aposta em investimentos e inovacao para diversificar economia de base industrial | Diario do Comercio (25/12)
+Livro aborda protecao de criacoes contra copias na industria da moda | Diario do Comercio (27/12)
+Justica suspende leiloes e manda vistoria em empresas em recuperacao | Jornal do Comercio RS (28/12)
+Shopping Total, berco de lojas e destino de multiplos publicos, projeta expansao | Jornal do Comercio RS (28/12)
+Carazinho recebera industria de maquinas e implementos de R$ 71 milhoes | Jornal do Comercio RS (24/12)
+Associacao Hospitalar Vila Nova assume gestao do hospital de Osorio | Jornal do Comercio RS (24/12)
+Nvidia detalha bastidores da reconducao de Jensen Huang a CEO sob pressao do Congresso | Jornal do Comercio RS (25/12)
+Rio Grande do Sul tem mais de 80 mil clientes sem luz no sabado pos-Natal | Jornal do Comercio RS (26/12)
+Instabilidade marca o inicio da semana em todo o Estado | Jornal do Comercio RS (28/12)
+Apos negociacao, Aneel libera recursos extras a AGERGS para fiscalizacao de energia no RS | Jornal do Comercio RS (24/12)
+Papa Leao XIV destaca desafios da IA em apelo de Natal pela dignidade humana | Jornal do Comercio RS (25/12)
+Servia escolhe presidente apos tragedia em fabrica, buscando equilibrio entre Moscou e Bruxelas | Jornal do Comercio RS (26/12)
+MTE deve avaliar automatizar registros do consignado CLT ate abril | JOTA 26/12
+CLT: governo evita inadimplencia por falha de empresas | tmc 27/12
+Fim da 6x1 e pejotizacao na agenda trabalhista de 2027 | InfoMoney 26/12
+Como fica a hora extra na escala 5x2 | Folha 28/12
+Datafolha: maioria ve 6x1 como ganho, mas cresce preocupacao com empresas | Folha 28/12
+Empresas entram em 2027 com menos demanda e credito caro | InfoMoney 25/12
+Credito em 2027: o risco de quem vende a prazo | Migalhas 23/12
+Inadimplencia das familias deve bater recorde ate fevereiro | E-Commerce Brasil 24/12
+Conteudos digitais podem reduzir 20% da carga de treinamento | Voce RH 26/12
+Sebrae projeta 1,8 milhao de vagas em pequenas empresas | TV Sim Brasil 27/12
+Mulheres empreendedoras ganham menos nas faixas altas | Folha/Sebrae 24/12
+Case Study: Should I Sell to Private Equity Investors? | HBR 25/12
+Redesign How Your Organization Thinks | HBR 25/12
+Usar IA para criar imagens e mais barato, mas empresas perdem clientes | Vietnam.vn 28/12
+Tech contrata 40% menos engenheiros juniores apos Copilot | TechGig 25/12
+IIM-Lucknow: disparidade de salario do CEO e investimento ineficiente | EdexLive 25/12
+Fed: 16% das empresas repassam reembolso de tarifa | CEO Economy 27/12 (numero nao confirmado; Atlanta Fed de setembro traz 14,8% e 17,2%)
+OAB pede ao STF adiamento da reforma para 2028 | Migalhas 25/12
+Projecao de Natal de R$ 103,7 bi no comercio | TV Sim Brasil 25/12
+Vagas na industria crescem 47,3% | Novo Momento 28/12
+Aneel/Sabesp: conta de agua sobe em 01/01 | Jornal de Barueri 27/12
+Tupancireta (RS): mais prazo para ICMS e DAS | governo do RS 27/12
+Refis do Acre, do Ceara e de municipios ate 30/12 | portais regionais 23 a 27/12
+Governo prepara pacote que inclui credito para empresa que nao demitir | Jornal O Sul (27/12, so titulo)
+Demissoes na TV e no jornalismo expoem crise e desafios do setor | Jornal da Orla (26/12, so titulo)
+Filho de Carlos Alberto fala sobre demissao do SBT e situacao financeira | Metropoles (27/12, so titulo)
+Demissoes por IA: por que empresas estao recontratando | iMasters (24/12, so titulo)
+Liquid Swords fecha estudio e deixa futuro de Samson sem definicao | Critical Hits (26/12, so titulo)
+Foi demitido no fim do ano? Veja o que voce tem a receber e os prazos para pedir | Exame (26/12, so titulo)
+Efeito pratico das acoes em saude mental reduz desejo de demissao de 44% para 16% | Voce RH (24/12, so titulo)
+Demissao em massa na midia: quando a reducao de custos ameaca aumentar passivos | Debate Juridico (26/12, so titulo)
+Metalurgica de Canoas demite 30 funcionarios; sindicato diz que salarios nao foram pagos | abc+ (24/12, so titulo)
+Gigante da construcao fecha fabrica apos leilao de imovel e demite 70 funcionarios | GMC Online (25/12, so titulo)
+Novas demissoes em janeiro devem gerar boa economia a Globo, mas custar caro na relacao com o publico | Terra (26/12, so titulo)
+Teva fechara fabrica de medicamentos e ameaca 250 empregos | iG Economia (27/12, so titulo)
+A concessionaria da Geely fecha as portas, deixando centenas de compradores de carros na China em estado de confusao. | Vietnam.vn (28/12, so titulo)
+HB Fuller fechara fabrica e demitira 84 funcionarios | iG Economia (26/12, so titulo)
+A empresa que dominou o ramo de carnes durante anos, agora esta fechando fabricas e anuncia a demissao de mais 168 trabalhadores | Serra Noticiario (25/12, so titulo)
+Recebeu milhoes do governo, durou 4 anos, vai demitir 397 trabalhadores e a indenizacao paga a cada um sera bem menor do que estao pedindo | Serra Noticiario (24/12, so titulo)
+Reestruturacao da CVC Corp e quebras marcam o ano das operadoras; veja as mais lidas | Panrotas (24/12, so titulo)
+Brasil fecha 2026 com eliminacao na Copa e queda no ranking da Fifa | Enfoque MS (26/12, so titulo)
+Ginastica Artistica Masculina da Fundesport encerra atividades de 2026 com apresentacao no Redencao | RCIA Araraquara (27/12, so titulo)
+Cellshop encerra 2026 com expansao, grandes investimentos e mais de 1,2 mil colaboradores - Portal da Cidade | Foz do Iguacu / PR (25/12, so titulo)
+Pague Menos encerra escala 61 sem cortar salarios e amplia descanso dos trabalhadores | Brasil 247 (26/12, so titulo)
+Grupo CDA, dono do Tio Jorge, pede recuperacao judicial em Goias | Diario Goianiense (24/12, so titulo)
+Cia. Muller de Bebidas tem novo CEO; confira outras mudancas | Mercado&Consumo (26/12, so titulo)
+New California laws take aim at AI layoffs and workplace surveillance | cbs8.com (28/12, so titulo)
+Oregon mass layoffs drop in 2026 from historic 2025 high | OregonLive.com (27/12, so titulo)
+Federal Layoff Settlement Voids Pending Job Cuts, Gives Laid-Off Workers Hiring Preference | immigration-analytics.com (27/12, so titulo)
+News industry job cuts rise 9% despite steep decline in overall media layoffs | Editor and Publisher (27/12, so titulo)
+Rail Vision Layoffs: How to Play RVSN Stock as Company Cuts Dozens of Jobs | Barchart.com (28/12, so titulo)
+EXCLUSIVE: Department of Labor on Kroger layoffs amid investigation into 'total nonsense' | WZTV (24/12, so titulo)
+Bit Reactor Layoffs: Six Named Devs, Count Unknown [2026] | shattered.io (25/12, so titulo)
+More than 700 Detroit auto workers affected by plant closures, layoffs | MLive.com (24/12, so titulo)
+Oregon Mass Layoffs Drop in 2026 From 2025 Peak | Hoodline (27/12, so titulo)
+Mass layoffs and emotional goodbyes: Texas media's wild year in review | Chron (26/12, so titulo)
+Central Alabama Water saved $20M in layoffs. Former employees say Black workers paid the price. | AL.com (26/12, so titulo)
+Rejecting Microsoft's exit offer may not save employees from layoffs | HR Katha (28/12, so titulo)
+Florida Officials Prepare for Mass Layoffs After Property Tax Cuts | Newsweek (24/12, so titulo)
+New home sales: Is this the last stand before layoffs? | HousingWire (24/12, so titulo)
+Publicly traded manufacturer to close second NC plant in two years, with 85 layoffs planned | The Business Journals (24/12, so titulo)
+As reports of 40,000-plus Oracle layoffs go viral, here's what co-CEO said on job cuts days ago: First qu | The Times of India (25/12, so titulo)
+Job Cut Shocker: Entertainment and Media Layoffs Fell 63% in 2026 | TheWrap (24/12, so titulo)
+Oracle layoffs: Amid 41,000 job cut talks, co-CEO wants to lay off almost 93% in just one division | The Economic Times (24/12, so titulo)
+NC Hemp Farmacy Layoffs After Federal THC Ban Takes Effect | Hoodline (27/12, so titulo)
+Tech workers cut back on vacation out of fear of layoffs and accelerating AI | jawlah.co (26/12, so titulo)
+Big Tech Layoffs: Why Profitable Tech Companies Are Still Cutting Jobs | Tech Build Africa (24/12, so titulo)
+9 @ 9: Bexar County layoffs in 2026, inflation finally cools down and the latest holiday travel | KSAT (24/12, so titulo)
+Council members request special meeting with MAC to discuss NES disconnections, layoffs | WZTV (24/12, so titulo)
+Fireteam Elite 2 Layoffs Delay Switch 2 to 2027 [2026] | shattered.io (25/12, so titulo)
+Plus Ultra Layoffs: Spanish Airline Dismisses 648, 95% of Staff | MiGFlug (24/12, so titulo)
+Morganton plant closure at American Roller Bearing will cost 85 jobs | WSOC TV (24/12, so titulo)
+Major poultry producer announces plant closure as over 1,300 jobs cut | The Independent (24/12, so titulo)
+LyondellBasell shuts down units at Channelview plant amid steam supply concerns | KHOU (25/12, so titulo)
+Timken to Shutter Morganton Bearing Plant in 2027, Cutting 85 Jobs | Hoodline (24/12, so titulo)
+Manufacturer with Triad site to close second NC plant in two years, with 85 layoffs planned | The Business Journals (24/12, so titulo)
+ANSA McAL to shut Berger plant, shops in B'dos | Trinidad Guardian (25/12, so titulo)
+Vedanta Shuts 600 MW Coal Plant in Chhattisgarh After Fatal Boiler Explosion | scanx.trade (26/12, so titulo)
+SA's fruit canning industry under threat as Premier Foods plans closure | Moneyweb (24/12, so titulo)
+Auburn Street Closures Planned for Demolition at Former Bombardier Plant | Finger Lakes Daily News (27/12, so titulo)
+Dole Layoffs: 404 Jobs in Atwater Plant-Closure Notice | FourWeekMBA (26/12, so titulo)
+Levi's closure adds to growing manufacturing jobs crisis in South Africa | IOL (28/12, so titulo)
+Clarksville shoppers raise concerns about closures, conditions at Green Tree Mall | WDRB (27/12, so titulo)
+Another Variety Wholesalers-owned discount retailer closing in Fayetteville | The Fayetteville Observer (27/12, so titulo)
+SBUX's Store Closures and Portfolio Reset: Will Efficiency Improve? | Yahoo Finance (24/12, so titulo)
+Olympia-area bakery, log yard and gift shop are among recent business closures | The Olympian (26/12, so titulo)
+Full list of UK business and store closures in 2026 from River Island to Quiz | The Herald (28/12, so titulo)
+TJ Maxx closing its State Street store in downtown Chicago in January | CBS News (24/12, so titulo)
+2026 in Review | LVMH: Portfolio Transformation, Corporate Restructuring and the Evolution of Luxury Cosmetics | Global Cosmetics News (28/12, so titulo)
+Deep Restructuring in the Auto Industry: Accelerated Integration of State-Owned Enterprises, with Leading Players Consolidating and Laggards Exiting | 2026 Year-End Revie | Google News (28/12, so titulo)
+Kioti Tractor Manufacturer Daedong Files for Court-Assisted Debt Restructuring | Maquinac (25/12, so titulo)
+Korean biotech firms restructure as cash pressures mount | Chosunbiz (27/12, so titulo)
+E-Hualu lands $379M restructuring injection as delisting risk lingers | Dealroom (25/12, so titulo)
+Casino, Guichard-Perrachon S.A. (CO) Warns Restructuring Delay Could Leave Q2 2027 Unfunded | TradingView (24/12, so titulo)
+Christian Dior restructuring: Arnault Family announces 426-euro per share cash offer | FashionUnited (24/12, so titulo)
+China Fortune Land's Restructuring Plan Approved by Court: 15 Bonus Shares per 10 Held, All 5.84 Billion Shares to Repay Debt and Bring in Investors | BigGo Finance (26/12, so titulo)
+Ticketek Parent TEG Reportedly Begins Business Restructure | TicketNews (25/12, so titulo)
+Infinova secures $504M restructuring injection led by Hunan Guoke | Dealroom (24/12, so titulo)
+CO: Going concern hinges on restructuring completion by 31 March 2027 | TradingView (24/12, so titulo)
+Court Approves Restructuring Plan for 25 Companies Including Controlling Shareholder of Gaokeqiao Optical; Control Remains Unchanged | BigGo Finance (24/12, so titulo)
+KB Financial Group Announces First Organizational Restructure Under Chairman Lee Jae-geun | Aju Press (24/12, so titulo)
+Cabinet passes motion to promulgate bill extending corporate debt restructuring act | The Korea Times (24/12, so titulo)
+Vietnam real estate firms scale back, restructure to survive | Theinvestor (24/12, so titulo)
+BP BUMN focuses Waskita Karya restructuring on asset arrangement | ANTARA News (25/12, so titulo)
+From Agents to New Factories: Global Tech Giants Accelerate the Restructuring of Organizational Forms | BigGo Finance (24/12, so titulo)
+"Nibulon" begins restructuring USD 570 million in debt | ukranews (25/12, so titulo)
+Haleon announces restructuring, creates Chief Growth and Chief Transformation roles - People Matters | HR News (24/12, so titulo)
+Simplon bankruptcy: production restructuring plan withdrawn | www.velodisco.com (24/12, so titulo)
+Casino (Plesio): firm agreement on financial restructuring expected by the end of 24 December | Ideal Investisseur (24/12, so titulo)
+Spotify Lays Off 400 Employees In Major Global Restructuring | LEADERSHIP Newspapers (27/12, so titulo)
+NYK Line: new CEO named | The Loadstar (25/12, so titulo)
+New CEO for Mass. hospital association is a familiar face | The Boston Globe (26/12, so titulo)
+Avesis Acquired by Enduring Ventures, Names New CEO | Dentistry Today (26/12, so titulo)
+Eminence Organic Skin Care Names Corey Gillon its New CEO | American Spa (25/12, so titulo)
+Nancy Greengold named new CEO of Enloe Health | Chico Enterprise-Record (24/12, so titulo)
+SocialTrend AI Acquired by BLU Ridge; Heather Jackson Named CEO | Democrat and Chronicle (24/12, so titulo)
+Philoptics Names New CEO to Lead Glass Substrate Business | THE ELEC, Korea Electronics Industry Media (24/12, so titulo)
+Howden Marine Germany names new CEO, elevates exiting head | Intelligent Insurer (24/12, so titulo)
+Thai Airways Board Names Warangkana New CEO, Effective February 1, 2027 | BigGo Finance (25/12, so titulo)
+PIF deputy governor Turqi Alnowaiser named interim CEO of Savvy Games Group as Brian Ward exits | People Matters Global (24/12, so titulo)
+Latvian ammo maker Ammunity names new CEO / Article | Latvian Public Service Media (25/12, so titulo)
+New CEO Appointed to Lead the Tasmania JackJumpers and Jewels | Tasmania JackJumpers (25/12, so titulo)
+Petrus Resources Announces Closing of Previously Announced Deep Basin Acquisition and Equity Financings, 2026 Budget Guidance | EnergyNow (24/12, so titulo)
+Arcline-Backed Continental Aerospace Technologies Announces Acquisition of AeroTec Engines Ltd. | PR Newswire (24/12, so titulo)
+Mastercard Completes BVNK Acquisition for Up to $1.8 Billion | TradingView (26/12, so titulo)
+SSR Mining Strengthens US Portfolio With Roxmore Acquisition | TradingView (24/12, so titulo)
+XIFR Stock Nearly Doubles In Value On Ares' Acquisition Deal - Retail Calls Offer A 'Steal' | TradingView (24/12, so titulo)
+Dynamite Blockchain Completes AI Data Center Acquisition | TradingView (24/12, so titulo)
+Aditya Birla Renewables Completes INR 17,200 Crore Sprng Energy Acquisition, Expands Portfolio To 9.3 GWp | SolarQuarter (25/12, so titulo)
+Sixth Street Completes Majority Stake Acquisition In Monument Re | Pulse 2.0 (26/12, so titulo)
+Mastercard Completes BVNK Acquisition on August 3 | WEEX (26/12, so titulo)
+The deals reshaping Cyprus in 2026: From multimillion-dollar energy acquisitions to fintech and defence | Philenews (27/12, so titulo)
+CESC Completes Acquisition Of Six ReNew Companies, Adding 1,411 MWp Renewable Energy Capacity | SolarQuarter (25/12, so titulo)
+2026's biggest Chapter 11 bankruptcy cases and resolutions | TheStreet (25/12, so titulo)
+Costco and Nordstrom supplier files for Chapter 11 bankruptcy | Yahoo Finance (26/12, so titulo)
+Global beauty retailer files bankruptcy notice after 57 years | AOL.com (24/12, so titulo)
+West Marine: The 91 Stores Now Closing | Powerboat News (24/12, so titulo)
+Company behind celebrity merchandise files Chapter 7 bankruptcy | TheStreet (24/12, so titulo)
+Staples Closed More Stores in 2026 - Here's the List of Locations That Shut Down | FinanceBuzz (24/12, so titulo)
+Costco, Nordstrom jewelry supplier files for Chapter 11 bankruptcy | The Business Journals (24/12, so titulo)
+2026 retail chains that shut down for good | AOL.com (27/12, so titulo)
+LME further cuts aluminium backwardation cap in response to squeeze | Reuters (24/12, so titulo)
+Jobless Claims Hold at 181,000 as Cyberattacks Cloud State Unemployment Data | immigration-analytics.com (26/12, so titulo)
+Saudi Arabia Cuts August Arab Light Asia OSP, Biggest Drop in Over Two Decades | EnergyNow.com (25/12, so titulo)
+Capgemini plans up to 2,400 job cuts in France as demand weakens - People Matters | HR News (24/12, so titulo)
+S&P cuts Nvidia's credit rating: strong finances aren't a free pass | Digg (24/12, so titulo)
+Audi Reassures US Dealers After Report Raises Fears Of American Exit | Motor1.com (27/12, so titulo)
+AI Data Firms Exit China: 5 Named, $500M Claimed | shattered.io (27/12, so titulo)
+US-China AI rivalry spreads to training data as American suppliers exit market | South China Morning Post (25/12, so titulo)
+Ford Plant Exit Puts NIO Stock And EV Rivals In Focus | Yahoo Finance (26/12, so titulo)
+Sportsbook Exits Illinois Over Growing Tax Burden | Card Player (26/12, so titulo)
+UAE Investors Exit World Liberty Financial and Relinquish 49% Stake in Proposed US Trust Bank | FinanceFeeds (27/12, so titulo)
+Another French-owned African business announces its exit as sugar giant hands over 82% stake to four local investors in EUR 210 million deal | Business Insider Africa (24/12, so titulo)
+Oatly is 'easier' to own after China exit - Jefferies (OTLY) | Seeking Alpha (24/12, so titulo)
+AXP Energy Announces Colorado Exit After FY2026 Segment Loss of US$1.11 Million, Versus US$2.56 Million in FY2025 | The Globe and Mail (25/12, so titulo)
+Dr. Reddy's shares will react to CEO exit, but Nomura retains optimistic stance | CNBC TV18 (28/12, so titulo)
+Plaud Denies Full Exit from China: Strategic Overhaul Launched Just 15 Months After Market Entry, China Business in Flux After $73 Million Funding Round | BigGo Finance (25/12, so titulo)
+Cashew Firm Exit Unlikely to Shake Confidence: Observers | Cambodianess (26/12, so titulo)
+Microsoft announces voluntary exit offer for employees in India, 3 other countries - People Matters | HR News (24/12, so titulo)
+Will 2027 be a turning point for startup exits in MENA? | Wamda (28/12, so titulo)
+Allegiant Air exits major market | TheStreet (26/12, so titulo)
+Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy | Yahoo Finance (24/12, so titulo)
+Full list of UK stores closing in 2027 after decades on the high street | Daily Express (28/12, so titulo)
+Full list of shops closing down in 2027 revealed - including stationery chain and supermarket | The Sun (26/12, so titulo)
+Well-known German chain Butlers closing all of its stores in Ukraine | ukranews (25/12, so titulo)
+Stores Closing in January 2027: 12 Confirmed, With Dates | Digital Boom (28/12, so titulo)
+Full list of major UK store closures in 2027 including M&S, HMV and Typo | The Herald (26/12, so titulo)
+Archer's CEO Steps Down, CFO Takes Interim Helm | Offshore Engineer Magazine (24/12, so titulo)
+Apple in 2026: Tim Cook steps down, John Ternus takes over and a new era begins | The Apple Post (27/12, so titulo)
+KidariStudio's Co-CEO Steps Down | www.marketscreener.com (24/12, so titulo)
+Rene Kofod-Olsen steps down as V.Group chief executive | Shipping Telegraph (24/12, so titulo)
+Yale New Haven Health System's CFO steps down following DUI arrest | Yale Daily News (24/12, so titulo)
+China's East Buy Changes Legal Representative Again: Yu Minhong Steps Down, CEO Sun Jin Takes Over | BigGo Finance (25/12, so titulo)
+Cheil UK CEO Chris Camacho steps down after four and a half years | PitchOnnet (27/12, so titulo)
+Who stands next in line at Apple as CEO Tim Cook plans exit? Meet John Ternus - People Matters | HR News (24/12, so titulo)
+Uday Kotak steps down as MD & CEO of Kotak Mahindra Bank; Dipak Gupta takes interim charge | Elets BFSI (24/12, so titulo)
+Leo Puri steps down as UTI Mutual Fund Managing Director | Elets BFSI (25/12, so titulo)
+Ambuja Cements MD Ajay Kapur steps down after three decades - People Matters | HR News (24/12, so titulo)
+Meet the new CEOs of 2026: From Kunal Shah to John Ternus, 5 leaders who took charge this year | The Economic Times (24/12, so titulo)
+Stephens & Co. cuts Regions Financial price target to $30, keeps equal-weight | scanx.trade (24/12, so titulo)
+Used Cybertruck Prices Jump Ahead of 2027 Production Halt | Dosya Haber (24/12, so titulo)
+Geely chega a 100 pontos de venda no Brasil | CAR.BLOG.BR (27/12, so titulo)
+Scania vende seus primeiros caminhoes eletricos 62 para operacao na Amazonia | Brasil do Trecho (27/12, so titulo)
+Axia vende projeto de data center em Campinas e quer atuar como facilitadora do setor no Brasil | Campos 24Horas | Seu jornal na internet! (27/12, so titulo)
+Panificadora tradicional do Litoral do Parana fecha as portas na temporada de verao | Bem Parana (27/12, so titulo)
+Antes de fechar as portas em 2012, Playcenter assustou geracoes com espetaculo em que mulher virava gorila diante dos olhos dos visitantes | Gazeta de Sao Paulo (25/12, so titulo)
+Celso Portiolli fecha a porta para a Globo ate 2028 | DOL (27/12, so titulo)
+AECA fecha 2026 com titulo estadual e volta ao topo do ranking gaucho | Grupo A Hora (24/12, so titulo)
+Crise se agrava: Real Madrid fecha as portas para jogador emprestado | Goal.com (25/12, so titulo)
+Cafeteria Roots Acai Cafe fecha as portas e coloca equipamentos a venda em Primavera do Leste - HiperNoticias | Voce bem informado (24/12, so titulo)
+Factory compra Composite para ampliar atuacao do Droid | remio (24/12, so titulo)
+A chilena Concha y Toro compra a argentina Zorzal Wines | Vinetur (26/12, so titulo)
+Ministro da Educacao do Japao demite-se apos acusacoes de financiamento irregular | RTP (28/12, so titulo)
+Apenas 29% daqueles que pedem demissao proativamente encontram um novo emprego: como o mercado de trabalho ira mudar em 2027? | Vietnam.vn (28/12, so titulo)
+Alstom fecha contrato de R$ 632 milhoes para produzir 10 novos trens na fabrica de Taubate | T7news (24/12, so titulo)
+Quem compra uma KTM SX-F de 2027 escolhe entre 2 geracoes | Motociclismo (27/12, so titulo)
+Microsoft 2026 Layoffs: How 4,800 Role Cuts Relate to Xbox's 3,200-Role Reset | Windows Forum (26/12, so titulo)
+Alaska Airlines cuts two Hawaii routes from San Jose airport | The Business Journals (24/12, so titulo)
+Alaska Airlines cuts five California routes to Hawaii as it consolidates Mainland service - Pacific Business News | The Business Jour (24/12, so titulo)
+Air France cuts Paris-Quebec flights for summer 2027 | KarloBag.eu (25/12, so titulo)
+Korean Air cuts lowest fares on 7 Americas routes by an average of 29.3% |  (26/12, so titulo)
+HK Express Cuts Flights Between Hong Kong and Phu Quoc From April 2027 in Its Summer Flight Schedule | KarloBag.eu (26/12, so titulo)
+Ryanair exits major market | Yahoo Finance Singapore (27/12, so titulo)
+'Into the unknown': Cologne closure to end 100 years of Ford making cars in Germany | The Guardian (26/12, so titulo)
+Tesla Assigns Musk's '25 Guns' Task Force to Cybercab and Giga Berlin Expansion | Electric Vehicles (24/12, so titulo)
+Tesla to Add Thousands of Workers at Giga Berlin for Cybercab Production | Electric Vehicles (24/12, so titulo)
+Tesla Cybercab Set to Drive Itself to First Private Buyers on Dec. 23 | Electric Vehicles (24/12, so titulo)
+Tesla Delivers First Private Cybercab Ever, With No Steering Wheel or Pedals | Electric Vehicles (24/12, so titulo)
+Tesla Adds Record 416 Cybercabs in Texas in a Day, Fleet Hits 2,862 | Electric Vehicles (24/12, so titulo)
+Ford explains closure of its last car plant in Germany | AzerNews (27/12, so titulo)
+PSKY, WBD Stocks In Focus: Barclays Flags Deleveraging, Restructuring Risks In $110B Merger | Stocktwits (25/12, so titulo)
+These Major Restaurant Chains Struggled in 2026 as Bankruptcies and Closures Swept the Industry | Yahoo Finance (27/12, so titulo)
+TCM Group stock faces DKK 20-25 million loss after December 21 bankruptcy | AD HOC NEWS (28/12, so titulo)
+Microsoft Offers Voluntary Buyouts to 60,000 Employees Across India, US, UK and Canada | DD News (26/12, so titulo)
+Microsoft employees who reject exit offers should prepare for layoffs, warns ex-HR VP | India Today (24/12, so titulo)
+Microsoft buyout rejection doesn't mean job safety, Ex-HR VP Chris Williams warns staff | Education Times (26/12, so titulo)
+4,500 Google employees demand layoff protections from Sundar Pichai amid AI push - People Matters | HR News (24/12, so titulo)
+Microsoft voluntary exit offer sparks layoff fears in India and US | prameyanews.com (24/12, so titulo)
+Samsung Electronics repeatedly restructures AI R&D organizations, revamping everything from advanced research to commercialization - | Google News (26/12, so titulo)
+Beloved retail chains shutting all stores in 2026 - from The Children's Place and Eddie Bauer to Saks Off 5th | The Sun (25/12, so titulo)
+LIV Golf Bankruptcy Sparks Outrage Over Unpaid Bills | NGSC Sports - (26/12, so titulo)
+Petrobras fecha contratos de US$ 3,6 bilhoes com grupo da Malasia para nova plataforma | Exame (26/12, so titulo)
+Riachuelo vende 1,05 milhao de pecas em um so dia | Portal da Abelhinha (25/12, so titulo)
+TikTok Shop fecha ano com 1,2 mi de criadores e 227 mil lojistas no Brasil | Estadao (27/12, so titulo)
+Volkswagen encerra fabricacao de SUV de 3 geracoes apos 24 anos | A TARDE (27/12, so titulo)
+Adeus! Volkswagen encerra fabricacao de carro apos 24 anos | Terra (27/12, so titulo)
+Carro importado ja e 20,6% das vendas no ano em que o Brasil volta aos 3 milhoes | Movimento Economico (25/12, so titulo)
+YouTube Shopping no Brasil: como o video encurta a compra e quem ganha comissao | Espaco do Povo (27/12, so titulo)
+Vodafone sofre ciberataque no Reino Unido, mas diz que servicos de comunicacao nao foram afetados | Valor Economico (27/12, so titulo)
+Para Bruno Barbosa, empresas vao puxar vendas de carros eletricos em 2027 | Estadao (26/12, so titulo)
+Vendas de vinhos sem alcool sobem 25% na Alemanha | c-level.folha.uol.com.br (26/12, so titulo)
+Desaceleracao do emprego se espalha e poe freio em pedidos de demissao | Folha de S.Paulo (26/12, so titulo)
+
+======================================================================
+LINHAS VAZIAS
+======================================================================
+Linha 3 (macro/indice): VAZIA nesta rodada. Motivo: de 24 a 27/12 nao houve divulgacao nova relevante (IPCA-15 e confianca do consumidor sairam em 23/12 e ja foram avaliados). Consultas: Focus, IGP-M, Caged, PNAD, credito do BC, sondagens FGV, Febraban, Natal/varejo (Google News e WebSearch); API do BC (inadimplencia ainda em outubro: 5,10%; IGP-M ainda em novembro: 1,24%); calendario da FGV.
+ AGENDA PARA RECHECAR (InfoMoney 27/12, lido; FGV Ibre): 28/12 8h confianca da industria, 8h25 Focus, 8h30 credito bancario de novembro | 29/12 8h IGP-M, confianca do comercio e dos servicos, 9h desemprego | 30/12 Caged. O mais util para PME e o IGP-M (reajuste de aluguel com aniversario em janeiro; projecoes de 6,7% a 6,78% em 12 meses), mas repete 10/12 salvo surpresa. A materia do InfoMoney cita 1,69% em novembro; a serie do BC traz 1,24% (divergencia do texto da imprensa; valor do BC bate com o usado em 10/12).
+Linha 1 FRACA (2 candidatas). Nenhuma linha totalmente vazia. Linha 1 ficou FRACA: 2 candidatas em vez de 4, ambas com ressalva de evidencia. Consultas: feeds TI Inside, IT Forum, Mercado&Consumo, Valor/inovacao, InfoMoney, Exame; Google News RSS ("inteligencia artificial empresa produtividade", "automacao reduziu tempo", "IA economia milhoes") e WebSearch sobre Brasal, Novelis, automacao em PME e Intelbras. Motivo: na semana do Natal predominam retrospectivas, tendencias de fornecedor e conteudo patrocinado.
+Linha 8: MIT SMR (EUA) sem artigo no feed apos 24/11; MIT SMR Brasil sem artigo apos 11/12; FDC sem texto apos 23/12; HBR fora do ar.
+Linhas 6 e 7: Nenhuma. Ressalva por linha: a linha 6 tem global conhecida do brasileiro de forma direta so em candidata 12 (Dreame) e, de forma indireta, em candidata 3 (transportadora de Shein e Temu); a semana de feriado trouxe poucos anuncios de grandes marcas. Linha 7 Brasil: grandes empresas sem anuncio novo no periodo (quase tudo republicacao de fatos de julho a novembro); a unica brasileira com fato novo e verificada foi o buffet (candidata 14).
+
+======================================================================
+ENVIADO AO BANCO (10)
+======================================================================
+- FDC (dissertacao de Tassia Fonte Boa, orient. Douglas Wegner): integracao pos-fusao exige gerir tensoes | Seja Relevante -- https://sejarelevante.fdc.org.br/integracao-pos-fusao-ma-exige-gerir-tensoes-nao-suprimi-las/
+- Mapear onde a IA entra no processo (INSEAD/Harvard, Kim, Kim e Koning) | HBS AI Institute -- https://aiinstitute.hbs.edu/?p=29965 (texto integral, 07/04/2026); HBR nov-dez/2026 'For Real Performance Gains with AI, Start by Mapping Your Workflows' (documento parcial via Zinio)
+- Grupo Protege: 70% das vagas do mes preenchidas por gente da casa; faculdade paga para cargos que nao exigem ensino superior | Exame -- https://exame.com/carreira/grupo-protege-desliga-computador-de-funcionarios-apos-expediente-e-paga-100-da-faculdade/
+- Hoomy: 15 noites para testar o lencol e devolver; devolucao abaixo de 1% | Exame -- https://exame.com/negocios/aos-29-anos-ele-fatura-r-88-milhoes-vendendo-lencois-e-vai-abrir-40-lojas-pelo-brasil/
+- ZEN (Brusque/SC): IA faz pre-analise de viabilidade de peca em <10 min (antes ate 17 dias), com engenheiro validando | https://araguaiabrusque.com.br/empresa-de-brusque-usa-inteligencia-artificial-e-reduz-tempo-de-analises/
+- Harvard Business Review, 'The B2B Acquisition Tactics Fraying Customer Trust' | 23/12/2026 (so trecho de busca)
+- Fechamento de fronteira e fornecedores | NBER w36207, 28/12/2026
+- Mao de obra: repasse menor ao preco | Fed de Nova York SR 1217, dez/2026
+- Bom gestor vale tanto quanto a equipe | Univ. de Gotemburgo, Quarterly Journal of Economics, mai/2026 (trecho de busca)
+- Segurar o item que o cliente compara e recuperar nos outros | Fed de Nova York, Staff Report 1217, 'The Language of Prices' -- https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf (texto integral)
+
+======================================================================
+ACESSO E COBERTURA
+======================================================================
+[A]
+WebSearch: 29. WebFetch: 1. Demais acessos por curl (feeds, APIs WordPress, sitemaps e cerca de 75 paginas) e Google News RSS (44 consultas).
+Bloqueios:
+- hbr.org (feed, /the-latest, /topic/subject/sales-team-management): 'Temporarily Offline', aviso de incidente de seguranca -- HBR NAO COBERTA na fonte
+- Valor (Brasal, Novelis, folha, canais digitais, Reserva): paywall, so 1o paragrafo; Pipeline Valor abre integral
+- insper.edu.br: 403 (feed e /conteudos) -- INSPER NAO COBERTO alem do Google News
+- braziljournal.com: API 404; coberto so por Google News (3 titulos)
+- investnews.com.br API 403; coberto por Google News
+- insead.edu working paper 403; 6sense.com 403; bemparana.com.br 403; collector.com.tr 403
+- exame.com sitemaps 404; startse.com/feed sem itens; ndmais API 404
+Fontes nao cobertas ou cobertas so por titulo: GV-executivo (RSS sem resultado), Revista DOM (nao consultada separadamente), Insper, HBR, McKinsey/PwC/Deloitte/EY/KPMG (nao consultadas: linha 4), Folha e Estadao (so titulos), PEGN (so titulos).
+ALERTA aos demais: a Exame esta republicando em 24-27/12 materias da 'retrospectiva de negocios de 2026' com data nova; conferir a frase 'A materia foi originalmente publicada em' ou a URL sem o sufixo -2.
+[B]
+WebSearch: 38 (limite 55). Tambem usados: Google News RSS, DOU por data (secoes 1 e extra de 18, 21, 22, 23, 24, 25 e 28/12), listagens de Receita, PGFN, MTE e eSocial.
+Bloqueios:
+ - planalto.gov.br via curl -- falha de conexao (WebFetch funcionou)
+ - nber.org PDF w36188 e w36205 -- 403
+ - hbr.org -- pagina de aviso: 'investigating a security incident', sistemas fora do ar em 28/12 (vale para todos os subagentes; use library.hbs.edu)
+ - insper.edu.br/feed e knowledge.insead.edu -- 403; cepr.org feed -- 404
+ - jota.info coluna 'mais prazo, mais pontas soltas' -- documento parcial (curl e WebFetch so trazem o subtitulo)
+ - gov.br/receitafederal noticia PNCT 2027 e agenda tributaria 2027 -- HTTP 000
+ - gov.br/transportes PDFs do Contran -- 404 (lido no DOU)
+ - API do BC, series 20786 e 20714 -- requisicao rejeitada
+Nao coberto: anexo da Agenda Tributaria de janeiro; textos dos editais de transacao; decisao integral de Toffoli (lida so em resumo de consultoria, Grupo Studio); McKinsey, PwC, Deloitte, EY, KPMG, WEF, NFIB e GV-executivo nao foram abertos; MIT SMR (EUA e Brasil) e Seja Relevante so por feed, sem item novo entre 24 e 28/12; edicoes extras do DOU de 28/12 posteriores a madrugada; DOU de 26 e 27/12 nao consultado (fim de semana).
+[C]
+WebSearch: 45 (limite ~55). Buscas complementares: 73 consultas em Google News RSS via curl (pt-BR e en-US, janela de 5 dias).
+Bloqueios de acesso:
+- https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/ -- HTTP 403
+- https://www.goingconcern.com/scandal-embattled-kpmg-australia-hits-up-the-global-body-to-borrow-a-few-bucks/ -- HTTP 403
+- https://www.bandab.com.br/ (busca e API) -- HTTP 403
+- https://gmconline.com.br/noticias/parana/famosa-fabrica-de-bala-de-banana-... -- HTTP 403 (Cloudflare)
+- https://www.estadao.com.br/em-alta/economia/negocios/casas-bahia-nossa-prioridade-... -- HTTP 200 sem texto
+- https://www.jornaldocomercio.com/economia/2026/11/1271201-... -- so titulo e linha fina (documento parcial)
+- https://skift.com/2026/12/23/why-is-qantas-... -- parcial, assinatura
+- https://www.lsa-conso.fr/dior-guerlain-paraboot-sandro-... -- 775 bytes, sem conteudo
+Fontes nao cobertas: TheStreet original (C-4); autos da UniUni e da SEGM BHV; WSJ, FT e Bloomberg (so titulos ou via terceiros); Folha, Valor e NeoFeed so por titulos no RSS; Seoul Economic Daily nao aberto.
+Conferir na Etapa 2: que o BHV de fato fechou em 27/12; se o interventor da UniUni se pronunciou em 28/12; original do TheStreet.
