@@ -1,0 +1,80 @@
+PAUTA -- 2026-12-28 (periodo coberto: 24/12 a 28/12)
+Assunto: Uma em cada cinco grandes empresas analisadas nao gera caixa nem para pagar os juros da divida -- e a conta que todo dono deveria fazer antes de chegar la
+Data do fato: 27/12/2026 (materia do Estadao; balancos do 3o trimestre de 2026) | Situacao em 2026-12-28: numeros mantidos, nenhum desmentido encontrado. Desdobramento: em 28/12 o InfoMoney publicou, com dados da mesma consultoria, que ha 701 pedidos de recuperacao judicial (RJ) ainda sem analise de um juiz, sinal de ritmo elevado em 2027. Atencao: o numero das 121 empresas ja tinha saido no NeoFeed em 10/12; a novidade de 27/12 e o detalhamento.
+Score final: 30/35 (Frescor 5, Relevancia do protagonista 4, Gravidade 4, Polemica adjacente 4, Volume de cobertura 3, Clareza do angulo 5, Identificacao com audiencia 5) -- pontuacao da Etapa 1, mantida
+
+Fato central verificado: A consultoria RGF BIZDOC analisou os balancos do 3o trimestre de 2026 de 594 companhias abertas (listadas ou nao em Bolsa). Em 121 delas (20%), o dinheiro que a operacao gera nao paga os juros das dividas. Dessas, 63 operam normalmente e ainda nao recorreram a Justica; outras 56 ja estao em recuperacao judicial ou extrajudicial, falencia ou sob protecao contra credores. Mais 139 (23%) merecem atencao e 334 (56%) estao saudaveis. Piores setores: servicos medicos, telecomunicacoes, varejo e agronegocio. (Estadao, pagina original aberta e conferida -- https://www.estadao.com.br/economia/coluna-da-broad/ao-menos-121-companhias-estao-em-situacao-critica-mostra-estudo/ ; os 121 e os 56 tambem constam no NeoFeed)
+
+Cadeia causal (o que levou a isso):
+1. Juro alto por muito tempo: sao quase cinco anos de taxa acima de 10% ao ano (NeoFeed). A Selic ate caiu em 2026, de 15% para 13,75%, mas o credito novo para empresas nao ficou mais barato: 25,1% ao ano em outubro, o mesmo nivel de 12 meses antes (Suno; VIVA, com dados do Banco Central).
+2. A divida cresceu e o caixa nao: nas empresas nao financeiras da Bolsa, a divida liquida subiu 5,1% em um ano, para R$ 1,71 trilhao, com o caixa praticamente parado (Elos Ayta, via NeoFeed).
+3. A venda acontece, mas o dinheiro nao entra: o calote de clientes aparece em 55% dos pedidos de RJ com justificativa identificavel no 3o trimestre, contra 45% um ano antes. Queda de faturamento e custo do credito aparecem com 16% cada (Monitor RGF-BizDoc, via Sincovaga).
+4. O caixa da operacao fica menor que o juro. Se a diferenca e coberta com novo emprestimo, a divida cresce sem a empresa ter comprado nada.
+5. Na hora de renovar, o banco esta mais seletivo e pede mais garantia. Quem espera faltar dinheiro negocia na pior posicao.
+-> Espinha dorsal do video: juro alto por anos + cliente que atrasa -> caixa menor que o juro -> divida nova para pagar divida velha -> credito aperta -> empresa que vende, mas trabalha para o banco.
+(Os passos 1 a 3 e o aperto do credito vem das fontes; o passo 4 e a conclusao do 5 sao leitura editorial de gestao.)
+
+Por que esta repercutindo: Identificacao e Clareza do angulo no maximo (quase todo dono conhece o mes em que a parcela do banco leva o caixa) e Frescor alto, com nova materia em 28/12. A lista de 2026 tem nomes conhecidos, como Raizen, Braskem e Casas Bahia. O tema encosta no debate sobre juros do pais (Polemica adjacente 4/5): isso explica parte do barulho, mas fica FORA do video.
+
+Angulo de gestao sugerido: "Empresa nao quebra no dia em que falta dinheiro. Comeca a quebrar no mes em que o caixa nao cobre o juro." O dado mais forte sao as 63 empresas que seguem de porta aberta: de fora, parece tudo normal.
+A conta: caixa gerado pela operacao no mes (o que entrou de clientes menos fornecedores, folha, impostos e despesas, ANTES de pagar o banco) dividido pelos juros do mes.
+- Abaixo de 1: a operacao nao paga nem o juro.
+- Perto de 1: paga o juro, mas nao sobra para abater a divida nem para imprevisto.
+- Acima de 1: ha folga. Ainda falta conferir se cobre tambem a parcela do principal.
+Exemplo HIPOTETICO: divida de R$ 1 milhao a 25,1% ao ano gera cerca de R$ 19 mil de juros por mes. Se a operacao gera R$ 15 mil, faltam R$ 4 mil todo mes, e isso antes de pagar um real do principal.
+O que fazer:
+(1) Olhar a media de pelo menos 3 meses, para nao se enganar com um mes bom ou ruim.
+(2) Listar cada divida com saldo, taxa, prazo e garantia; atacar primeiro a mais cara.
+(3) Tratar o contas a receber como parte do problema: prazo, limite por cliente e cobranca.
+(4) Negociar com o banco enquanto ainda esta em dia, e comparar o custo TOTAL: parcela menor com prazo maior pode sair mais cara.
+(5) Nao pegar credito novo para cobrir juro sem mudar a operacao que gera o buraco.
+Pergunta pro publico: "No mes passado, o caixa da sua empresa pagou os juros ou foi o banco que pagou o banco?"
+
+Dados de apoio:
+- 8,83 mil empresas em RJ no pais em 18/12/2026, recorde, +20,8% em 12 meses (RGF BIZDOC, via Estadao)
+- No fim do 3o trimestre eram 8.478, com 432 a mais que no trimestre anterior; ha 701 pedidos sem analise e 571 tutelas cautelares no ano, ate o 3o trimestre (InfoMoney -- https://www.infomoney.com.br/business/tutelas-e-pedidos-nao-julgados-sinalizam-para-ritmo-elevado-de-rjs-em-2027/)
+- Micro, pequenas e medias responderam por 95% do aumento de empresas em RJ nos ultimos 12 meses (NeoFeed -- https://neofeed.com.br/negocios/apertem-os-cintos-o-credito-sumiu/)
+- Frase de Claudio Damasceno, da RGF: o juro "tira dinheiro do socio e joga o dinheiro para outro socio, que e o banco" (Sincovaga, reproduzindo Mercado&Consumo -- https://www.sincovaganoticias.com.br/calote-dos-consumidores-pressiona-o-caixa-do-varejo-e-lidera-causas-de-recuperacao-judicial/)
+- Credito livre para empresas: 25,1% ao ano em outubro, +0,7 ponto no mes (VIVA, dados do BC -- https://viva.com.br/dinheiro/credito-fica-mais-caro-no-brasil-e-inadimplencia-aumenta-em-outubro-diz-bc.html)
+- Selic mantida em 13,75% em 09/12; comecou 2026 em 15% (Suno -- https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/)
+- 9,47 milhoes de CNPJs negativados em outubro, recorde; 95,2% sao micro e pequenas, com divida media de R$ 24,4 mil (Serasa Experian, via Jornal Noroeste -- https://jornalnoroeste.com.br/noticia/economia-negocios/inadimplencia-atinge-9-5-milhoes-de-empresas-no-brasil-e-dividas-somam-r-254-bilhoes-aponta-serasa)
+- Renegociar alivia o caixa, mas alongar o prazo pode elevar o custo total (Serasa Experian, via GGN -- https://jornalggn.com.br/economia/inadimplencia-empresas-recorde-cnpjs-serasa/)
+
+Ressalva/limite:
+- GUARDRAIL POLITICO (Polemica adjacente 4/5): NAO comentar governo, eleicao, pacote fiscal, Banco Central nem de quem seria a culpa pelos juros. O juro alto entra como condicao dada. Estadao e NeoFeed trazem opinioes sobre isso: nao reproduzir.
+- NAO dizer "uma em cada cinco empresas do Brasil". A amostra e de 594 companhias abertas, em geral maiores que uma PME.
+- NAO dizer "os juros subiram em 2026": a Selic caiu. O certo e "o juro esta alto ha anos e o credito para empresa nao barateou". (Corrige a causa sugerida no rascunho.)
+- NAO dizer que as 121 vao quebrar: o indicador mede folga de caixa, nao decreta falencia.
+- 63 + 56 = 119, nao 121; a materia nao explica os 2 restantes. Nao somar as partes no video.
+- Existe outro calculo, com 26% das companhias abertas nessa situacao, citado pelo Estadao e reproduzido pelo TNH1 (https://www.tnh1.com.br/noticia/nid/juros-altos-divida-credito-a-crise-pode-se-agravar-em-2027/). Nao misturar os dois; usar os 20% sempre com o nome da RGF BIZDOC.
+- 8,83 mil (18/12) e 8.478 (fim do 3o trimestre) sao datas diferentes da mesma serie. CNPJs negativados (Serasa) sao outra medida.
+- Os 55% de calote sao o motivo ALEGADO nas peticoes, nao causa comprovada, e valem para os pedidos de RJ em geral, nao para as 121.
+- A conta caixa/juros para PME e as faixas acima sao adaptacao nossa do criterio do estudo, cuja metodologia completa nao foi acessada. Dizer "sinal de alerta", nao "diagnostico".
+- O PDF original do BC estava fora do ar (aviso de manutencao); a taxa de 25,1% foi conferida em VIVA, NeoFeed e Jornal Noroeste.
+- Casas Bahia foi pauta em 21/12: no maximo citar o nome. O recorde de RJs foi pauta em 15/11: aqui o foco e o estagio ANTERIOR a Justica.
+- Conteudo de gestao, nao recomendacao financeira individual: orientar a conferir os numeros com contador ou financeiro.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "Sessenta e tres grandes empresas estao de porta aberta, vendendo, funcionando. E o caixa delas nao paga nem o juro da divida."
+- Contexto/causa raiz: estudo da RGF BIZDOC com 594 companhias abertas; em 121, a operacao nao cobre os juros. Juro alto ha anos, divida maior e caixa parado.
+- Desenvolvimento da cadeia causal (o espaco extra do formato longo): cliente atrasa -> caixa encolhe -> o juro nao espera -> emprestimo novo cobre o antigo -> banco aperta. Mostrar o exemplo na tela, com aviso de hipotetico: R$ 19 mil de juro, R$ 15 mil de caixa, R$ 4 mil de buraco por mes.
+- Licao de gestao (a virada): "Faturamento mostra que a empresa vende. Essa conta mostra para quem ela trabalha." Dividir o caixa da operacao pelos juros; se der menos de 1, agir enquanto ainda esta em dia.
+- Fechamento + CTA: "Faz essa conta com os ultimos tres meses. Deu mais ou menos de 1? Salva o video e segue o Entre Gestores."
+(Nao usar 'hoje' nem 'ontem': o video pode ser gravado dias depois.)
+
+Fonte(s) abertas no fact-check:
+- Estadao / Coluna do Broad -- https://www.estadao.com.br/economia/coluna-da-broad/ao-menos-121-companhias-estao-em-situacao-critica-mostra-estudo/
+- InfoMoney -- https://www.infomoney.com.br/business/tutelas-e-pedidos-nao-julgados-sinalizam-para-ritmo-elevado-de-rjs-em-2027/
+- NeoFeed -- https://neofeed.com.br/negocios/apertem-os-cintos-o-credito-sumiu/
+- Sincovaga (reproduz Mercado&Consumo) -- https://www.sincovaganoticias.com.br/calote-dos-consumidores-pressiona-o-caixa-do-varejo-e-lidera-causas-de-recuperacao-judicial/
+- VIVA -- https://viva.com.br/dinheiro/credito-fica-mais-caro-no-brasil-e-inadimplencia-aumenta-em-outubro-diz-bc.html
+- Suno -- https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/
+- Jornal Noroeste -- https://jornalnoroeste.com.br/noticia/economia-negocios/inadimplencia-atinge-9-5-milhoes-de-empresas-no-brasil-e-dividas-somam-r-254-bilhoes-aponta-serasa
+- GGN -- https://jornalggn.com.br/economia/inadimplencia-empresas-recorde-cnpjs-serasa/
+- TNH1 -- https://www.tnh1.com.br/noticia/nid/juros-altos-divida-credito-a-crise-pode-se-agravar-em-2027/
+
+Runners-up (registro/transparencia; nao passaram por fact-check nesta etapa):
+- Pague Menos amplia a escala 5x2 -- 28/35
+- Primeiro sinal do Natal: lojistas de Goiania relatam queda de 8% -- 27/35
+- Lei do Primeiro Emprego: FGTS e INSS menores na contratacao de jovens -- 26/35
+- Dona do arroz Tio Jorge pede nova recuperacao judicial -- 25/35
