@@ -1,0 +1,91 @@
+PAUTA -- 2026-12-31 (periodo coberto: 28/12 a 31/12)
+Assunto: Desemprego no menor nivel da historia e, na mesma semana, o pior novembro de vagas com carteira desde 2020 -- a conta que o dono precisa fazer antes de abrir uma vaga
+Data do fato: 29/12/2026 (IBGE) e 30/12/2026 (Caged) | Situacao em 2026-12-31: sem novidade. Nenhuma correcao ou desmentido encontrado. Proximo dado do IBGE: 29/01/2027. Se o video for gravado depois disso, atualizar.
+Score final: 30/35 (Frescor 5, Relevancia do protagonista 3, Gravidade 4, Polemica adjacente 5, Volume de cobertura 5, Clareza do angulo 3, Identificacao com audiencia 5) -- pontuacao da Etapa 1, mantida
+
+Fato central verificado:
+- Desemprego de 5,0% no trimestre ate novembro, o menor da serie iniciada em 2012. Sao 5,5 milhoes de desocupados e 103,8 milhoes de ocupados (recorde). Renda media de R$ 3.843, tambem recorde, +2,8% em um ano acima da inflacao. (Agencia Gov/IBGE, aberta e conferida -- https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica)
+- No dia seguinte, o Caged mostrou 12.751 vagas com carteira fechadas em novembro: 1.909.758 contratacoes e 1.922.509 desligamentos. Foi o primeiro novembro negativo da serie iniciada em 2020. O mercado esperava ABERTURA de 20 mil (Reuters) a 25 mil (Bloomberg). (InfoMoney e Bloomberg Linea, abertas e conferidas -- https://www.infomoney.com.br/economia/brasil-fecha-12-751-vagas-formais-em-novembro-resultado-pior-que-o-esperado/ ; https://www.bloomberglinea.com.br/brasil/caged-brasil-perde-empregos-formais-em-novembro-em-sinal-de-desaceleracao/)
+- Por setor: comercio +55.969, servicos +29.232, construcao -41.933, industria -36.691, agropecuaria -19.323.
+- Por que os dois numeros convivem: o Caged conta so vaga com carteira, em um mes. O IBGE conta todo tipo de trabalho (com e sem carteira, conta propria), na media de tres meses.
+
+Cadeia causal (o que levou a isso):
+1. Juro alto e divida pesam. A Selic comecou 2026 em 15% e terminou em 13,75%, ainda alta (Suno). A XP cita o aperto do credito e o endividamento de empresas e familias.
+2. O consumo e o investimento esfriam. Segundo a XP, enfraqueceram mais rapido que o esperado. No comercio, o credito caro inibe a compra parcelada de moveis e eletronicos (InfoMoney).
+3. A empresa segura a contratacao antes de demitir. O freio esta nas admissoes, em queda ha tres meses seguidos; as demissoes tambem recuaram, na serie com ajuste sazonal (InfoMoney).
+4. Mesmo assim, sobra pouca gente procurando emprego. Parte foi para outro tipo de trabalho: transporte, que inclui aplicativo e motoboy, ganhou 452 mil ocupados em um ano. E 677 mil pessoas a mais nem trabalham nem procuram vaga (IBGE; leitura dos economistas no InfoMoney).
+5. O dono fica no meio: a venda pode esfriar, mas contratar continua dificil em varios ramos. Contratar errado custa mais nesse cenario.
+-> Espinha dorsal do video: juro alto -> cliente compra menos -> empresa freia a contratacao -> mas quase todo mundo ja esta ocupado -> vaga dificil de preencher com venda incerta -> cada contratacao precisa se pagar.
+(Os passos 1 a 4 vem das fontes; o passo 5 e leitura editorial de gestao.)
+
+Por que esta repercutindo: Frescor, Volume de cobertura e Identificacao no maximo: dois dados fortes e aparentemente opostos em 24 horas, sobre um problema que o dono vive, que e contratar. O tema tambem encosta no debate sobre juros, economia e jornada de trabalho (Polemica adjacente 5/5): isso explica parte do barulho, mas fica FORA do video.
+
+Angulo de gestao sugerido: "Vaga nao se abre porque esta faltando gente. Se abre porque a conta fecha."
+A conta: custo mensal completo da pessoa dividido pela margem de contribuicao (o que sobra de cada venda depois dos custos variaveis: mercadoria, imposto sobre a venda, comissao, taxa de cartao). O resultado e quanto de venda NOVA por mes a vaga exige so para empatar.
+Exemplo HIPOTETICO: salario de R$ 2.414,72 (media real de admissao em novembro), empresa do Simples Nacional fora do Anexo IV:
+- Salario: R$ 2.415
+- 13o (1/12): R$ 201
+- Um terco de ferias (1/36): R$ 67
+- FGTS de 8% sobre a soma: R$ 215
+- Total: cerca de R$ 2.900 por mes, SEM vale-transporte, alimentacao, uniforme, treinamento e reserva para rescisao
+- Com margem de contribuicao de 30%: 2.900 / 0,30 = cerca de R$ 9.700 de venda nova por mes, so para empatar
+Se a pessoa nao vende, a conta vale do mesmo jeito: ela precisa liberar esse valor em venda, em custo cortado ou em hora do dono.
+O que fazer:
+(1) Calcular o custo completo, nao so o salario.
+(2) Refazer a conta com a venda 10% ou 20% menor (percentuais de teste, nao previsao). A vaga ainda se paga?
+(3) Antes de abrir a vaga, ver se o gargalo e gente ou processo: tarefa repetida, escala mal montada, retrabalho.
+(4) Cuidar primeiro de quem ja esta na equipe: treinar, dar caminho, corrigir salario defasado em funcao critica. Entre os empregadores brasileiros, treinar o time atual e a saida mais citada para a escassez (44%, ManpowerGroup).
+(5) Se contratar, definir antes o resultado esperado em 30, 60 e 90 dias.
+Pergunta pro publico: "Quanto a sua ultima contratacao precisa trazer por mes para se pagar? Se voce nao sabe, abriu a vaga no escuro."
+
+Dados de apoio:
+- De janeiro a novembro: 1.248.384 vagas abertas, 34,3% menos que no mesmo periodo de 2025 e o menor saldo desde 2020 (Bloomberg Linea; InfoMoney)
+- Salario medio real de admissao: R$ 2.414,72 em novembro, -0,65% no mes e -0,37% em um ano (Bloomberg Linea)
+- So 45,4% dos municipios abriram mais vagas do que fecharam, contra 53,3% um ano antes (4intelligence, com ajuste sazonal, via Bloomberg Linea)
+- A XP projeta cerca de 600 mil vagas em 2026 e 200 mil em 2027 (InfoMoney -- https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/)
+- Projecoes de desemprego para o fim de 2027: 5,6% (Daycoval) e 6,5% (XP, com ajuste sazonal) (InfoMoney -- https://infomoney.com.br/economia/desemprego-cai-para-5-pnad-continua-novembro-2026-projecoes-2027)
+- Pedidos de demissao em OUTUBRO: 730.215, 7,9% menos que um ano antes. O funcionario esta trocando menos de emprego (FGV Ibre, via Jornal de Brasilia/Folhapress -- https://jornaldebrasilia.com.br/noticias/economia/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao/)
+- 80% dos empregadores brasileiros relatam dificuldade para achar o profissional de que precisam; entre empresas com menos de 10 funcionarios, 72% (ManpowerGroup, coleta em outubro de 2025, via Jornal de Brasilia -- https://jornaldebrasilia.com.br/noticias/economia/escassez-de-mao-de-obra-atinge-80-dos-empregadores-no-brasil-aponta-pesquisa/)
+- Salario minimo sobe de R$ 1.621 para R$ 1.743 (+7,5%) em 01/01/2027. Quem paga o piso precisa refazer a conta (CNN Brasil -- https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/)
+- No Simples (Anexos I, II, III e V) o INSS patronal ja esta no DAS e o FGTS de 8% e pago a parte. No Anexo IV (construcao, limpeza, vigilancia), no Lucro Presumido e no Real, o INSS patronal e separado e o custo e maior (Contabilidade Zen -- https://www.contabilidadezen.com.br/blog/encargos-trabalhistas-simples-vs-presumido-2026/)
+
+Ressalva/limite:
+- GUARDRAIL POLITICO (Polemica adjacente 5/5): NAO comentar governo, ministro, Banco Central, novo mandato nem de quem seria a culpa pelos juros. NAO ser contra nem a favor do fim da escala 6x1. As materias trazem falas politicas: nao reproduzir. O juro alto entra como condicao dada.
+- NAO ligar o resultado de novembro ao fim da 6x1. A nova jornada so passou a valer em dezembro, e a pesquisadora do FGV Ibre considera cedo para essa relacao. Na conta da vaga, usar a jornada que a empresa pratica agora e conferir a regra com o contador.
+- NAO dizer "o pais esta demitindo em massa". Novembro costuma ser mais fraco e, com ajuste sazonal, o ASA calcula saldo de +13,9 mil. O recado e de freio, nao de colapso.
+- O recorde de desemprego baixo tambem pede cuidado: com ajuste sazonal, a taxa ficou estavel, segundo economistas.
+- Dizer "pior novembro desde 2020". A Reuters fala em "desde 2016" juntando a serie antiga, de metodologia diferente. Usar um so.
+- NAO dizer "os juros subiram em 2026": a Selic caiu 1,25 ponto, mas segue alta.
+- Escassez de gente nao vale igual para todo setor. A XP cita construcao, alimentacao, hospedagem e servicos domesticos. A pesquisa do ManpowerGroup e de outubro de 2025: citar a data.
+- Projecao nao e fato. Para 2026, a XP fala em 600 mil vagas e o FGV Ibre em torno de 800 mil. Citar sempre a instituicao.
+- A soma dos setores da -12.746; as 5 vagas de diferenca sao de atividade nao identificada, segundo a Etapa 1.
+- O exemplo de R$ 2.900 e R$ 9.700 e calculo nosso, simplificado e hipotetico. Convencao coletiva, beneficios, regime tributario e margem mudam o resultado. Orientar a conferir com o contador.
+- A tabela oficial de novembro do Ministerio do Trabalho nao abriu (pagina nao encontrada). Os numeros do Caged vem da imprensa, conferidos em mais de um veiculo.
+- A IstoE Dinheiro, citada no rascunho, nao abriu no fact-check e nao foi usada.
+
+Estrutura sugerida pro roteiro (referencia, nao e o roteiro pronto -- quem escreve o roteiro final e o Copywriter do canal, secao 2.4 do conhecimento dele, adaptado pra duracao maior):
+- Hook: conflito especifico -- "O desemprego e o menor da historia. E as empresas fecharam mais vagas com carteira do que abriram. Se voce esta pensando em contratar, os dois numeros sao com voce."
+- Contexto/causa raiz: 5,0% de desemprego e, um dia depois, menos 12.751 vagas em novembro. Explicar em uma frase que uma pesquisa conta todo tipo de trabalho e a outra so carteira assinada.
+- Desenvolvimento da cadeia causal (o espaco extra do formato longo): juro alto -> cliente compra menos -> empresa para de contratar antes de demitir -> mas quase todo mundo ja esta ocupado -> a vaga continua dificil de preencher.
+- Licao de gestao (a virada): "O salario e so o comeco da conta." Mostrar na tela, com aviso de exemplo hipotetico: salario de R$ 2.415 vira R$ 2.900 por mes; com margem de 30%, pede R$ 9.700 de venda nova so para empatar. Depois: antes de buscar gente fora, cuidar de quem ja esta dentro.
+- Fechamento + CTA: "Antes de abrir a proxima vaga, faz essa conta. Salva o video e segue o Entre Gestores."
+(Nao usar 'hoje' nem 'ontem': o video pode ser gravado dias depois.)
+
+Fonte(s) abertas no fact-check:
+- Agencia Gov/IBGE -- https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica
+- InfoMoney (Caged) -- https://www.infomoney.com.br/economia/brasil-fecha-12-751-vagas-formais-em-novembro-resultado-pior-que-o-esperado/
+- InfoMoney (analise do Caged) -- https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/
+- InfoMoney (desemprego e 2027) -- https://infomoney.com.br/economia/desemprego-cai-para-5-pnad-continua-novembro-2026-projecoes-2027
+- Bloomberg Linea -- https://www.bloomberglinea.com.br/brasil/caged-brasil-perde-empregos-formais-em-novembro-em-sinal-de-desaceleracao/
+- Monitor do Mercado (por que os dois dados convivem) -- https://monitordomercado.com.br/economia-2/443839-juros-caem-com-fechamento-de-vagas-de-trabalho-desemprego-segue-na-minima
+- Jornal de Brasilia/Folhapress (FGV Ibre) -- https://jornaldebrasilia.com.br/noticias/economia/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao/
+- Jornal de Brasilia (ManpowerGroup) -- https://jornaldebrasilia.com.br/noticias/economia/escassez-de-mao-de-obra-atinge-80-dos-empregadores-no-brasil-aponta-pesquisa/
+- Suno (Selic) -- https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/
+- CNN Brasil (salario minimo) -- https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/
+- Contabilidade Zen (encargos) -- https://www.contabilidadezen.com.br/blog/encargos-trabalhistas-simples-vs-presumido-2026/
+
+Runners-up (registro/transparencia; nao passaram por fact-check nesta etapa):
+- Natal: loja fisica tem a primeira queda desde 2020 e internet cresce 15,9% -- 28/35
+- Calote bate recorde: 5,2% do credito do pais atrasado ha mais de 90 dias -- 28/35
+- Perdao automatico de dividas do MEI comeca em 1o de janeiro -- 27/35
+- Funcionarios acusam a Meta de usar IA para escolher demitidos -- 25/35
