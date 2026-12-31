@@ -1,0 +1,121 @@
+RASCUNHO -- RADAR DE REPERCUSSAO -- 2026-12-31
+Periodo coberto: 28/12/2026 a 31/12/2026 (desde a execucao anterior, inclusive)
+Checagem de repeticao (saidas/ ultimos 10 dias): 21/12 Casas Bahia, 24/12 reforma tributaria, 28/12 empresas que nao cobrem os juros -- fora.
+Limites da pesquisa: G1 nao abre na ferramenta de leitura. Volume de cobertura medido por busca e pela lista "Em alta" do InfoMoney (30-31/12), em que o Caged aparece em 3o e 4o lugar, atras so de noticias de politica.
+
+----------------------------------------------------------------------
+
+CANDIDATO 1 -- Desemprego no menor nivel da historia, e na mesma semana o pior novembro do Caged desde 2020
+Fato: Em 29/12 o IBGE divulgou desemprego de 5,0% no trimestre ate novembro, o menor da serie iniciada em 2012 (5,5 milhoes de desocupados; 103,8 milhoes de ocupados, recorde; renda media de R$ 3.843, recorde, +2,8% em um ano acima da inflacao). No dia seguinte, 30/12, o Caged mostrou fechamento de 12.751 vagas com carteira em novembro (1.909.758 admissoes e 1.922.509 desligamentos), quando o mercado esperava abertura de cerca de 20 mil a 25 mil. Por setor: comercio +55.969 e servicos +29.232; construcao -41.933, industria -36.691 e agropecuaria -19.323. No ano, saldo positivo de 1.248.384 vagas, o menor para janeiro-novembro desde 2020. A XP projeta cerca de 600 mil vagas em 2026 e 200 mil em 2027.
+Data do fato: 29/12/2026 (IBGE) e 30/12/2026 (Caged)
+Fonte: InfoMoney -- https://www.infomoney.com.br/economia/brasil-fecha-12-751-vagas-formais-em-novembro-resultado-pior-que-o-esperado/
+Fontes de apoio (todas LIDAS):
+ - Agencia Gov/IBGE (desemprego) -- https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica
+ - InfoMoney (analise do Caged e 2027) -- https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/
+ - IstoE Dinheiro (tabela por setor, projecao da XP) -- https://istoedinheiro.com.br/caged-novembro-2026-emprego-formal-2027
+ - Jornal de Brasilia (FGV Ibre: menos pedidos de demissao; dados de OUTUBRO) -- https://jornaldebrasilia.com.br/noticias/economia/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao/
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 3/5 (sem marca; o protagonista e o emprego no pais)
+- Gravidade: 4/5 (recorde historico de um lado, pior novembro da serie do outro)
+- Polemica adjacente: 5/5 (juros, economia, jornada de trabalho)
+- Volume de cobertura: 5/5
+- Clareza do angulo: 3/5 (o contraste e forte, mas as duas pesquisas medem coisas diferentes)
+- Identificacao com audiencia: 5/5
+TOTAL: 30/35
+Status: VENCEDOR DO DIA
+GUARDRAIL POLITICO: 'Polemica adjacente' pesa (5/5). O briefing da Etapa 2 NAO deve comentar governo, ministro, Banco Central, novo mandato nem ser contra ou a favor do fim da 6x1. O juro alto entra como condicao dada. Angulo: decisao de contratar.
+Angulo sugerido: "Esta dificil achar gente e, ao mesmo tempo, as empresas estao parando de contratar." Causa: juro alto e consumo mais fraco freiam as contratacoes, mas quase todo mundo ainda esta ocupado. Efeito: o dono paga caro pela vaga num momento em que a venda pode esfriar. Licao: antes de abrir vaga em 2027, fazer a conta de quanto a pessoa precisa gerar para se pagar, e cuidar primeiro de quem ja esta na equipe.
+Obs. para a Etapa 2:
+ (1) Nao ha contradicao entre os dados. O IBGE mede todo tipo de ocupacao (com e sem carteira, conta propria) na media de setembro a novembro; o Caged conta so vagas com carteira, em novembro. Explicar em uma frase.
+ (2) Dizer "pior novembro desde 2020" (serie do Novo Caged). O InfoMoney/Reuters cita tambem "desde 2016", juntando com a serie antiga; escolher um so.
+ (3) Servicos: usar +29.232. Alguns sites publicaram 23.232, mas so 29.232 fecha a soma de -12.751 (conferido; ha -5 vagas de atividade nao identificada).
+ (4) NAO dizer "o pais esta demitindo em massa": com ajuste sazonal, o ASA estima +13,9 mil em novembro, e novembro costuma ser fraco. O recado e de freio, nao de colapso.
+ (5) Escassez de mao de obra: a XP cita construcao, alimentacao, hospedagem e servicos domesticos. Nao generalizar para todos os setores.
+ (6) O custo por vaga e a ordem "cuidar da equipe antes de contratar" sao aplicacao nossa, nao conclusao das pesquisas.
+ (7) A pagina oficial do Ministerio do Trabalho com a tabela de novembro nao foi encontrada; numeros vindos da imprensa.
+
+----------------------------------------------------------------------
+
+CANDIDATO 2 -- Natal: loja fisica tem a primeira queda desde 2020, internet cresce 15,9% e shoppings batem recorde
+Fato: Pelo indice da Cielo (19 a 25/12), o varejo cresceu 2% sobre 2025, sem descontar a inflacao, o menor avanco desde 2023. Loja fisica: -0,5%. Internet: +15,9%. Bares e restaurantes: -4,3%. Ja os shoppings venderam R$ 6,83 bilhoes de 18 a 24/12, alta de 14,6% e recorde (Abrasce/Cielo).
+Data do fato: 30/12/2026 (publicacao)
+Fonte: Mercado&Consumo -- https://mercadoeconsumo.com.br/30/12/2026/noticias-varejo/varejo-fisico-tem-primeira-queda-no-natal-desde-a-pandemia-e-commerce-cresce-159/
+Fontes de apoio (LIDAS): Exame (shoppings) -- https://exame.com/negocios/shoppings-vendem-quase-r-1-bilhao-por-dia-na-semana-do-natal-e-batem-recorde/ ; Central do Varejo -- https://centraldovarejo.com.br/vendas-de-natal-2026-sobem-2-puxadas-pelo-e-commerce/
+Atencao: shopping +14,6% e loja fisica -0,5% sao recortes e janelas diferentes, e nenhuma fonte explica a distancia. Parte das compras pode ter sido antecipada para 12/12, segundo a Cielo.
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 4/5
+- Gravidade: 3/5
+- Polemica adjacente: 3/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 5/5
+TOTAL: 28/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+CANDIDATO 3 -- Calote bate recorde: 5,2% do credito do pais esta atrasado ha mais de 90 dias
+Fato: Dados do Banco Central de novembro: inadimplencia total de 5,2%, a maior da serie iniciada em 2011 (4,2% um ano antes). Pessoas fisicas: 6,3%. Empresas: 3,3%, estavel. Juro medio do credito livre as familias: 63,9% ao ano; empresas: 25%.
+Data do fato: 28/12/2026
+Fonte: Banco Central -- https://www.bcb.gov.br/content/estatisticas/hist_estatisticasmonetariascredito/202612_Texto_de_estatisticas_monetarias_e_de_credito.pdf
+Fonte de apoio (LIDA): Melhor Investimento -- https://melhorinvestimento.net/noticias/inadimplencia-recorde-novembro-2026-bc
+Numeros conferidos na nota oficial do BC (28/12). Outros sites citam 6,8%, que e so o credito livre.
+Score de Repercussao:
+- Frescor: 4/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 4/5
+- Polemica adjacente: 4/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 5/5 (cliente endividado -> atrasa -> caixa da empresa sente)
+- Identificacao com audiencia: 4/5
+TOTAL: 28/35
+Status: runner-up (tema vizinho da pauta de 28/12)
+
+----------------------------------------------------------------------
+
+CANDIDATO 4 -- Perdao automatico de dividas do MEI comeca em 1o de janeiro, mas pode ser cancelado
+Fato: Contribuicoes previdenciarias do MEI vencidas ate 13/10/2026 serao canceladas sem pedido e sem taxa. A PGFN estima 4 milhoes de beneficiados e um estoque de R$ 12,57 bilhoes. Quem segue como MEI precisa pagar em dia o DAS de janeiro a junho de 2027; se atrasar, a divida volta.
+Data do fato: 22/12/2026 (comunicado, atualizado em 28/12); 01/01/2027 (inicio)
+Fonte: Ministerio do Empreendedorismo -- https://www.gov.br/memp/pt-br/assuntos/noticias/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico
+Fonte de apoio (LIDA): InfoMoney, 29/12 -- https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-sera-automatico-em-janeiro-veja-quem-tem-direito/
+Atencao: o codigo de receita diverge (1537 no gov.br, 1573 no InfoMoney). Nao citar o codigo sem conferir.
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 3/5
+- Gravidade: 3/5
+- Polemica adjacente: 4/5
+- Volume de cobertura: 4/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 4/5 (MEI e so parte do publico)
+TOTAL: 27/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+CANDIDATO 5 -- Funcionarios acusam a Meta de usar IA para escolher quem demitir; juiz nega reintegracao
+Fato: Um juiz da California negou o pedido de 25 funcionarios que dizem ter sido escolhidos com ajuda de sistemas de IA que perdiam pontos durante licencas. A Meta nega e diz que as decisoes foram de pessoas. Em maio, a empresa avisou cerca de 8.000 funcionarios (10% do quadro) sobre a demissao.
+Data do fato: 30/12/2026
+Fonte: InfoMoney/Reuters -- https://www.infomoney.com.br/business/funcionarios-acusam-ia-de-escolher-demissoes-na-meta-juiz-nega-reintegracao/
+Atencao: sao alegacoes; o merito nao foi julgado.
+Score de Repercussao:
+- Frescor: 5/5
+- Relevancia do protagonista: 5/5
+- Gravidade: 3/5
+- Polemica adjacente: 3/5
+- Volume de cobertura: 2/5
+- Clareza do angulo: 4/5
+- Identificacao com audiencia: 3/5
+TOTAL: 25/35
+Status: runner-up
+
+----------------------------------------------------------------------
+
+Outros checados e descartados:
+- Salario minimo de R$ 1.743 em 2027 (+7,5%) -- decreto de 23/12, anterior ao periodo. Serve de contexto para o vencedor: vale a partir de 01/01/2027. CNN Brasil -- https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/
+- Incendio na 25 de Marco -- ocorreu em 13/12, fora do periodo.
+- Fim da Trela (foodtech) -- materia de 30/12 e retrospectiva; o encerramento foi em 02/04/2026.
+- Regras do Banco Central para emprestimo no Pix (28/12) -- so valem em 01/07/2027 e falam mais com o consumidor.
+- Fechamento da Bolsa e do dolar em 2026 -- angulo de investidor, nao de gestao.
+- Casas Bahia (plano apresentado em 21/12) -- INELEGIVEL, pauta de 21/12.
