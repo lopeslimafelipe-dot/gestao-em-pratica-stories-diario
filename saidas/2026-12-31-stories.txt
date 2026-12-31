@@ -1,0 +1,95 @@
+PRONTOS PARA GRAVAR
+
+ROTEIRO 1 -- A venda a prazo no imposto de dezembro
+"Se a sua empresa é do Simples e vende a prazo, a guia de imposto de dezembro pode vir maior do que você espera. Várias mudanças do Simples marcadas para janeiro foram adiadas para março, mas esta continuou valendo: quem pagava o imposto só quando o cliente pagava não vai mais poder fazer isso. Para essas empresas, 🟡`o que foi vendido até 31 de dezembro de 2026 e ainda não foi recebido entra no imposto de dezembro`🟡. Nem toda empresa está nesse caso: depende da forma de cálculo que ela escolheu para 2026. Imagine uma loja de móveis que vendeu em dez parcelas: as que o cliente ainda vai pagar em 2027 entram todas nessa conta. 🟡`Pergunte ao seu contador se a sua empresa está nesse caso e quanto separar para essa guia`🟡."
+Duracao: 133 palavras, ~58 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Resolucao CGSN 200/2026 -- https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-200-de-28-de-dezembro-de-2026-753087811 ; Resolucao CGSN 196/2026, art. 144-C -- https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-745832719 ; Receita Federal -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027
+Data: publicacao 29/12/2026 | fato: saldo a receber em 31/12/2026. Gravar ate 08/01 (a guia de dezembro e paga em janeiro).
+
+ROTEIRO 2 -- O cliente fiel que só recebe aumento
+"Os clientes que mais compram de você podem estar recebendo só uma coisa: aumento de preço. Um vídeo vazado mostrou o presidente do grupo dono da Gucci, a marca italiana de luxo, dizendo a funcionários que os clientes que mais gastam eram 🟡`ordenhados "como vacas"`🟡. Em 30 de dezembro, ele pediu desculpas. Disse que muitas vezes a empresa deu pouco em troca aos clientes mais fiéis. Na minha leitura, isso também pode acontecer num negócio pequeno, sem ninguém perceber. Imagine uma academia que dá um mês grátis para quem chega e só manda reajuste para quem está lá há cinco anos. 🟡`Antes do próximo reajuste, liste os clientes que mais compraram em 2026 e escreva o que você fez por cada um deles`🟡."
+Duracao: 123 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: The Globe and Mail -- https://www.theglobeandmail.com/business/article-kering-ceo-gucci-boss-milked-like-cows-ripped-off-leaked-video/ ; G1 -- https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml
+Data: publicacao 30/12/2026 | fato 30/12/2026 (pedido de desculpas). Assunto em movimento: conferir antes de gravar.
+
+ROTEIRO 3 -- O fornecedor lotado antes da data forte
+"Na sua próxima data forte, o que pode limitar a venda é a agenda de um fornecedor. A Lambe Lambe, marca mineira de drinques em lata, ficou sem bebida alcoólica para repor já no sábado do Carnaval de 2026. Para 2027, 🟡`mais da metade do estoque do Carnaval já está vendida`🟡, segundo o Diário do Comércio. A empresa quer produzir mais, só que depende de outras fábricas. Ela faz a bebida, e essas fábricas colocam na lata. Elas atendem várias marcas e já estão com a agenda cheia. Imagine uma confeitaria cheia de encomendas de Páscoa que descobre que a gráfica não consegue entregar as caixas. 🟡`Pense em qual fornecedor pode travar a sua próxima data forte e pergunte até quando dá para reservar`🟡."
+Duracao: 124 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Diario do Comercio -- https://diariodocomercio.com.br/negocios/lambe-lambe-investe-carnaval-2027/
+Data: publicacao 29/12/2026 | fato: vendas de dezembro/2026 para o Carnaval de 2027
+
+ROTEIRO 4 -- O contrato de primeiro emprego
+"Se você pensa em contratar um jovem sem experiência, agora existe um contrato que pode custar menos para a empresa. Uma lei publicada em 29 de dezembro criou o contrato de primeiro emprego. Ele é para pessoas 🟡`de 18 a 29 anos que ainda não tiveram emprego com carteira assinada`🟡. Funciona assim: a empresa contrata por um tempo combinado e deposita menos no fundo de garantia dessa pessoa. Nem toda empresa e nem toda vaga se enquadram: depende do tamanho da equipe e de ser uma vaga nova, não uma troca de funcionário. Imagine uma padaria que quer colocar mais uma pessoa no balcão. 🟡`Antes de assinar, pergunte ao seu contador se a sua vaga se enquadra e se já dá para registrar esse contrato`🟡."
+Duracao: 125 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Lei 15.601/2026 -- https://www.in.gov.br/web/dou/-/lei-n-15.601-de-28-de-dezembro-de-2026-753054869
+Data: publicacao 29/12/2026 | fato: em vigor desde 29/12/2026. Conferir antes de gravar se saiu regra do Ministerio do Trabalho.
+
+ROTEIRO 5 -- Vender mais e faturar igual
+"Baixar o preço pode encher a sua loja sem aumentar o dinheiro que entra. O Aldi, uma rede de supermercados, informou que vendeu no Natal, no Reino Unido, 🟡`9 milhões de itens a mais`🟡 do que no ano anterior. Mas os preços estavam um pouco menores, e o valor total das vendas ficou igual. A rede não informou o lucro, e diz que quer continuar com preço baixo. Na sua loja, olhe o lucro de cada venda, que diminui com o desconto. Imagine uma camiseta que, na promoção, passa a dar metade do lucro: são duas vendas para lucrar o mesmo que antes vinha de uma. 🟡`Antes da próxima promoção, calcule quantas unidades a mais você precisa vender para ter o mesmo lucro de antes`🟡."
+Duracao: 125 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Reuters via MSN -- https://www.msn.com/en-gb/money/general/aldi-s-british-arm-reports-record-christmas-transactions-price-cuts-keep-sales-flat/ar-AA2kBAt8 ; Retail Times -- https://retailtimes.co.uk/aldi-records-65-million-customer-transactions-in-the-four-weeks-to-christmas-eve/
+Data: publicacao 30/12/2026 | fato: quatro semanas ate 24/12/2026
+
+ROTEIRO 6 -- Com quantos dias o seu maior cliente pode sair
+"O seu maior cliente pode ir embora mais rápido do que você consegue cortar despesas. Aconteceu com a InfoCision, uma empresa dos Estados Unidos que faz atendimento por telefone para outras empresas. Em novembro, um cliente que trazia uma parte grande da receita avisou que ia encerrar o contrato, 🟡`com apenas 30 dias de antecedência`🟡. Em dezembro, a InfoCision demitiu centenas de pessoas. Imagine uma empresa de limpeza que perde o contrato de um shopping: em um mês o pagamento para, mas os salários e o aluguel continuam. Um aviso mais longo dá tempo de procurar outro cliente ou reduzir a despesa. 🟡`Abra o contrato do seu maior cliente e veja com quantos dias de aviso ele pode sair`🟡."
+Duracao: 119 palavras, ~52 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: WKYC via MSN -- https://www.msn.com/en-us/news/other/akron-based-infocision-lays-off-over-500-employees-after-losing-major-customer/ar-AA2kC1AJ ; Cleveland.com via MSN -- https://www.msn.com/en-us/news/other/infocision-cuts-more-than-500-jobs-citing-lost-customer/ar-AA2kAioZ
+Data: publicacao 30/12/2026 | fato 30/11/2026 (aviso) e 14 e 28/12/2026 (demissoes)
+
+ROTEIRO 7 -- O limite da conta pode custar caro
+"O limite que o banco deixa na conta da sua empresa pode ser um dos dinheiros mais caros que você usa. Existe um tipo de limite para empresas chamado conta garantida. Em novembro, segundo o Banco Central, ele custava em média 🟡`cerca de 58% ao ano`🟡. Adiantar as vendas do cartão custava bem menos. Funciona assim: o cliente já comprou no cartão, e você recebe antes o que só cairia depois, pagando um desconto por isso. Imagine uma oficina que usa o limite todo mês enquanto tem vendas no cartão para receber. Trocar o limite pelas vendas do cartão pode sair mais barato. Mas o que você recebe adiantado agora vai faltar no caixa do mês seguinte. 🟡`Peça ao banco o custo total das duas opções, com as tarifas, e compare`🟡."
+Duracao: 131 palavras, ~57 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Banco Central, series 20726 e 20721 -- https://api.bcb.gov.br/dados/serie/bcdata.sgs.20726/dados/ultimos/13?formato=json ; https://api.bcb.gov.br/dados/serie/bcdata.sgs.20721/dados/ultimos/13?formato=json
+Data: publicacao 28/12/2026 | fato: novembro/2026
+
+ROTEIRO 8 -- A venda do produto que está em falta
+"O seu vendedor pode estar vendendo um produto que você não tem para entregar. É o que contam consultoras da Natura, as pessoas que vendem os produtos direto para as clientes. Segundo o site InvestNews, algumas recebem a encomenda da cliente e 🟡`só descobrem que o produto está em falta na hora de fazer o pedido à empresa`🟡. A cliente fica sem o produto, e quem vendeu perde a venda e a confiança dela. A Natura diz que trabalha para normalizar os pedidos. Imagine um representante que fecha um pedido de manhã e à tarde precisa ligar para o cliente e desfazer tudo. 🟡`Escolha quem vai avisar os vendedores, todo dia, do que está em falta, antes de eles começarem a vender`🟡."
+Duracao: 122 palavras, ~53 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: InvestNews -- https://investnews.com.br/negocios/natura-desafio-reconquistar-consultoras/
+Data: publicacao 28/12/2026 | fato: relatos recentes de consultoras, sem dia informado
+
+ROTEIRO 9 -- A melhoria que saiu junto com o funcionário
+"Uma melhoria que deu certo na sua empresa pode desaparecer quando uma pessoa pede demissão. O Ipea, instituto de pesquisa do governo federal, avaliou um programa que leva consultores para dentro das empresas. Numa gráfica, o jeito novo de trabalhar estava pouco escrito e dependia de um funcionário. 🟡`Quando ele saiu, a gráfica voltou a trabalhar como antes`🟡. Já numa empresa de cosméticos, a consultora deixou um guia, e ele continuava sendo seguido. Imagine uma loja em que só uma pessoa sabe fazer o pedido de compra. Com o passo a passo escrito, e outra pessoa já treinada, o trabalho continua se ela sair. 🟡`Escolha uma tarefa que só uma pessoa sabe fazer e peça que ela escreva o passo a passo e ensine alguém`🟡."
+Duracao: 125 palavras, ~54 s (estimativa a 2,3 palavras/s com pausas; nao medida em leitura real)
+Fonte: Ipea, Radar 83 -- https://repositorio.ipea.gov.br/server/api/core/bitstreams/d7c2db6a-bc75-465c-aef8-bf1955ec3d02/content
+Data: publicacao 14/12/2026, divulgado pelo MDIC em 28/12/2026 | fato: pesquisa de 2026
+
+============================================================
+PENDENTES DE CONFIRMACAO (nao gravar antes de conferir)
+
+nenhum
+
+============================================================
+SUGESTOES DE ENGAJAMENTO DO DIA (escolha 1 pra testar)
+1. [Enquete, Roteiro 6] "Você sabe com quantos dias de aviso o seu maior cliente pode sair?" Opções: "Sei, está no contrato" / "Preciso olhar"
+2. [Pergunta/Participacao, Roteiro 9] "Que tarefa da sua empresa só uma pessoa sabe fazer? Responde aqui que eu leio."
+3. [Virar Historia, Roteiro 5 -> Quadro Branco] Desenhe uma camiseta e o lucro dela antes e depois do desconto, no exemplo do roteiro. Fechar com a verificação: quantas unidades a mais você precisa vender para ter o mesmo lucro de antes?
+
+============================================================
+OBSERVACOES DE APURACAO
+- Periodo coberto: 28/12 a 31/12.
+- Totais: encontrados triados 66 pela Etapa 1 (fora da conta) | avaliadas 18 = prontos 9 + pendentes 0 + reservas 7 + descartadas 2. Outras 71 foram descartadas na Etapa 1 e seguem no historico (D1 a D71), fora desta conta.
+- Roteiro 1 (C2): PRONTO, ALERTA. atos em texto integral. Retoma 07/12 com fato novo: o adiamento de 29/12 deixou este ponto de fora. Nao achei liminar nem ato novo.
+- Roteiro 2 (C5): PRONTO, EXPLICACAO. duas reportagens em texto integral; a ponte com a pequena empresa e anunciada como leitura nossa.
+- Roteiro 3 (C3): PRONTO, EXPLICACAO. entrevista em texto integral, fonte unica. O faturamento nao fecha com o numero de latas e ficou fora.
+- Roteiro 4 (C1): PRONTO, ALERTA. lei em texto integral. Falta regra do Ministerio do Trabalho, por isso a pergunta se ja da para registrar.
+- Roteiro 5 (C12): PRONTO, EXPLICACAO. Reuters e comunicado em texto integral, uma so origem. A empresa nao informou o lucro, e o texto diz isso.
+- Roteiro 6 (C11): PRONTO, EXPLICACAO. dois veiculos em texto integral sobre a mesma notificacao oficial.
+- Roteiro 7 (C13): PRONTO, EXPLICACAO. dado original do BC. Media de todos os portes; a pequena pode pagar mais. O cartao estava em 15%.
+- Roteiro 8 (C9): PRONTO, EXPLICACAO. reportagem em texto integral; os casos sao relatos de consultoras, atribuidos no texto.
+- Roteiro 9 (C8): PRONTO, EXPLICACAO. estudo em texto integral. Sao dois casos de entrevista, nao resultado geral.
+- Reserva: Starbucks e o cardapio para a tarde (C6) -- roteiro escrito e aprovado pelo leitor; excede o teto de 9 (e teste ainda sem resultado).
+- Reserva: Confeccao de Curitiba e o pedido minimo menor (C10) -- roteiro escrito e aprovado pelo leitor; excede o teto de 9 (fonte unica e numero de clientes que nao fecha com o faturamento).
+- Reserva: Quatro motivos do "depois eu vejo" (C7) -- aprovada, sem roteiro; artigo de opiniao de quem vende servico na area e perto de 14/12 (orcamentos sem resposta).
+- Reserva: Desconto do imposto na hora do pagamento comeca opcional (C14) -- aprovada, sem roteiro; segunda pauta de imposto no mesmo lote e acao so a partir de marco: melhor retomar em fevereiro.
+- Reserva: Juan Valdez: pacote de 50 g no TikTok e site para reabastecer (C15) -- aprovada, sem roteiro; estrategia declarada pela empresa, sem numero de vendas.
+- Reserva: Ballroom: preco para tirar a festa do sabado (C16) -- aprovada, sem roteiro; mesma ideia da Starbucks (hora ou dia fraco) e pratica antiga sem resultado informado.
+- Reserva: Vivo: cem funcionarios e a medida antes do teste de IA (C17) -- aprovada, sem roteiro; escala distante da PME, ganho ainda e expectativa e IA ja aparece muito no historico.
+- Descartadas: Clientes que mais compram caem 16,9% (CRMBonus) (C4) -- Propmark -- decisao quase igual a de 07/12 (ligar para quem parou de comprar); alem disso, pedidos e valor medio nao fecham com o faturamento, a base de 2025 nao e informada e a autora vende fidelizacao.
+- Descartadas: Meta e a demissao escolhida por IA (C18) -- Reason/Volokh -- nao cabe em video curto: a nota que cairia nas licencas e so alegacao, o juiz nao a acolheu, e sem essa ressalva o texto acusaria a empresa.
+- ATENCAO, roteiros antigos (achados da Etapa 1, nao reabertos aqui): (a) 21/12, retencao na nota de servico: adiada para 01/03/2027; nao gravar com data de janeiro. (b) 04/12, estoque de 31 de dezembro: a data nao mudou; entidades de contadores pediram troca para 28/02 e nao ha resposta. (c) 24/12, multa eletronica: comeca em 01/01/2027, mas a empresa pode pedir para seguir recebendo carta. (d) 10/12, aluguel: o indice de 12 meses passou de 6,26% para 6,73%.
+- Leitor independente: 11 textos na primeira rodada, sem erro grave. Por cautela, 3 tiveram trechos ajustados por ambiguidade (roteiros 1, 5 e 7) e passaram em nova leitura; os roteiros 1 e 7 tiveram um segundo ajuste e passaram na terceira. Cada rodada teve um leitor novo.
+- Quantidade: 9 prontos (meta e teto). Busca complementar nao foi necessaria.
+- Historico: publicacao nao confirmada para todas; historico/confirmacoes.txt segue sem registros.
+- Limitacoes: a edicao extra do Diario Oficial de 31/12 estava sem materias na conferencia da manha; se sair ato sobre o Simples, rever o Roteiro 1. Roteiros 3 e 8 dependem de uma so reportagem. Duracoes sao estimativas.
+- Registro completo: apuracao/2026-12-31-apuracao.txt

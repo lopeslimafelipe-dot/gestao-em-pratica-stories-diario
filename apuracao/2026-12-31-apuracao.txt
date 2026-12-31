@@ -1,0 +1,258 @@
+APURACAO -- ETAPA 2 -- 2026-12-31 (quinta-feira) -- Manual v4.1
+Rascunho: rascunhos/2026-12-31-rascunho.txt | commit do rascunho: 122f4fb3d9fd63181ff90e398583feec206ca6bb
+Periodo coberto: 28/12 a 31/12/2026. Execucao: v1.
+Fontes reabertas em 31/12/2026. IDs A# seguem o rascunho, onde estao os registros completos (trechos, limitacoes, dados de pesquisa). As afirmacoes acessorias do rascunho nao usadas nos textos nao foram reconferidas.
+
+======================================================================
+C2 -- Adiaram quase tudo no Simples, menos o fim do regime de caixa -> ROTEIRO 1 (PRONTO)
+======================================================================
+Fonte: Resolucao CGSN 200/2026 -- https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-200-de-28-de-dezembro-de-2026-753087811 ; Resolucao CGSN 196/2026, art. 144-C -- https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-745832719 ; Receita Federal -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027
+Area: caixa (tributos) | Data: publicacao 29/12/2026 | fato: saldo a receber em 31/12/2026. Gravar ate 08/01 (a guia de dezembro e paga em janeiro).
+Fato central: Res. CGSN 200 adiou mudancas do Simples para marco e manteve o fim do regime de caixa
+Conferido: Reabertos em 31/12 por curl, texto integral: Res. 200, art. 1o, par. 2o, I ('extincao do regime de caixa' fora da suspensao); Res. 196, art. 144-C ('possua valores nao recebidos, ainda que de parcelas nao vencidas (...) devera integra-los a base de calculo do mes de dezembro de 2026'); noticia da Receita ('Permanecem mantidos: O fim do regime de caixa'). A1, A2, A3 sustentadas. A4 (sem nova cobranca) nao usada. DOU extra de 31/12 sem materias na conferencia. Busca de desdobramento: nenhuma liminar achada. Divergencia de leitura de um escritorio (TAGD, trecho de busca) resolvida pelo texto da resolucao. Vencimento da guia em 20/01 nao confirmado em fonte oficial: fora do texto.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: perguntar ao contador se esta no caso e quanto separar para a guia de dezembro.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- Retoma 07/12 (A venda a prazo entra na guia de dezembro). Diferenca: em 29/12 saiu o adiamento das outras mudancas, e este ponto ficou de fora; quem leu que o Simples foi adiado pode achar que escapou.
+FICHA: (1) empresa do Simples que vende a prazo; (2) adiaram varias mudancas, mas nao o fim do imposto pago so no recebimento; (3) venda ate 31/12 ainda nao recebida -> entra toda no imposto de dezembro; (4) perguntar ao contador se esta no caso e quanto separar; (5) so vale para quem calculava pelo recebimento em 2026; (6) ALERTA.
+MAPA: 'adiadas para marco, mas esta continuou' -> A1, A2 | 'vendido ate 31/12 e nao recebido entra em dezembro' -> A3 | 'depende da forma de calculo' -> A3 ('optante pelo regime de caixa') | loja de moveis -> didatico, coerente com A3
+Leitor r1: entendeu; achou solto o 'uma continuou valendo' -> frase ligada por dois-pontos. r2: entendeu; duvida se 'as que faltam receber' eram so as vencidas -> 'as que o cliente ainda vai pagar em 2027'. r3: entendeu fato, funcionamento e acao; pediu detalhe do calculo -> sugestao (formato alerta).
+Destino: ROTEIRO 1 (PRONTO).
+Texto da rodada 1 (substituido): Se a sua empresa é do Simples e vende a prazo, a guia de imposto de dezembro pode vir maior do que você espera. Várias mudanças do Simples marcadas para janeiro foram adiadas para março, mas uma continuou valendo. Quem pagava o imposto só quando o cliente pagava não vai mais poder fazer isso. Para essas empresas, 🟡`o que foi vendido até 31 de dezembro de 2026 e ainda não foi recebido entra no imposto de dezembro`🟡. Nem toda empresa está nesse caso: depende da forma de cálculo que ela escolheu para 2026. Imagine uma loja de móveis que vendeu em dez parcelas: as que faltam receber entram todas nessa conta. 🟡`Pergunte ao seu contador se a sua empresa está nesse caso e quanto separar para essa guia`🟡.
+Texto da rodada 2 (substituido): Se a sua empresa é do Simples e vende a prazo, a guia de imposto de dezembro pode vir maior do que você espera. Várias mudanças do Simples marcadas para janeiro foram adiadas para março, mas esta continuou valendo: quem pagava o imposto só quando o cliente pagava não vai mais poder fazer isso. Para essas empresas, 🟡`o que foi vendido até 31 de dezembro de 2026 e ainda não foi recebido entra no imposto de dezembro`🟡. Nem toda empresa está nesse caso: depende da forma de cálculo que ela escolheu para 2026. Imagine uma loja de móveis que vendeu em dez parcelas: as que faltam receber entram todas nessa conta. 🟡`Pergunte ao seu contador se a sua empresa está nesse caso e quanto separar para essa guia`🟡.
+
+======================================================================
+C5 -- Dona da Gucci pede desculpas por fala sobre os clientes que mais gastam -> ROTEIRO 2 (PRONTO)
+======================================================================
+Fonte: The Globe and Mail -- https://www.theglobeandmail.com/business/article-kering-ceo-gucci-boss-milked-like-cows-ripped-off-leaked-video/ ; G1 -- https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml
+Area: clientes | Data: publicacao 30/12/2026 | fato 30/12/2026 (pedido de desculpas). Assunto em movimento: conferir antes de gravar.
+Fato central: CEO da Kering disse que clientes eram ordenhados como vacas e pediu desculpas em 30/12
+Conferido: Curl, texto integral. Globe: 'You milk them like cows until they're exhausted'; 'We have often taken our most loyal clients for granted and given too little back'. G1: 'A Kering nao contestou a autenticidade dos trechos divulgados'. A1, A2, A4 sustentadas. A3 (preco da bolsa) nao usada. A empresa diz que os trechos isolados nao refletem a conversa e o CEO diz que era autocritica: o texto traz o pedido de desculpas e nao atribui queda de vendas a isso. Busca de desdobramento: nada alem de 30/12.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: listar os clientes que mais compraram em 2026 e escrever o que foi feito por cada um antes do reajuste.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- Kering descartada em 21/12 por outro fato (area pessoas). Fato e area novos.
+FICHA: (1) dono que vai reajustar cliente antigo; (2) chefe da dona da Gucci foi flagrado falando mal dos clientes que mais gastam e pediu desculpas; (3) cliente fiel paga mais -> empresa da pouco em troca -> beneficio vai para o novo; (4) listar os maiores clientes e o que fez por cada um; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'video vazado ... como vacas' -> A1, A4 | 'pediu desculpas em 30/12', 'deu pouco em troca' -> A2 | 'na minha leitura' -> interpretacao anunciada | academia -> didatico
+Leitor r1: entendeu fato e acao; comentario sobre o exemplo da academia: identificou que mostra o problema -> sugestao.
+Destino: ROTEIRO 2 (PRONTO).
+
+======================================================================
+C3 -- Lambe Lambe: a fabrica que enche a lata ja esta com a agenda cheia para o Carnaval -> ROTEIRO 3 (PRONTO)
+======================================================================
+Fonte: Diario do Comercio -- https://diariodocomercio.com.br/negocios/lambe-lambe-investe-carnaval-2027/
+Area: vendas (operacoes) | Data: publicacao 29/12/2026 | fato: vendas de dezembro/2026 para o Carnaval de 2027
+Fato central: mais da metade do estoque do Carnaval 2027 vendido; envase terceirizado com agenda comprometida
+Conferido: Curl, texto integral: 'ja esta com mais da metade do estoque destinado ao Carnaval de 2027 vendido'; 'chegou ao sabado de Carnaval sem nenhuma caixa das versoes alcoolicas disponivel para reposicao na fabrica'; 'Apesar de contar com producao propria, o envase das bebidas em lata e terceirizado'; 'agenda comprometida para o periodo'. A1, A2, A3 sustentadas. A materia diz que vender metade em dezembro NAO e novidade: o texto nao diz que ela passou a vender antes. Divergencia de faturamento aberta: faturamento fora do texto.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: perguntar ao fornecedor que pode travar a proxima data forte ate quando da para reservar.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- Empresa inedita. Diferente de 28/12 (segunda transportadora): aqui e reservar capacidade, nao ter substituto.
+FICHA: (1) quem tem data forte e depende de terceiro; (2) marca quer produzir mais para o Carnaval e esbarra na fabrica que enche a lata; (3) ela faz a bebida -> outra fabrica coloca na lata -> agenda cheia -> nao ha mais produto; (4) perguntar ao fornecedor critico ate quando da para reservar; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'sem bebida alcoolica para repor' -> A2 | 'mais da metade' -> A1 | 'outras fabricas colocam na lata', 'agenda cheia' -> A3 | confeitaria -> didatico
+Leitor r1: entendeu; 'essas fabricas' -> sugestao.
+Destino: ROTEIRO 3 (PRONTO).
+
+======================================================================
+C1 -- Contrato de primeiro emprego ja esta em vigor -> ROTEIRO 4 (PRONTO)
+======================================================================
+Fonte: Lei 15.601/2026 -- https://www.in.gov.br/web/dou/-/lei-n-15.601-de-28-de-dezembro-de-2026-753054869
+Area: pessoas | Data: publicacao 29/12/2026 | fato: em vigor desde 29/12/2026. Conferir antes de gravar se saiu regra do Ministerio do Trabalho.
+Fato central: Lei 15.601 criou o contrato de primeiro emprego com FGTS menor
+Conferido: Lei lida inteira no DOU (curl): arts. 441-A (18 a 29 anos, sem vinculo formal anterior), 441-B (novos postos, media do ano anterior), 441-C (limite por porte), 441-D (6 a 24 meses), 441-F (FGTS de 2%, 4% ou 6%), 441-G (Simples sem corte do INSS patronal), 441-M (normas do MTE), art. 6o (vigencia na publicacao). A1, A2, A3, A4, A6 sustentadas. Vinculos que nao contam como anteriores ficam na lei. 44 horas e veto fora do texto. Regra complementar do MTE nao encontrada na busca de 31/12.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: perguntar ao contador se a vaga se enquadra e se ja da para registrar.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- Tema inedito em roteiro; descartada em 21 e 28/12 so por falta de publicacao.
+FICHA: (1) quem pensa em contratar jovem sem experiencia; (2) lei criou contrato proprio; (3) empresa contrata por tempo combinado -> deposita menos no fundo de garantia; (4) perguntar ao contador se a vaga se enquadra e se ja da para registrar; (5) nem toda empresa ou vaga serve; (6) ALERTA.
+MAPA: 'lei publicada em 29/12' -> ato | '18 a 29 anos ... carteira assinada' -> A1 | 'tempo combinado' -> A6 | 'deposita menos' -> A4 | 'tamanho da equipe ... vaga nova' -> A2, A3 | padaria -> didatico
+Leitor r1: entendeu; pediu limites e percentuais -> sugestao (formato alerta).
+Destino: ROTEIRO 4 (PRONTO).
+
+======================================================================
+C12 -- Aldi vendeu 9 milhoes de itens a mais no Natal e faturou o mesmo -> ROTEIRO 5 (PRONTO)
+======================================================================
+Fonte: Reuters via MSN -- https://www.msn.com/en-gb/money/general/aldi-s-british-arm-reports-record-christmas-transactions-price-cuts-keep-sales-flat/ar-AA2kBAt8 ; Retail Times -- https://retailtimes.co.uk/aldi-records-65-million-customer-transactions-in-the-four-weeks-to-christmas-eve/
+Area: vendas (preco) | Data: publicacao 30/12/2026 | fato: quatro semanas ate 24/12/2026
+Fato central: Aldi UK vendeu 9 milhoes de itens a mais com precos 1,1% menores e vendas iguais
+Conferido: Texto integral (API do MSN e curl): 'customers bought 9 million more items than they did a year earlier'; 'matching its reported total for the year-earlier period'; 'prices for the period were 1.1% lower'. A1, A2, A3 sustentadas; uma origem, a empresa. 'No Natal' = quatro semanas ate 24/12. Lucro nao divulgado: dito no texto. Conta do exemplo: metade do lucro por unidade exige o dobro de vendas.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: calcular quantas unidades a mais vender para manter o lucro antes da promocao.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- Vizinha de 21/12 (Nike, comprar menos). A decisao aqui e o ponto de empate do desconto.
+FICHA: (1) quem pensa em promocao; (2) Aldi vendeu mais itens e o total ficou igual; (3) preco menor -> mais itens -> mesmo valor; lucro por venda menor -> precisa vender mais; (4) calcular quantas unidades a mais; (5) a rede nao informou o lucro; (6) EXPLICACAO.
+MAPA: '9 milhoes de itens' -> A2 | 'precos menores, total igual' -> A1, A3 | 'quer continuar com preco baixo' -> Reuters ('committed to offering the lowest grocery prices (...) in 2027') | camiseta -> didatico
+Leitor r1: entendeu; apontou mistura de valor vendido e lucro -> trecho trocado para falar so em lucro. r2: entendeu fato e acao.
+Destino: ROTEIRO 5 (PRONTO).
+Texto da rodada 1 (substituido): Baixar o preço pode encher a sua loja sem aumentar o dinheiro que entra. O Aldi, uma rede de supermercados, informou que vendeu no Natal, no Reino Unido, 🟡`9 milhões de itens a mais`🟡 do que no ano anterior. Mas os preços estavam um pouco menores, e o valor total das vendas ficou igual. A rede não informou o lucro, e diz que quer continuar com preço baixo. Numa loja pequena, cada venda com desconto deixa menos dinheiro para você. Imagine uma camiseta que, na promoção, passa a deixar metade do que deixava: são duas vendas para ganhar o mesmo que antes ganhava com uma. 🟡`Antes da próxima promoção, calcule quantas unidades a mais você precisa vender só para empatar`🟡.
+
+======================================================================
+C11 -- InfoCision: maior cliente saiu com 30 dias de aviso e 509 foram demitidos -> ROTEIRO 6 (PRONTO)
+======================================================================
+Fonte: WKYC via MSN -- https://www.msn.com/en-us/news/other/akron-based-infocision-lays-off-over-500-employees-after-losing-major-customer/ar-AA2kC1AJ ; Cleveland.com via MSN -- https://www.msn.com/en-us/news/other/infocision-cuts-more-than-500-jobs-citing-lost-customer/ar-AA2kAioZ
+Area: clientes (contrato) | Data: publicacao 30/12/2026 | fato 30/11/2026 (aviso) e 14 e 28/12/2026 (demissoes)
+Fato central: cliente de mais de um terco da receita encerrou contrato com 30 dias de aviso
+Conferido: Texto integral (API do MSN): 'accounted for more than one-third of InfoCision's revenue and provided just 30 days' notice'; 'Overall, 509 workers were let go'; 'notified on Nov. 30'. A1, A2, A3 sustentadas; uma origem, a notificacao oficial. Notificacao original nao lida.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: ver no contrato do maior cliente com quantos dias ele pode sair.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- 19/11 (um cliente so) esta fora dos 30 dias e tratava de concentracao. Aqui a decisao e o prazo de aviso.
+FICHA: (1) quem tem um cliente muito grande; (2) o cliente saiu com 30 dias de aviso e a empresa demitiu centenas; (3) pagamento para em um mes -> salario e aluguel continuam; (4) ver o prazo de aviso no contrato; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'atendimento por telefone para outras empresas' -> fonte (contact center) | 'parte grande da receita', '30 dias' -> A1 | 'em novembro' -> A3 | 'centenas de pessoas' -> A2 | empresa de limpeza -> didatico
+Leitor r1: entendeu; pediu quanto era a receita -> sugestao.
+Destino: ROTEIRO 6 (PRONTO).
+
+======================================================================
+C13 -- Conta garantida custa 58% ao ano e adiantar o cartao, 15% -> ROTEIRO 7 (PRONTO)
+======================================================================
+Fonte: Banco Central, series 20726 e 20721 -- https://api.bcb.gov.br/dados/serie/bcdata.sgs.20726/dados/ultimos/13?formato=json ; https://api.bcb.gov.br/dados/serie/bcdata.sgs.20721/dados/ultimos/13?formato=json
+Area: caixa (credito) | Data: publicacao 28/12/2026 | fato: novembro/2026
+Fato central: taxa media de novembro: conta garantida 58,12% e antecipacao de cartao 15,00% ao ano
+Conferido: API do BC reaberta em 31/12: 20726 = 58.12; 20721 = 15.00 (11/2026); nota de 28/12 com a media de 25,0%. A2 e A4 sustentadas. A1, A3, A5 nao usadas. Medias de todos os portes; tarifas nao incluidas. Revisao da media de outubro aberta, sem uso no texto.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: pedir ao banco o custo total das duas opcoes e comparar.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- 30/11 tratou da alta da media. Aqui a decisao e trocar de linha. Vizinha de 28/12 (desconto diario), outro mecanismo.
+FICHA: (1) quem usa o limite da conta todo mes; (2) o BC mostra que esse limite custa cerca de 58% ao ano; (3) cliente compra no cartao -> empresa recebe antes -> paga desconto -> falta no mes seguinte; (4) pedir o custo total das duas opcoes; (5) o adiantado falta no caixa do mes seguinte; (6) EXPLICACAO.
+MAPA: '58%' -> A4 | 'custava bem menos' -> A2 (15,0%) | como funciona a antecipacao e falta no mes seguinte -> limitacao registrada no rascunho | oficina -> didatico
+Leitor r1 e r2: entendeu a acao; a ressalva do dinheiro do mes seguinte ficou confusa nas duas -> reescrita em frase direta. r3: entendeu, inclusive a ressalva; pediu a taxa do cartao -> sugestao (um numero por roteiro).
+Destino: ROTEIRO 7 (PRONTO).
+Texto da rodada 1 (substituido): O limite que o banco deixa na conta da sua empresa pode ser um dos dinheiros mais caros que você usa. Existe um tipo de limite para empresas chamado conta garantida. Em novembro, segundo o Banco Central, ele custava em média 🟡`cerca de 58% ao ano`🟡. Adiantar as vendas do cartão custava bem menos. Funciona assim: o cliente já comprou no cartão, e você recebe antes o que só cairia depois, pagando um desconto por isso. Imagine uma oficina que usa o limite todo mês enquanto tem vendas no cartão para receber. Trocar pode sair mais barato, mas o dinheiro adiantado não vai entrar no mês seguinte. 🟡`Peça ao banco o custo total das duas opções, com as tarifas, e compare`🟡.
+Texto da rodada 2 (substituido): O limite que o banco deixa na conta da sua empresa pode ser um dos dinheiros mais caros que você usa. Existe um tipo de limite para empresas chamado conta garantida. Em novembro, segundo o Banco Central, ele custava em média 🟡`cerca de 58% ao ano`🟡. Adiantar as vendas do cartão custava bem menos. Funciona assim: o cliente já comprou no cartão, e você recebe antes o que só cairia depois, pagando um desconto por isso. Imagine uma oficina que usa o limite todo mês enquanto tem vendas no cartão para receber. Trocar pode sair mais barato. Só conte que esse dinheiro do cartão, usado agora, não entra de novo no mês seguinte. 🟡`Peça ao banco o custo total das duas opções, com as tarifas, e compare`🟡.
+
+======================================================================
+C9 -- Natura: consultora recebe a encomenda e descobre que o produto esta em falta -> ROTEIRO 8 (PRONTO)
+======================================================================
+Fonte: InvestNews -- https://investnews.com.br/negocios/natura-desafio-reconquistar-consultoras/
+Area: vendas (vendedores) | Data: publicacao 28/12/2026 | fato: relatos recentes de consultoras, sem dia informado
+Fato central: consultoras relatam descobrir a falta so ao fazer o pedido
+Conferido: Curl, texto integral: 'elas ja receberam a encomenda da cliente quando descobrem, na hora de fazer o pedido, que o item esta em falta'; 'A consultora perde a venda (...) a credibilidade dela fica comprometida' (professor do Ibmec); nota da empresa: 'trabalhando para normalizar o atendimento dos pedidos'. A2 sustentada como relato. A1 (R$ 998 mi) fora do texto para nao sugerir causa unica. A3 e A4 nao usadas.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: escolher quem avisa os vendedores todo dia do que esta em falta.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- Natura inedita nos 30 dias. Diferente de 24/12 (P&G, produto na prateleira).
+FICHA: (1) quem vende por vendedor ou representante; (2) consultoras da Natura contam que so descobrem a falta depois da encomenda; (3) cliente encomenda -> consultora pede a empresa -> falta aparece -> venda perdida; (4) escolher quem avisa a falta todo dia; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'algumas recebem a encomenda ...' -> A2 | 'perde a venda e a confianca' -> trecho do professor | 'trabalha para normalizar' -> nota da empresa | representante -> didatico
+Leitor r1: entendeu; duvida se os vendedores sao os dele, mas a acao saiu certa -> sugestao.
+Destino: ROTEIRO 8 (PRONTO).
+
+======================================================================
+C8 -- Ipea: a melhoria que dependia de um funcionario foi embora com ele -> ROTEIRO 9 (PRONTO)
+======================================================================
+Fonte: Ipea, Radar 83 -- https://repositorio.ipea.gov.br/server/api/core/bitstreams/d7c2db6a-bc75-465c-aef8-bf1955ec3d02/content
+Area: produtividade | Data: publicacao 14/12/2026, divulgado pelo MDIC em 28/12/2026 | fato: pesquisa de 2026
+Fato central: numa grafica o processo pouco formalizado voltou ao padrao antigo quando o funcionario saiu
+Conferido: PDF lido em texto integral: 'em uma grafica, o processo estava pouco formalizado e dependia de um funcionario. Com a saida do profissional, a operacao voltou ao padrao anterior'; 'a consultora deixou um guia de objetivos, que continuava sendo seguido'. A4 sustentada. A1, A2, A3 conferidas e nao usadas. Pesquisa: Ipea com o MDIC; Brasil, 2026; 1.515 respostas (cerca de 2%) e entrevistas; respostas voluntarias; descritiva, nao permite falar em causa. Sao dois casos, contados como casos. Publicacao de 14/12 entra pela divulgacao de 28/12.
+Avaliacao RELEVANCIA: aprovada -- fato do periodo ligado a decisao: escolher uma tarefa que so uma pessoa sabe, escrever o passo a passo e treinar outra.
+Avaliacao EVIDENCIA: aprovada -- afirmacoes usadas sustentadas, conforme a conferencia acima.
+Avaliacao APLICACAO: aprovada -- uma verificacao concreta e proporcional ao que a fonte sustenta.
+Avaliacao REPETICAO: aprovada -- Tese inedita. O balanco do programa foi ao banco em 14/12.
+FICHA: (1) dono com tarefa que so um funcionario domina; (2) numa grafica, a melhoria sumiu quando a pessoa saiu; (3) consultor ensina -> so um aprende -> sai -> volta ao jeito antigo; com guia escrito, continua; (4) escolher uma tarefa, escrever e ensinar outra pessoa; (5) nenhuma; (6) EXPLICACAO.
+MAPA: 'avaliou um programa' -> fonte | grafica -> A4 | cosmeticos -> acessoria conferida no PDF | loja -> didatico
+Leitor r1: entendeu sem duvida relevante.
+Destino: ROTEIRO 9 (PRONTO).
+
+======================================================================
+C6 -- Starbucks e o cardapio para a tarde -> RESERVA (roteiro escrito)
+======================================================================
+Fonte: Entrepreneur -- https://www.entrepreneur.com/business-news/starbucks-does-65-of-its-business-before-noon-heres-how-it-plans-to-get-afternoon-customers ; QSR Magazine -- https://www.qsrmagazine.com/story/starbucks-sees-growth-opportunity-in-its-6-billion-food-business/
+Area: vendas | Fato: plano de lanches para a tarde com testes a partir de janeiro
+Conferido: Curl, texto integral: '65% of the company's business happens before noon'; 'development of a new afternoon menu'; 'will use customer and employee feedback'. A1, A2, A3 sustentadas; A4 nao reaberta.
+Avaliacoes: relevancia, evidencia e aplicacao aprovadas nos limites do rascunho; repeticao: diferenca registrada no rascunho.
+FICHA: (1) loja com hora vazia; (2) Starbucks vai testar lanches para a tarde; (3) produto novo -> algumas lojas -> opiniao -> fica ou sai; (4) testar produto para a hora fraca; (5) ainda sem resultado; (6) EXPLICACAO.
+Leitor r1: entendeu; so sugestoes.
+Texto guardado (121 palavras): "A sua loja pode estar cheia de manhã e vazia à tarde, pagando o mesmo aluguel e a mesma equipe. A Starbucks, rede americana de cafeterias, vive algo parecido. Segundo o presidente da empresa, 🟡`65% das vendas acontecem antes do meio-dia`🟡. Por isso, em 2027 ela vai testar um cardápio de lanches pequenos para a tarde. Funciona assim: os produtos novos entram primeiro em algumas lojas, e a opinião de clientes e funcionários ajuda a decidir quais continuam. Ainda é um teste, sem resultado. Imagine uma padaria que vende muito cedo e cria um lanche para quem sai da escola no fim da tarde. 🟡`Veja no caixa qual é a sua hora mais fraca e teste um produto feito para ela`🟡."
+Motivo: roteiro escrito e aprovado pelo leitor; excede o teto de 9 (e teste ainda sem resultado).
+
+======================================================================
+C10 -- Confeccao de Curitiba e o pedido minimo menor -> RESERVA (roteiro escrito)
+======================================================================
+Fonte: G1/PEGN -- https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/28/amigas-investem-r-20-mil-em-confeccao-fitness-e-faturam-r-100-mil-por-mes.ghtml
+Area: vendas | Fato: confeccao aceita primeiro pedido de R$ 5 mil
+Conferido: Curl, texto integral: 'O pedido inicial minimo e de R$ 5 mil'; 'pedem uma quantidade exagerada de pecas'. A1, A2, A3 sustentadas. Divergencia de 300 marcas aberta, fora do texto.
+Avaliacoes: relevancia, evidencia e aplicacao aprovadas nos limites do rascunho; repeticao: diferenca registrada no rascunho.
+FICHA: (1) quem vende por encomenda ou atacado; (2) confeccao cresceu atendendo marcas iniciantes; (3) marca pequena -> pedido menor -> confeccao produz; (4) perguntar a quem desistiu qual quantidade compraria; (5) o lote pequeno precisa pagar o custo; (6) EXPLICACAO.
+Leitor r1: entendeu; so sugestoes.
+Texto guardado (118 palavras): "O pedido mínimo que você exige pode estar afastando clientes que começariam comprando pouco. Duas amigas de Curitiba abriram uma confecção de roupas de academia para vender ao consumidor. Meses depois, outras marcas começaram a encomendar peças delas. As sócias contaram ao G1 que muitas fábricas pedem uma quantidade grande demais para quem está começando. A confecção aceita 🟡`um primeiro pedido a partir de 5 mil reais`🟡. Imagine uma fábrica de embalagens que só vende de mil caixas para cima, e a doceria do bairro precisa de duzentas. Antes de baixar o mínimo, veja se o lote pequeno paga o custo de produzir. 🟡`Ligue para um cliente que pediu orçamento e desistiu, e pergunte qual quantidade ele compraria`🟡."
+Motivo: roteiro escrito e aprovado pelo leitor; excede o teto de 9 (fonte unica e numero de clientes que nao fecha com o faturamento).
+
+======================================================================
+C7 -- Quatro motivos do "depois eu vejo" -> RESERVA
+======================================================================
+Fonte: Economia SC -- https://economiasc.com/2026/12/28/o-custo-do-depois-eu-vejo-como-transformar-a-indecisao-do-cliente-em-vendas/
+Area: vendas | Fato: artigo separa o adiamento em quatro causas
+Conferido: Curl, texto integral; trechos conferem.
+Avaliacoes: relevancia, evidencia e aplicacao aprovadas nos limites do rascunho; repeticao: diferenca registrada no rascunho.
+Motivo: aprovada, sem roteiro; artigo de opiniao de quem vende servico na area e perto de 14/12 (orcamentos sem resposta).
+
+======================================================================
+C14 -- Desconto do imposto na hora do pagamento comeca opcional -> RESERVA
+======================================================================
+Fonte: Receita/CGIBS -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs
+Area: caixa | Fato: comunicado de 30/12: opcional e so entre empresas
+Conferido: Curl, texto integral; A1, A2, A3 conferem.
+Avaliacoes: relevancia, evidencia e aplicacao aprovadas nos limites do rascunho; repeticao: diferenca registrada no rascunho.
+Motivo: aprovada, sem roteiro; segunda pauta de imposto no mesmo lote e acao so a partir de marco: melhor retomar em fevereiro.
+
+======================================================================
+C15 -- Juan Valdez: pacote de 50 g no TikTok e site para reabastecer -> RESERVA
+======================================================================
+Fonte: Mercado&Consumo -- https://mercadoeconsumo.com.br/29/12/2026/foodservice/juan-valdez-estreia-e-commerce-no-brasil-apos-entrada-no-tiktok-shop/
+Area: clientes | Fato: embalagem pequena no TikTok e linha completa no site
+Conferido: Curl, texto integral; A1 e A2 conferem.
+Avaliacoes: relevancia, evidencia e aplicacao aprovadas nos limites do rascunho; repeticao: diferenca registrada no rascunho.
+Motivo: aprovada, sem roteiro; estrategia declarada pela empresa, sem numero de vendas.
+
+======================================================================
+C16 -- Ballroom: preco para tirar a festa do sabado -> RESERVA
+======================================================================
+Fonte: Exame -- https://exame.com/negocios/rede-carioca-que-ja-fez-festas-para-globo-ludmilla-e-belo-chega-a-sao-paulo-e-mira-120-unidades/
+Area: vendas | Fato: condicao comercial para festas de segunda a quinta
+Conferido: Curl, texto integral; A1 e A2 conferem.
+Avaliacoes: relevancia, evidencia e aplicacao aprovadas nos limites do rascunho; repeticao: diferenca registrada no rascunho.
+Motivo: aprovada, sem roteiro; mesma ideia da Starbucks (hora ou dia fraco) e pratica antiga sem resultado informado.
+
+======================================================================
+C17 -- Vivo: cem funcionarios e a medida antes do teste de IA -> RESERVA
+======================================================================
+Fonte: NeoFeed -- https://neofeed.com.br/inovacao/a-vivo-quer-ir-alem-do-hype-da-ia-e-escalou-100-funcionarios-para-mostrar-o-retorno/
+Area: produtividade | Fato: 100 profissionais de 100 diretorias definem o indicador antes do teste
+Conferido: Curl, texto integral; A1, A2, A3 conferem.
+Avaliacoes: relevancia, evidencia e aplicacao aprovadas nos limites do rascunho; repeticao: diferenca registrada no rascunho.
+Motivo: aprovada, sem roteiro; escala distante da PME, ganho ainda e expectativa e IA ja aparece muito no historico.
+
+======================================================================
+C4 -- Clientes que mais compram caem 16,9% (CRMBonus) -> DESCARTADA
+======================================================================
+Fonte: Propmark -- https://propmark.com.br/mercado/varejo-registra-queda-de-169-entre-clientes-mais-assiduos-e-enfrenta-desafio-de-fidelizacao-em-2027/ (texto lido; na decisao da Meta, trechos longos transcritos)
+Fato: grupo com dez ou mais compras encolheu 16,9%
+Motivo: decisao quase igual a de 07/12 (ligar para quem parou de comprar); alem disso, pedidos e valor medio nao fecham com o faturamento, a base de 2025 nao e informada e a autora vende fidelizacao.
+
+======================================================================
+C18 -- Meta e a demissao escolhida por IA -> DESCARTADA
+======================================================================
+Fonte: Reason/Volokh -- https://reason.com/volokh/2026/12/30/no-preliminary-injunction-in-case-alleging-that-meta-used-ai-to-dismiss-employees-in-discriminatory-ways/ (texto lido; na decisao da Meta, trechos longos transcritos)
+Fato: juiz negou liminar a 25 ex-funcionarios
+Motivo: nao cabe em video curto: a nota que cairia nas licencas e so alegacao, o juiz nao a acolheu, e sem essa ressalva o texto acusaria a empresa.
+
+Demais 71 descartes: feitos pela Etapa 1, ver rascunho.
+
+======================================================================
+LEITOR INDEPENDENTE
+======================================================================
+Rodada 1: 1 subagente (modelo menor), 11 titulos e textos, sem fontes: nenhum erro grave. Ajustes por cautela em C2, C12 e C13. Rodada 2: novo subagente, 3 textos: nenhum erro grave; C2 e C13 ajustados de novo. Rodada 3: novo subagente, 2 textos: nenhum erro grave. Demais comentarios: pedido de informacao ou estilo.
+
+======================================================================
+HISTORICO DE STATUS
+======================================================================
+Aprovadas: C2 (R1), C5 (R2), C3 (R3), C1 (R4), C12 (R5), C11 (R6), C13 (R7), C9 (R8), C8 (R9) | Reservas: C6, C10, C7, C14, C15, C16, C17 | Descartadas: C4, C18 | Pendentes: nenhuma.
+
+======================================================================
+BUSCA COMPLEMENTAR
+======================================================================
+Nao feita: 9 prontos. 3 WebSearch usadas so para conferir desdobramentos (Simples, primeiro emprego, Kering).
+
+======================================================================
+CONFERENCIA DE TOTAIS
+======================================================================
+Triados pela Etapa 1: 66 (fora da conta). Avaliadas pela Etapa 2: 18 = prontos 9 + pendentes 0 + reservas 7 + descartadas 2. tsv: 18 linhas C1-C18 (9 aprovada, 7 candidata, 2 descartada). As 71 linhas D sao descartes da Etapa 1.
