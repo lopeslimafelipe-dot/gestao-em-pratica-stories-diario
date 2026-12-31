@@ -1,0 +1,642 @@
+RASCUNHO -- ETAPA 1 (DESCOBERTA E PRE-APURACAO) -- 2026-12-31 (quinta-feira)
+Canal: Entre Gestores | Manual v4.1
+PERIODO COBERTO: 28/12/2026 (segunda, data do rascunho anterior) a 31/12/2026 (quinta, ate cerca de 7h20 UTC / 4h20 de Brasilia), inclusive -- 4 dias.
+Versao: v1 (primeira execucao do dia; nao e reexecucao)
+Busca: 3 subagentes em paralelo -- A (linhas 1/2/8: 14 WebSearch), B (linhas 3/4/5: 14), C (linhas 6/7: 8), mais 2 na consolidacao; Google News RSS, feeds, DOU e API do BC. Total: 38 WebSearch.
+TOTAIS: encontrados triados 66 | avaliadas 89 = rascunho 18 + descartadas 71
+(descartadas = 4 com registro completo, cortadas na selecao + 67 descartadas pelos subagentes; repetidas entre subagentes foram unificadas)
+Distribuicao do rascunho por area principal: pessoas 2 (1, 18) | caixa 3 (2, 13, 14) | vendas 7 (3, 6, 7, 9, 10, 12, 16) | clientes 4 (4, 5, 11, 15) | produtividade 2 (8, 17).
+Roteiros desta execucao cobrem quinta 31/12 ao fim de semana (03/01/2027).
+
+ALERTAS PARA A ETAPA 2
+- VENCEM HOJE, 31/12 (roteiros aprovados em saidas/, sem mudanca de data ate a manha): contagem de estoque (04/12) e corte do regime de caixa no Simples (07/12; candidata 2). O DOU extra de 31/12 estava vazio as 4h20 de Brasilia: RECHECAR, e onde pode sair ajuste. A edicao normal de 31/12 foi conferida e nao traz ato sobre isso.
+- MUDANCA EM ROTEIRO PENDENTE: 'Retencao 4,65% vira 1%' (21/12) foi adiada para 01/03/2027 (IN RFB 2.359). NAO GRAVAR com data de janeiro.
+- NAO dizer 'em janeiro da para optar pelo Simples': a opcao para 2027 foi de 01/09 a 15/10/2026. Tabela e teto do INSS 2027 ainda nao sairam.
+- Candidatas que nao devem sair juntas: 2 e 14 (reforma tributaria); 6 e 16 (hora ou dia fraco); 4 e 5 (ligar para os maiores clientes); 10 e 3 (fabrica pequena, menos grave). Ha 7 de vendas: equilibrar.
+- CANDIDATA 1: lei em vigor, mas falta norma do MTE: 'confirme com o contador antes de assinar'. Nao citar as 44 horas do texto. Nao entrar na disputa do veto.
+- CANDIDATA 2: retoma 07/12 com fato novo (o adiamento de 29/12 deixou este ponto de fora); pode ser usada so como atualizacao. Data de pagamento 20/01 so em trecho de busca.
+- CANDIDATA 3: faturamento nao fecha: nao usar. Carnaval em 09/02/2027 e calculo.
+- CANDIDATA 4: fonte vende fidelizacao; base de comparacao com 2025 nao informada; divergencia aberta nos totais. Evidencia preliminar INSUFICIENTE para generalizar.
+- CANDIDATA 5: assunto em movimento: conferir desdobramento antes de gravar; a fala do couro e de modelo anterior da bolsa.
+- CANDIDATA 6: e plano e teste, sem resultado; dado dos 65% e de junho e dos EUA.
+- CANDIDATA 7: metodo de autor com interesse comercial, nao estudo.
+- CANDIDATA 8: pratica DECLARADA, cerca de 2% de resposta; a grafica e um caso so.
+- CANDIDATA 9: numeros de janeiro a setembro; nao atribuir os R$ 998 mi so a falta de produto.
+- CANDIDATA 11: empresa desconhecida no Brasil; vizinha da H&M (24/12, nao usada): escolher uma.
+- CANDIDATA 12: margem nao divulgada: nao dizer que perdeu dinheiro.
+- CANDIDATA 13: contas em reais sao nossas; nao comparar com os 25,1% de 30/11.
+- CANDIDATAS 15 e 16: estrategia declarada, sem resultado medido.
+- CANDIDATA 17: risco de cair em 'IA generica'; ganho e expectativa.
+- CANDIDATA 18: a Meta venceu esta etapa; nao dizer que a IA demitiu.
+- Conferencia na consolidacao: o primeiro trecho literal de cada afirmacao essencial das 18 candidatas foi reencontrado na pagina, no PDF ou na API de origem. Segundos trechos, afirmacoes acessorias e limitacoes valem pela leitura dos subagentes.
+- ALERTA DE FONTE: a Exame segue republicando materias antigas (retrospectiva 2026); quase tudo que circula como 'fabrica fecha no Brasil' nesta semana e republicacao. HBR segue fora do ar.
+- As siglas A1, B2, C3 dentro de 'Afirmacoes essenciais' sao IDs das afirmacoes; '[ref. subagente]' identifica a candidata de origem.
+
+ATUALIZACAO DE ROTEIROS ANTERIORES
+1. NOTA COM CBS EM JANEIRO (24/12): CONTINUA CERTO, agora com ato. Ato Conjunto 29 (DOU extra 29/12, lido em parte) fixa para 2027 CBS de 10,5% menos 0,1 ponto (10,4%) e IBS de 0,05% + 0,05% (0,1%) -- https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-29-de-29-de-dezembro-de-2026-753086818
+ Erro na nota: o Ato Conjunto 28 (lido) PRORROGOU ate 28/02/2027 o programa que protege quem erra e deu ate essa data para corrigir o que o Fisco avisar -- https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-28-de-29-de-dezembro-de-2026-753087361 . NAO e 'sem multa' automatico: quem descumpre precisa melhorar a emissao, responder as comunicacoes, corrigir ate 28/02 e ter contador indicado (Ato Conjunto 5, art. 2o, par. 1o, lido) -- https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-5-de-12-de-agosto-de-2026-725206421
+ O Ato 30 (lido) mantem as datas das obrigacoes acessorias (art. 5o) e empurra para 01/03 a cobranca -- https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551 . Tudo vale 'enquanto perdurarem os efeitos' da decisao do STF.
+2. LICENCA-PATERNIDADE (24/12): CONTINUA CERTO. A Lei 15.371 foi REPUBLICADA em parte hoje, 31/12, por 'inexatidao material': comparacao automatica, palavra por palavra, dos artigos republicados com o texto de 01/04: so muda a numeracao (73-A a 73-H viraram 73-B a 73-I); a regra de a empresa pagar e ser reembolsada agora esta no art. 73-E. Se o roteiro ou a fonte citar numero de artigo, corrigir -- https://www.in.gov.br/web/dou/-/republicacao-753634771 .
+3. MULTA ELETRONICA (24/12): data MANTIDA (01/01/2027). RESSALVA DE 28/12 RESOLVIDA NA PRATICA: ja ha procedimento para carta. Pede-se cancelando a vinculacao ao SNE no app CNH do Brasil ou no Portal de Servicos da Senatran, que 'tambem atende empresas' (DetranRS, 29/12, lido) -- https://www.detran.rs.gov.br/notificacao-de-infracao-de-transito-sera-eletronica-em-todo-o-brasil-a-partir-de-1-de-janeiro . Quem cancelou ate 31/12/2026 segue com carta sem repetir o pedido (Min. dos Transportes, 29/12, via WebFetch) -- https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/12/notificacoes-de-multas-de-transito-passam-a-ser-digitais-a-partir-de-1o-de-janeiro-de-2027 . Nenhuma resolucao do Contran sobre isso no DOU de 28 a 31/12; passo especifico para CNPJ nao encontrado.
+4. CNH vencida (28/12): nenhum ato novo; 08/01/2027 segue repetido pela imprensa (titulos de 27 e 30/12).
+5. SALARIO MINIMO 2027: sem mudanca, R$ 1.743 a partir de 01/01 (imprensa e Senado, 27 a 30/12, titulos).
+6. INVENTARIO DE ESTOQUE (04/12): CONTINUA 31/12/2026. O Ato 30 mudou datas de outros atos e do art. 465 do Decreto 12.955, mas NAO do art. 608, que manda contar 'exclusivamente em 31 de dezembro de 2026' (lido na versao da Camara -- https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html). Fenacon e CFC pediram em 29/12 trocar para 28/02 e nao achei resposta. Orientacao prudente: contar hoje, 31/12, e guardar; pode haver nova data.
+7. REGIME DE CAIXA NO SIMPLES (07/12): CONFIRMADO, NAO foi adiado (Res. CGSN 200, art. 1o, par. 2o, I) -- https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-200-de-28-de-dezembro-de-2026-753087811 . Ver candidata 2.
+8. ENTRANTES NO SIMPLES / FATOR R (07/12): a mudanca do periodo usado para calcular receita e folha de 12 meses ficou SUSPENSA ate 28/02 (Res. 200, art. 1o, par. 1o, IV). O prazo de 20/01/2027 para informar dezembro/2026 segue na noticia da Receita de 16/12.
+9. RETENCAO 4,65% -> 1% (21/12, pendente): RESOLVIDO. A IN RFB 2.359 (DOU extra 30/12, lida) adiou a IN 2.356 para 01/03/2027 -- https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409 . Leitura nossa: em janeiro e fevereiro segue a retencao antiga (4,65%); em marco passa a 1%. NAO gravar com data de janeiro; pode virar pauta no fim de fevereiro.
+10. BMP (10/12): nenhuma noticia nova na busca de 7 dias; nada a mudar.
+11. ALUGUEL / IGP-M (10/12): numero atualizado: 6,73% em 12 meses ate dezembro (era 6,26% ate novembro). Tese mantida.
+12. GOOGLE ADS (07/12) e ATO 15 / pagamento de janeiro (17/12): nada novo alem do que ja estava em 28/12; CBS e IBS so sao cobrados a partir de 01/03.
+13. NOVA JORNADA: a Lei 15.601 menciona 44 horas; nao altera os roteiros sobre 42 horas (leitura nossa: limite constitucional prevalece).
+
+======================================================================
+CANDIDATAS NO RASCUNHO (formato REGISTRO)
+======================================================================
+
+CANDIDATA 1 -- Contrato de primeiro emprego ja vale: quem tem ate 10 empregados pode usar para uma pessoa, e so em vaga nova   [ref. subagente: B1]
+Linha / tipo / area de decisao: 5 / prazo (norma em vigor) / pessoas
+Fato central: a Lei 15.601/2026, publicada em 29/12/2026, criou na CLT o contrato de primeiro emprego (18 a 29 anos, sem vinculo formal anterior), por prazo determinado de 6 a 24 meses, com FGTS de 2% (microempresa), 4% (pequeno porte) ou 6% (demais). So serve para vaga nova, medida pela media de empregados do ano anterior.
+Datas: publicacao 29/12/2026 | fato 28/12/2026 (promulgacao, depois da derrubada do veto) | por que agora: em vigor desde 29/12; a media que vale para contratar em 2027 e a de janeiro a dezembro de 2026, que fecha em 31/12 | ato: Lei 15.601, de 28/12/2026 (lida inteira no DOU); vigencia: data da publicacao; prazo de adequacao: nao ha (e opcao, nao obrigacao); prazo de declaracao: nao ha; regulamentacao do MTE e do Executivo: pendente
+Afirmacoes essenciais:
+ A1. Vale para 18 a 29 anos sem vinculo formal anterior | Fonte: Lei 15.601, DOU -- https://www.in.gov.br/web/dou/-/lei-n-15.601-de-28-de-dezembro-de-2026-753054869 | Trecho: 'pessoa com idade entre 18 (dezoito) e 29 (vinte e nove) anos que não tenha vínculo formal de emprego anterior' | Acesso: texto integral | Origem: original
+ A2. So para vaga nova, contra a media do ano anterior, que tem de ser mantida | Fonte: idem, art. 441-B | Trecho: 'deverá ser realizada exclusivamente para novos postos de trabalho e ter como referência a média de empregados registrados na folha de pagamento entre os meses de janeiro e dezembro do ano imediatamente anterior ao da contratação' | Acesso: texto integral | Origem: original
+ A3. Limite: ate 10 empregados = 1; 11 a 20 = 2; acima, 10% | Fonte: idem, art. 441-C | Trecho: 'As empresas com até 10 (dez) empregados ficam autorizadas a contratar até 1 (um) empregado na modalidade de primeiro emprego' | Acesso: texto integral | Origem: original
+ A4. FGTS reduzido por porte | Fonte: idem, art. 441-F | Trecho: '2% (dois por cento), para microempresa' | Acesso: texto integral | Origem: original
+ A5. Simples nao ganha o corte do INSS patronal (10% e so para os demais regimes) | Fonte: idem, art. 441-G, par. unico | Trecho: '(Simples Nacional) não estarão sujeitos à redução de alíquota da contribuição social' | Acesso: texto integral | Origem: original
+ A6. Prazo de 6 a 24 meses | Fonte: idem, art. 441-D | Trecho: 'vigência mínima de 6 (seis) meses e máxima de até 24 (vinte e quatro) meses' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: quem nao concluiu superior ou tecnico e esta fora da escola tem 2 meses para se matricular, senao a empresa perde o beneficio; nao contam como vinculo anterior contrato de experiencia, intermitente e avulso; pode virar contrato por prazo indeterminado sem devolver nada; ate 3 renovacoes.
+Limitacoes: a lei usa 'podera', e opcao. A vantagem no Simples e so de FGTS: conta NOSSA com salario minimo de R$ 1.743: 8% = R$ 139,44; 2% = R$ 34,86; diferenca de R$ 104,58 por mes. Fora do Simples, conta NOSSA: mais R$ 174,30 (20% -> 10%). Falta norma do MTE e nao encontrei categoria no eSocial: pode nao dar para registrar ja; dizer 'confirme com o contador antes de assinar'. O art. 441-E fala em 44 horas semanais, mas a jornada maxima caiu para 42 horas em 16/12 (EC 141, roteiro de 17/11): NAO citar 44 h. A lei nasceu de veto derrubado: nao entrar na disputa politica. Usar a modalidade para trocar empregado antigo contraria a exigencia de vaga nova.
+Divergencias: 21/12 e 28/12 foram descartadas por falta de publicacao. RESOLVIDA: publicada em 29/12.
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- atinge quem pensa em contratar em janeiro, inclusive a micro
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- todas as essenciais vem do texto da lei
+Avaliacao 3 APLICACAO (preliminar): antes de abrir vaga de entrada em janeiro: (1) tirar a media de empregados de janeiro a dezembro de 2026; (2) ver se a vaga passa dessa media; (3) decidir se uma vaga com prazo de 6 a 24 meses serve. Limitam: porte, regime tributario, regulamentacao.
+Repeticao: Lei descartada em 21/12 e 28/12 so por nao estar no DOU. Diferenca relevante em relacao a 28/12 -- Lei do Primeiro Emprego: agora ha numero, texto e vigencia. Nenhum roteiro anterior sobre o tema.
+
+CANDIDATA 2 -- Adiaram quase tudo no Simples, menos isto: o fim do regime de caixa foi mantido   [ref. subagente: B2]
+Linha / tipo / area de decisao: 5 / prazo / caixa (tributos secundaria)
+Fato central: a Resolucao CGSN 200, publicada em 29/12 em edicao extra, suspendeu de 01/01 a 28/02/2027 as mudancas do Simples ligadas a CBS e IBS, mas deixou de fora da suspensao a extincao do regime de caixa. Quem pagava o Simples pelo que recebia inclui na base de dezembro tudo o que ainda tem a receber em 31/12/2026.
+Datas: publicacao 29/12/2026 | fato 28/12/2026 (aprovacao) | por que agora: o saldo se fecha em 31/12 e a guia de dezembro e paga em janeiro | atos: Res. CGSN 200/2026 (lida inteira) e Res. CGSN 196/2026, art. 144-C (artigo lido no DOU); vigencia da 200: 29/12/2026; data de corte: 31/12/2026; declaracao e pagamento: ate 20/01/2027 (portal, trecho de busca; conferir no Portal do Simples)
+Afirmacoes essenciais:
+ A1. A suspensao nao alcanca o fim do regime de caixa | Fonte: Res. CGSN 200, art. 1o, par. 2o, I -- https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-200-de-28-de-dezembro-de-2026-753087811 | Trecho: 'A suspensão de que trata o caput não alcança as disposições relativas: I - à extinção do regime de caixa' | Acesso: texto integral | Origem: original
+ A2. A Receita confirma que nao foi adiado | Fonte: Receita Federal, 30/12/2026 -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027 | Trecho: 'O fim do regime de caixa, passando a tributação a considerar as receitas auferidas, independentemente de seu recebimento' | Acesso: texto integral | Origem: original
+ A3. O saldo de 31/12 entra na base de dezembro, inclusive parcelas a vencer | Fonte: Res. CGSN 196, art. 144-C -- https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-196-de-16-de-novembro-de-2026-745832719 | Trecho: 'possua valores não recebidos, ainda que de parcelas não vencidas [...] deverá integrá-los à base de cálculo do mês de dezembro de 2026' | Acesso: texto integral | Origem: original
+ A4. Receber depois nao gera nova cobranca | Fonte: idem, par. 1o | Trecho: 'O posterior recebimento dos valores de que trata o caput não implicará nova inclusão na receita bruta mensal' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: em janeiro e fevereiro o Simples segue com as tabelas de 2026; Fenacon e CFC pediram em 29/12 transferir a regra do caixa para fevereiro (https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/, texto integral) e nenhum ato publicado ate a manha de 31/12 fez isso; a OAB-MT entrou na Justica (so titulo).
+Limitacoes: so vale para quem optou pelo regime de caixa em 2026. Acao judicial em curso nao e decisao. Se sair ato novo em edicao extra de 31/12, muda.
+Divergencias: ate 28/12 estava em aberto se o fim do regime de caixa tambem seria adiado. RESOLVIDA pelo ato: nao foi.
+Bloqueios de acesso: contadores.cnt.br -- 'Just a moment' (resolvido no DOU)
+Avaliacao 1 RELEVANCIA: passa -- guia maior em janeiro, mes de caixa curto, e manchetes de 'adiamento' podem levar o dono a achar que escapou
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- so a data de 20/01 depende de trecho de busca e e acessoria
+Avaliacao 3 APLICACAO (preliminar): emitir o relatorio do que os clientes deviam em 31/12, passar ao contador e separar o dinheiro da guia antes de assumir compra ou parcela para janeiro. Limitam: regime escolhido, anexo e faixa.
+Repeticao: mesmo tema do roteiro de 07/12. Diferenca relevante em relacao a 07/12 -- A venda a prazo entra na guia de dezembro: fato novo (o adiamento de 29/12 excluiu expressamente este ponto) e outra acao (antes: perguntar ate 31/12; agora: fechar a lista e reservar o dinheiro). Se a Etapa 2 preferir nao repetir, usar so como atualizacao.
+
+CANDIDATA 3 -- Lambe Lambe (drinques em lata, BH): faltou produto no sabado de Carnaval; agora vende antes, mas a linha que enche a lata ja esta com a agenda cheia   [ref. subagente: A1]
+Linha / tipo / area de decisao: 2 / noticia empresarial / vendas (secundaria: operacoes)
+Fato central: A fabricante mineira ja vendeu mais da metade do estoque do Carnaval de 2027 em dezembro e preve 2,5 milhoes de latas, depois de ficar sem produto no sabado de Carnaval de 2026. Quer produzir mais, mas depende de envasadoras terceirizadas que ja estao com a agenda comprometida.
+Datas: publicacao 29/12/2026 | fato: vendas antecipadas de dezembro/2026; falta de produto em 14/02/2026 (sabado de Carnaval; data calculada, materia de 19/02) | por que agora: o Carnaval de 2027 cai em 09/02 (terca; calculado a partir da Pascoa em 28/03/2027); a primeira semana de janeiro e quando a PME fecha compra e capacidade para Carnaval, volta as aulas e Pascoa
+Afirmacoes essenciais:
+ A1. Mais da metade do estoque do Carnaval 2027 ja esta vendido e a previsao e de 2,5 milhoes de latas | Fonte: Diario do Comercio (MG) -- https://diariodocomercio.com.br/negocios/lambe-lambe-investe-carnaval-2027/ | Trecho: 'já está com mais da metade do estoque destinado ao Carnaval de 2027 vendido' | Acesso: texto integral | Origem: apuracao propria (entrevista com a socia)
+ A2. Em 2026 nao havia caixa das versoes alcoolicas na fabrica ja no sabado de Carnaval | Fonte: a mesma | Trecho: 'chegou ao sábado de Carnaval sem nenhuma caixa das versões alcoólicas disponível para reposição na fábrica' | Acesso: texto integral | Origem: apuracao propria. Confirmado em fevereiro: https://diariodocomercio.com.br/negocios/lambe-lambe-zera-estoque-no-carnaval-e-triplicara-producao-para-2027/ (19/02/2026) | Trecho: 'Se a gente tivesse o dobro de produtos, teríamos vendido o dobro' | texto integral | apuracao propria
+ A3. O envase e terceirizado e as fabricas parceiras estao com a agenda ocupada | Fonte: a de 29/12 | Trecho: 'dependemos de uma estrutura industrial que atende diversas marcas e que já está com a agenda comprometida para o período' | Acesso: texto integral | Origem: apuracao propria
+Afirmacoes acessorias: Carnaval = 35% do valor anual; sabor manga e maracuja = quase metade da producao; venda direta na fabrica a partir de 03/01; bar novo em 13/01; em fevereiro uma cliente contou ter rodado mais de seis supermercados sem achar.
+Limitacoes: numeros declarados pela empresa, sem auditoria; 'teriamos vendido o dobro' e opiniao da socia, nao prova; a materia nao diz quando a empresa reservou o envase nem se houve atraso, entao nao afirmar que ela 'esqueceu' de reservar. Em fevereiro o plano era comecar seis meses antes.
+Divergencias: ABERTA -- faturamento. Materia fala em R$ 20 mi em 2027 com 35% no Carnaval (cerca de R$ 7 mi); dividido por 2,5 mi de latas da menos de R$ 3 por lata; e faturamento do Carnaval +55% contra latas de 'mais de 1 milhao' para 2,5 mi. Nao fecha (pode haver lata que nao e so do Carnaval). NAO usar faturamento no roteiro. Nome: 'Kaka Campos' (dez) e Kalinka Campos (fev) sao tratadas como a mesma socia-executiva; citar so 'a socia'.
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- PME brasileira com data sazonal proxima, desdobramento documentado de um ano para o outro
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- duas reportagens do mesmo jornal, abertas por inteiro, com a empresa como fonte
+Avaliacao 3 APLICACAO (preliminar): na proxima data forte (volta as aulas, Carnaval, Pascoa, Maes), vender antes e reservar JA a vaga do fornecedor que limita a entrega (envase, costura, grafica, frete, mao de obra temporaria). Pergunta concreta: 'qual fornecedor, se disser que esta lotado, trava a minha venda?'. Limites: reservar tem custo se a demanda nao vier; por isso o pedido antecipado do cliente ajuda a dimensionar.
+Repeticao: sem Lambe Lambe no historico. Diferenca relevante em relacao a 17/12 (Stellantis, estoque sobrando) e 28/12 (segunda transportadora): aqui e falta de capacidade do terceiro em data com pico, nao excesso nem quebra.
+
+CANDIDATA 4 -- Os clientes que mais compram estao sumindo: quem comprava 10 vezes ou mais no ano caiu 16,9%, e o preco maior esconde isso no caixa   [ref. subagente: D1]
+Linha / tipo / area de decisao: 4 / pesquisa / clientes
+Fato central: levantamento da CRMBonus em 4.045 lojas de 308 marcas mostra que o grupo com dez ou mais compras no ano encolheu 16,9% em 2026; quanto mais frequente o cliente, maior a queda (1 compra: -1,5%; 2: -4,4%; 3 a 4: -8,9%; 5 a 9: -14,3%). O valor medio por compra subiu 5% e o faturamento ficou quase igual (-0,5%).
+Datas: publicacao 30/12/2026 | fato: dados de 01/01 a 14/12/2026 contra 2025 | por que agora: levantamento novo do periodo; virada do ano e quando se fecha a lista de clientes de 2026
+Afirmacoes essenciais:
+ A1. O grupo de dez ou mais compras caiu 16,9% | Fonte: Propmark -- https://propmark.com.br/mercado/varejo-registra-queda-de-169-entre-clientes-mais-assiduos-e-enfrenta-desafio-de-fidelizacao-em-2027/ | Trecho: 'o grupo de consumidores com dez ou mais compras anuais encolheu 16,9% em 2026, na comparação com o ano anterior' | Acesso: texto integral | Origem: reproducao de levantamento/release da CRMBonus
+ A2. Quem comprou uma vez so caiu 1,5% | Fonte: a mesma | Trecho: 'Enquanto o grupo que realizou apenas uma compra no ano diminuiu 1,5%' | Acesso: texto integral | Origem: idem
+ A3. Valor medio sobe e faturamento fica quase parado | Fonte: a mesma | Trecho: 'o ticket médio aumentou 5%, de R$ 470,33 para R$ 494,04' e 'o faturamento permaneceu praticamente estável, com variação negativa de 0,5%' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: frequencia media de 2,20 para 2,10 compras por ano; semana da Black Friday com 21% menos compras; 18 a 24 anos com 24,5% menos clientes; 60 anos ou mais foi o unico publico que cresceu no consumo (+1,5%).
+Pesquisa: quem fez: CRMBonus | quem financiou: a propria empresa (presumido; nao informado) | amostra: clientes identificados de 4.045 lojas de 308 marcas, clientes da plataforma; nao e amostra do varejo brasileiro | Brasil | 01/01 a 14/12/2026 | tamanho em pessoas nao informado | medido: compra observada no sistema | desenho descritivo: nao explica a causa
+Limitacoes: a CRMBonus vende giftback e fidelizacao: INTERESSE COMERCIAL direto na conclusao. A materia nao diz se 2025 foi cortado em 14/12; se nao foi, parte da queda e efeito de calendario (faltam 17 dias de dezembro), e isso pesa mais justo em quem compra muito. So clientes que se identificam. Marcas de ticket alto (cerca de R$ 494), nao mercadinho.
+Divergencias: ABERTA -- pedidos -2,4% com valor medio +5% daria faturamento de cerca de +2,5%, nao -0,5% (conta nossa). Pode ser base diferente (todos os clientes x identificados). Nao juntar os tres numeros na mesma frase; perguntar a base ou ficar so em A1 e A2.
+Bloqueios de acesso: relatorio original da CRMBonus nao localizado (1 WebSearch)
+Avaliacao 1 RELEVANCIA: passa -- o total vendido esconde a perda dos melhores clientes
+Avaliacao 2 EVIDENCIA (preliminar): insuficiente para generalizar 'o varejo'; suficiente para 'num levantamento com 4.045 lojas'. Etapa 2 deve tentar o relatorio original e a base de comparacao; se 2025 nao tiver o mesmo corte de data, nao usar.
+Avaliacao 3 APLICACAO (preliminar): tirar do sistema a lista de quem comprou mais vezes em 2025 e marcar quem comprou menos em 2026; ligar para os 10 maiores que diminuiram, antes de gastar com cliente novo ou promocao geral. Limites: exige venda com nome do cliente; produto de compra rara nao se mede por frequencia.
+Repeticao: proxima de 28/12 (Brasal, reprovada: cliente sem pedido no mes) e 07/12 (Growth, investigar cliente perdido). Diferenca relevante: a decisao aqui e comparar o MESMO cliente ano contra ano e procurar quem DIMINUIU sem sumir. Nao gravar junto com a candidata da Gucci (ligar para os 10 maiores clientes): escolher aplicacoes diferentes.
+
+CANDIDATA 5 -- Dona da Gucci pede desculpas: o CEO disse que ordenhava os melhores clientes "como vacas" e admitiu que devolvia pouco a eles   [ref. subagente: C1]
+Linha / tipo / area de decisao: 6 / noticia empresarial / clientes
+Fato central: videos vazados de uma reuniao interna de 04/12 mostram Luca de Meo, CEO da Kering (dona da Gucci), chamando os clientes que mais gastam de "pessoas loucas" que a marca ordenha "como vacas". Em 30/12 ele pediu desculpas e disse que a empresa tratou os clientes mais fieis como garantidos. Na mesma reuniao, a CEO da Gucci disse que clientes foram "ripped off" (enganados/lesados no preco) porque uma bolsa subiu de pouco mais de 1.700 para 2.300 euros enquanto o custo do couro caiu a metade.
+Datas: publicacao 29 a 30/12/2026 | fato 30/12/2026 (desculpas; o video mais recente veio a publico em 29/12; a reuniao foi em 04/12) | por que agora: assunto quente no Brasil (G1, O Globo, Exame) e inicio de ano e epoca de reajuste para cliente antigo
+Afirmacoes essenciais:
+ A1. O CEO disse que os clientes que mais gastam eram ordenhados como vacas | Fonte: The Globe and Mail -- https://www.theglobeandmail.com/business/article-kering-ceo-gucci-boss-milked-like-cows-ripped-off-leaked-video/ | Trecho: 'You milk them like cows until they're exhausted.' | Acesso: texto integral | Origem: reproducao de agencia (mesma base usada pela NBC); video obtido pelo WWD
+ A2. Pediu desculpas e reconheceu que deu pouco em troca | Fonte: The Globe and Mail (mesma URL) | Trecho: 'We have often taken our most loyal clients for granted and given too little back' | Acesso: texto integral | Origem: declaracao publica do CEO em video, reproduzida; confirmada tambem por Barron's via MSN e First for Money/Yahoo
+ A3. A bolsa subiu de pouco mais de 1.700 para 2.300 euros enquanto o couro caiu de 80 para 40 euros por pe quadrado | Fonte: The Globe and Mail (mesma URL) | Trecho: 'raised the price of its signature GG Marmont handbag from just over €1,700 to €2,300 (US$1,800 to US$2,400) while the cost of leather halved from €80 to €40 per square foot' | Acesso: texto integral | Origem: reproducao de agencia
+ A4. A Kering nao contestou os videos | Fonte: G1 -- https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml | Trecho: 'A Kering não contestou a autenticidade dos trechos divulgados.' | Acesso: texto integral | Origem: apuracao da Reuters/G1
+Afirmacoes acessorias: queda das acoes; mais de 50% de perda no ano; denuncia do Codacons a autoridade antitruste; vendas comparaveis da Gucci cairam quase 20% em 2025 (Barron's); alta da bolsa de cerca de 35% (conta nossa: 600/1.700).
+Limitacoes: a fala dos precos se refere a modelo ANTERIOR da bolsa; Bellettini diz que preco inclui criacao, mao de obra e servico, e que a versao de 2025 tem couro melhor com o mesmo preco (G1). A Kering diz que os trechos isolados nao refletem a conversa. O sentido da fala do CEO era autocritica: a marca se concentrou demais em poucos clientes. Nao da para atribuir a queda da Gucci a esse tratamento.
+Divergencias: queda da acao em 30/12 aparece como 2,3% (Barron's), 3% na abertura (Globe) e quase 4% (G1): horarios diferentes do pregao, resolvida; no ano, 'more than 50 per cent' x 'quase metade' (G1): aberta; melhor nao usar.
+Bloqueios de acesso: marketwatch.com -- 401; marketscreener.com -- 403
+Avaliacao 1 RELEVANCIA: passa -- marca conhecida, frase forte e problema comum: cliente antigo so recebe aumento, o esforco vai para o novo.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- textos integrais em mais de um veiculo e declaracao publica do proprio CEO.
+Avaliacao 3 APLICACAO (preliminar): antes do reajuste de janeiro, listar os 10 clientes que mais compraram em 2026 e escrever, ao lado de cada um, o que ele ganhou de voce no ano alem da nota; quem so recebeu aumento merece uma ligacao antes da nova tabela. Limites: luxo vende status; na PME o preco segue mais o custo.
+Repeticao: a Kering foi DESCARTADA em 21/12 (CEO culpa funcionarios 'deprimidos', area pessoas). Diferenca relevante: fato novo (video de 29/12 sobre clientes e desculpas de 30/12) e area clientes. Reajuste ja apareceu em 28/12 ('So aumento quando acabar o estoque velho'), com outra decisao (custo de reposicao).
+
+CANDIDATA 6 -- Starbucks faz 65% das vendas antes do meio-dia e vai testar comida para encher a tarde   [ref. subagente: C2]
+Linha / tipo / area de decisao: 6 / noticia empresarial / vendas
+Fato central: a Starbucks detalhou em 29/12 o plano de comida para 2027. Uma das tres prioridades e um cardapio novo para a tarde, periodo fraco; os testes comecam em janeiro, com loja e regiao variando, e so o que funcionar sera ampliado.
+Datas: publicacao 29 e 30/12/2026 | fato 29/12/2026 (plano divulgado) | por que agora: testes comecam em janeiro; o dado dos 65% foi dito pelo CEO em junho/2026
+Afirmacoes essenciais:
+ A1. 65% do negocio acontece antes do meio-dia | Fonte: Entrepreneur -- https://www.entrepreneur.com/business-news/starbucks-does-65-of-its-business-before-noon-heres-how-it-plans-to-get-afternoon-customers | Trecho: 'CEO Brian Niccol told an investor conference in June that 65% of the company's business happens before noon.' | Acesso: texto integral | Origem: declaracao do CEO reproduzida; o plano ali citado vem do WSJ
+ A2. Prioridades de 2027 incluem um cardapio de tarde | Fonte: QSR Magazine -- https://www.qsrmagazine.com/story/starbucks-sees-growth-opportunity-in-its-6-billion-food-business/ | Trecho: 'innovation across its core bakery, breakfast, and lunch categories, more seasonal offerings, and the development of a new afternoon menu' | Acesso: texto integral | Origem: reproducao de comunicado da Starbucks
+ A3. O teste e limitado e decide o que cresce | Fonte: QSR Magazine (mesma URL) | Trecho: 'The number of coffeehouses and geographic markets will vary by test. Starbucks will use customer and employee feedback to determine which products have long-term potential.' | Acesso: texto integral | Origem: reproducao de comunicado
+ A4. O alvo e das 14h as 17h, com itens de comer na mao | Fonte: Meat+Poultry -- https://www.meatpoultry.com/articles/34515-starbucks-bets-on-savory-bites-to-grow-food-sales | Trecho: 'That 2 to 5 p.m. afternoon occasion would be things that are snackable, portable, poppable type of protein-forward food offerings' | Acesso: texto integral | Origem: fala da CFO em conferencia de 02/12
+Afirmacoes acessorias: comida soma cerca de US$ 6 bi e dobrou desde 2020; um quarto das vendas das lojas proprias dos EUA; vendas comparaveis nos EUA +7,7% no 4o tri fiscal; concorrentes como Dutch Bros vendem bem a tarde.
+Limitacoes: e plano e teste, sem resultado ainda; o proprio CEO admitiu em junho que o segundo pico esta longe ('We're a ways away from that'); produtos nao anunciados para o Brasil; dado dos EUA.
+Divergencias: resultado de busca citou '50% antes das 10h' (outra faixa e periodo): nao usado.
+Bloqueios de acesso: about.starbucks.com -- 403 (curl e WebFetch); inc.com -- 403
+Avaliacao 1 RELEVANCIA: passa -- toda loja, restaurante, clinica ou oficina tem hora cheia e hora morta, com aluguel e equipe pagos nas duas.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- textos integrais; comunicado original bloqueado, varias reproducoes coerentes (contam como uma origem).
+Avaliacao 3 APLICACAO (preliminar): puxar do caixa as vendas por faixa de hora, escolher UMA faixa fraca e testar UM produto ou servico que so faz sentido naquele horario, em uma loja, com data para decidir. Limites: so vale se a margem da venda extra cobrir insumo e perda; faixa sem gente passando nao se resolve com produto.
+Repeticao: Starbucks descartada em 17/12 (plano de crescimento) e 24/12 (sofas no Canada), por fato fora do periodo. Proximas: 24/12 Grupo Nova Era (candidata: CORTAR hora fraca) e 28/12 Standing Sushi (tempo de ocupacao do lugar). Diferenca relevante: aqui a decisao e criar oferta propria para a hora parada.
+
+CANDIDATA 7 -- "Depois eu vejo": quatro motivos diferentes, e o desconto so resolve um   [ref. subagente: A7]
+Linha / tipo / area de decisao: 8 / aplicacao / vendas
+Fato central: Artigo de um especialista em inteligencia comercial da industria e distribuicao separa o adiamento do cliente em quatro causas (nao cabe no mes, achou caro, medo de errar, nao ve motivo para mudar), cada uma com resposta propria, e propoe registrar qual resposta fechou venda.
+Datas: publicacao 28/12/2026 | fato: artigo original do periodo | por que agora: orcamentos adiados em dezembro com 'depois das festas' voltam na primeira semana de janeiro
+Afirmacoes essenciais:
+ A1. A pergunta a fazer | Fonte: Cesar Duro, CEO e fundador da Sellers, no Economia SC -- https://economiasc.com/2026/12/28/o-custo-do-depois-eu-vejo-como-transformar-a-indecisao-do-cliente-em-vendas/ | Trecho: 'pergunte o que precisaria acontecer para o cliente decidir agora' | Acesso: texto integral | Origem: original (autor)
+ A2. Desconto so mexe no preco | Fonte: a mesma | Trecho: 'Se o que trava o cliente é outra coisa, ele continua travado, e a empresa paga a conta' | Acesso: texto integral | Origem: original
+ A3. Medo de errar pede reduzir o risco | Fonte: a mesma | Trecho: 'Diminua o risco com um teste, uma garantia ou uma conversa com quem já comprou' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: exemplo do autor: produto de R$ 100 com R$ 30 de margem e 10% de desconto exige tres vendas para ganhar o que vinha de duas (3 x 20 = 2 x 30: confere); se a conta mostrar que esperar sai mais barato, combinar data e nao forcar; citacao de Kahneman.
+Limitacoes: opiniao de quem vende servico na area (interesse comercial); sem dados nem casos; as quatro causas sao classificacao do autor, nao pesquisa.
+Divergencias: nenhuma
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- muito reconhecivel, com gancho forte de janeiro
+Avaliacao 2 EVIDENCIA (preliminar): suficiente como metodo atribuido ao autor; nunca dizer 'estudo mostra'
+Avaliacao 3 APLICACAO (preliminar): retomar esta semana os orcamentos parados perguntando o que falta para decidir, anotar um dos quatro motivos ao lado e so dar desconto no motivo 'preco'
+Repeticao: vizinha de 14/12 ('o negocio que ninguem perdeu': separar orcamentos sem resposta e ter responsavel). Diferenca relevante: la era QUEM procura; aqui e O QUE perguntar e qual resposta dar. Colunas de opiniao ja cairam na Etapa 2 (28/12, 'maquina de vendas'); risco conhecido.
+
+CANDIDATA 8 -- Ipea: a melhoria que dependia de um funcionario foi embora com ele   [ref. subagente: B5]
+Linha / tipo / area de decisao: 4 / pesquisa / produtividade
+Fato central: avaliacao do Ipea sobre o Brasil Mais Produtivo: 83,4% das empresas dizem manter as praticas que a consultoria deixou, mas so 27,0% por inteiro; 56,4% mantem em parte. Os obstaculos mais citados sao falta de tempo da equipe, resistencia e rotatividade. Numa grafica entrevistada, o processo dependia de uma pessoa e voltou ao padrao antigo quando ela saiu.
+Datas: publicacao 14/12/2026 (Radar 83) e 28/12/2026 (divulgacao pelo MDIC) | fato: questionario aplicado em 2026; atendimentos de nov/2023 a jun/2025 | por que agora: divulgado no periodo; mes de trocar processo e meta do ano
+Afirmacoes essenciais:
+ A1. 83,4% continuam, ainda que em parte | Fonte: Ipea, Radar 83 (Ferreira, Bobadilla e Mation) -- https://repositorio.ipea.gov.br/server/api/core/bitstreams/d7c2db6a-bc75-465c-aef8-bf1955ec3d02/content | Trecho: 'Entre as 1.173 respondentes das modalidades II e III, 83,4% declararam continuar utilizando as práticas introduzidas, ainda que de forma parcial' | Acesso: texto integral | Origem: original
+ A2. Em parte 56,4%; por inteiro 27,0% | Fonte: idem, Grafico 3 | Trecho: '56,4 27,0 Total: 83,4' (legenda: 'Parcial/com parte da equipe Integral/ampla') | Acesso: texto integral (texto extraido do PDF; conferir a figura) | Origem: original
+ A3. Obstaculos | Fonte: idem | Trecho: 'a falta de tempo, a resistência dos funcionários e a rotatividade são os obstáculos apontados pelas empresas na pesquisa' | Acesso: texto integral | Origem: original
+ A4. O caso da grafica | Fonte: idem | Trecho: 'em uma gráfica, o processo estava pouco formalizado e dependia de um funcionário. Com a saída do profissional, a operação voltou ao padrão anterior' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: contraste: numa empresa de cosmeticos a consultora deixou um guia de objetivos que seguia em uso; obstaculos em numero: 31,2% / 26,3% / 14,2%; 64,7% relataram mais produtividade e 45,5% menos custo; 16,8% nao perceberam nada. Noticia do MDIC: https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/brasil-mais-produtivo-amplia-produtividade-e-leva-inovacao-a-mpmes-mostra-estudo-do-ipea
+Pesquisa: quem fez: Ipea, em parceria com o MDIC, que coordena o programa | quem financiou: orgaos publicos; valor nao informado | amostra: questionario online a mais de 70 mil empresas; 1.515 respostas (cerca de 2%), 1.228 de atendidas; mais 14 entrevistas | Brasil | 2026 | medido: pratica e resultado DECLARADOS | desenho descritivo: nao permite causalidade
+Limitacoes: resposta voluntaria; os autores recomendam cautela pela 'possibilidade de autosseleção de empresas mais satisfeitas'. O caso da grafica e um so. Resultados preliminares. Sem dado de faturamento.
+Divergencias: MDIC fala em 49,4% com reducao de custo ('na media dessas modalidades'); o Radar traz 45,5% de 1.228. Bases diferentes: usar o Radar. RESOLVIDA. MDIC atribui 83,4% as 1.228 ouvidas; no original a base e 1.173.
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- pequenas empresas brasileiras, problema comum
+Avaliacao 2 EVIDENCIA (preliminar): suficiente
+Avaliacao 3 APLICACAO (preliminar): escolher o processo que melhorou em 2026 e hoje so uma pessoa sabe fazer; escrever o passo a passo numa pagina e por uma segunda pessoa para executar por uma semana, com a primeira ainda na empresa. Limitam: funcao tecnica e tamanho da equipe.
+Repeticao: Diferenca relevante em relacao a 14/12 -- Brasil Mais Produtivo (+32%/+25%), enviado ao banco: aquilo era o balanco do proprio programa; isto e avaliacao do Ipea, com outra tese (por que a melhoria se perde). Nenhum roteiro com essa aplicacao.
+
+CANDIDATA 9 -- Natura: consultora vende, recebe a encomenda e descobre que o produto esta em falta; o canal perdeu R$ 998 milhoes em nove meses   [ref. subagente: C6]
+Linha / tipo / area de decisao: 7 / noticia empresarial / vendas (canal de vendedores e representantes)
+Fato central: reportagem de 28/12 mostra que a venda direta da Natura no Brasil faturou R$ 998 milhoes a menos de janeiro a setembro de 2026. Consultoras relatam que recebem o pedido da cliente e so entao descobrem a falta. A escassez piorou quando a empresa trocava planejamento e SAP e transferia a producao de uma fabrica fechada, tudo junto.
+Datas: publicacao 28/12/2026 | fato: numeros ate setembro/2026 (balanco de novembro) e reportagem de 28/12 | por que agora: crise segue em aberto sob o CEO que voltou em outubro; janeiro e epoca de trocar sistema e reorganizar equipe comercial
+Afirmacoes essenciais:
+ A1. Perda de R$ 998 milhoes no canal das consultoras em nove meses | Fonte: InvestNews -- https://investnews.com.br/negocios/natura-desafio-reconquistar-consultoras/ | Trecho: 'A perda se concentrou na venda direta tradicional, o canal das consultoras de Natura e Avon, que sozinho faturou R$ 998 milhões a menos.' | Acesso: texto integral | Origem: apuracao propria sobre dados da empresa
+ A2. A falta aparece depois da venda feita | Fonte: mesma URL | Trecho: 'Em alguns casos, elas já receberam a encomenda da cliente quando descobrem, na hora de fazer o pedido, que o item está em falta.' | Acesso: texto integral | Origem: apuracao propria (videos de consultoras em redes)
+ A3. Varias mudancas ao mesmo tempo | Fonte: mesma URL | Trecho: 'A escassez se agravou enquanto a Natura trocava o sistema de planejamento, atualizava o SAP (o sistema de gestão que integra estoque, produção, vendas e logística) e transferia para outras unidades a produção da fábrica de Interlagos' | Acesso: texto integral | Origem: apuracao propria
+ A4. A propria Natura ligou a falta a mudancas de sistema e logistica | Fonte: Seu Dinheiro -- https://www.seudinheiro.com/2026/empresas/natura-ntco3-faz-mea-culpa-e-pede-desculpas-as-consultoras-em-meio-a-crise-mas-recuperacao-nao-deve-chegar-a-tempo-do-2t26/ | Trecho: 'Segundo a Natura, as rupturas decorrem das mudanças em sistemas e processos logísticos que vêm sendo implementadas.' | Acesso: texto integral | Origem: reproducao de live da empresa e relatorio da XP (2o trimestre de 2026)
+Afirmacoes acessorias: 1,477 milhao de consultoras, 2,5% a menos em um ano; receita do canal -9,7%; Boticario encostou em participacao (15,5% x 15,7%); 'Regra de Ouro' que proibe canal oficial de vender abaixo da consultora; professor do Ibmec: mudar tudo de uma vez impede achar a causa.
+Limitacoes: numeros nao sao do periodo; o que e do periodo e a reportagem. A queda tem mais causas (concorrencia dos canais proprios, perda de espaco anterior a falta): nao atribuir os R$ 998 milhoes so a falta de produto. Relatos vem de redes sociais. A Natura diz que trabalha para normalizar.
+Divergencias: '106 mil a menos que em 2024' x '2,5% em um ano': bases de tempo diferentes, coerentes; usar uma so.
+Bloqueios de acesso: release do 3T26 no RI nao procurado diretamente; Etapa 2 pode conferir
+Avaliacao 1 RELEVANCIA: passa -- atinge quem depende de vendedor, representante ou revendedor.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- reportagem integral e segunda fonte para a causa.
+Avaliacao 3 APLICACAO (preliminar): todo dia, antes de o time comecar a vender, mandar a lista dos itens em falta e tirar esses itens do catalogo ate a reposicao; e nao trocar sistema e mudar estoque de lugar no mesmo mes. Limites: exige saldo de estoque confiavel; quem vende sob encomenda precisa de prazo, nao de bloqueio.
+Repeticao: Natura nao aparece nos 30 dias. 01/12 'De quem e a venda da loja' tratou de conflito de canais: por isso evitar esse angulo e ficar na falta de produto. 24/12 P&G (produto na prateleira) mediu presenca no ponto de venda; diferenca: aqui a venda ja foi feita por um vendedor que perde a credibilidade.
+
+CANDIDATA 10 -- Amigas de Curitiba abriram para vender roupa de academia; outras marcas pediram para comprar, e o pedido minimo menor virou a porta de entrada   [ref. subagente: A2]
+Linha / tipo / area de decisao: 2 / noticia empresarial / vendas
+Fato central: Confeccao criada em 2025 para vender ao consumidor passou, em poucos meses, a produzir para outras marcas; aceita primeiro pedido de R$ 5 mil e reposicao de R$ 2 mil, e diz atender cerca de 300 marcas.
+Datas: publicacao 28/12/2026 (G1/PEGN) | fato: 2025-2026 | por que agora: caso publicado no periodo; janeiro e mes de rever politica comercial e tabela de atacado
+Afirmacoes essenciais:
+ A1. Comecou vendendo ao consumidor e mudou porque outras marcas procuraram | Fonte: G1/PEGN -- https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/28/amigas-investem-r-20-mil-em-confeccao-fitness-e-faturam-r-100-mil-por-mes.ghtml | Trecho: 'outras marcas passaram a procurar a confecção para encomendar peças e lançar suas próprias coleções' | Acesso: texto integral | Origem: apuracao propria (entrevista)
+ A2. Pedido inicial minimo R$ 5 mil; reposicao a partir de R$ 2 mil | Fonte: a mesma | Trecho: 'O pedido inicial mínimo é de R$ 5 mil, enquanto as reposições podem ser feitas a partir de R$ 2 mil' | Acesso: texto integral | Origem: apuracao propria
+ A3. As socias dizem que o lote menor atrai quem nao consegue comprar das outras fabricas | Fonte: a mesma | Trecho: 'não é possível na grande maioria das fábricas no Brasil, que pedem uma quantidade exagerada de peças' | Acesso: texto integral | Origem: apuracao propria (fala da socia)
+Afirmacoes acessorias: investimento de R$ 20 mil; faturou R$ 400 mil em 2025 e cerca de R$ 100 mil por mes em 2026; clientes no Paraguai, Uruguai e EUA; comecou terceirizando a costura.
+Limitacoes: uma so fonte; numeros declarados; nao informa margem, custo de trocar a producao para lote pequeno nem quantos clientes repetem a compra. O lote pequeno costuma encarecer a producao: isso e ressalva nossa, nao achado.
+Divergencias: ABERTA -- R$ 100 mil por mes para '300 marcas' da media de R$ 333 por marca por mes, bem abaixo da reposicao minima; 300 parece total acumulado, nao clientes ativos. Dizer 'ja atendeu cerca de 300 marcas, segundo as socias' ou nao usar. O bullet-resumo diz '300 marcas no exterior'; o corpo diz 'no Brasil e no exterior' (vale o corpo).
+Bloqueios de acesso: nenhum; WebSearch nao achou segunda fonte
+Avaliacao 1 RELEVANCIA: passa -- microempresa brasileira, decisao comercial simples
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o caso declarado; fonte unica
+Avaliacao 3 APLICACAO (preliminar): quem vende no atacado ou por encomenda pode rever o pedido minimo: ligar para quem pediu orcamento e desistiu e perguntar qual quantidade caberia; testar um primeiro pedido menor, com reposicao tambem definida, e calcular o custo de preparar um lote pequeno antes de abrir a todos
+Repeticao: proxima de 14/12 (Condor: mesmo produto a outro cliente) e 28/12 (BerryBites: fabricar para outras marcas). Diferenca relevante: a decisao aqui e o TAMANHO DO PRIMEIRO PEDIDO, nao mudar de publico nem usar capacidade parada. O roteiro precisa ficar no pedido minimo.
+
+CANDIDATA 11 -- Um cliente avisou com 30 dias que ia embora; levava mais de um terco da receita, e 509 pessoas foram demitidas   [ref. subagente: C7]
+Linha / tipo / area de decisao: 7 / noticia empresarial / clientes (dependencia e contrato)
+Fato central: a InfoCision, empresa americana de call center, demitiu 509 pessoas em duas rodadas (14 e 28/12) depois que um cliente que respondia por mais de um terco da receita encerrou o contrato, com aviso em 30/11 e 30 dias de prazo.
+Datas: publicacao 30/12/2026 | fato 28/12/2026 (segunda rodada); aviso do cliente 30/11; notificacao datada de 21/12 | por que agora: renovacao de contratos em janeiro
+Afirmacoes essenciais:
+ A1. Cliente de mais de um terco da receita deu so 30 dias | Fonte: WKYC via MSN -- https://www.msn.com/en-us/news/other/akron-based-infocision-lays-off-over-500-employees-after-losing-major-customer/ar-AA2kC1AJ | Trecho: 'The customer accounted for more than one-third of InfoCision's revenue and provided just 30 days' notice, according to the filing.' | Acesso: texto integral (API de conteudo do MSN) | Origem: apuracao propria sobre notificacao oficial (WARN)
+ A2. 509 demitidos em duas rodadas | Fonte: Cleveland.com via MSN -- https://www.msn.com/en-us/news/other/infocision-cuts-more-than-500-jobs-citing-lost-customer/ar-AA2kAioZ | Trecho: 'There were two rounds of layoffs, the first occurring on Dec. 14 and the second on Monday. Overall, 509 workers were let go' | Acesso: texto integral (API do MSN) | Origem: apuracao propria sobre a mesma notificacao
+ A3. O aviso chegou em 30/11 | Fonte: Cleveland.com via MSN (mesma URL) | Trecho: 'the company was notified on Nov. 30 that the significant customer was ending its relationship with InfoCision' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: 454 dos 509 eram atendentes; escritorio de advocacia investiga se o aviso de 60 dias da lei americana foi cumprido.
+Limitacoes: nome do cliente e motivo da saida nao divulgados; empresa desconhecida no Brasil (apresentar como 'uma empresa de call center dos Estados Unidos'); numeros so da propria empresa.
+Divergencias: nenhuma
+Bloqueios de acesso: wkyc.com -- 403; beaconjournal.com -- 403; notificacao original (Ohio) nao lida
+Avaliacao 1 RELEVANCIA: passa -- fornecedor de servico com cliente dominante e situacao comum de PME; historia cabe em 60 segundos.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- dois veiculos leram a mesma notificacao (uma origem).
+Avaliacao 3 APLICACAO (preliminar): abrir o contrato do maior cliente e ver com quantos dias ele pode sair; comparar com os dias necessarios para reduzir custo (aviso previo, aluguel, maquina) e pedir aviso mais longo na renovacao. Limites: cliente grande pode negar; ai o que se negocia e aviso escalonado ou multa por saida.
+Repeticao: 19/11 'O time que tinha um cliente so' (fora dos 30 dias) e 24/12 CANDIDATA H&M (dois tercos dos pedidos; nao gravada) tratam de concentracao. Diferenca relevante: o ponto aqui e o PRAZO DE AVISO do contrato, com data e efeito medidos. Se H&M entrar, escolher uma.
+
+CANDIDATA 12 -- Aldi baixou preco, vendeu 9 milhoes de itens a mais no Natal e faturou o mesmo   [ref. subagente: C3]
+Linha / tipo / area de decisao: 6 / noticia empresarial / vendas (preco)
+Fato central: o Aldi do Reino Unido teve recorde de 65 milhoes de compras nas quatro semanas ate 24/12 e vendeu 9 milhoes de itens a mais que no ano anterior, com precos 1,1% menores. As vendas ficaram iguais: 1,65 bilhao de libras.
+Datas: publicacao 29 e 30/12/2026 | fato 30/12/2026 (resultado divulgado) | por que agora: quem fecha as contas do Natal e pensa em liquidacao de janeiro enfrenta a mesma conta
+Afirmacoes essenciais:
+ A1. Recorde de compras e faturamento igual por causa de corte de preco | Fonte: Reuters via MSN -- https://www.msn.com/en-gb/money/general/aldi-s-british-arm-reports-record-christmas-transactions-price-cuts-keep-sales-flat/ar-AA2kBAt8 | Trecho: 'a record 65 million customer transactions in the four weeks to Christmas Eve, adding that the value of its sales was in line with last year due to price cuts' | Acesso: texto integral (lido pela API de conteudo do MSN) | Origem: apuracao da Reuters sobre comunicado da empresa
+ A2. 9 milhoes de itens a mais | Fonte: Reuters via MSN (mesma URL) | Trecho: 'customers bought 9 million more items than they did a year earlier' | Acesso: texto integral | Origem: comunicado da empresa
+ A3. Vendas de 1,65 bi de libras, iguais, com precos 1,1% menores | Fonte: Retail Times -- https://retailtimes.co.uk/aldi-records-65-million-customer-transactions-in-the-four-weeks-to-christmas-eve/ | Trecho: 'its prices over the four-week period were 1.1% lower than the same time last year' e 'Sales of £1.65 billion were in line with last year despite shoppers buying millions of additional items' | Acesso: texto integral | Origem: reproducao do comunicado da empresa
+Afirmacoes acessorias: 350 milhoes de libras investidos em baixar precos em 2026; promessa de menor preco em 2027; volume +2,5% na ultima semana.
+Limitacoes: a empresa NAO divulgou margem nem lucro: nao se pode dizer que perdeu dinheiro. Para o Aldi e escolha estrategica (preco menor num pais com inflacao de alimentos de 3,2%) para atrair e segurar cliente. Aldi nao tem loja no Brasil: explicar em meia frase.
+Divergencias: nenhuma; coerencia conferida: faturamento igual com preco 1,1% menor implica cerca de 1,1% mais volume (conta nossa).
+Bloqueios de acesso: nenhum relevante
+Avaliacao 1 RELEVANCIA: passa -- mostra em numero redondo que loja cheia e faturamento maior sao coisas diferentes.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- Reuters e reproducao do comunicado com os mesmos numeros (uma origem de dados, a empresa).
+Avaliacao 3 APLICACAO (preliminar): antes de baixar preco em janeiro, calcular quantas unidades a mais precisa vender so para empatar no lucro. Exemplo nosso: produto de R$ 100 com sobra de R$ 30; com 5% de desconto a sobra vira R$ 25 e e preciso vender 20% a mais para ficar igual. Limites: giro de estoque encalhado segue outra conta; PME nao tem fornecedor bancando preco como rede grande.
+Repeticao: 21/12 Nike (comprar menos para vender a preco cheio) e 26/11 'Mais gente, mesmo bolso' (Black Friday EUA) sao proximas. Diferenca relevante em relacao a 26/11 (fora dos 30 dias): aqui e resultado realizado e a decisao e o ponto de empate do desconto.
+
+CANDIDATA 13 -- O juro medio da empresa e 25% ao ano, mas vai de 15% a 58% conforme a linha usada   [ref. subagente: B4]
+Linha / tipo / area de decisao: 3 / indice / caixa
+Fato central: em novembro, a taxa media do credito livre para empresas subiu a 25,0% ao ano (BC, 28/12). Por tras da media: antecipacao de cartao 15,0%, desconto de duplicatas 18,2%, capital de giro ate um ano 25,1% e conta garantida 58,1%.
+Datas: publicacao 28/12/2026 | fato novembro/2026 | por que agora: dado mais recente, as vesperas do trimestre em que se paga imposto, ferias e estoque; proxima divulgacao no fim de janeiro
+Afirmacoes essenciais:
+ A1. Media do credito livre a empresas: 25,0% a.a., +0,3 p.p. no mes | Fonte: Banco Central, Nota para a Imprensa 28/12/2026 -- https://www.bcb.gov.br/content/estatisticas/hist_estatisticasmonetariascredito/202612_Texto_de_estatisticas_monetarias_e_de_credito.pdf | Trecho: 'No crédito livre às empresas, a taxa média avançou 0,3 p.p. no mês e 0,5 p.p. em doze meses, atingindo 25,0% a.a.' | Acesso: texto integral | Origem: original
+ A2. Antecipacao de faturas de cartao: 15,00% (15,24% em out.; 17,09% em nov/2025) | Fonte: BC, SGS 20721 -- https://api.bcb.gov.br/dados/serie/bcdata.sgs.20721/dados/ultimos/13?formato=json | Trecho: '"01/11/2026","valor":"15.00"' | Acesso: texto integral | Origem: original
+ A3. Desconto de duplicatas e recebiveis: 18,17% (18,28% em out.) | Fonte: BC, SGS 20719 -- https://api.bcb.gov.br/dados/serie/bcdata.sgs.20719/dados/ultimos/13?formato=json | Trecho: '"01/11/2026","valor":"18.17"' | Acesso: texto integral | Origem: original
+ A4. Conta garantida: 58,12% (56,14% em out.) | Fonte: BC, SGS 20726 -- https://api.bcb.gov.br/dados/serie/bcdata.sgs.20726/dados/ultimos/13?formato=json | Trecho: '"01/11/2026","valor":"58.12"' | Acesso: texto integral | Origem: original
+ A5. Capital de giro ate 365 dias: 25,12% | Fonte: BC, SGS 20722 -- https://api.bcb.gov.br/dados/serie/bcdata.sgs.20722/dados/ultimos/13?formato=json | Trecho: '"01/11/2026","valor":"25.12"' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: cheque especial da empresa 357,36% (SGS 20727); capital de giro rotativo 41,33% (20724); capital de giro acima de um ano 23,26% (20723); inadimplencia do credito livre a empresas estavel em 4,2%; familias no recorde de 8,4%.
+Limitacoes: media de todos os portes; a pequena costuma pagar mais. As linhas nao sao equivalentes: antecipar cartao ou duplicata exige venda ja feita e tira dinheiro do mes seguinte. Conta NOSSA para R$ 50 mil por um mes, so juros: cartao ~R$ 586; duplicata ~R$ 701; giro ~R$ 943; conta garantida ~R$ 1.946; nao inclui tarifa nem IOF.
+Divergencias: em 30/11 usamos 25,1% para outubro; a nota de 28/12 traz 24,7% para o mesmo mes. O BC revisa a serie a cada nota; tratada como revisao, sem nota explicativa localizada: ABERTA e sem efeito na tese (nao comparar com o roteiro de 30/11).
+Bloqueios de acesso: API de notas do BC -- 'Requisicao invalida' (PDF abriu direto)
+Avaliacao 1 RELEVANCIA: passa -- a escolha da linha pesa mais que a alta do mes
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- tudo em dado original
+Avaliacao 3 APLICACAO (preliminar): abrir o extrato e ver quantos dias por mes a empresa usa conta garantida ou cheque especial tendo cartao ou boleto a receber; pedir as duas taxas ao banco e trocar se o custo total for menor. Limitam: recebiveis ja dados em garantia, tarifas, porte.
+Repeticao: Diferenca relevante em relacao a 30/11 -- O banco cobra mais e empresta menos: la a tese era a alta da media; aqui e a diferenca entre as linhas, com outra decisao (trocar de linha). Vizinha do roteiro de 28/12 (pizzaria, desconto diario): alternar.
+
+CANDIDATA 14 -- O desconto do imposto na hora do pagamento comeca opcional, so entre empresas, e com expectativa para o segundo semestre   [ref. subagente: B3]
+Linha / tipo / area de decisao: 5 / prazo (cronograma oficial) / caixa
+Fato central: Receita e Comite Gestor do IBS informaram em 30/12 que o split payment (separar CBS e IBS na hora em que o pagamento e liquidado) sera implantado aos poucos a partir de 2027, com conclusao prevista para 2028; na primeira etapa e opcional e restrito a vendas entre empresas. A cobranca dos tributos em 01/03/2027 nao muda.
+Datas: publicacao 30/12/2026, 16h08 | fato 30/12/2026 | por que agora: e a primeira definicao de como comeca, na semana em que se fecha o fluxo de caixa de 2027 | ato: comunicado conjunto (lido inteiro); base: LC 214/2025, arts. 27 e 31 a 35; cobranca de CBS/IBS: 01/03/2027; prazo de declaracao: nao se aplica
+Afirmacoes essenciais:
+ A1. Opcional e so entre empresas | Fonte: Comunicado Conjunto RFB/CGIBS -- https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs | Trecho: 'Sua utilização será opcional e restrita às operações entre empresas (B2B), sem aplicação às vendas de bens e serviços para consumidores finais pessoas físicas' | Acesso: texto integral | Origem: original
+ A2. Bancos devem estar prontos no 2o semestre de 2027 | Fonte: idem | Trecho: 'A expectativa é que, no segundo semestre de 2027, as principais instituições financeiras estejam aptas a oferecer a funcionalidade' | Acesso: texto integral | Origem: original
+ A3. A cobranca de marco nao muda | Fonte: idem | Trecho: 'A implementação gradual do split payment não altera o início da cobrança da CBS e do IBS, previsto para 1º de março de 2027' | Acesso: texto integral | Origem: original
+ A4. Quem compra pode ter credito mesmo sem split | Fonte: idem | Trecho: 'o aproveitamento dos créditos tributários não depende exclusivamente do split payment' | Acesso: texto integral | Origem: original
+Afirmacoes acessorias: testes entre bancos e plataforma desde 15/10/2026; sem taxa de uso cobrada pelo governo.
+Limitacoes: 'expectativa' nao e data fixada; o comunicado nao diz quem escolhe (vendedor ou comprador) nem quando deixa de ser opcional: ato que regulamente a opcao precisa ser lido quando sair. Vale enquanto valer o acordo homologado no STF. Que o imposto fique alguns dias no caixa ate o vencimento e deducao nossa, nao frase da fonte.
+Divergencias: titulos como 'pagamento de PJ pode cair na conta ja com imposto descontado em 2027' (Exame, 28/12, so titulo) sao anteriores ao comunicado. RESOLVIDA: usar o comunicado.
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- mexe com capital de giro de quem vende para empresa
+Avaliacao 2 EVIDENCIA (preliminar): suficiente
+Avaliacao 3 APLICACAO (preliminar): no fluxo de caixa de 2027, nao dar como certo que o imposto sai sozinho no recebimento: a partir de marco, separar o valor de CBS/IBS que entrou junto com a venda, porque ainda sera preciso pagar a parte. Limitam: regime (Simples puro nao entra na mesma conta) e venda ao consumidor.
+Repeticao: grep 'split' no historico de 30 dias sem ocorrencia em pauta aprovada; banco 03/12 (FDC, opiniao: split reduz capital de giro) aguardava exatamente 'data definida do split payment'. Diferenca relevante em relacao a 24/12 -- nota com CBS em janeiro: la era como preencher a nota; aqui e em que momento o dinheiro sai do caixa.
+
+CANDIDATA 15 -- Juan Valdez no Brasil: pacotinho de 50 gramas no TikTok para quem quer provar; site proprio para quem ja compra   [ref. subagente: A3]
+Linha / tipo / area de decisao: 2 / noticia empresarial / clientes (secundaria: vendas)
+Fato central: A rede colombiana de cafe abriu e-commerce proprio no Brasil semanas depois de entrar no TikTok Shop, e deu uma funcao a cada canal: embalagem pequena para experimentar no TikTok, linha completa para reabastecer no site.
+Datas: publicacao 28/12/2026 as 17h19 (URL de 29/12) | fato: TikTok Shop no fim de novembro; site em dezembro/2026 | por que agora: lancamento no periodo; loja de 300 m2 em Sao Paulo prevista para o 1o trimestre de 2027
+Afirmacoes essenciais:
+ A1. No TikTok Shop a venda se concentra em 50 g, para experimentar | Fonte: Mercado&Consumo -- https://mercadoeconsumo.com.br/29/12/2026/foodservice/juan-valdez-estreia-e-commerce-no-brasil-apos-entrada-no-tiktok-shop/ | Trecho: 'com vendas concentradas em embalagens de 50 gramas, voltadas à experimentação' | Acesso: texto integral | Origem: apuracao propria/entrevista com o CEO no Brasil (tom proximo de release)
+ A2. O site proprio serve a quem ja incorporou o cafe a rotina | Fonte: a mesma | Trecho: 'o e-commerce próprio oferece conveniência para o cliente abastecer sua rotina com nosso portfólio' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: a loja de Ribeirao Preto foi usada como laboratorio e mostrou surpresa: a torra media lidera as vendas no pais acostumado a torra mais escura; meta de 300 cafeterias em cinco anos; franquia de R$ 800 mil (NAO usar: promocional).
+Limitacoes: nao ha numero de vendas de nenhum canal nem de quantos passam do pacotinho para o site; e estrategia declarada, nao resultado. O frete de um item de 50 g pode pesar: ressalva nossa.
+Divergencias: nenhuma
+Bloqueios de acesso: nenhum; WebSearch nao trouxe segunda fonte
+Avaliacao 1 RELEVANCIA: passa -- desenho simples de entrada e recompra
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para descrever a estrategia; insuficiente para dizer que funcionou
+Avaliacao 3 APLICACAO (preliminar): quem vende produto de recompra (cafe, cosmetico, racao, tempero, limpeza) pode criar um tamanho de prova so para o canal onde o cliente ainda nao conhece a marca, calcular frete e comissao desse item e colocar no pacote um motivo para a segunda compra no canal proprio, medindo quantos voltam
+Repeticao: sem Juan Valdez no historico. Marilan, Embalixo e Lupo no TikTok foram descartadas por falta de custo/resultado; a tese aqui e o papel de cada canal pelo TAMANHO do produto, nao volume de live. Olive Garden 21/12 (preco igual no app) e outra decisao.
+
+CANDIDATA 16 -- Ballroom (casas de festas, RJ): quanto precisa custar a terca-feira para o cliente largar o sabado?   [ref. subagente: A4]
+Linha / tipo / area de decisao: 2 / noticia empresarial / vendas
+Fato central: A rede de casas de festas, com 23 unidades entre operacao e implantacao, conta que cresceu tambem criando condicao comercial para atrair festas de segunda a quinta, em vez de disputar so o fim de semana.
+Datas: publicacao 30/12/2026 | fato: entrada em Sao Paulo anunciada, com unidade em 2027; a pratica dos dias fracos e dos primeiros anos do negocio (salao aberto em 2011), sem data exata | por que agora: chegada a Sao Paulo; janeiro e mes fraco para muitos servicos com agenda
+Afirmacoes essenciais:
+ A1. Transformou dias de menor demanda em receita | Fonte: Exame -- https://exame.com/negocios/rede-carioca-que-ja-fez-festas-para-globo-ludmilla-e-belo-chega-a-sao-paulo-e-mira-120-unidades/ | Trecho: 'os empresários passaram a oferecer condições comerciais para atrair clientes de segunda a quinta-feira' | Acesso: texto integral (curl) | Origem: apuracao propria (entrevista)
+ A2. A regra de preco | Fonte: a mesma | Trecho: 'A lógica era encontrar um preço que fizesse o consumidor abrir mão de realizar uma festa no sábado para comemorar em um dia de semana' | Acesso: texto integral | Origem: idem (fala de socio)
+Afirmacoes acessorias: 2.776 eventos em 2026; de 13 para 23 unidades em um ano e meio (77%, confere); 7 dos 18 socios vieram do programa que transforma funcionario em socio (39%, confere): angulo alternativo de PESSOAS; vende datas antes de a obra acabar ('a gente vende a festa na planta').
+Limitacoes: nao ha quanto custava o dia de semana, quanto vendeu nem margem; pratica antiga recontada agora (dizer 'conta que', nao 'acaba de'). Metas de 120 unidades e valor de R$ 2 bi: nao usar.
+Divergencias: meta '120 unidades nos proximos oito anos' contra 'ate 2033' e ate 2034 em outro portal: aberta, irrelevante se a meta ficar fora
+Bloqueios de acesso: WebFetch nao tentado; curl com --compressed abriu
+Avaliacao 1 RELEVANCIA: passa -- vale para salao, clinica, restaurante, quadra, hospedagem
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para a pratica declarada; sem resultado
+Avaliacao 3 APLICACAO (preliminar): listar o dia mais vazio da semana e montar oferta SO para ele (preco ou algo a mais), conferindo o custo de abrir e avisando que nao vale no dia cheio; acompanhar se veio cliente novo ou se apenas o cliente do sabado mudou de dia
+Repeticao: sem Ballroom no historico. Vizinha de 28/12 (Standing Sushi, tempo de uso do lugar) e 24/12 (Nova Era, horas a deixar de vender; OrthoDontic, reservar agenda). Diferenca: aqui e preco por dia para deslocar a demanda.
+
+CANDIDATA 17 -- Vivo: um funcionario de cada uma de 100 diretorias, 90 dias, e o que medir decidido antes de comecar   [ref. subagente: A5]
+Linha / tipo / area de decisao: 1 / noticia empresarial / produtividade (secundaria: tecnologia, pessoas)
+Fato central: A Vivo tirou da area de tecnologia a tarefa de achar onde usar IA: treina um profissional de cada diretoria, que conhece o processo, e exige o indicador antes do teste. O ganho precisa cobrir, no minimo, o salario anual dos 100.
+Datas: publicacao 28/12/2026 | fato: programa criado em agosto/2026; primeiros resultados em dezembro | por que agora: resultados iniciais divulgados no periodo; janeiro e inicio de projeto
+Afirmacoes essenciais:
+ A1. 100 profissionais de 100 diretorias, escolhidos por dominar o processo e influenciar colegas | Fonte: NeoFeed -- https://neofeed.com.br/inovacao/a-vivo-quer-ir-alem-do-hype-da-ia-e-escalou-100-funcionarios-para-mostrar-o-retorno/ | Trecho: 'levou em conta questões como o domínio dos processos e demandas de suas áreas, e a capacidade de influenciar seus pares' | Acesso: texto integral | Origem: apuracao propria (entrevista com executivos)
+ A2. A medida vem antes do teste | Fonte: a mesma | Trecho: 'Muitas vezes, a gente desenhava, testava e depois via se tinha dado certo e o que queríamos medir. Agora, não' | Acesso: texto integral | Origem: idem (vice-presidente de pessoas)
+ A3. Da primeira turma (37 pessoas), 129 oportunidades e so 38 viaveis para experimentar | Fonte: a mesma | Trecho: 'foram mapeadas 129 oportunidades de aplicação de IA. Desse total, 85 estão ativas e 38 foram consideradas viáveis para experimentação' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: tratamento de chamados do aplicativo de 72 para 12 horas; 30% menos tempo para gerar propostas de renegociacao; preco nos sistemas de cerca de 6 horas para 10 minutos (ferramenta AINDA em desenvolvimento). Paraiba Business (29/12, https://paraibabusiness.com.br/vivo-quer-que-projetos-de-ia-paguem-os-salarios-de-100-funcionarios/) reproduz o NeoFeed: nao e segunda origem.
+Limitacoes: numeros da propria empresa, sem investimento informado; cobrir os salarios e EXPECTATIVA, nao resultado; escala muito distante da PME; ganho de tempo nao quer dizer economia de dinheiro.
+Divergencias: nenhuma
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- metodo claro de escolher e podar projetos
+Avaliacao 2 EVIDENCIA (preliminar): suficiente (origem unica)
+Avaliacao 3 APLICACAO (preliminar): escolher UMA pessoa que faz a tarefa (nao a que mais entende de tecnologia), anotar por duas semanas quanto tempo leva e quantos erros saem, e so depois testar com data para acabar. Limite: dar tempo na agenda dessa pessoa.
+Repeticao: IA saturada no historico; Algar 14/12 mede agente por processo, e em novembro houve 'quanto custa cada resultado'. Diferenca relevante: QUEM conduz (alguem da area) e medida ANTES. Se a Etapa 2 achar que cai em 'IA generica', e a primeira a sair.
+
+CANDIDATA 18 -- Meta e a demissao "escolhida por IA": juiz nega a volta de 25 pessoas, mas diz que a historia e menos simples do que a empresa contou   [ref. subagente: C4]
+Linha / tipo / area de decisao: 6 / noticia empresarial / pessoas
+Fato central: em 30/12 um juiz federal da California negou liminar para reintegrar 25 ex-funcionarios que dizem que ferramentas de IA pesaram contra quem tirou licenca no corte de maio. Ele viu poucas chances na acao; tambem escreveu que o quadro e mais matizado do que a Meta havia sugerido no inicio.
+Datas: publicacao 30/12/2026 | fato 30/12/2026 | por que agora: decisao recente, e janeiro e epoca de avaliar equipe
+Afirmacoes essenciais:
+ A1. Liminar negada, com autores longe de provar o caso | Fonte: Volokh Conspiracy/Reason, com transcricao da decisao Doe 1 v. Meta -- https://reason.com/volokh/2026/12/30/no-preliminary-injunction-in-case-alleging-that-meta-used-ai-to-dismiss-employees-in-discriminatory-ways/ | Trecho: 'plaintiffs are a long way from establishing a likelihood of success on the merits' | Acesso: documento parcial (trechos longos da decisao, nao o PDF) | Origem: original (texto do juiz transcrito)
+ A2. O juiz disse que o quadro e mais matizado que a versao inicial da empresa | Fonte: mesma URL | Trecho: 'The record presents a more nuanced picture than Meta's original representations suggested.' | Acesso: documento parcial | Origem: original (transcrita)
+ A3. As provas levantam duvida so sobre IA na avaliacao de desempenho, nao na escolha dos demitidos | Fonte: mesma URL | Trecho: 'At most, plaintiffs' new evidence raises questions regarding the potential use of AI in the performance-review process; it does not demonstrate that employees were selected for the RIF because they took or requested protected leave.' | Acesso: documento parcial | Origem: original (transcrita)
+ A4. Os autores alegam que a pontuacao caia durante ferias e licencas | Fonte: Investing.com/Yahoo -- https://www.yahoo.com/news/us/articles/us-judge-rejects-bid-reinstate-191723961.html | Trecho: 'Meta did not pause these systems during vacations or legally protected leave periods, causing their AI adoption scores to fall' | Acesso: texto integral | Origem: reproducao de documentos do processo
+Afirmacoes acessorias: quase 8 mil avisados em maio (cerca de 10% do quadro); processo segue por arbitragem.
+Limitacoes: A4 e ALEGACAO; o juiz concluiu que o registro apoia que a Meta nao considerou a licenca. A empresa nega uso de IA e diz que pessoas decidiram. Nao dizer que a IA demitiu nem que a Meta discriminou. Lei americana; no Brasil o efeito juridico e outro.
+Divergencias: imprensa de julho fala em 26 autores; a decisao de dezembro fala em 25: resolvida (usar 25).
+Bloqueios de acesso: reuters.com -- 401
+Avaliacao 1 RELEVANCIA: passa -- PME ja usa numero de sistema (vendas no CRM, tempo no app, mensagens respondidas) para comparar pessoas.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o fato juridico; a mecanica da nota so existe como alegacao.
+Avaliacao 3 APLICACAO (preliminar): se um numero de sistema entra na avaliacao, tirar da conta os dias de ferias, atestado e licenca antes de comparar pessoas, e anotar quem decidiu e por qual motivo. Limites: nao substitui advogado; roteiro precisa deixar claro que a empresa ganhou esta etapa.
+Repeticao: historico tem cortes por IA (01/12 'A vaga que nao volta'; 28/12 Meta/Projeto OT descartada). Diferenca relevante: a decisao aqui e como avaliar pessoas com dado de sistema, nao reduzir vagas. Vale para equilibrar a area pessoas.
+
+======================================================================
+DESCARTADAS (71)
+======================================================================
+Higra (bombas, RS) testa quatro dias de 10 horas com 100 pessoas, por tres meses e com acordo do sindicato | C-Level Folha 30/12 | cortada na selecao: jornada/escala e subtema saturado (10/12, 24/12) e marcado como a evitar em 28/12; um mes de teste, sem resultado (registro completo abaixo)
+No celular o cliente decide tao bem quanto no computador, mas confia menos na propria escolha e deixa para depois | Journal of Marketing 06/09; Futurity 30/12 | cortada na selecao: artigo de 06/09/2026 passa dos 90 dias; so o resumo foi aberto. Vai para o banco (registro completo abaixo)
+Lojista do Subway: "leve 2, pague 1" da rede derrubou a margem em 8%; pelo menos 60 franqueados quebraram nos EUA em 2026 | Bloomberg via LA Times 29/12 | cortada na selecao: risco medio de repeticao com 21/12 (Olive Garden) e 01/12 (cupom); promocao e so uma de varias causas; nao caberia junto com a do Aldi (registro completo abaixo)
+Assai e fiador de R$ 2,4 bi em imposto antigo do Pao de Acucar, seis anos depois de as empresas se separarem | Mercado&Consumo e InvestNews 30/12 | cortada na selecao: escala muito distante, frase juridica delicada, e caixa ja tem 3 candidatas (registro completo abaixo)
+Brasal: IA avisa o consultor sobre cliente sem pedido no mes, quase R$ 2 mi | Valor 26/12 e Paraiba Business 28/12 | reprovada na Etapa 2 de 28/12 (mesma decisao de 07/12 e 24/12); abri agora o texto do Paraiba Business (so R$ 331 mil apos alerta; sem grupo de comparacao), mas o motivo da reprovacao continua
+Alexandria Tecnologia: indicacao de contador/sindico ativa ~20 vezes mais que anuncio; comissao so enquanto o cliente paga em dia | Exame 28/12 | dado so do CEO, sem base; rede de 51 mil vendedores autonomos sem renda informada (risco de imagem); indicacao ja usada em 09/11 e reprovada em 28/12. Reserva: a comissao atrelada a permanencia e a parte boa
+MetaReal (Japao): so tres tipos de tarefa humana; fazer a mao exige autorizacao | Exame 29/12, dev.ua 24/12 | origem unica (Business Insider, nao aberto; nota da empresa nao localizada no site); sem resultado medido; IA saturada
+Centauro: regra de estoque de 230 lojas de 4 horas para 5 minutos | Exame 29/12 | dados de novembro, autodeclarados, sem investimento; mesma empresa e tema de 04/12
+Riachuelo: RH cria prototipo de IA em 12 dias | Exame 28/12 | dados de outubro/2026; a propria Exame diz que as 3.600 horas eram projecao; IA saturada
+Lojas MM: 40% das vendas pelo WhatsApp | All Connected 30/12 | dado de outubro (Bem Parana, 21/10) requentado; sem 'como' medido; WhatsApp em venda ja usado 14/12
+Will Flores (Curitiba): segunda marca de almoco na cozinha ociosa, depois licenciada | G1 30/12 | mesma decisao de 14/12 (Elgin, horas paradas); divergencia 700 x 1.000 pedidos/dia
+Chubb: saiu do seguro de carro de luxo e vende via Nubank e Mercado Livre | NeoFeed 29/12 | mudanca de 2016; distante de PME; materia corrigida
+Heineken assume a Better Drinks (R$ 400 mi) apos 2,5 anos como socia minoritaria | Bloomberg Linea 30/12 | boa ideia de 'namorar antes de comprar', mas estrategia/M&A sobrerrepresentada e tese proxima de 25/11 (voltar como socio)
+Tauste: maior loja e nao ao atacarejo | Exame 28/12 | republicacao de 18/11/2026 (dito na pagina)
+Baly: R$ 1,8 bi e sabor maca verde achado no ponto de venda | Exame 29/12 | republicacao: texto fala de 2026 no futuro
+Lockton e Ad'oro | Exame 27/12 | ja descartadas em 28/12
+Brasco Parfums: 70% do lote em 48 h | Exame 28/12 | lancamento com data incerta e projecoes; sem decisao clara
+Compostagem de Parelheiros: visitas e escolas pagaram as contas em 3,5 anos sem licenca | G1 30/12 | sem numero da receita de turismo; reserva: 'o que voce vende enquanto a licenca nao sai?'
+Pousada em Maceio, R$ 1,5 mi | G1 31/12 | licao generica (separar contas)
+FDC: Sua empresa esta preparada para o proprio crescimento? | Seja Relevante 29/12 | ensaio sem caso; aplicacao generica
+FDC: marca de influenciador na China | Seja Relevante 30/12 | empresa anonima; distante
+Kellogg: Thinking Beyond the Bonus | 18/12 | coletanea de estudos antigos, um deles modelo teorico
+The Conversation: devolucao gratis adia a decisao | 16/12 | ensaio com dados de 2024; devolucao ja usada 10/12 e 21/12
+Sauter (tecnico da periferia, R$ 120 mi) | PEGN 28/12 | perfil; sem decisao especifica
+Analise de 300 negocios (Seja AP) | Propmark 29/12 | consultoria sem metodo; aplicacao generica
+Ferragem Moschen e Bransales Pneus | GZH dez/2026 | expansao sem 'como'
+Caged de novembro: -12.751 vagas; 1,25 mi no ano | InfoMoney 30/12 (texto integral; PDF oficial nao localizado) | tese 'freio nas admissoes, salario de entrada menor' e a de 11/11 e 24/11; aplicacao igual
+Desemprego de 5,0% no trimestre ate novembro, menor da serie | varios 29/12 (titulos) | repete 02/11, 11/11 e 24/11
+IGP-M de dezembro 0,43%, 6,73% em 2026 | API do BC, serie 189 (conferido por calculo) e FGV | repete 10/12 (aluguel); atualiza o numero, ver NOTAS
+Focus de 28/12: IPCA 2026 5,21%, 2027 5,38%, Selic 2027 12,75% | Agencia Brasil, UOL, Safra (titulos) | tema ja usado; sem decisao nova
+Confianca do comercio 74,1 pontos, menor desde 2020 | Valor, ADVFN 29/12 (titulos) | confianca ja usada em 19, 24, 25/11; limite de 2 macro
+Confianca de servicos +3,1, para 87,4 | UOL, Valor 29/12 (titulos) | idem
+Confianca da industria -0,3, para 91,1 | Valor 28/12 (titulos) | idem 19/11
+Inadimplencia das familias recorde de 8,4% e endividamento de 50,1% | BC 28/12 (texto integral) | repete 23/11 e 30/11; ficou so como acessoria da candidata 13
+Erro no destaque da CBS sem punicao ate 28/02 (Ato Conjunto 28) | DOU 29/12 (texto integral) | complemento do roteiro de 24/12, nao pauta propria; terceira pauta da reforma; ver NOTAS
+Volta ao MEI de 4 a 29/01/2027 | Brasil 61, 28/12 (titulos) | ja em 30/11; publico MEI
+Perdao de dividas do MEI | PGFN, 22/12 atualizada 28/12 (texto integral) | descartado em 21 e 28/12; publico MEI
+Editais PGFN 6/2026 e 12/2026 (FGTS) ate 29/01/2027 | PGFN (texto integral) | ja usados em 16, 25 e 26/11; sem fato novo
+Guias da PGFN venceram em 30/12, sem emissao em 31/12 | PGFN 28/12 (texto integral) | vencido antes da gravacao
+e-BEF ate 31/12/2026 | Omie, Fenacon (trecho de busca) | usado em 13/11, descartado em 24/12; vence hoje
+Treino de vendas com IA (Cornell) | Cornell Chronicle 22/12 (texto integral) | ja e a candidata 6 de 24/12 (reserva aprovada)
+Lei 15.618 (padrao de seguranca de veiculos de motorista profissional) | DOU 30/12 (texto integral) | remete a especificacao do fabricante; sem acao
+Lei 15.617 e Res. CMN 5.366 (credito para inovacao, FAT/BNDES) | DOU 29 e 31/12 (lei em texto integral; resolucao so ementa) | define limite do BNDES, sem linha nem prazo para a empresa
+Atos Conjuntos 31, 32 e 33 (combustiveis, importador OEA, remessas) | DOU 30/12 (texto integral ou parcial) | publico setorial
+IN RFB 2.357 (normas previdenciarias) | DOU 29/12 (texto integral) | bolsa-atleta, cartorio e produtor rural; sem efeito geral
+Agenda Tributaria de janeiro (ADE Corat 185) | DOU 28/12 (documento parcial: anexo nao aberto) | calendario generico
+STJ, temas 1.486 e 1.492: INSS e IR sobre intervalo suprimido | TAGD 30/12 (documento parcial) | sem decisao, so afetacao
+Novo Mundo (GO): cliente de 70 anos leva sofa da loja apos meses sem entrega e vai a delegacia | G1 e Portal 6 28/12, texto integral | fato de 17/12, fora do periodo; rede ja descartada em 17/12; a decisao (nao vender o que nao entrega) fica melhor na candidata 9 (Natura). Reserva possivel; cuidado: a cliente responde por infracao
+Usina Siderurgica Atlas (Itabira) para e demite 200 | Diario do Comercio 30/12 | empresa ja sinaliza religar o forno em 04/01 e readmitir; versao so do sindicato; pode envelhecer durante as gravacoes
+GPA: recuperacao extrajudicial de R$ 4,6 bi concluida | Mercado&Consumo 30/12 | tese de divida ja saturada; acordo tributario avaliado a parte (Assai)
+Stone demite cerca de 35 antes do Natal e oferece pacote | Startups 29/12 e sindicato 23/12 | numero so do sindicato; cortes anteriores ao periodo; tese sindical usada em 17/12 (SBT/Sankhya)
+Monjolo (Brasilia) fecha apos 36 anos | Diario do Poder 29/12 | empresa nao informou o motivo; fonte atribui a politica sem prova
+Blue Star Donuts (Portland) fecha apos 14 anos | DJC Oregon 29/12 | marca local desconhecida; sem decisao diferente
+Portobello para a fabrica de Tijucas no fim do ano | VipSocial 28/12 | sao ferias coletivas; divida e capital saturados no historico
+Ewally (Carrefour) deve fechar apos ataque e disputa societaria | reproducao da Finsiders 29/12 | fechamento ainda provavel, nao anunciado; socio diluido ja usado (Raizen 14/12); ataque ja usado (LG 07/12)
+McDonald's EUA testa horario noturno com desconto de aluguel ao franqueado que se compromete por 12 meses | Fox/MSN 27/12 | fora do periodo e ja descartado em 24/12
+Seagate destroi SSD raro de cliente e so repoe apos repercussao | VideoCardz 27/12 | anuncio de 27/12, fora do periodo; caso de nicho
+Our Home (Pop Secret) fecha 5 fabricas compradas ha pouco | TheStreet 31/12 | soma de avisos espalhados desde fevereiro; marca sem presenca no Brasil
+Poundstretcher (300 lojas, Reino Unido) caminha para administracao judicial | Guardian 28/12 | marca desconhecida no Brasil; sem decisao nova alem de custo subindo com preco baixo
+Sky recua e mantem 10 canais | Oficina da Net 29/12 | empresa nao explicou; 3 canais saem em janeiro de qualquer forma
+Trela encerra operacoes | Exame 29/12 | republicacao: o fato e de abril/2026 (mesma materia em 02/04)
+Grupo Mateus fecha 28 lojas e corta 6 mil | varios 27 a 30/12 | republicacao de novembro, ja descartada em 14 e 28/12
+'Gigante americana fecha fabrica no Brasil e demite 100' | aRede e Portal Tempo Novo 29-30/12 | republicacao de fato de agosto a novembro/2026
+Casas Bahia: receita de outubro cai 70% | Valor, UOL 28/12 | empresa saturada (07, 10, 14, 24 e 28/12); sem decisao nova
+Raizen: notas da Moody's e S&P e pre-pagamento de R$ 3 bi | InfoMoney 28 a 30/12 | desdobramento para investidor; nao muda a decisao de 14/12
+BHV: dia do fechamento, saques e destino do predio | Metropoles, Terra 27 a 30/12 | sem informacao nova que mude a tese de 28/12
+SBT: relatos de demitidos; Record corta na Bahia; clima na Globo | VEJA, UOL 27 a 30/12 | bastidor; sem decisao declarada
+Dreame desiste do estande na CES | Live Marketing News 29/12 | so titulo; nao muda a candidata de 28/12
+Magazine Luiza sobe e cai com boato da JD.com | G1, Estadao 28 a 30/12 | noticia de bolsa sobre negocio negado
+Banco do Brasil: troca na presidencia | GZH 29/12 | nomeacao politica (filtro)
+KitKat 'sai' da Argentina | Live Marketing News 29/12 | brincadeira de Dia dos Inocentes; nao usar
+
+Registros completos das 4 cortadas na selecao:
+
+CANDIDATA A6 (DESCARTADA) -- Higra (bombas, RS) testa quatro dias de 10 horas com 100 pessoas, por tres meses e com acordo do sindicato
+Linha / tipo / area de decisao: 8 / aplicacao / pessoas (secundaria: produtividade)
+Fato central: A fabricante gaucha de cerca de 250 pessoas adotou no inicio de dezembro a escala 4x3 de 40 horas na unidade principal, com acordo coletivo, e trata dezembro, janeiro e fevereiro como teste antes de levar as outras unidades.
+Datas: publicacao 30/12/2026 | fato: inicio de dezembro/2026; teste ate fevereiro/2027 | por que agora: teste em andamento em janeiro; teto de 42 horas vale desde 16/12/2026 e 40 horas em dezembro/2027 (segundo a Folha; ato nao relido nesta linha)
+Afirmacoes essenciais:
+ A1. 40 horas em quatro dias de 10 horas, cerca de 100 pessoas | Fonte: C-Level Folha -- https://c-level.folha.uol.com.br/negocios/2026/12/higra-que-atende-mineracao-e-saneamento-implementa-escala-4x3-com-jornada-diaria-de-10-horas.shtml | Trecho: 'Cerca de 100 funcionários já estão trabalhando quatro dias na semana' | Acesso: texto integral (curl) | Origem: apuracao propria (entrevista com o CEO)
+ A2. Prazo de teste | Fonte: a mesma | Trecho: 'Dezembro, janeiro e fevereiro são os nossos meses de protótipo para ver como é que essa escala funciona' | Acesso: texto integral | Origem: idem
+ A3. Acordo com o sindicato e replicacao cidade a cidade | Fonte: a mesma | Trecho: 'o modelo foi costurado em acordo coletivo junto ao sindicato da categoria em São Leopoldo' | Acesso: texto integral | Origem: idem
+Afirmacoes acessorias: antes era 5x2 com compensacao do sabado; CEO diz que comecou a receber curriculos de gente qualificada; nem todas as equipes folgam no mesmo dia; receita acima de R$ 250 mi.
+Limitacoes: um mes de teste, SEM resultado de producao; beneficios sao percepcao do CEO; 10 horas em fabrica podem cansar e aumentar risco de acidente (ressalva nossa); jornada de 10 horas todo dia nao se copia sem acordo e advogado/contador. Funciona melhor onde nao se depende de abrir cinco ou seis dias.
+Divergencias: a materia fala em '5x2' com sabado compensado e em 'diferenca de 44 para 40 horas'; compativel (44 horas em cinco dias), resolvida
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- media industria, decisao que toda empresa enfrenta em 2027
+Avaliacao 2 EVIDENCIA (preliminar): suficiente para o teste; nenhuma para a eficacia
+Avaliacao 3 APLICACAO (preliminar): mudar escala como teste com data para acabar: um setor, tres meses, o que sera medido (entrega, falta, retrabalho, acidente) escrito antes e combinado o que acontece se nao der certo
+Repeticao: ALERTA -- jornada/5x2 e subtema muito usado (10/12 C&A; 24/12 Nova Era) e foi marcado como 'a evitar' em 28/12. Higra aprovada em 04/12 por outro fato (unidades sem chefias intermediarias). Diferenca relevante: ir ALEM do exigido, com prazo de prototipo e acordo local; a decisao e como testar, nao como cumprir a lei. C&A tambem testou antes, entao manter o foco no acordo e no prazo de fim.
+Motivo do corte: cortada na selecao: jornada/escala e subtema saturado (10/12, 24/12) e marcado como a evitar em 28/12; um mes de teste, sem resultado
+
+CANDIDATA B6 (DESCARTADA) -- No celular o cliente decide tao bem quanto no computador, mas confia menos na propria escolha e deixa para depois
+Linha / tipo / area de decisao: 4 / pesquisa / vendas (clientes secundaria)
+Fato central: estudo no Journal of Marketing mostra que comprar pelo celular da a sensacao de ter pensado pouco, e isso reduz a compra, mesmo quando a decisao foi igualmente boa. Numa loja online de presentes, quando a loja escolhia o presente pelo cliente, a diferenca entre celular e computador caiu mais da metade.
+Datas: publicacao: artigo 06/09/2026 (data no OpenAlex, 116 dias); divulgacao da Univ. de Miami em novembro/2026; Futurity 29-30/12/2026 | fato: idem | por que agora: recirculado no periodo (Futurity), epoca de ajustar loja virtual e WhatsApp para o ano
+Afirmacoes essenciais:
+ A1. Celular reduz a chance de compra por mudar a avaliacao da propria decisao | Fonte: 'When and Why Consumers Avoid Purchase on Smartphones' (Yuen, Townsend, Tsiros), resumo via OpenAlex -- https://doi.org/10.1177/00222429261488054 | Trecho: 'smartphone (vs. PC) use reduces purchase likelihood by altering how consumers evaluate their decision process' | Acesso: documento parcial (resumo) | Origem: original
+ A2. A decisao foi tao boa quanto | Fonte: Futurity/Univ. de Miami -- https://www.futurity.org/shopping-on-your-phone-3357222/ | Trecho: 'Smartphone users expected their decisions to be worse, but they performed just as well.' | Acesso: texto integral | Origem: reproducao da Univ. de Miami
+ A3. Quando a loja escolheu pelo cliente, a diferenca caiu mais da metade | Fonte: idem | Trecho: 'when the retailer offered a concierge service that selected the gift for them, that gap shrank by more than half' | Acesso: texto integral | Origem: reproducao da Univ. de Miami
+ A4. Efeito menor em compra de rotina | Fonte: idem | Trecho: 'The effect was weaker when a decision seemed to require little thought, such as buying a familiar or routine product' | Acesso: texto integral | Origem: reproducao da Univ. de Miami
+Afirmacoes acessorias: teste em anuncio de newsletter: a frase 'No thought required!' deixou quem usava celular cerca de 44% mais propenso a clicar (clique, nao venda); sugestoes dos autores: comparacoes claras e resumos curtos.
+Pesquisa: quem fez: City University of Hong Kong e University of Miami | quem financiou: nao informado nas paginas abertas | amostra: um estudo piloto, nove experimentos controlados, dados de venda de uma loja online de presentes e um experimento de campo; tamanhos nao obtidos | pais: nao informado | medido: intencao e escolha em experimento, clique e venda | causalidade nos experimentos; nos dados de venda, so associacao
+Limitacoes: artigo completo nao aberto; tamanho do efeito na venda nao informado. DATA: a versao no periodico passa dos 90 dias; a divulgacao (nov.) e a republicacao (30/12) estao dentro: a Etapa 2 decide se aceita. Dizer 'estudo publicado este ano', nao 'novo'.
+Divergencias: nenhuma
+Bloqueios de acesso: news.miami.edu -- 'Access Denied'
+Avaliacao 1 RELEVANCIA: passa -- a maior parte das PMEs vende pelo celular
+Avaliacao 2 EVIDENCIA (preliminar): suficiente com ressalva -- A2 a A4 dependem do texto da universidade, nao do artigo
+Avaliacao 3 APLICACAO (preliminar): para o produto que exige comparar, abrir a pagina ou a conversa do WhatsApp com uma indicacao pronta ('para tal uso, leve este') e tres linhas de comparacao, em vez do catalogo inteiro. Limitam: produto de rotina ganha pouco; nao testado no Brasil nem no WhatsApp.
+Repeticao: sem fato, tese ou aplicacao igual no historico (grep celular, smartphone, carrinho). Vizinha de 14/12 (contatos por WhatsApp, pendente): la era tempo e disponibilidade; aqui e a duvida na escolha.
+Motivo do corte: cortada na selecao: artigo de 06/09/2026 passa dos 90 dias; so o resumo foi aberto. Vai para o banco
+
+CANDIDATA C5 (DESCARTADA) -- Lojista do Subway: "leve 2, pague 1" da rede derrubou a margem em 8%; pelo menos 60 franqueados quebraram nos EUA em 2026
+Linha / tipo / area de decisao: 7 / noticia empresarial / vendas
+Fato central: pelo menos 60 franqueados de restaurantes pediram protecao contra credores nos EUA em 2026, mais que na epoca dos fechamentos da Covid. Um deles, dono de tres Subways, relatou a Justica que promocoes da rede reduziram sua margem em 8%. O franqueado paga royalty sobre a venda, nao sobre o lucro.
+Datas: publicacao 29/12/2026 | fato 29/12/2026 (levantamento da Bloomberg sobre pedidos de 2026) | por que agora: levantamento novo e calendario de promocoes de 2027 sendo fechado
+Afirmacoes essenciais:
+ A1. Pelo menos 60 franqueados pediram falencia/recuperacao em 2026, acima da epoca da Covid | Fonte: Bloomberg via Los Angeles Times -- https://www.latimes.com/business/story/2026-12-29/inflation-debt-push-wendys-subway-other-restaurant-franchisees-into-bankruptcy | Trecho: 'At least 60 franchisees have filed bankruptcy in 2026, eclipsing the number of operators that sought Chapter 11 or Chapter 7 protection during COVID-era lockdowns' | Acesso: texto integral | Origem: apuracao propria da Bloomberg com dados da BankruptcyData
+ A2. Promocao da rede cortou a margem do dono de tres Subways | Fonte: mesma URL | Trecho: 'Chain-wide promotions like buy one, get one free Footlong for digital orders also led to an 8% drop in profit margins.' | Acesso: texto integral | Origem: apuracao propria (documento do processo citado)
+ A3. Royalty incide sobre venda | Fonte: mesma URL | Trecho: 'Operators typically pay royalty fees based on sales instead of net income' | Acesso: texto integral | Origem: advogado especialista ouvido
+ A4. Venda alta pode dar prejuizo | Fonte: mesma URL | Trecho: 'The sales number could be high, but the cost for those sales could result in losses' | Acesso: texto integral | Origem: advogado Thad Wilson, King & Spalding
+Afirmacoes acessorias: Meritage (mais de 300 Wendy's) citou carne recorde e descontos; Wendy's vai comprar 163 lojas e o CEO admitiu descontos demais 'in the wrong places'; juros mais que dobraram para o dono de 61 Outbacks.
+Limitacoes: causas variadas (comida, salario, aluguel, juros, menos movimento, petroleo em queda na regiao do dono do Subway); promocao e so uma delas. A alegacao e do proprio devedor. '8% drop in profit margins' nao esclarece se sao 8% ou 8 pontos: dizer 'queda de 8% na margem' e nao converter. Nao vale para as redes no Brasil.
+Divergencias: outra contagem fala em 790 pedidos de restaurantes em geral (NY Post/Nacionale, so titulo): base diferente, nao usar.
+Bloqueios de acesso: nenhum
+Avaliacao 1 RELEVANCIA: passa -- publico de franqueados e de quem vende por marketplace ou app com promocao decidida por outro.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- uma so origem (Bloomberg), com processo citado.
+Avaliacao 3 APLICACAO (preliminar): em promocao que outro decide (franqueadora, app, marketplace, fornecedor), pegar uma venda real da ultima campanha e descontar produto, taxa ou royalty e comissao; ver quanto sobrou antes de aderir a proxima. Limites: em muita rede a adesao e obrigatoria por contrato, e ai o caminho e levar a conta ao franqueador.
+Repeticao: 21/12 Olive Garden (sobra por prato no app depois da comissao) e 01/12 pendente (cupom do delivery) sao proximas. Diferenca relevante: a promocao vem da franqueadora e a taxa incide sobre a venda. Risco MEDIO de repeticao. 28/12 'Pizzaria com tres lojas' tratou de antecipacao, outro mecanismo.
+Motivo do corte: cortada na selecao: risco medio de repeticao com 21/12 (Olive Garden) e 01/12 (cupom); promocao e so uma de varias causas; nao caberia junto com a do Aldi
+
+CANDIDATA C8 (DESCARTADA) -- Assai e fiador de R$ 2,4 bi em imposto antigo do Pao de Acucar, seis anos depois de as empresas se separarem
+Linha / tipo / area de decisao: 7 / noticia empresarial / caixa e tributos (sociedade e cisao)
+Fato central: em 30/12 o GPA fechou acordo com a Uniao que corta sua divida tributaria de R$ 10,25 bi para R$ 2,47 bi. O fisco exigiu o Assai como garantidor de R$ 2,42 bi, por entender que ele responde por debitos anteriores a separacao de 2020, embora o contrato entre as duas dissesse que cada uma cuidava dos seus.
+Datas: publicacao 30/12/2026 | fato 30/12/2026 | por que agora: acordo da vespera; um dia antes o GPA concluiu a recuperacao extrajudicial
+Afirmacoes essenciais:
+ A1. Queda de R$ 10,25 bi para R$ 2,47 bi, com R$ 2,422 bi garantidos pelo Assai | Fonte: Mercado&Consumo -- https://mercadoeconsumo.com.br/30/12/2026/mc-capital/gpa-reduz-divida-tributaria-em-76-em-acordo-com-garantia-do-assai/ | Trecho: 'Do saldo a pagar, R$ 2,422 bilhões contam com a garantia do Assaí' | Acesso: texto integral | Origem: reproducao de fato relevante do Assai
+ A2. O fisco entendeu que o Assai responde por debitos anteriores | Fonte: mesma URL | Trecho: 'em decorrência da cisão parcial do GPA de 31 de dezembro de 2020, o Assaí responderia solidariamente por débitos tributários do GPA anteriores à cisão' | Acesso: texto integral | Origem: citacao do fato relevante
+ A3. O contrato entre as partes dizia o contrario, mas nao bastava contra o fisco | Fonte: InvestNews -- https://investnews.com.br/negocios/assai-assume-fiador-do-gpa/ | Trecho: 'O Assaí entende que o contrato de separação atribuía a cada empresa a responsabilidade pelos próprios débitos. Para afastar a cobrança solidária do Fisco, porém, teria de vencer a discussão na Justiça.' | Acesso: texto integral | Origem: apuracao propria sobre teleconferencia
+ A4. O Assai exigiu garantias de volta | Fonte: Mercado&Consumo (mesma URL) | Trecho: 'cessão fiduciária ao Assaí de recebíveis de cartões de determinadas lojas do GPA, com fluxo mensal mínimo de R$ 200 milhões' | Acesso: texto integral | Origem: citacao do fato relevante
+Afirmacoes acessorias: disputa poderia durar 10 a 12 anos; reserva de R$ 100 milhoes; marca Pao de Acucar em garantia; 85 parcelas pela Selic; recuperacao extrajudicial de R$ 4,6 bi concluida em 29/12.
+Limitacoes: o Assai NAO paga agora: so se o GPA falhar; o GPA segue devedor principal. O Assai nao reconhece responsabilidade em outros debitos. O alcance da responsabilidade em cisao depende da lei e do caso: frase juridica precisa de cuidado.
+Divergencias: valor original R$ 10,25 bi / 10,2 bi / 10,3 bi e desconto 75,8% / 75,9% / 76%: arredondamento, resolvida; R$ 10,05 bi e so a parte garantida pelo Assai.
+Bloqueios de acesso: ri.assai.com.br abriu sem o fato relevante de 30/12; valor.globo.com so com resumo
+Avaliacao 1 RELEVANCIA: passa com ressalva -- escala distante, mas o mecanismo vale para quem compra empresa, separa sociedade ou divide CNPJ.
+Avaliacao 2 EVIDENCIA (preliminar): suficiente -- textos integrais; fato relevante so citado.
+Avaliacao 3 APLICACAO (preliminar): ao comprar parte de uma empresa ou dividir a sociedade, levantar os debitos anteriores e exigir garantia real de quem ficou com eles, porque o combinado entre socios pode nao valer para a Receita. Limites: exige advogado tributarista; nem toda compra transfere debito.
+Repeticao: GPA descartado em 21/12 (pedido de recuperacao antigo). Diferenca relevante: acordo de 30/12. 14/12 Heringer (retencao de parte do preco) tratou do vendedor que nao recebeu; aqui o tema e divida anterior. Caixa/estrategia ja predominam no historico: prioridade menor.
+Motivo do corte: cortada na selecao: escala muito distante, frase juridica delicada, e caixa ja tem 3 candidatas
+
+======================================================================
+TRIAGEM (66 resultados so encontrados, sem avaliacao e fora dos totais de avaliadas)
+======================================================================
+[3] Varejo fisico cai 0,5% no Natal, primeira queda desde 2020; e-commerce +15,9% (ICVA/Cielo) | Mercado&Consumo | 30/12
+[6] Lindt subiu precos mais de 50% desde 2022 e agora faz promocao | Bloomberg Opinion via Linea | 27/12 (vespera do periodo)
+[2] Supermercados sem caixas, rede de R$ 20 bi | Exame | 30/12
+[2] Copacabana Palace 5x2 e investimento | Exame | 30/12
+[2] Scanntech apos rodada de US$ 180 mi | Pipeline | 30/12
+[2] Bebidas da Serra: suco premium e producao para parceiros | GZH | 29/12
+[2] App de freelancers em Caxias, 6,5 mil cadastrados | GZH | 30/12
+[7] Siderurgica em SC demite cerca de 200 e para a producao | NSC Total | 31/12
+[8] Pascoa em 28/03/2027 exige planejar antes | SA+ | 30/12 (aberta; ajuda no gancho da A1)
+[8] Sucessao do gestor em quatro etapas | Exame | 28/12
+[3] Credito em 2027: cautela e desaceleracao | Safra | 29/12
+[3] Serasa/imprensa: inadimplencia de empresas no maior nivel em uma decada | PE Noticias | 30/12
+[3] Remessas crescem 74% apos fim da 'taxa das blusinhas' | Exame | 30/12
+[3] MG tem o pior saldo do Caged | Diario do Comercio | 30/12
+[3] Comercio no Reveillon com menor confianca desde 2020 | Economic News Brasil | 30/12
+[4] 46% abertos a mudar de emprego; salario e duas folgas pesam | O Globo | 30/12
+[4] IA entra no orcamento de 2027, capacitacao trava | Exame | 29/12
+[4] 57% pretendem buscar novo emprego em 2027 | CartaCapital | 27/12
+[4] 94% das empresas projetam reajuste salarial em 2027 | Educa Mais Brasil | 29/12
+[4] Seis em cada dez nao engajados | Band News | 27/12
+[4] Startup do Recife: receita por funcionario +48% com IA | CartaCapital | 30/12
+[4] Requalificacao: o erro de treinar todos igual | StartSe | 29/12
+[4] Gen Z ja chegou a gestao | StartSe | 29/12
+[4] Microsoft: interrupcao a cada 102 segundos | Inc. | 28/12
+[4] Contratar o tipo errado de CEO custa producao | Quartz | 29/12
+[4] Silencio no trabalho e exaustao | ETHRWorld | 28/12
+[4] Media de bem-estar esconde problema | Forbes | 28/12
+[4] 8 em 10 clientes evitam loja com antifurto pesado (Verkada/LPRC) | release | 21/12
+[4] Chat ao vivo vence telefone em satisfacao | SQ Magazine | 24/12
+[4] Empresas dos EUA planejam alta de precos em 2027 | FOX 29 / WSJ | 26 e 30/12
+[4] NBER: What Do Certifications Certify? (w36177); Creating New Businesses in America (w36158); Pricing Off Accounting Costs (w36188) | NBER | dez/2026
+[5] CNPJ da pessoa fisica contribuinte so em 01/03/2027 (Ato 30, art. 6o) | DOU | 30/12
+[5] Exportador: habilitacao para suspensao de CBS/IBS | Receita | 29/12
+[5] Canal do PNCT para entidades | Receita | 24/12
+[5] LCI e LCA passam a pagar 5% de IR | Agencia Brasil | 30/12
+[5] Limite de R$ 7 mil para Pix noturno | O Estado CE | 29/12
+[5] Pix: versao 8.0 de requisitos (IN BCB 801) | DOU | 30/12
+[5] Contrato de safra (Lei 15.600) | DOU | 29/12
+[5] Streaming: Condecine (Lei 15.616) | DOU | 29/12
+[5] Licitacoes exclusivas para MEI: teto sobe | Diario da Guanabara | 30/12
+[5] Fust direto prorrogado ate 2031 | InfoMoney | 30/12
+[5] Lei antidesmatamento da UE entra em vigor | SB24Horas | 31/12
+[5] CPC 51: ADE Cosit 58 | DOU | 31/12
+[6] Uber retira 21 modelos de Comfort e Black em janeiro | VEJA, GZH | 29/12/2026
+[6] Uber e Lyft com pior ano na bolsa desde 2022 por carros sem motorista | Yahoo/Bloomberg | 30/12/2026
+[6] Lufthansa: comissarios rejeitam acordo com 1.000 vagas novas | Reuters, FlightGlobal | 28/12/2026
+[6] Nissan em conversas com Toyota e Honda | Car and Driver, NHK | 28 a 30/12/2026
+[6] Airbus quer acabar com a corrida de entregas de dezembro | The Air Current (assinatura) | 30/12/2026
+[6] Vinamilk: CEO sai apos 34 anos e filha e indicada ao conselho | VnExpress, VietnamNet | 29/12/2026
+[6] Dr. Reddy's: CEO sai em marco/2027 | People Matters | 28/12/2026
+[6] Cia Muller de Bebidas (51) anuncia novo CEO | Google News | 29/12/2026
+[6] Tecnisa: familia fundadora volta ao comando | Money Report | 29/12/2026
+[6] Wawa abre 100 lojas e lanca cardapio de valor | NY Post | 28/12/2026
+[7] See's Candies fecha 3 lojas na California | LA Times, Yahoo | 24 a 30/12/2026
+[7] Baskin-Robbins fechou quase 100 lojas em 2026 | NY Post | 28/12/2026
+[7] Gap fecha lojas e corta 215 em 2027 | American Bazaar, TheStreet | 28 a 30/12/2026
+[7] Morrisons fecha 36 lojas de bairro em 2027 | bra1 | 29/12/2026
+[7] Galeria (Alemanha): insolvencia abre em 01/01/2027 | FashionNetwork | 29/12/2026
+[7] Minus Zero (India) fecha: 'subestimamos a distancia' ate o mercado | Economic Times | 29/12/2026
+[7] Direct Traveller (Reino Unido) fecha apos 23 anos e cancela viagens | TheStreet | 29/12/2026
+[7] 2W Ecobank alerta para risco de falencia | MegaWhat, Times Brasil | 29/12/2026
+[7] Banestes: seis dias de Pix fora do ar e instabilidade seguinte | G1, A Gazeta | 26 a 30/12/2026 (tese de segunda conta ja usada com a BMP em 10/12)
+[7] Hapvida: plantonistas relatam atraso de pagamento | Google News | 30/12/2026
+[7] Frigorifico de MT recebe protecao de 180 dias | CompreRural | 30/12/2026
+[2] Coop muda saudaveis de lugar e vende 38 mil unidades a mais | Live Marketing News | 27/12/2026 (outra linha; repassar)
+[2] Santana Burger fecha apos alagamento, prejuizo de R$ 200 mil | Terra | 28/12/2026
+
+======================================================================
+LINHAS VAZIAS
+======================================================================
+Nenhuma linha totalmente vazia.
+Linha 1 FRACA (so a candidata 17): o resto do periodo e IA generica, promocional ou dado antigo.
+Linha 3 com uma candidata (13): Caged, desemprego, IGP-M, Focus e as tres sondagens de confianca foram avaliados e repetem tese ou decisao ja usada.
+
+======================================================================
+ENVIADO AO BANCO (3)
+======================================================================
+- No celular o cliente decide tao bem quanto no computador, mas confia menos e adia | Yuen, Townsend e Tsiros, Journal of Marketing -- https://doi.org/10.1177/00222429261488054 (so resumo lido); Futurity -- https://www.futurity.org/shopping-on-your-phone-3357222/ (texto integral)
+- How a Peek Behind the Team Curtain Builds Customer Trust | HBS Working Knowledge -- https://www.library.hbs.edu/working-knowledge/how-a-peek-behind-the-team-curtain-builds-customer-trust
+- Small Retailers Need More Than Tech to Adopt Digital Payments | Stanford GSB (Narayanan)
+
+======================================================================
+ACESSO E COBERTURA (bloqueios)
+======================================================================
+[A]
+hbr.org -- fora do ar por incidente de seguranca ('Harvard Business Publishing is investigating a security incident')
+insper.edu.br/pt/conteudos -- acesso negado; knowledge.wharton.upenn.edu -- erro do servidor; knowledge.insead.edu -- barreira anti-robo
+valor.globo.com (Brasal) -- so o primeiro paragrafo
+metareal.jp -- abriu, sem a nota da regra na pagina inicial nem em /news/
+letsdatascience.com (MetaReal) -- barreira anti-robo
+[B]
+- https://news.miami.edu/mbs/stories/2026/11/why-shopping-on-your-phone-can-make-you-second-guess-a-purchase.html -- Access Denied (curl)
+- https://hbr.org/feed -- 'Temporarily Offline' (segue fora desde 28/12)
+- https://sloanreview.mit.edu/feed/ -- Cloudflare
+- Caged de novembro: PDFs do MTE no padrao de nome usual -- resposta de erro; pagina do mes sem link
+- Agenda tributaria 2027/janeiro no gov.br -- NotFound
+- contadores.cnt.br (Res. 196) -- 'Just a moment' (lida no DOU)
+- API CKAN do BC -- uma consulta com erro (a outra funcionou)
+- crossref.org -- resposta vazia (OpenAlex funcionou)
+[C]
+https://about.starbucks.com/press/2026/ -- 403 (curl e WebFetch)
+https://www.inc.com/kevin-haynes/starbucks-big-move-in-2027-has-nothing-to-do-with-coffee/91460663 -- 403
+https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124 -- 401
+https://www.marketscreener.com/news/kering-ceo-de-meo-apologizes-after-calling-gucci-s-top-clients-crazy-ce7959d9d980f527 -- 403
+https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/ -- 401
+https://www.beaconjournal.com/story/news/local/2026/12/30/akron-based-infocision-lays-off-over-500-employees/93422519007/ -- 403
+https://www.wkyc.com/article/news/local/jobs/akron-ohio-infocision-lays-off-509-employees-summit-county/95-b3572056-6bbe-4bda-baae-7c76bc721dad -- 403 (lido pela copia no MSN)
+https://www.thestreet.com/travel/another-travel-company-direct-traveller-shuts-down-after-23-years-all-trips-off -- 403
+https://valor.globo.com/empresas/noticia/2026/12/30/assa-diz-que-aceitou-ser-fiador-do-gpa-para-evitar-anos-de-incerteza-jurdica.ghtml -- so resumo publico
+https://ri.assai.com.br/ -- abriu, sem o fato relevante de 30/12 na pagina inicial
+[Consolidacao]
+https://livemarketingnews.com.br -- 502 (Coop muda saudaveis de lugar: nao aberta)
+Nao cobertos: Anvisa so por ementa; McKinsey, MIT SMR, Insper e GV-executivo (bloqueados ou nao consultados).
